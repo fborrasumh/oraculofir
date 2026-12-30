@@ -1,0 +1,181 @@
+@tecnologia_farmaceutica-01|Factor|Proceso o estado|Efecto|Consecuencia
+a1=Micronización; a2=Ciclodextrinas; a3=Trazas de metales; a4=Sacarosa a pH neutro; a5=Solvato con cloroformo
+b1=Superficie específica; b2=Complejos de inclusión; b3=Oxidación; b4=Penicilina parenteral; b5=Griseofulvina
+c1=Velocidad de disolución; c2=Fármaco poco soluble; c3=Degradación del fármaco
+d1=Ecuación de Noyes-Whitney; d2=Grupos hidrolizables; d3=Semivida constante en orden uno; d4=Hidrólisis y fotólisis
+a1>b1 aumenta 2; b1>c1 aumenta 2,12; c1>d1 se predice con 1; a1>c2 conviene al 14; a2>b2 forman 5; b2>c2 hidrosolubilizan el 6; b2>d2 protegen 6; a3>b3 catalizan la 8; b3>c3 es una vía de 8; c3>d4 ocurre también por 8; c3>d3 puede tener 7; a4>b4 desestabiliza la 9; a5>b5 se forma con 4; a5>c1 aumenta la 4
+T Etapa del producto|Qué le ha pasado
+r Intermedio|Elaboración parcial|30
+r A granel|Elaborado, sin acondicionar|31
+r Terminado|Acondicionado en su envase final|11
+
+@tecnologia_farmaceutica-02|Excipiente|Clase|Acción|Dato clave
+a1=BHA; a2=Ésteres del ascórbico; a3=Bisulfito sódico; a4=EDTA; a5=Anís; a6=Aspartamo; a7=Clorhexidina; a8=Maltol
+b1=Antioxidantes bloqueantes; b2=Antioxidantes reductores; b3=Quelantes; b4=Aromatizantes; b5=Edulcorantes; b6=Conservantes catiónicos
+c1=Reacción en cadena; c2=Fármaco oxidable; c3=Hierro y cobre; c4=Sabor amargo
+d1=Fenilalanina; d2=Jabones aniónicos
+a1>b1 pertenece a los 2,12; a2>b1 son 3; a3>b2 pertenece a los 11; a4>b3 pertenece a los 5; a5>b4 pertenece a los 16; a8>b4 pertenece a los 7; a6>b5 pertenece a los 6; a7>b6 pertenece a los 8,25; b1>c1 frenan la 12; b2>c2 protegen al 4,11; b3>c3 retiran 5,14; a5>c4 enmascara el 1; a6>d1 es fuente de 21; b6>d2 son incompatibles con 8,25
+T Jarabe|Requisito
+r Agua|Purificada o destilada|9
+r Sacarosa|Al menos el 45 % m/m|10
+r Riesgo en frío|Cristalización|28
+
+@tecnologia_farmaceutica-03|Objetivo|Método o equipo|Qué hace|Resultado
+a1=Reducir el tamaño; a2=Medir el tamaño; a3=Medir la superficie; a4=Separar por tamaños
+b1=Molino de cuchillas; b2=Fricción; b3=Contador Coulter; b4=Pipeta de Andreasen; b5=Tamización; b6=Adsorción de gases; b7=Permeabilidad de gases; b8=Elutriador multietapa
+c1=Sólidos fibrosos; c2=Partículas casi esféricas; c3=Diámetro de volumen; c4=Sedimentación; c5=Polvos gruesos; c6=Superficie específica; c7=Corriente ascendente
+d1=Unas 100 micras; d2=Distribución de tamaños; d3=Fracciones granulométricas
+a1>b1 se logra con 1,12; a1>b2 se logra por 2; b1>c1 corta 1,12; c1>d1 se reducen hasta 1; b2>c2 genera 3; a2>b3 se hace con 5; b3>c3 da el 5; a2>b4 se hace con 8; b4>c4 se basa en la 8,24; b4>d2 determina la 8; a2>b5 se hace con 23; b5>c5 sirve para 9,23; a3>b6 se hace por 10; a3>b7 se hace por 10; b6>c6 mide directamente la 10; b7>c6 mide directamente la 10; a4>b8 se logra con 11; b8>c7 usa una 30; b8>d3 da 11
+T Diámetro|Definición
+r Coulter|Esfera de igual volumen|5,17
+r Stokes|Esfera de igual densidad y sedimentación|6,19
+r Feret|Entre tangentes paralelas|21
+r Martin|Divide la proyección en áreas iguales|21
+
+@tecnologia_farmaceutica-04|Aspecto|Medida o mecanismo|Característica|Interpretación
+a1=Fluidez del polvo; a2=Mezclado; a3=Mezcla ordenada; a4=Empaquetamiento; a5=Semisólidos
+b1=Ángulo de reposo; b2=Índice de Carr; b3=Índice de Hausner; b4=Convección; b5=Difusión; b6=Portador grueso; b7=Cúbico; b8=Romboédrico; b9=Mezclador planetario
+c1=Compresibilidad; c2=Apelmazada entre aparente; c3=Grandes grupos de partículas; c4=Partículas individuales; c5=Sitios de unión limitados
+d1=Flujo óptimo bajo 30 grados; d2=Alto significa mal flujo; d3=Segregación al saturarse; d4=Porosidad del 48 %; d5=Porosidad del 26 %
+a1>b1 se mide con el 1; b1>d1 indica 2; a1>b2 se mide con el 3; b2>c1 expresa la 3,11; c1>d2 si es 3,14; a1>b3 se mide con el 4; b3>c2 es la densidad 4,12; a2>b4 ocurre por 6,22; b4>c3 mueve 6; a2>b5 ocurre por 23; b5>c4 mueve 23; a3>b6 tiene un 27; b6>c5 ofrece 9,28; c5>d3 causan 9,28; a4>b7 puede ser 10; b7>d4 tiene 30; a4>b8 puede ser 31; b8>d5 tiene 31; a5>b9 se mezclan en 8
+T Tipo de polvo|Equipo adecuado
+r Fluye libremente|Mezclador rotatorio|7
+r Cohesivo|Convectivo de alta cizalla|25
+r Semisólido|Mezclador planetario|8
+
+@tecnologia_farmaceutica-05|Proceso|Etapa o unión|Detalle|Resultado
+a1=Granulación húmeda; a2=Granulación seca; a3=Extrusión-esferonización
+b1=Líquido aglutinante; b2=Compactación del polvo; b3=Mezclado en seco; b4=Amasado húmedo; b5=Secado y tamización; b6=Celulosa microcristalina
+c1=Películas líquidas móviles; c2=Fármacos sensibles al agua; c3=Cilindros plásticos; c4=Plato giratorio
+d1=Presión capilar; d2=Gránulos; d3=Pellets; d4=Mejor flujo; d5=Peso uniforme
+a1>b1 utiliza un 12; b1>c1 forma 2; c1>d1 unen por 2; a1>d2 produce 1,12; a2>b2 se hace por 21; a2>c2 conviene a 20; b2>d2 acaba dando 21; d2>d4 tienen 1,7; d4>d5 favorece el 1,7; a3>b3 empieza con el 5,23; a3>b4 incluye el 5,23; a3>b5 termina con 5,23; a3>b6 suele emplear 25; b4>c3 permite extruir 23,24; c3>c4 se redondean en el 24; a3>d3 produce 4
+T Estado de saturación|Líquido
+r Pendular|Puentes en los contactos|3,16
+r Funicular|Líquido continuo y aire|3,17
+r Capilar|Huecos llenos|3,18
+r Gota|Exceso de líquido|19
+
+@tecnologia_farmaceutica-06|Proceso|Equipo o etapa|Mecanismo|Consecuencia
+a1=Desecación; a2=Liofilización; a3=Congelación lenta
+b1=Lecho fluido; b2=Atomización; b3=Congelación; b4=Desecación primaria; b5=Desecación secundaria; b6=Condensador
+c1=Paso de vapor al aire; c2=Contacto breve con el calor; c3=Por debajo de la eutexia; c4=Sublimación del hielo; c5=Desorción del agua ligada; c6=Pocos núcleos
+d1=Presiones de vapor iguales; d2=Fármacos termolábiles; d3=Esferas porosas; d4=Presión reducida; d5=Producto poroso; d6=Poros grandes
+a1>c1 consiste en el 1,2; c1>d1 cesa con 2; a1>b1 puede hacerse en 17; b1>c2 supone un 17; c2>d2 conviene a 4; a1>b2 puede hacerse por 5,19; b2>d3 da 5; a2>b3 empieza por la 6,21; b3>c3 se hace 7,21; a2>b4 sigue con la 6,22; b4>c4 consiste en la 6,22; c4>d4 requiere 6,22; a2>b5 termina con la 23; b5>c5 consiste en la 23; a2>b6 necesita un 9,24; a2>d5 da un 10; a3>c6 produce 8,25; c6>d6 dejan 25
+T Congelación|Núcleos|Sublimación
+r Lenta|Pocos|Más fácil|8,25
+r Rápida|Muchos|Más difícil|26
+
+@tecnologia_farmaceutica-07|Elemento|Fenómeno o ensayo|Qué indica|Dato
+a1=Compresión; a2=Ecuación de Heckel; a3=Excéntrica; a4=Rotatoria; a5=Comprimido acabado
+b1=Menor porosidad; b2=Deformación plástica; b3=Recuperación elástica; b4=Friabilidad; b5=Resistencia a la fractura; b6=Capping; b7=Presión de fluencia
+c1=Nuevos enlaces; c2=Pérdida por abrasión; c3=Compresión muy rápida; c4=Gránulos muy secos; c5=Tolva móvil; c6=Tolva fija
+d1=Comprimido más resistente; d2=Límite del 1 %; d3=Ensayo no obligatorio; d4=Material plástico si es baja
+a1>b1 da lugar a 1; a1>b2 provoca 12; b2>c1 crea 12; c1>d1 dan un 3,12; a1>b3 va seguida de 14; a2>b2 informa de la 2; a2>b7 permite calcular la 16; b7>d4 indica 17; a3>c5 tiene la 4,19; a4>c6 tiene la 20; a5>b4 se somete a 5,26; b4>c2 mide la 5; c2>d2 tiene un 6; a5>b5 puede medirse su 9,27; b5>d3 es un 9; a5>b6 puede sufrir 7,8,22; b6>c3 se debe a 7,23; b6>c4 se debe a 8,23
+T Ensayo|Condición
+r Friabilidad|100 vueltas a 25 rpm|26
+r Fractura|Fuerza en newtons|27
+r Disgregación|15 min sin recubrir|28
+
+@tecnologia_farmaceutica-08|Excipiente o forma|Función|Mecanismo|Finalidad
+a1=Almidón; a2=Derivados de celulosa; a3=Estearato de magnesio; a4=PEG y glicerina; a5=Comprimido para chupar; a6=Comprimido efervescente; a7=Liberación retardada
+b1=Diluyente; b2=Disgregante; b3=Aglutinante; b4=Lubrificante; b5=Plastificante; b6=Bicarbonato y ácido; b7=Etapa ácida
+c1=Hinchamiento; c2=Adhesión de partículas; c3=Película flexible; c4=Desprendimiento de gas; c5=Película hidrófoba
+d1=Tamaño adecuado; d2=Disolución lenta; d3=Dura dos horas; d4=Disgregación más lenta
+a1>b1 actúa como 5,6; b1>d1 aporta un 1; a1>b2 actúa como 4; b2>c1 puede actuar por 4,20; a2>b3 actúan como 5; b3>c2 logra la 2; a3>b4 actúa como 3; a3>c5 forma en exceso una 17; c5>d4 causa una 18; a4>b5 actúan como 10; b5>c3 da una 30; a5>d2 necesita una 7,27; a6>b6 contiene 22,23; b6>c4 reaccionan con 22; a7>b7 se ensaya con una 11,36; b7>d3 en el ensayo 11
+T Comprimido|Rasgo
+r Para chupar|Sin disgregante|7
+r Masticable|Se disuelve en estómago o intestino|9
+r Efervescente|Compresión directa o granulación|8
+r Sublingual|Evita el primer paso|25
+
+@tecnologia_farmaceutica-09|Tipo de cápsula|Fabricación o componente|Característica|Aplicación o dato
+a1=Cápsula blanda; a2=Cápsula dura; a3=Gastrorresistente
+b1=Método de Scherer; b2=Inmersión de moldes; b3=Glicerina; b4=Laurilsulfato sódico; b5=Polímero sensible al pH; b6=Nomograma
+c1=Matrices rotatorias; c2=Cubierta elástica; c3=Cuerpo y tapa; c4=Volumen de la mezcla; c5=Flujo del polvo
+d1=Fármacos liposolubles; d2=Menos del 0,15 %; d3=Fármacos eméticos; d4=Fármacos gastrolesivos; d5=Llenado uniforme
+a1>b1 se fabrica por el 1,22; b1>c1 emplea 1,22; a1>b3 lleva más 2,20; a2>b3 también contiene 3; b3>c2 da una 20; a1>d1 es útil para 23; a2>b2 se fabrica por 13; a2>c3 consta de 12; a2>b4 incorpora 4; b4>d2 está en 4; a2>b6 se elige con un 5; b6>c4 se basa en el 5; a2>c5 depende del 6,19; c5>d5 favorece el 6; a3>b5 se recubre con un 27; a3>d3 se usa con 11; a3>d4 se usa con 11,28
+T Frente al comprimido|Cápsula
+r Coste industrial|Mayor|9
+r Biodisponibilidad|En general superior|10
+r Fraccionamiento|No es posible|8
+r Disgregación gástrica|Rápida|7
+
+@tecnologia_farmaceutica-10|Sistema|Tipo|Propiedad|Uso o límite
+a1=Filtro de profundidad; a2=Filtro de membrana; a3=Vidrio poroso 10-40 µm; a4=Agua para inyectables; a5=Clarificación
+b1=Poros heterogéneos; b2=Acetato de celulosa; b3=Punto de burbuja; b4=Destilación; b5=Ósmosis inversa; b6=Microfiltración
+c1=Cribado y adsorción; c2=Alta capacidad de retención; c3=Presión alta si el poro es pequeño; c4=Electrodesionización; c5=De 0,1 a 10 µm
+d1=Filtración analítica; d2=Soluciones acuosas; d3=Integridad del filtro; d4=Jarabes solución; d5=Suspensiones oftálmicas
+a1>b1 tiene 8; a1>c1 retiene por 8; a1>c2 tiene 8,16; a2>b2 puede ser de 4; b2>d2 es compatible con 4; a2>b3 se verifica con el 17,19; b3>c3 tiene una 3,18; b3>d3 comprueba la 19; a2>b6 sirve para 15,21; b6>c5 separa partículas 6,21; a3>d1 se usa en 1; a4>b4 se obtiene por 9; a4>b5 se obtiene por 9; b5>c4 se combina con 9; a5>d4 deja limpios los 5; a5>d5 se aplica a 7
+T Factor|Efecto en el caudal
+r Más torta|Baja|2,12
+r Más presión|Sube|10
+r Más superficie|Sube|10
+r Más viscosidad|Baja|11
+
+@tecnologia_farmaceutica-11|Requisito|Método|Condición|Dato clave
+a1=Esterilidad; a2=Apirogenia; a3=Isotonía; a4=Inyectable multidosis; a5=Liberación paramétrica; a6=Interferones
+b1=Calor húmedo; b2=Calor seco; b3=Filtración; b4=Calor seco intenso; b5=Descenso crioscópico; b6=Conservante; b7=Plásticos
+c1=Elección general; c2=Productos sensibles a humedad; c3=Poro de 0,22 µm; c4=250 ºC, 30 minutos; c5=180 ºC, 3 horas; c6=Osmolalidad
+d1=Esterilización terminal validada; d2=Prohibido por vía intratecal; d3=Fármacos termolábiles
+a1>b1 se logra con 2,17; b1>c1 es el método de 2; a1>b2 se logra con 3,18; b2>c2 conviene a 3; a1>b3 se logra por 4,20; b3>c3 usa un 4; b3>d3 conviene a 20; a2>b4 se logra con 5,6; b4>c4 puede ser a 5; b4>c5 puede ser a 6; a3>c6 se valora por la 10,13; b5>c6 determina la 10; a4>b6 admite un 8; b6>d2 está 16; a5>d1 exige una 7,28; a6>b7 se adsorben a los 11,29
+T Volumen o aspecto|Criterio
+r Gran volumen|Más de 100 mL|1
+r Suspensión|Sedimento redispersable|9
+r Cloruro sódico isotónico|0,9 %|13
+
+@tecnologia_farmaceutica-12|Sistema|Material o método|Mecanismo|Finalidad
+a1=Microcápsulas; a2=Liposomas; a3=Vector activo; a4=Nanopartículas orales; a5=Proteínas terapéuticas; a6=Endotoxinas
+b1=Coacervación compleja; b2=Atomización; b3=Fosfatidilcolina; b4=Ligandos específicos; b5=Lisina y arginina; b6=Colesterol; b7=Intercambio iónico
+c1=Gelatina y goma arábiga; c3=Bicapa lipídica; c4=Carga negativa; c5=pH del medio
+d1=Sulfametoxazol; d2=Fármacos termolábiles; d3=Lugar determinado; d4=Dianas linfáticas; d5=Mayor solubilidad; d6=Menos fugas
+a1>b1 se obtienen por 1,14; b1>c1 utiliza 1,16; c1>d1 encapsulan 1; a1>b2 se obtienen por 3,14; b2>d2 permite encapsular 3,19; a2>b3 contienen sobre todo 6; b3>c3 forma la 6,25; a2>b6 incluyen 27; b6>d6 consigue 27; a3>b4 se une a 5,24; b4>d3 llevan el fármaco a un 5; a4>d4 buscan 4; a5>b5 se formulan con 9; b5>d5 consiguen 9; a5>c5 dependen mucho del 8; a6>b7 se eliminan por 11; a6>c4 tienen 11
+T Formulación de biotecnológicos|Papel
+r Tampones|Se incluyen|10
+r Agentes osmóticos|Se incluyen|10
+r Agregantes|No se incluyen|10
+r Polisorbatos|Evitan la agregación|31
+
+@tecnologia_farmaceutica-13|Sistema|Propiedad|Comportamiento|Consecuencia
+a1=Fluido newtoniano; a2=Dispersión de polímeros; a3=Sistema dilatante; a4=Suspensión ideal; a5=Sistema floculado; a6=Sistema defloculado; a7=Polímero adsorbido
+b1=Viscosidad constante; b2=Flujo pseudoplástico; b3=Tixotropía; b4=Potencial zeta bajo; b5=Potencial zeta alto; b6=Estabilización estérica
+c1=Recta sin valor de ruptura; c2=Más viscosidad al agitar; c3=Sedimento voluminoso; c4=Sedimento compacto; c5=Medios acuosos y no acuosos
+d1=Fluye al agitar el frasco; d2=Redispersión fácil; d3=Caking; d4=Bloqueo del mezclador
+a1>b1 tiene 10; a1>c1 da en el reograma una 1; a2>b2 presenta 2; a3>c2 presenta 3,13; c2>d4 puede causar el 13; a4>b2 debe tener 4; a4>b3 debe tener 4; b3>d1 hace que el producto 16; a5>b4 tiene un 22; a5>c3 da un 7,20; c3>d2 permite una 20; a6>b5 tiene un 22; a6>c4 da un 21; c4>d3 puede acabar en 8,21; a7>b6 produce 27; b6>c5 es eficaz en 9
+T Floculación controlada|Detalle
+r Qué se añade|Electrolitos|6
+r Qué modifica|El potencial Z|6
+r Qué mejora|La estabilidad|6
+
+@tecnologia_farmaceutica-14|Sistema|Componente o fenómeno|Propiedad|Consecuencia
+a1=Tensioactivo aniónico; a2=Tensioactivo no iónico; a3=Emulsión A/O; a4=Emulsión O/A; a5=Microemulsión; a6=Emulsión inestable
+b1=Laurilsulfato sódico; b2=Sales biliares; b3=Tween; b4=Coalescencia; b5=Cremado; b6=Inversión de fases; b7=Mucho tensioactivo
+c1=Carácter oclusivo; c2=Fase externa acuosa; c3=Estabilidad termodinámica; c4=Fenómeno irreversible; c5=Fenómeno reversible; c6=Cambio de temperatura
+d1=Grasas de la dieta; d2=Hidratación de la piel; d3=Vía intravenosa; d4=Penetración transdérmica; d5=Posible toxicidad
+a1>b1 es el 1; a1>b2 incluye las 11; b2>d1 emulsifican las 3; a2>b3 es el 2; a3>c1 tiene 6; c1>d2 mantiene la 6; a4>c2 tiene 7,21; a4>d3 es apta para la 22; a5>c3 tiene 8; a5>b7 contiene 9,28; b7>d4 facilita la 9; b7>d5 tiene 9; a6>b4 puede sufrir 5; b4>c4 es un 5,26; a6>b5 puede sufrir 5,24; b5>c5 es un 5; a6>b6 puede sufrir 4; b6>c6 se debe a un 4,23
+T HLB|Función
+r 3-6|Emulgente A/O|17
+r 7-9|Humectante|17
+r 8-16|Emulgente O/A|17
+r 15-18|Solubilizante|17
+
+@tecnologia_farmaceutica-15|Forma o vía|Base o técnica|Propiedad|Aplicación o límite
+a1=Pomada hidrófoba; a2=Pomada hidrófila; a3=Gel; a4=Vía transdérmica; a5=Supositorio; a6=Polvo cutáneo
+b1=Vaselina y ceras; b2=Macrogoles; b3=Carbopol; b4=Iontoforesis; b5=Excipiente graso; b6=Moldeo; b7=Compresión
+c1=Máxima oclusividad; c2=Lavable con agua; c3=Gelificación según el pH; c4=Corriente de baja intensidad; c5=Tiempo de reblandecimiento
+d1=Piel seca; d2=Fármacos iónicos; d3=Sin dosis elevadas; d4=Heridas si es estéril
+a1>b1 lleva 14; a1>c1 tiene la 1,13; c1>d1 conviene a la 14; a2>b2 lleva 2,15; b2>c2 dan una base 15; a3>b3 puede llevar 3; b3>c3 presenta 3,17; a4>b4 se favorece con 7,24; b4>c4 aplica una 7; b4>d2 ayuda a los 7; a4>d3 es una vía 6,22; a5>b5 puede llevar 25; b5>c5 se controla con el 12,33; a5>b6 se prepara por 9; a5>b7 se prepara por 9; a6>d4 puede usarse en 5
+T Supositorio|Dato
+r Factor de desplazamiento|g de excipiente por g de fármaco|8,31
+r PEG con 20 % de agua|Menos irritante|11
+r Gelatina-glicerina|Predomina la glicerina|10,28
+
+@tecnologia_farmaceutica-16|Forma|Componente|Propiedad|Requisito o uso
+a1=Aerosol presurizado; a2=Polvo seco; a3=Nebulizador a chorro; a4=Gotas nasales; a5=Colirio; a6=Pomada oftálmica
+b1=Gas licuado; b2=Válvula dosificadora; b3=Lactosa; b4=Rotahaler; b5=Efecto Venturi; b6=Polietileno; b7=Vehículo hipotónico; b8=Partículas sólidas
+c1=Presión según la temperatura; c2=Fallo de coordinación; c3=Portador del fármaco; c4=Inhalador unidosis; c5=Presión negativa; c6=Isoosmóticas o algo hipertónicas; c7=Esterilidad
+d1=Espaciador; d2=Ojo seco; d3=Tamaño controlado
+a1>b1 lleva como propulsor un 1; b1>c1 crea una 1; a1>b2 mide la dosis con la 16; a1>c2 puede dar un 2; c2>d1 se resuelve con el 2,19; a2>b3 suele contener 4; b3>c3 actúa como 21; a2>b4 tiene un ejemplo en el 3; b4>c4 es un 3,22; a3>b5 usa el 6,24; b5>c5 crea una 6; a4>c6 deben ser 8; a5>b6 se envasa en 11; a5>b7 puede llevar un 10; b7>d2 conviene en el 10; a5>c7 exige 30; a6>c7 exige 30; a6>b8 puede contener 9; b8>d3 deben tener un 9
+T Líquido para nebulizar|¿Estéril?
+r Unidosis sin conservante|Sí|7
+r Multidosis sin conservante|Sí|7
+r Multidosis con conservante|No se exige|7

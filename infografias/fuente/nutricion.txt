@@ -1,0 +1,36 @@
+@nutricion-01|Nutriente|Componente|Qué hace o qué causa|Uso dietético
+a1=Proteínas; a2=Gluten del trigo; a3=Fibra; a4=Leche humana; a5=Hidratos de carbono
+b1=Aminoácido limitante; b2=Tirosina; b3=Prolaminas (gliadinas); b4=Fibra soluble; b5=Fibra insoluble; b6=Lactoferrina; b7=Lisozima; b8=Carga glucémica
+c1=Enfermedad celíaca; c2=Menor absorción de glucosa; c3=Tránsito más rápido; c4=Defensa que liga hierro; c5=Pared de grampositivas; c6=Fenilalanina
+d1=Dieta de la fenilcetonuria; d2=Control de la glucemia
+a1>b1 pueden tener un 12,15; a1>b2 aportan 11,14; a2>b3 contiene 5,28; a3>b4 incluye 7,16; a3>b5 incluye 7,17; a4>b6 aporta 9,30; a4>b7 aporta 8,30; a5>b8 determinan la 10,22
+b2>c6 se forma a partir de 24; b2>d1 es suplemento en la 3; b3>c1 causan la 5,27; b4>c2 produce 16; b5>c3 produce un 17; b6>c4 es una 9; b7>c5 degrada la 8,31; c6>d1 se restringe en la 3,24; c2>d2 favorece el 6,16; b8>d2 influye en el 10,22
+T Dietas en enfermedades|Fallo o causa|Qué se da|Qué se restringe
+r Fenilcetonuria|Fenilalanina hidroxilasa|Tirosina|Fenilalanina|3,24
+r Homocistinuria|Cistationina beta-sintasa|Piridoxina|Metionina|4,25,26
+r Celiaquía|Reacción a prolaminas|Maíz, sin gluten|Trigo, cebada y centeno|5,27,28
+
+@nutricion-02|Micronutriente|Molécula o función|Déficit|Signos
+a1=Vitamina B12; a2=Vitamina B3 (niacina); a3=Vitamina B1 (tiamina); a4=Vitamina C; a5=Vitamina K; a6=Yodo; a7=Zinc; a8=Cobre
+b1=Cobalto; b2=Factores II, VII, IX y X; b3=Hormonas tiroideas; b4=Síntesis de melanina; b5=Hidroxilación del colágeno
+c1=Anemia megaloblástica; c2=Pelagra; c3=Wernicke-Korsakoff; c4=Escorbuto; c5=Bocio
+d1=Dermatitis, diarrea y demencia; d2=Hemorragias; d3=Lesiones periorificiales; d4=Mala cicatrización
+a1>b1 contiene 8,27; a1>c1 si falta, causa 1,18; a2>c2 si falta, causa 2,16; a3>c3 si falta, causa 4,15; a4>b5 interviene en la 19; a4>c4 si falta, causa 4,19; a5>b2 activa los 12; a5>d2 si falta, causa 5; a6>b3 forma parte de las 7,24; a6>c5 si falta, causa 6; a7>d3 si falta, causa 10; a7>d4 si falta, causa 10; a8>b4 interviene en la 7,26; c2>d1 cursa con 2,16; b5>c4 si falla, causa 19
+T Oligoelementos|Dónde actúa
+r Cromo|Potencia la insulina|7,9
+r Molibdeno|Xantina oxidasa|27
+r Selenio|Glutatión peroxidasa|24
+r Cobalto|Vitamina B12|8,27
+r Hierro|Hemoglobina|28
+
+@nutricion-03|Situación|Prueba o tratamiento|Mecanismo o cambio|Consecuencia
+a1=Persona mayor; a2=Paciente desnutrido; a3=Intestino corto; a4=Obesidad
+b1=Pantorrilla; b2=Prealbúmina; b3=Nutrición parenteral; b4=Cribado MUST o NRS-2002; b5=Alimentación y ejercicio
+c1=Masa muscular periférica; c2=Cambios a corto plazo; c3=Subida de insulina; c4=Hipofosfatemia; c5=Menor riesgo metabólico; c6=Calcio, magnesio y zinc
+d1=Síndrome de realimentación; d2=Edema; d3=Insuficiencia respiratoria; d4=Déficit de vitamina B1
+a1>b1 se mide en la 2; a2>b4 se detecta con 10; a2>b2 puede tener baja la 1,8; a3>b3 puede requerir 6,16; a4>b5 se trata con 26; b1>c1 estima la 2,15; b2>c2 refleja 1,8; b3>c3 provoca 20; b3>c6 aporta 6; b5>c5 busca un 7,27; a4>c5 tiene como objetivo un 7; c3>c4 causa 20; c4>d1 es típica del 4,24; a2>d1 tiene riesgo de 3; d1>d2 puede causar 4,22; d1>d3 puede causar 4; d1>d4 cursa con 3,21
+T Proteínas plasmáticas|Vida media aproximada
+r Albúmina|20 días|8
+r Transferrina|8-10 días|8
+r Prealbúmina|2 días|1,8
+r Ligadora del retinol|12 horas|8

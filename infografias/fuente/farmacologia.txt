@@ -1,0 +1,597 @@
+@farmacologia-01|Concepto|Parámetro o tipo|Significado|Consecuencia
+a1=Afinidad; a2=Potencia; a3=Eficacia; a4=Ligando del receptor; a5=Antagonismo
+b1=Kd; b2=DE50; b3=Emax; b4=Agonista puro; b5=Agonista parcial; b6=Antagonista competitivo; b7=Antagonista no competitivo; b8=Antagonismo químico
+c1=50 % de receptores ocupados; c2=Mitad del efecto máximo; c3=Efecto máximo del sistema; c4=Emax menor que el agonista puro; c5=Mismo sitio que el agonista
+d1=Curva a la derecha, paralela; d2=Sube la CE50; d3=Emax conservado; d4=Reduce el Emax; d5=Protamina y heparina
+a1>b1 se mide con la 2,9; b1>c1 es la concentración con 1,10; a2>b2 se mide con la 3; b2>c2 produce la 3; a3>b3 es la capacidad de dar 4; a4>b4 puede ser 13; b4>c3 alcanza el 13; a4>b5 puede ser 7,14; b5>c4 tiene un 7; a5>b6 incluye al 5,17; b6>c5 se une al 5; b6>d1 lleva la 5,17; b6>d2 hace que 6; b6>d3 mantiene el 6,17; a5>b7 incluye al 18; b7>d4 actúa así: 18; a5>b8 incluye el 20; b8>d5 tiene de ejemplo 20
+T Ligando|Eficacia relativa|Efecto
+r Agonista puro|1|Efecto máximo del sistema|13
+r Agonista parcial|Entre 0 y 1|Máximo inferior al del puro|7,14
+r Antagonista neutro|0|Ninguno por sí solo|15
+r Agonista inverso|-|Opuesto al del agonista|16
+@farmacologia-02|Diana|Subtipo o fármaco|Mecanismo|Resultado
+a1=Receptor acoplado a proteína G; a2=Receptor catalítico; a3=Receptor intracelular; a4=Canal iónico; a5=Enzima
+b1=Gs; b2=Gi; b3=Gq; b4=β-arrestina; b5=Receptor de insulina; b6=Receptor de retinoides; b7=Procaína; b8=Selegilina; b9=Atorvastatina
+c1=Adenilato ciclasa; c2=Fosfolipasa C; c3=Receptor ya fosforilado; c4=Tirosina-cinasa propia; c5=Secuencias del ADN; c6=Canal de sodio; c7=Inhibidor suicida; c8=Análogo del estado de transición
+d1=IP3 y diacilglicerol; d2=Endocitosis con clatrina; d3=Inhibición irreversible
+a1>b1 actúa mediante 15; a1>b2 actúa mediante 16; a1>b3 actúa mediante 1,17; b1>c1 activa la 15; b2>c1 inhibe la 16; b3>c2 activa la 1,17; c2>d1 forma 17; b4>c3 se une al 3,19; c3>d2 sufre 3,19; a2>b5 tiene de ejemplo el 4,13; b5>c4 posee 4; a3>b6 incluye el 5,14; b6>c5 se une a 5; a4>b7 es la diana de la 7; b7>c6 bloquea el 7; a5>b8 es la diana de la 9,23; b8>c7 es un 9,23; c7>d3 causa 8; a5>b9 es la diana de la 10; b9>c8 es un 10,22
+T Receptor|Velocidad|Ejemplos
+r Ionotrópico|Milisegundos|Nicotínico, GABA-A, NMDA|11
+r Metabotrópico|Segundos|Muscarínicos, opioides, D2|12
+r Catalítico|-|Insulina, EGFR|4,13
+r Intracelular|Horas|Glucocorticoides, retinoides|5,14
+@farmacologia-03|Sistema o proceso|Enzima o reacción|Sustrato|Resultado
+a1=Fase I; a2=Citocromo P450; a3=Enzimas sin P450; a4=Profármacos
+b1=Desulfuración; b2=N-desalquilación; b3=O-desalquilación; b4=CYP3A4; b5=CYP2D6; b6=MAO; b7=Hidrólisis del éster; b8=Reducción del grupo azo
+c1=Casi la mitad de los fármacos; c2=Dextrometorfano; c3=Mitocondria; c4=Enalaprilo; c5=Valaciclovir; c6=Sulfasalazina; c7=Fenitoína
+d1=Hemiacetal inestable; d2=Enalaprilato; d3=Aciclovir; d4=Ácido 5-aminosalicílico; d5=Estereocentro nuevo
+a1>b1 incluye la 2; a1>b2 incluye la 1,13; a1>b3 incluye la 7,13; b3>d1 pasa por un 7; a2>b4 incluye la 4,18; b4>c1 metaboliza 18; a2>b5 incluye la 5,19; b5>c2 se estudia con 5; a3>b6 incluyen la 20; b6>c3 está en la 6,20; a4>b7 se activan por 10,25; b7>c4 activa el 10,25; b7>c5 activa el 25; c4>d2 se convierte en 10,25; c5>d3 se convierte en 9; a4>b8 se activan por 11,25; b8>c6 activa la 11,25; c6>d4 libera 11; c7>d5 al hidroxilarse da un 8
+T Reacción de fase I|Ejemplos
+r Oxidación|Hidroxilación, desalquilación, desulfuración|1,2,13
+r Reducción|Nitro y azo a amina|14
+r Hidrólisis|Ésteres y amidas|15
+@farmacologia-04|Conjugación|Enzima o cofactor|Sustrato|Rasgo
+a1=Glucuronidación; a2=Sulfatación; a3=Acetilación; a4=Metilación; a5=Con glutatión; a6=Con aminoácidos
+b1=UGT; b2=PAPS; b3=Acetil-CoA; b4=COMT; b5=Grupo sulfhidrilo; b6=Glicina y glutamina
+c1=Lorazepam y oxazepam; c2=Hidroxilo de los catecoles; c3=Metabolitos electrófilos; c4=Ácidos carboxílicos
+d1=La más frecuente; d2=Se satura a dosis altas; d3=No aumenta la polaridad; d4=Inactiva catecolaminas; d5=Ácidos mercaptúricos; d6=Tioésteres de coenzima A
+a1>b1 la cataliza la 9; a1>c1 es la vía de 23; a1>d1 es 9; a2>b2 usa como donante 10; a2>d2 es la que 10; a3>b3 usa 11; a3>d3 es la que 5; a4>b4 la hace, por ejemplo, la 7,12; b4>c2 metila un 7; b4>d4 es la enzima que 8; a5>b5 reacciona por su 6,14; b5>c3 ataca a los 6; c3>d5 acaban excretados como 6,16; a6>b6 usa sobre todo 13; b6>c4 se unen a 4,13; c4>d6 se activan antes como 4
+T Conjugación|Donante|Enzima
+r Glucuronidación|Ácido UDP-glucurónico|UGT|9
+r Sulfatación|PAPS|Sulfotransferasa|10
+r Acetilación|Acetil-CoA|N-acetiltransferasa|11
+r Metilación|S-adenosilmetionina|Metiltransferasa|12
+@farmacologia-05|Mecanismo|Agente|Fármaco afectado|Consecuencia
+a1=Inhibición de la CYP3A4; a2=Inducción enzimática; a3=Unión a albúmina; a4=Glucoproteína P; a5=Absorción; a6=Repolarización cardiaca
+b1=Zumo de pomelo; b2=Ritonavir; b3=Carbamazepina; b4=Hipérico; b5=Sulfamidas; b6=Hipoproteinemia; b7=Calcio; b8=Células neoplásicas; b9=Bloqueo de la corriente de potasio
+c1=Ibrutinib; c2=Su propio metabolismo; c3=Digoxina; c4=Bilirrubina; c5=Tetraciclina
+d1=Más toxicidad; d2=Ictericia en el prematuro; d3=Más fracción libre; d4=Complejo insoluble; d5=Resistencia a antitumorales; d6=QT prolongado
+a1>b1 la causa el 5; a1>b2 la causa el 5; b2>c1 eleva los niveles de 5,20; c1>d1 así tiene 5; a2>b3 la causa la 6,18; b3>c2 acelera 6; a2>b4 la causa el 18; b4>c3 reduce los niveles de 7; a3>b5 la ocupan las 11,16; b5>c4 desplazan la 11,16; c4>d2 libre, causa 11,16; a3>b6 disminuye en la 2; b6>d3 da lugar a 2; a4>b8 abunda en algunas 9; b8>d5 muestran así 9; a5>b7 puede impedirla el 8; b7>c5 se une a la 8; c5>d4 forma con él un 8; a6>b9 se altera por 12; b9>d6 causa un 12
+T Gen o enzima|Fármacos
+r CYP2D6|Codeína, tramadol, aripiprazol|25
+r CYP2C9 y VKORC1|Acenocumarol y warfarina|26
+r CYP3A5|Tacrolimus|10,26
+r DPYD|5-fluorouracilo y capecitabina|10,27
+r TPMT|Azatioprina y mercaptopurina|27
+@farmacologia-06|Grupo|Tipo o agente|Rasgo|Ejemplo
+a1=Reacción adversa; a2=Toxicidad hematológica; a3=Quelantes de hierro; a4=Enfermedad de Wilson
+b1=Tipo A; b2=Tipo B; b3=Idiosincrasia; b4=Efecto colateral; b5=Agranulocitosis; b6=Anemia aplásica; b7=Deferoxamina; b8=Dexrazoxano
+c1=Depende de la dosis; c2=Impredecible; c3=Base genética; c4=Parte de la acción del fármaco; c5=Riesgo de muerte por infección; c6=Reacción de Fenton; c7=Acúmulo de cobre
+d1=Clozapina y metamizol; d2=Cloranfenicol; d3=Intoxicación por hierro; d4=Radical hidroxilo; d5=Penicilamina y trientina
+a1>b1 puede ser de 10; b1>c1 es la que 10; a1>b2 puede ser de 1,11; b2>c2 es 1,11; a1>b3 puede ser una 2; b3>c3 tiene 2; a1>b4 puede ser un 3; b4>c4 forma 3; a2>b5 incluye la 4,18; b5>c5 conlleva 4; b5>d1 aparece con 18; a2>b6 incluye la 5,19; b6>d2 puede deberse al 5,19; a3>b7 incluyen la 9,24; b7>d3 trata la 9; a3>b8 incluyen el 7,25; b8>c6 evita la 7,25; c6>d4 genera el 6,22; a4>c7 es un 8; c7>d5 se trata con 24
+T Hipersensibilidad|Mediador|Ejemplo
+r Tipo I|IgE|Anafilaxia, urticaria|14
+r Tipo II|IgG o IgM|Anemia hemolítica|15
+r Tipo III|Inmunocomplejos|Enfermedad del suero|16
+r Tipo IV|Linfocitos T|Dermatitis de contacto|17
+@farmacologia-07|Acción|Grupo|Fármaco|Efecto o uso
+a1=Activar el simpático; a2=Bloquear el simpático; a3=Bajar la presión intraocular; a4=Dilatar la pupila
+b1=Agonistas α1; b2=Agonistas β2; b3=Bloqueantes α1; b4=Bloqueantes β; b5=Análogos de prostaglandinas; b6=Antimuscarínicos
+c1=Fenilefrina y oximetazolina; c2=Salbutamol; c3=Prazosina y doxazosina; c4=Terazosina; c5=Nadolol; c6=Timolol; c7=Latanoprost y travoprost; c8=Tropicamida
+d1=Taquicardia y palpitaciones; d2=Hipertensión y próstata; d3=Congestión nasal; d4=Contraindicado en el asma; d5=Menos humor acuoso; d6=Vía uveoescleral; d7=Midriasis y cicloplejía
+a1>b1 es la acción de los 1,2,20; b1>c1 incluyen 1,2,20; a1>b2 es la acción de los 17,22; b2>c2 incluyen el 2,22; c2>d1 puede causar 3; a2>b3 es la acción de los 4,23; b3>c3 incluyen 4,23; b3>d2 se usan en 5; b3>c4 incluyen la 6; c4>d3 puede causar 6; a2>b4 es la acción de los 8,24; b4>c5 incluyen el 7,24; c5>d4 está 7,25; b4>c6 incluyen el 9,24; c6>d5 consigue 10,26; a3>b5 es la acción de los 11,12,27; b5>c7 incluyen 11,12,27; c7>d6 aumentan la salida por la 27; a4>b6 es la acción de los 30; b6>c8 incluyen la 13,30; c8>d7 produce 13,30
+T Fármaco del glaucoma|Mecanismo
+r Timolol|Reduce el humor acuoso|9,10,26
+r Dorzolamida|Reduce el humor acuoso|26
+r Latanoprost|Salida uveoescleral|11,27
+r Pilocarpina|Salida trabecular, con miosis|28
+@farmacologia-08|Grupo|Fármaco|Mecanismo o rasgo|Efecto o uso
+a1=Anticolinesterásicos; a2=Reactivadores de la enzima; a3=Antimuscarínicos; a4=Impulso colinérgico
+b1=Fisostigmina; b2=Neostigmina; b3=Oximas; b4=Con nitrógeno cuaternario; b5=Atropina; b6=Escopolamina; b7=Esfínteres intestinales; b8=Detrusor y bronquio
+c1=Serina carbamoilada; c2=No llega al cerebro; c3=Enzima fosforilada; c4=Selectivos del tubo digestivo; c5=Contracción; c6=Relajación
+d1=Miastenia gravis; d2=Sarín y tabún; d3=Retención urinaria; d4=Tiende a excitar el cerebro; d5=Tiende a sedar
+a1>b1 incluyen la 1,2; b1>c1 deja la 1,2; a1>b2 incluyen la 2,16; b2>c1 deja la 2; b2>c2 es la que 3; a1>d1 se usan en la 4,16; a2>b3 son las 5,21; b3>c3 hidrolizan la 5; c3>d2 aparece con 5,17; a3>b4 pueden ser 6; b4>c4 son más 6; a3>d3 pueden causar 7; a3>b5 incluyen la 20,23; b5>d4 a nivel central 10; a3>b6 incluyen la 23; b6>d5 a nivel central 10; a4>b7 actúa en los 9; b7>c6 responden con 9; a4>b8 actúa en 9; b8>c5 responden con 9
+T Receptor|Lugar|Acoplamiento
+r M1|Neuronas, glándulas gástricas|Gq|12,14
+r M2|Corazón|Gi|12,14
+r M3|Músculo liso, glándulas|Gq|12,14
+r NM|Placa motora|Canal iónico|13,14
+r NN|Ganglios autónomos|Canal iónico|13,14
+@farmacologia-09|Grupo|Fármaco|Mecanismo|Rasgo
+a1=Anestésicos intravenosos; a2=Anestésicos inhalatorios; a3=No despolarizantes; a4=Despolarizante
+b1=Propofol; b2=Ketamina; b3=Etomidato; b4=Sevoflurano; b5=Atracurio; b6=Rocuronio; b7=Succinilcolina
+c1=Potencia el GABA-A; c2=Antagonista NMDA; c3=Hipertermia maligna; c4=Antagonista de la acetilcolina; c5=Sugammadex
+d1=Cirugía ambulatoria; d2=Anestesia disociativa; d3=Estabilidad cardiovascular; d4=Músculo hipermetabólico; d5=Dantroleno; d6=Eliminación de Hofmann
+a1>b1 incluyen el 1,7; b1>c1 es un fármaco que 7; b1>d1 se prefiere en 1; a1>b2 incluyen la 2,10; b2>c2 es un 2; b2>d2 produce 10; a1>b3 incluyen el 9; b3>d3 ofrece 9; a2>b4 incluyen el 11; b4>c3 puede desencadenar 3,17; c3>d4 cursa con 3,16; c3>d5 se trata con 18; a3>b5 incluyen el 5,19; b5>c4 es un 5; b5>d6 se inactiva por 6,22; a3>b6 incluyen el 19; b6>c5 se revierte con 20; a4>b7 es la 21; b7>c3 puede desencadenar 4,17
+T Propiedad del inhalatorio|Relación
+r CAM menor|Mayor potencia|12
+r Más liposoluble|Mayor potencia|13
+r Menos soluble en sangre|Inducción más rápida|14
+@farmacologia-10|Aspecto|Elemento|Detalle|Consecuencia
+a1=Clases de anestésico local; a2=Diana; a3=Asociación habitual; a4=pH del tejido; a5=Sobredosis
+b1=Ésteres; b2=Amidas; b3=Canales de sodio; b4=Vasoconstrictor; b5=Tejido inflamado, ácido; b6=Cardiotoxicidad
+c1=Tetracaína y procaína; c2=Bupivacaína y lidocaína; c3=Colinesterasa plasmática; c4=Hígado; c5=Potencial de acción; c6=Absorción más lenta; c7=Predomina la forma ionizada
+d1=Más alergias; d2=Efecto más largo; d3=Acción más lenta; d4=Menos excitabilidad cardiaca; d5=Emulsión lipídica
+a1>b1 incluyen los 7; a1>b2 incluyen las 3,8; b1>c1 son, por ejemplo, 7; b1>c3 los hidroliza la 7; b1>d1 dan 7; b2>c2 son, por ejemplo, 3,8; b2>c4 se metabolizan en el 8; a2>b3 son los 1; b3>c5 bloqueados, impiden el 11; a3>b4 es un 2,17; b4>c6 consigue una 17; c6>d2 da un 17; a4>b5 cambia en el 5; b5>c7 es donde 5; c7>d3 por eso hay 5; a5>b6 puede dar 4,19; b6>d4 cursa con 4; b6>d5 se trata con 20
+T Factor|Influye en
+r Liposolubilidad|Potencia|14
+r pKa cercano al pH|Rapidez de inicio|15
+r Unión a proteínas|Duración|16
+@farmacologia-11|Grupo|Fármaco|Diana o rasgo|Uso o riesgo
+a1=Benzodiacepinas; a2=Fármacos Z; a3=Antagonista; a4=Otros sedantes; a5=Relajante muscular central
+b1=Triazolam; b2=Lorazepam; b3=Clorazepato; b4=Zolpidem; b5=Flumazenilo; b6=Hidroxizina; b7=Buspirona; b8=Baclofeno
+c1=Acción corta; c2=Solo se glucuronida; c3=Sitio distinto al del GABA; c4=Subunidad α1; c5=Receptor H1; c6=Receptor GABA-B; c7=Receptor de benzodiacepinas; c8=Receptor 5-HT1A
+d1=Insomnio de conciliación; d2=Preferible en el anciano; d3=Coma por benzodiacepinas; d4=Espasticidad; d5=Peligrosas con alcohol
+a1>b1 incluyen el 4,15; b1>c1 es de 4,15; c1>d1 sirve en el 4,15; a1>b2 incluyen el 3,16; b2>c2 es la que 18; b2>d2 es la 3,18; a1>b3 incluyen el 2,17; b3>c3 se une a un 2; a1>d5 son 8; a2>b4 incluyen el 5,6; b4>c4 se une a la 6; a3>b5 es el 7; b5>c7 bloquea el 7; b5>d3 ayuda a diagnosticar el 7; a4>b6 incluyen la 10; b6>c5 bloquea el 10; a4>b7 incluyen la 23; b7>c8 activa en parte el 23; a5>b8 puede ser el 9,14; b8>c6 activa el 9,14; b8>d4 trata la 14
+T Duración|Ejemplos
+r Corta|Triazolam, midazolam|4,15
+r Intermedia|Lorazepam, lormetazepam, alprazolam|16
+r Larga|Diazepam, clorazepato, flurazepam|17
+@farmacologia-12|Clase|Fármaco|Mecanismo|Rasgo
+a1=ISRS; a2=IRSN; a3=Tricíclicos; a4=Otros antidepresivos
+b1=Sertralina y citalopram; b2=Venlafaxina; b3=Imipramina; b4=Mirtazapina; b5=Agomelatina; b6=Bupropión; b7=Trazodona
+c1=Transportador de serotonina; c2=Serotonina y noradrenalina; c3=Receptores muscarínicos; c4=Receptor H1; c5=Receptores MT1 y MT2; c6=Dopamina y noradrenalina; c7=Receptor 5-HT2
+d1=Ideación suicida en adolescentes; d2=Efectos anticolinérgicos; d3=Sedación y somnolencia; d4=Tabaquismo; d5=Hipnótico en ancianos
+a1>b1 incluyen 1,10; b1>c1 inhiben el 1; a1>d1 se asocian a 2; a2>b2 incluyen la 4,18; b2>c2 frena la recaptación de 4; a3>b3 incluyen la 5,14; b3>c2 frena la recaptación de 14; b3>c3 bloquea los 15; c3>d2 al bloquearse dan 3,15; a4>b4 incluyen la 6,19; b4>c4 bloquea el 6,19; c4>d3 al bloquearse da 6; a4>b5 incluyen la 7,21; b5>c5 activa los 7; a4>b6 incluyen el 8,20; b6>c6 frena la recaptación de 8; b6>d4 se usa en el 20; a4>b7 incluyen la 9; b7>c7 bloquea el 9; b7>d5 se usa como 9
+T Fármaco|Efecto adverso propio
+r Citalopram|Prolonga el QT|12
+r Venlafaxina|Sube la presión arterial|18
+r Mirtazapina|Más sueño y apetito|6,19
+r Bupropión|Baja el umbral convulsivo|20
+r Agomelatina|Vigilar transaminasas|21
+@farmacologia-13|Grupo|Fármaco|Mecanismo o causa|Consecuencia o uso
+a1=IMAO; a2=Antidepresivos serotoninérgicos; a3=Eutimizante; a4=TDAH y vigilia; a5=Contra la obesidad
+b1=Tranilcipromina; b2=Isoniazida; b3=ISRS y venlafaxina; b4=Litio; b5=Atomoxetina; b6=Modafinilo; b7=Sibutramina
+c1=Tiramina del queso curado; c2=Asociación con un IMAO; c3=Vía del fosfatidilinositol; c4=Margen terapéutico estrecho; c5=Recaptación de noradrenalina; c6=Recaptación de serotonina
+d1=Crisis hipertensiva; d2=Síndrome serotoninérgico; d3=Tiazidas, IECA y AINE; d4=Déficit de atención; d5=Narcolepsia
+a1>b1 incluyen la 2,12; b1>c1 impide degradar la 2,16; a1>b2 actúa como ellos la 3,14; b2>c1 impide degradar la 3; c1>d1 acumulada causa 2,3,16; a2>b3 son 4,19; b3>c2 son peligrosos en 4; c2>d2 puede causar 4; a3>b4 es el 22; b4>c3 bloquea la 6; b4>c4 tiene un 7; b4>d3 sube de nivel con 25; a4>b5 se tratan con 8; b5>c5 inhibe la 27; b5>d4 trata el 8; a4>b6 se tratan con 9; b6>d5 trata la 9; a5>b7 se usó la 10; b7>c6 inhibe la 10
+T Enzima|Degrada|Inhibidores
+r MAO-A|Serotonina, noradrenalina y tiramina|Moclobemida|11,12
+r MAO-B|Dopamina y feniletilamina|Selegilina, rasagilina, safinamida|11,13
+r Ambas|-|Tranilcipromina, fenelzina|12
+@farmacologia-14|Grupo|Fármaco|Mecanismo o diana|Efecto
+a1=Clásicos; a2=Atípicos; a3=Agonistas parciales D2; a4=Bloqueo D2
+b1=Haloperidol; b2=Clozapina; b3=Olanzapina; b4=Risperidona; b5=Quetiapina; b6=Aripiprazol; b7=Vía nigroestriada; b8=Vía tuberoinfundibular
+c1=Rigidez e hipertermia; c2=Antagonismo 5-HT2A mayor que D2; c3=Agranulocitosis; c4=Acatisia; c5=Extrapiramidalismo según dosis
+d1=Síndrome neuroléptico maligno; d2=Recuento de neutrófilos; d3=Riesgo metabólico; d4=Psicosis en el párkinson; d5=Hiperprolactinemia; d6=Síntomas negativos
+a1>b1 incluyen el 6,15; b1>c1 puede causar 6,23; c1>d1 son signos del 23; a2>c2 tienen un 1; a2>b2 incluyen la 9,17; b2>c3 puede causar 9; c3>d2 obliga al 9; b2>d6 mejora los 8; b2>d3 tiene alto 10; a2>b3 incluyen la 3,17; b3>d3 tiene alto 10; a2>b4 incluyen la 7,17; b4>c5 causa 7; a2>b5 incluyen la 11,17; b5>d4 se prefiere en la 11; a3>b6 incluyen el 18; a4>b7 afecta a la 14; b7>c4 bloqueada, causa 4,14; a4>b8 afecta a la 14; b8>d5 bloqueada, causa 5,14
+T Efecto extrapiramidal|Aparición|Manejo
+r Distonía aguda|Horas o días|Biperideno|19
+r Acatisia|Días o semanas|Bajar dosis, propranolol|4,20
+r Parkinsonismo|Semanas|Bajar dosis o cambiar|21
+r Discinesia tardía|Meses o años|Evitar anticolinérgicos|22
+@farmacologia-15|Mecanismo|Fármaco|Uso|Riesgo o rasgo
+a1=Más GABA; a2=Canales de sodio; a3=Varios mecanismos; a4=Receptores de serotonina
+b1=Vigabatrina; b2=Clonazepam; b3=Carbamazepina; b4=Lamotrigina; b5=Valproato; b6=Topiramato; b7=Fenfluramina
+c1=GABA-transaminasa; c2=Manía aguda; c3=Dolor neuropático; c4=Trastorno bipolar; c5=Crisis de ausencia; c6=Síndrome de Lennox-Gastaut
+d1=Campo visual reducido; d2=Inducción de la CYP3A4; d3=Alelos HLA-B y reacción cutánea; d4=Teratogenia; d5=Litiasis renal; d6=Vigilar válvulas cardiacas
+a1>b1 es el efecto de la 1,15; b1>c1 inactiva la 1,2; b1>d1 puede dejar un 24; a1>b2 es el efecto del 11,15; a2>b3 son la diana de la 13; b3>c2 se usa en la 6; b3>c3 se usa en el 6; b3>d2 causa 7,26; b3>d3 tiene riesgo con 7; a2>b4 son la diana de la 13; b4>c4 previene depresión en el 8; a3>b5 son propios del 17; b5>c4 se usa en el 3; b5>c5 se usa en la 3,20; b5>d4 tiene riesgo de 5,28; a3>b6 son propios del 17; b6>c6 se usa en el 10; b6>d5 puede causar 25; a4>b7 los estimula la 12; b7>d6 obliga a 25
+T Crisis|Opciones
+r Focales|Lamotrigina, levetiracetam, carbamazepina|18
+r Tónico-clónicas|Valproato, lamotrigina, levetiracetam|3,19
+r Ausencias|Etosuximida, valproato|3,20
+r Estado epiléptico|Benzodiacepina intravenosa|21
+@farmacologia-16|Estrategia|Fármaco|Diana o mecanismo|Resultado
+a1=Reponer dopamina; a2=Proteger la levodopa; a3=Frenar la degradación de dopamina; a4=Imitar la dopamina; a5=Otras vías
+b1=Levodopa; b2=Carbidopa; b3=Entacapona; b4=Selegilina y rasagilina; b5=Pramipexol y rotigotina; b6=Amantadina; b7=Metoclopramida
+c1=Dopa descarboxilasa periférica; c2=COMT; c3=MAO-B; c4=Receptores dopaminérgicos; c5=Receptor NMDA
+d1=El más eficaz en los síntomas; d2=Menos efectos periféricos; d3=Más levodopa en plasma; d4=Monoterapia inicial; d5=Juego patológico; d6=También antiviral
+a1>b1 se logra con 1,11; b1>d1 es el fármaco 1; a2>b2 se logra con 2,3,15; b2>c1 inhibe la 2,3; c1>d2 inhibida, da 2; a2>b3 se logra con 4,16; b3>c2 inhibe la 4,16; c2>d3 inhibida, deja 4; a3>b4 se logra con 5,6; b4>c3 inhiben la 5,6; b4>d4 sirven en 6; a4>b5 se logra con 7,19; b5>c4 activan los 7; b5>d5 pueden causar 8; a5>b6 las usa la 9; b6>c5 bloquea el 9; b6>d6 es 9; b7>c4 bloquea los 10
+T Grupo|Trampa o riesgo
+r Inhibidores de la COMT|No sirven en monoterapia|18
+r Tolcapona|Hepatotoxicidad|16
+r Agonistas ergóticos|Fibrosis valvular|20
+r Metoclopramida|Evitar con levodopa|10
+r Anticolinérgicos|Evitar en ancianos|25
+@farmacologia-17|Enfermedad|Fármaco|Diana|Rasgo
+a1=Enfermedad de Alzheimer; a2=Esclerosis múltiple; a3=Excitación por glutamato
+b1=Galantamina; b2=Memantina; b3=Natalizumab; b4=Fingolimod y siponimod; b5=Ocrelizumab; b6=Alemtuzumab; b7=Dimetilfumarato; b8=Glicina
+c1=Acetilcolinesterasa; c2=Receptor NMDA; c3=Integrina α4; c4=Receptor S1P; c5=CD20; c6=CD52
+d1=Alcaloide de Amaryllidaceae; d2=Entrada de calcio; d3=Leucoencefalopatía por virus JC; d4=Menos frecuencia cardiaca; d5=Rubor facial inicial
+a1>b1 se trata con 1,10; b1>c1 inhibe la 1; b1>d1 es un 1; a1>b2 se trata con 2,12; b2>c2 bloquea el 2; a2>b3 se trata con 4,20; b3>c3 se une a la 5; b3>d3 tiene riesgo de 22; a2>b4 se trata con 6; b4>c4 modulan el 6; c4>d4 modulado, puede dar 7,23; a2>b5 se trata con 9,20; b5>c5 se une a 9; a2>b6 se trata con 9,20; b6>c6 se une a 9; a2>b7 se trata con 8,19; b7>d5 puede causar 8,24; a3>b8 necesita la 3,15; b8>c2 potencia el 3,15; c2>d2 abierto, permite la 14,16
+T Fármaco|Vigilar
+r Natalizumab|Anticuerpos frente al virus JC|22
+r Fingolimod|Frecuencia cardiaca, edema macular|7,23
+r Dimetilfumarato|Linfopenia|24
+r Teriflunomida|Hígado y embarazo|25
+@farmacologia-18|Objetivo|Grupo|Fármaco|Diana o riesgo
+a1=Tratar la crisis; a2=Prevenir la migraña
+b1=Triptanes; b2=AINE o paracetamol; b3=Preventivos orales; b4=Anticuerpos; b5=Toxina botulínica A
+c1=Sumatriptán; c2=Almotriptán; c3=Topiramato; c4=Flunarizina; c5=Erenumab; c6=Galcanezumab; c7=Migraña crónica
+d1=Receptores 5-HT1B y 5-HT1D; d2=Enfermedad cardiovascular; d3=Dolor precordial; d4=Receptor del CGRP; d5=El propio CGRP; d6=Embarazo
+a1>b1 se hace con 9; a1>b2 si es leve, con 8; b1>c1 incluyen el 4,13; b1>c2 incluyen el 1,13; b1>d1 activan los 1,12; b1>d2 están contraindicados en 2; c2>d3 puede causar 3; a2>b3 se hace con 5,17; b3>c3 incluyen el 5,17; b3>c4 incluyen la 5,17; c3>d6 se contraindica en el 19; a2>b4 se hace con 6,21; b4>c5 incluyen el 7,21; c5>d4 bloquea el 7,21; b4>c6 incluyen el 6,21; c6>d5 se une a 21; a2>b5 se hace con 18; b5>c7 se usa en la 18
+T Receptor|Efecto de los triptanes
+r 5-HT1B|Vasoconstricción craneal|1,12
+r 5-HT1D|Menos CGRP y sustancia P|1,12
+@farmacologia-19|Grupo|Fármaco|Rasgo|Consecuencia
+a1=Agonistas débiles; a2=Agonistas potentes; a3=Agonista parcial; a4=Antagonistas
+b1=Codeína; b2=Tramadol; b3=Morfina; b4=Remifentanilo; b5=Fentanilo; b6=Buprenorfina; b7=Naloxona
+c1=CYP2D6; c2=Metabolito opioide activo; c3=Biodisponibilidad oral del 25 %; c4=Esterasas; c5=Muy liposoluble; c6=Sobredosis de opiáceos; c7=Menos motilidad intestinal
+d1=Riesgo en ultrarrápidos; d2=Dosis oral mayor; d3=Miosis; d4=Semivida de 3-5 minutos; d5=Parche transdérmico; d6=Menos depresión respiratoria; d7=Estreñimiento
+a1>b1 incluyen la 18; b1>c1 se activa por la 1,2; c1>d1 muy activa, implica 2,26; a1>b2 incluyen el 18; b2>c2 debe su acción a un 9; a2>b3 incluyen la 17; b3>c3 tiene una 6; c3>d2 obliga a una 6; b3>d3 produce 4; b3>c7 causa 3; c7>d7 se manifiesta como 3,5; a2>b4 incluyen el 7; b4>c4 lo hidrolizan las 7; c4>d4 le dan una 7; a2>b5 incluyen el 17; b5>c5 es 8; c5>d5 por eso sirve en 8; a3>b6 es la 19; b6>d6 causa 12; a4>b7 incluyen la 11,20; b7>c6 revierte la 10
+T Receptor|Efectos
+r μ|Analgesia, euforia, depresión respiratoria|14
+r κ|Analgesia espinal, sedación, disforia|15
+@farmacologia-20|Problema|Fármaco|Mecanismo|Rasgo
+a1=Dolor neuropático; a2=Tabaquismo; a3=Alcoholismo; a4=Abstinencia de opioides
+b1=Carbamazepina; b2=Pregabalina; b3=Dextrometorfano; b4=Vareniclina; b5=Bupropión; b6=Disulfiram; b7=Lofexidina; b8=Metadona
+c1=Canales de sodio; c2=Subunidad α2δ del calcio; c3=Receptor NMDA; c4=Receptor nicotínico α4β2; c5=Aldehído deshidrogenasa; c6=Receptores α2; c7=Semivida larga
+d1=Neuralgia del trigémino; d2=Ajustar en insuficiencia renal; d3=Efecto antabús; d4=Contraindicado en epilepsia
+a1>b1 responde a la 1; b1>c1 bloquea los 1; b1>d1 es de elección en la 2; a1>b2 responde a la 3,9; b2>c2 se une a la 12; b2>d2 se debe 14; b3>c3 bloquea el 4; a2>b4 se trata con 5,16; b4>c4 activa en parte el 16; a2>b5 se trata con 17; b5>d4 está 17; a3>b6 se trata con 19; b6>c5 inhibe la 7,19; c5>d3 inhibida, causa el 7,19; a4>b7 se alivia con 6,24; b7>c6 activa los 6,24; a4>b8 se evita con 23; b8>c7 tiene 23
+T Adicción|Opciones
+r Tabaco|Vareniclina, citisiniclina, bupropión, nicotina|5,16,17,18
+r Alcohol|Disulfiram, naltrexona, acamprosato|19,21
+r Opioides|Metadona, buprenorfina|23
+@farmacologia-21|Punto de partida|Enzima o fármaco|Mediador o rasgo|Consecuencia
+a1=Ácido araquidónico; a2=AINE clásicos; a3=Inhibidores selectivos de la COX-2; a4=Pirazolonas
+b1=Ciclooxigenasa; b2=5-lipooxigenasa; b3=Ácido acetilsalicílico; b4=Diclofenaco; b5=Metamizol
+c1=Prostaglandinas; c2=Leucotrienos; c3=Inhibición irreversible de la COX; c4=El más selectivo de COX-2; c5=Menos prostaciclina; c6=Menos renina
+d1=Fiebre, dolor y protección gástrica; d2=Tromboembolismo; d3=Hiperpotasemia; d4=Edemas e hipertensión; d5=Agranulocitosis; d6=Plaqueta inhibida 7 a 10 días
+a1>b1 es sustrato de la 11; b1>c1 forma 11; c1>d1 median 13; a1>b2 es sustrato de la 11; b2>c2 forma 11; a2>b3 incluyen el 1,2; b3>c3 produce la 2; b3>c1 frena la síntesis de 1; c3>d6 deja la 16; a2>b4 incluyen el 4; b4>c4 entre ellos es 4; a2>c6 provocan 6; c6>d3 conduce a 6,19; a2>d4 pueden causar 5; a3>c5 dejan 3; c5>d2 favorece el 3; a4>b5 incluyen el 7; b5>d5 puede causar 8
+T Prostanoide|Origen|Efecto
+r PGI2|Endotelio|Vasodilata y antiagrega|3,12
+r TXA2|Plaqueta|Vasoconstriñe y agrega|12
+r PGE2|-|Fiebre, dolor, protección gástrica|13
+@farmacologia-22|Objetivo|Fármaco|Mecanismo|Rasgo
+a1=Calmar el ataque agudo; a2=Reducir la síntesis de urato; a3=Destruir el urato; a4=Aumentar su eliminación renal
+b1=Colchicina; b2=Alopurinol; b3=Febuxostat; b4=Rasburicasa; b5=Probenecid
+c1=Tubulina; c2=Migración de neutrófilos; c3=Xantina oxidasa; c4=Oxidación del ácido úrico; c5=Reabsorción tubular de urato
+d1=Náuseas y vómitos; d2=Escalada de dosis; d3=Inhibidor no purínico; d4=Hemólisis en déficit de G6PD; d5=Pacientes con neoplasias; d6=Evitar en litiasis úrica
+a1>b1 se consigue con 1,8; b1>c1 despolimeriza la 2; b1>c2 frena la 1; b1>d1 puede causar 2; a2>b2 se consigue con 4,13; b2>c3 inhibe la 4; b2>d2 permite la 4,13; a2>b3 se consigue con 3,14; b3>c3 inhibe la 3; b3>d3 es un 14; a3>b4 se consigue con 5,18; b4>c4 produce la 5,18; b4>d4 puede causar 7,20; b4>d5 se infunde en 6; a4>b5 se consigue con 17; b5>c5 inhibe la 17; b5>d6 se debe 17
+T Interacción o riesgo|Consecuencia
+r Alopurinol con azatioprina|Mielosupresión|15
+r Colchicina con claritromicina|Toxicidad de la colchicina|10
+r Alelo HLA-B*58:01|Reacción cutánea por alopurinol|16
+r Tiazidas|Elevan la uricemia|23
+@farmacologia-23|Diana o vía|Fármaco|Tipo|Rasgo
+a1=TNF-α; a2=Interleucina 1; a3=Interleucina 6; a4=Linfocito B, CD20; a5=Coestimulación del linfocito T; a6=Cinasas JAK; a7=Antirreumáticos clásicos
+b1=Infliximab; b2=Adalimumab; b3=Etanercept; b4=Anakinra; b5=Tocilizumab; b6=Rituximab; b7=Abatacept; b8=Tofacitinib; b9=Metotrexato; b10=Hidroxicloroquina
+c1=Anticuerpo quimérico; c2=Anticuerpo humano; c3=Proteína de fusión; c4=Antagonista del receptor; c5=Vía oral; c6=Dosis única semanal
+d1=Descartar tuberculosis latente; d2=Riesgo de herpes zóster; d3=Retinopatía
+a1>b1 lo inhibe 1,14; a1>b2 lo inhibe 2,14; a1>b3 lo inhibe 15; b1>c1 es un 14; b2>c2 es un 2,14; b3>c3 es una 15; b1>d1 obliga a 16; a2>b4 la frena 3; b4>c4 es un 3; a3>b5 la frena 4,18; a4>b6 es la diana de 5; a5>b7 la bloquea 6,19; b7>c3 es una 6,19; a6>b8 las inhibe 7,20; b8>c5 se toma por 20; b8>d2 tiene 20; a7>b9 incluyen el 9,10; b9>c6 se da en 10; a7>b10 incluyen la 9,12; b10>d3 puede causar 12
+T Terminación|Significado
+r -ximab|Quimérico|22
+r -zumab|Humanizado|22
+r -umab|Humano|22
+r -cept|Proteína de fusión con un receptor|22
+r -tinib|Inhibidor de tirosina-cinasa|23
+@farmacologia-24|Grupo|Fármaco|Diana|Efecto o riesgo
+a1=Inhibidores de la calcineurina; a2=Inhibidores de mTOR; a3=Antimetabolitos; a4=Anticuerpos
+b1=Ciclosporina; b2=Tacrolimus; b3=Everolimus; b4=Azatioprina; b5=Micofenolato; b6=Basiliximab
+c1=Ciclofilina; c2=FKBP12; c3=Señales de proliferación; c4=6-mercaptopurina; c5=Síntesis de novo de guanina; c6=Receptor de la IL-2
+d1=Nefrotoxicidad; d2=Voriconazol eleva sus niveles; d3=Posología individualizada; d4=Menos síntesis de purinas; d5=Linfocitos T menos activos
+a1>b1 incluyen la 12; b1>c1 se une a la 12; b1>d1 destaca por su 4,14; b1>d5 deja 3; a1>b2 incluyen el 1,12; b2>c2 se une a 12; b2>d2 es sensible: 7,21; b2>d3 requiere 8; a2>b3 incluyen el 2,13; b3>c2 también se une a 13; b3>c3 frena las 2,13; a3>b4 incluyen la 5,17; b4>c4 da, con glutatión, 6,17; c4>d4 provoca 5; a3>b5 incluyen el 19; b5>c5 inhibe la 19; a4>b6 incluyen el 25; b6>c6 bloquea el 25
+T Fármaco|Toxicidad característica
+r Ciclosporina|Nefrotoxicidad, hirsutismo|4,14
+r Tacrolimus|Nefrotoxicidad, temblor, diabetes|15
+r Inhibidores de mTOR|Hiperlipidemia, mala cicatrización|16
+r Micofenolato|Diarrea, teratogenia|19
+@farmacologia-25|Grupo o enfermedad|Fármaco|Diana|Rasgo
+a1=Antihistamínicos H1; a2=Psoriasis; a3=Dermatitis atópica; a4=Asma grave; a5=Enfermedad de Castleman; a6=Síndromes periódicos; a7=Hemoglobinuria paroxística
+b1=Difenhidramina; b2=Cetirizina; b3=Secukinumab; b4=Apremilast; b5=Dupilumab; b6=Tralokinumab; b7=Tezepelumab; b8=Siltuximab; b9=Canakinumab; b10=Eculizumab
+c1=Receptor H1; c2=IL-17A; c3=Fosfodiesterasa 4; c4=Receptor de la IL-4; c5=IL-13; c6=TSLP; c7=IL-6; c8=IL-1β; c9=C5 del complemento
+d1=Sedación; d2=Diarrea y pérdida de peso
+a1>b1 incluyen la 1,9; b1>c1 bloquea el 1,8; b1>d1 produce 9; a1>b2 incluyen la 10; a2>b3 se trata con 2,14; b3>c2 bloquea la 2; a2>b4 se trata con 3,16; b4>c3 inhibe la 3; b4>d2 puede causar 16; a3>b5 se trata con 4,18; b5>c4 bloquea el 18; a3>b6 se trata con 4,19; b6>c5 bloquea la 19; a4>b7 se trata con 6; b7>c6 bloquea la 23; a5>b8 se trata con 6; b8>c7 bloquea la 23; a6>b9 se tratan con 21; b9>c8 bloquea la 21; a7>b10 se trata con 22; b10>c9 bloquea el 22
+T Trampa del examen|Lo correcto
+r Canakinumab|No se usa en poliposis nasal|5
+r Eculizumab|No se usa en enfermedad de Crohn|7
+r Roflumilast|PDE4, pero para la EPOC|24
+r Cimetidina|Bloquea H2, no H1|1
+@farmacologia-26|Enfermedad|Grupo|Fármaco|Mecanismo o rasgo
+a1=Asma; a2=EPOC; a3=Fibrosis quística; a4=Apnea del prematuro
+b1=β2 de acción corta; b2=β2 de acción larga; b3=Corticoide inhalado; b4=Antileucotrieno; b5=Biológicos; b6=Antimuscarínico largo; b7=Potenciador de CFTR; b8=ADNasa recombinante
+c1=Salbutamol; c2=Salmeterol; c3=Beclometasona; c4=Montelukast; c5=Omalizumab; c6=Tiotropio; c7=Ivacaftor; c8=Dornasa alfa; c9=Cafeína
+d1=Uso a demanda; d2=Candidiasis orofaríngea; d3=Receptor CysLT1; d4=IgE; d5=Una dosis al día; d6=Esputo menos viscoso
+a1>b1 se alivia con un 1,14; b1>c1 es el 2,14; b1>d1 admite el 1; a1>b2 grave, requiere un 3; b2>c2 es el 3,14; a1>b3 se controla con un 4,18; b3>c3 es la 4,18; b3>d2 puede causar 10; a1>b4 se trata con un 5; b4>c4 es el 5; c4>d3 bloquea el 5; a1>b5 grave, se trata con 6,22; b5>c5 incluyen el 6,22; c5>d4 se une a la 22; a2>b6 se trata con un 9,25; b6>c6 es el 16; c6>d5 se da en 8; a3>b7 se trata con un 12,30; b7>c7 es el 12,30; a3>b8 se trata con una 11,29; b8>c8 es la 29; c8>d6 deja el 11; a4>c9 se trata con 13,31
+T Biológico|Diana
+r Omalizumab|IgE|22
+r Mepolizumab|IL-5|7,22
+r Benralizumab|Receptor de la IL-5|22
+r Dupilumab|Receptor de IL-4 e IL-13|23
+r Tezepelumab|TSLP|23
+@farmacologia-27|Fármaco|Diana|Efecto|Situación clínica
+a1=Enalapril; a2=Captopril; a3=Losartán; a4=Valsartán; a5=Aliskirén; a6=Eplerenona; a7=Minoxidilo
+b1=Enzima convertidora; b2=Receptor AT1; b3=Renina; b4=Receptor de aldosterona; b5=Enalaprilato
+c1=Angiotensina II; c2=Hiperpotasemia; c3=Tos persistente; c4=Vasodilatación directa; c5=Tono de la arteriola eferente
+d1=Nefropatía diabética; d2=Embarazo; d3=Estenosis renal bilateral
+a1>b1 inhibe 1; a2>b1 inhibe 1; a1>b5 se hidroliza a 17; a3>b2 antagoniza 2; a4>b2 antagoniza 2; a5>b3 inhibe 3; a6>b4 bloquea 10; b1>c1 forma 1,13
+a5>c2 puede causar 7; a1>c3 puede causar 5,20; a7>c4 produce 11; a1>c5 suprime 6; c5>d3 mantiene el filtrado en 6; a2>d1 previene el avance de 4; a3>d2 está contraindicado en 9; a1>d2 está contraindicado en 9
+T Dónde se frena el sistema|Fármaco|Efecto adverso típico
+r Renina|Aliskirén|Hiperpotasemia|3,7
+r Enzima convertidora|Enalapril, captopril|Tos y angioedema|1,5,8
+r Receptor AT1|Losartán, valsartán|Hiperpotasemia, sin tos|2,5,7
+
+@farmacologia-28|Fármaco|Acción|Efecto|Indicación o límite
+a1=Prazosina; a2=Dihidropiridinas; a3=Verapamilo; a4=Metildopa; a5=Ambrisentán; a6=Bosentán; a7=Nadolol
+b1=Receptores alfa-1; b2=Canales de calcio tipo L; b3=Receptores alfa-2 centrales; b4=Receptor de endotelina A; b5=Receptores beta
+c1=Perfil lipídico favorable; c2=Edemas en las piernas; c3=Resistencia coronaria; c4=Conducción auriculoventricular
+d1=Hipertenso con dislipemia; d2=Hipertensión del embarazo; d3=Hipertensión pulmonar; d4=Asma
+a1>b1 bloquea 9; a1>c1 tiene 1; c1>d1 interesa en el 1,6; a2>b2 bloquean 19,20; a3>b2 bloquea 19,21; a2>c2 producen 2; b2>c3 bloqueados, bajan la 3; a3>c4 deprime la 21
+a4>b3 activa 24; a4>d2 es de elección en la 7; a5>b4 bloquea solo el 8; a6>b4 bloquea, con el tipo B, el 8; a5>d3 se usa en la 26; a7>b5 bloquea 14; a7>d4 está contraindicado en el 14
+T Antagonistas del calcio|Acción principal|Efecto típico
+r Dihidropiridinas|Vasodilatación arteriolar|Edemas periféricos|2,4,20
+r Verapamilo|También frena el corazón|Estreñimiento|21,22
+r Todos|Dilatan las coronarias|-|3
+
+@farmacologia-29|Diurético|Lugar o diana|Efecto|Uso o precaución
+a1=Furosemida; a2=Hidroclorotiazida; a3=Espironolactona; a4=Eplerenona; a5=Amilorida; a6=Clorotiazida; a7=Calcio intravenoso
+b1=Asa ascendente gruesa; b2=Cotransportador Na+/Cl−; b3=Receptor de aldosterona; b4=Canales de sodio; b5=Sulfanilamida
+c1=Hipopotasemia; c2=Hipercalcemia; c3=Hiperglucemia; c4=Ginecomastia; c5=Retención de potasio
+d1=Edema agudo de pulmón; d2=Toxicidad de la digoxina; d3=Potasio de 7 mEq/L
+a1>b1 actúa en el 1; a2>b2 inhibe el 7,14; a3>b3 bloquea el 3; a4>b3 bloquea el 3; a5>b4 bloquea 15; a6>b5 se descubrió a partir de la 9; a1>c1 produce 17; a2>c1 produce 7
+a2>c2 produce 7; a2>c3 puede causar 8; a3>c4 puede causar 4,26; a3>c5 produce 10; c5>d3 agrava un 10; a1>d1 trata el 2; c1>d2 aumenta la 6; a7>d3 protege el corazón con 11
+T Diuréticos frente a frente|Potasio|Calcio en sangre
+r Del asa|Baja|Tiende a bajar|17,29
+r Tiazidas|Baja|Tiende a subir|7,18
+r Ahorradores de potasio|Tiende a subir|-|5,10
+
+@farmacologia-30|Fármaco|Diana|Efecto|Consecuencia
+a1=Digoxina; a2=Levosimendán; a3=Milrinona; a4=Metoprolol; a5=Mavacamtén; a6=Furosemida; a7=Amiodarona
+b1=ATPasa Na+/K+; b2=Proteínas contráctiles; b3=Fosfodiesterasa 3; b4=Miosina cardiaca; b5=Excreción renal
+c1=Contractilidad; c2=Frecuencia cardiaca y renina; c3=Hipopotasemia; c4=Hipercontractilidad; c5=Arritmias
+d1=Intoxicación digitálica; d2=Insuficiencia cardiaca
+a1>b1 inhibe la 3,10; a1>b5 se elimina por 5,13; a2>b2 sensibiliza al calcio las 1; a3>b3 inhibe la 2; a5>b4 inhibe la 9; b2>c1 generan la 1; b3>c1 inhibida, aumenta la 2
+a4>c2 reduce 7; a5>c4 reduce la 26; a6>c3 causa 6; c3>d1 favorece la 6,15; b5>d1 si disminuye, causa 5; a4>d2 se usa en la 7,19; a1>d2 se usa en la 8; a7>c5 trata 8; c5>d1 son signo de 14
+T Inotrópicos|Mecanismo|Rasgo
+r Digoxina|Inhibe la ATPasa Na+/K+|No dializable|3,4
+r Levosimendán|Sensibiliza al calcio|Uso breve|1,25
+r Milrinona|Inhibe la fosfodiesterasa 3|Dilata los vasos|2,23
+
+@farmacologia-31|Antianginoso|Mecanismo|Efecto|Uso o límite
+a1=Nitratos; a2=Atenolol; a3=Verapamilo; a4=Ivabradina; a5=Ranolazina; a6=Trimetazidina
+b1=Guanilato ciclasa; b2=Corriente If sinusal; b3=Corriente tardía de sodio; b4=Consumo de oxígeno
+c1=Venodilatación; c2=Tolerancia; c3=Cefalea; c4=Bradicardia; c5=Fosfenos; c6=Menos precarga
+d1=Angina estable; d2=Angina por vasoespasmo; d3=Asociar a betabloqueante
+a1>b1 activan la 7,13; b1>c1 activada, causa 6,13; c1>c6 consigue 6; a1>c2 si son continuos, dan 4; a1>c3 causan 5; a2>b4 reduce el 16; a4>b2 inhibe la 19; b2>c4 inhibida, causa 9,19
+a4>c5 puede causar 9,21; a5>b3 inhibe la 23; a5>a6 se relaciona con la 10; a2>d1 es de elección en la 1; a4>d1 está indicada en la 8; a2>d2 está contraindicado en la 2; a3>d3 no se debe 3; a3>d2 es útil en la 27
+T Según la angina|Se usa|Se evita
+r Estable|Betabloqueante o antagonista del calcio|Verapamilo con betabloqueante|1,3
+r Vasoespástica|Antagonista del calcio y nitratos|Betabloqueantes|2,27
+r Crisis aguda|Nitroglicerina sublingual|Mononitrato oral|11,12
+
+@farmacologia-32|Fármaco o factor|Clase o diana|Efecto|Consecuencia
+a1=Amiodarona; a2=Flecainida; a3=Verapamilo; a4=Betabloqueantes; a5=Amlodipino; a6=Hipopotasemia; a7=Sulfato de magnesio
+b1=Clase III; b2=Clase IC; b3=Clase IV; b4=Clase II; b5=Dihidropiridinas; b6=Corriente de potasio
+c1=Alteración tiroidea; c2=Fibrosis pulmonar; c3=QT prolongado; c4=Acción antiarrítmica
+d1=Hipotiroidismo; d2=Torsades de pointes; d3=Cardiopatía estructural
+a1>b1 pertenece a la 8; a2>b2 pertenece a la 6; a3>b3 pertenece a la 9; a4>b4 son la 7; a5>b5 pertenece a las 3; b5>c4 carecen de 3,25; a1>c4 tiene 4; a2>c4 tiene 4; a3>c4 tiene 4
+a1>c1 puede causar 1; c1>d1 puede ser un 1,11; a1>c2 puede causar 12; b1>b6 bloquea la 8; b6>c3 bloqueada, causa un 20; c3>d2 puede acabar en 23,24; a6>d2 favorece las 23; a7>d2 trata las 24; a2>d3 se evita en la 16
+T Vaughan Williams|Bloquea|Ejemplo
+r Clase I|Canales de sodio|Flecainida, lidocaína|6
+r Clase II|Receptores beta|Betabloqueantes|7
+r Clase III|Canales de potasio|Amiodarona, sotalol|8
+r Clase IV|Canales de calcio|Verapamilo, diltiazem|9
+
+@farmacologia-33|Hipolipemiante|Diana|Efecto|Seguridad o uso
+a1=Estatinas; a2=Simvastatina; a3=Ezetimiba; a4=Fibratos; a5=Colesevelam; a6=Evolocumab; a7=Inclisirán; a8=Verapamilo
+b1=HMG-CoA reductasa; b2=NPC1L1; b3=PPAR-alfa; b4=PCSK9; b5=Ácidos biliares
+c1=Síntesis de colesterol; c2=Receptores de LDL; c3=Absorción de colesterol; c4=Absorción de ácido fólico
+d1=Miopatía; d2=Embarazo; d3=Hipercolesterolemia familiar
+a1>b1 inhiben la 1; b1>c1 limita la 2; a1>c2 inducen los 2; a8>a2 eleva los niveles de 4; a3>b2 bloquea el 22; b2>c3 permite la 8,22; a4>b3 activan los 9; a5>b5 fija los 10
+a5>c4 puede reducir la 10; a6>b4 se une a la 11; a7>b4 impide sintetizar 26; b4>c2 favorece degradar los 25; a1>d1 pueden causar 5; a8>d1 con simvastatina, causa 4; a1>d2 se evitan en el 6; a3>d3 se añade en la 7
+T Hipolipemiantes|Mecanismo|Vía o dato
+r Estatinas|Inhiben la HMG-CoA reductasa|Riesgo de miopatía|1,5
+r Ezetimiba|Frena la absorción intestinal|Sola o con estatina|8
+r Resinas|Fijan ácidos biliares|No se absorben|10,23
+r Alirocumab y evolocumab|Bloquean PCSK9|Subcutánea|11
+
+@farmacologia-34|Fármaco|Diana|Efecto|Uso o control
+a1=Acenocumarol; a2=Dabigatrán; a3=Rivaroxabán; a4=Apixabán; a5=Fondaparinux; a6=Alteplasa; a7=Emicizumab; a8=Colestiramina
+b1=Vitamina K; b2=Trombina; b3=Factor Xa; b4=Plasminógeno; b5=Factores IXa y X; b6=Absorción de warfarina; b7=Antitrombina
+c1=Factores II, VII, IX y X; c2=Disolución del trombo; c3=Función del factor VIII
+d1=INR; d2=Ictus trombótico; d3=Hemofilia A
+a1>b1 antagoniza la 1; b1>c1 permite sintetizar los 1,12; a1>d1 se controla con el 13; a2>b2 inhibe la 2; a3>b3 inhibe el 3; a4>b3 inhibe el 3; a5>b7 potencia la 17; b7>b3 inhibe el 18
+a6>b4 activa el 27; b4>c2 activado, logra la 7,27; c2>d2 se busca en el 8; a7>b5 une los 10; b5>c3 unidos, suplen la 10; a7>d3 previene sangrados en la 9; a8>b6 reduce la 6
+T Anticoagulantes|Diana|Control o antídoto
+r Acenocumarol|Factores dependientes de vitamina K|INR|1,13
+r Dabigatrán|Trombina|Idarucizumab|2,22
+r Heparina no fraccionada|Trombina y factor Xa|aPTT y protamina|18,20
+r Bajo peso molecular|Sobre todo factor Xa|Sin aPTT rutinario|5,19
+
+@farmacologia-35|Antiagregante|Grupo|Diana|Resultado
+a1=Clopidogrel; a2=Prasugrel; a3=Ticagrelor; a4=Eptifibatida; a5=Abciximab; a6=Ácido acetilsalicílico; a7=Cilostazol
+b1=Tienopiridinas; b2=Fragmento Fab; b3=Péptido cíclico; b4=Metabolito activo
+c1=Receptor P2Y12; c2=Glucoproteína IIb/IIIa; c3=COX-1 plaquetaria; c4=Fosfodiesterasa 3
+d1=Agregación por ADP; d2=Unión del fibrinógeno; d3=Tromboxano A2
+a1>b1 pertenece a las 3; a2>b1 pertenece a las 16; a1>b4 se transforma en 17,18; b4>c1 bloquea el 2,17; a3>c1 antagoniza el 5; a4>b3 es un 21; a4>c2 antagoniza la 7
+a5>b2 es un 23; a5>c2 bloquea la 8; a6>c3 acetila la 13; a7>c4 inhibe la 26; c1>d1 media la 2; c2>d2 realiza la 10; c3>d3 produce 13; b1>c1 bloquean el 3,16
+T Bloqueantes de P2Y12|Unión|Dato
+r Clopidogrel|Irreversible|Se activa por CYP2C19|16,18
+r Prasugrel|Irreversible|Contraindicado tras un ictus|16,19
+r Ticagrelor|Reversible|Puede causar disnea|5,20
+
+@farmacologia-36|Fármaco|Mecanismo|Efecto|Uso o riesgo
+a1=Omeprazol; a2=Rabeprazol; a3=Sucralfato; a4=Misoprostol; a5=Mesalazina; a6=Sulfasalazina; a7=Famotidina
+b1=Bomba H+/K+ parietal; b2=Lecho de la úlcera; b3=Prostaglandina E1; b4=Bacterias del colon; b5=Receptor H2
+c1=Secreción ácida; c2=Hipomagnesemia; c3=Menos vitamina B12; c4=Contracciones uterinas; c5=Cubierta entérica
+d1=Úlcera gastroduodenal; d2=Embarazo; d3=Enfermedad inflamatoria intestinal
+a1>b1 bloquea la 1; a2>b1 bloquea la 1; b1>c1 produce la 1,11; a1>c2 si es prolongado, causa 5; a1>c3 puede dar 4; a1>c5 necesita 2; a3>b2 se adhiere al 19; a3>d1 trata la 6
+a4>b3 es análogo de la 20; a4>c4 provoca 20; a4>d2 está contraindicado en el 7; a5>d3 trata la 8; a6>a5 libera 27; a6>b4 se reduce por las 27; a7>b5 antagoniza el 22; b5>c1 estimula la 22,13
+T Inhibidores de la bomba|Dato|Detalle
+r Bloqueo|Irreversible|Célula parietal|1
+r Efecto máximo|3-5 días|Tratamiento seguido|3
+r Toma|En ayunas|Unos 30 minutos antes de comer|4,12
+
+@farmacologia-37|Fármaco|Receptor o lugar|Efecto|Situación clínica
+a1=Granisetrón; a2=Aprepitant; a3=Metoclopramida; a4=Fenotiazinas; a5=Cisaprida; a6=Eritromicina; a7=Cleboprida
+b1=5-HT3; b2=NK1; b3=D2; b4=5-HT4; b5=Receptor de motilina
+c1=Acción antiemética; c2=Acción procinética; c3=Acatisia; c4=Vaciamiento gástrico
+d1=Vómitos agudos por quimioterapia; d2=Vómitos tardíos; d3=Parkinson
+a1>b1 bloquea 1,2; a2>b2 bloquea 20; a3>b3 bloquea 22; a4>b3 bloquean 6; a5>b4 activa 8; a7>b4 activa 8; a6>b5 activa el 10; b1>c1 bloqueado, da 1; b2>c1 bloqueado, da 5
+b3>c1 bloqueado, da 5,6; b4>c2 activado, da 8; b5>c4 acelera el 10; a3>c3 puede causar 9; a1>d1 está indicado en 3; a2>d2 está indicado en 4; a3>d3 se evita en el 27
+T Vómitos por quimioterapia|Mediador|Antiemético
+r Agudos|Serotonina|Granisetrón|3,14
+r Tardíos|Sustancia P|Aprepitant|4,15
+r Anticipatorios|Aprendidos|Benzodiazepinas|16
+
+@farmacologia-38|Fármaco|Diana o rasgo|Efecto|Resultado
+a1=Glibenclamida; a2=Insulina glargina; a3=Insulina degludec; a4=Insulina lispro; a5=Sitagliptina; a6=Semaglutida; a7=Insulina detemir
+b1=Canal de potasio y ATP; b2=pH ácido; b3=Monómeros; b4=DPP-4; b5=Receptor de GLP-1; b6=Albúmina
+c1=Secreción de insulina; c2=Más de 42 horas; c3=Acción rápida; c4=GLP-1 y GIP endógenos; c5=Acción de un día
+d1=Aumento de peso; d2=Pérdida de peso; d3=Menos eventos cardiovasculares
+a1>b1 cierra el 2; b1>c1 cerrado, estimula la 1,2,15; a1>d1 se asocia a 3; a2>b2 se formula a 5; a2>c5 tiene 4; a3>b3 libera 6; a3>c2 dura 6; a4>c3 tiene 4; a7>b6 se une a la 14
+a5>b4 inhibe la 7; b4>c4 degrada 7,20; b5>c1 activado, potencia la 19; a6>b5 activa el 8; a6>d2 consigue 8; a6>d3 consigue 9; c4>c1 potencian la 19
+T Insulinas|Tipo|Detalle
+r Lispro, aspart, glulisina|Rápidas|Junto a las comidas|4,10
+r NPH|Intermedia|Con protamina|12
+r Glargina|Lenta|pH ácido|4,5
+r Degludec|Lenta|Más de 42 horas|6
+
+@farmacologia-39|Fármaco|Diana|Efecto|Riesgo o límite
+a1=Metformina; a2=Rosiglitazona; a3=Dapagliflozina; a4=Acarbosa; a5=Glitazonas
+b1=AMPK; b2=PPAR-gamma; b3=Cotransportador SGLT2; b4=Digestión de hidratos de carbono
+c1=Gluconeogénesis hepática; c2=Glucosa en el músculo; c3=Glucosuria; c4=Sensibilidad a la insulina; c5=Flatulencia
+d1=Acidosis láctica; d2=Síndrome coronario agudo; d3=Insuficiencia renal; d4=Infecciones genitales; d5=Insuficiencia cardiaca
+a1>b1 activa la 2; b1>c1 frena la 2; b1>c2 favorece captar 2,3; a1>d1 puede causar 5; d3>d1 favorece la 5,15; a2>a5 pertenece a las 6; a2>b2 activa el 6; b2>c4 mejora la 17
+a2>d2 está contraindicada en el 7; a5>d5 se contraindican en la 18; a3>b3 inhibe el 8; b3>c3 inhibido, provoca 8,20; a3>d4 puede causar 22; a4>b4 retrasa la 23; a4>c5 produce 24
+T Antidiabéticos|Peso|Riesgo propio
+r Metformina|No aumenta|Acidosis láctica|5,10
+r Glitazonas|Aumenta|Edemas y fracturas|18,19
+r Inhibidores de SGLT2|-|Infecciones genitales y cetoacidosis|22
+
+@farmacologia-40|Fármaco|Diana o relación|Efecto|Situación clínica
+a1=Glucocorticoides; a2=Dosis única nocturna; a3=Tetracosáctido; a4=Metimazol; a5=Propiltiouracilo; a6=Fludrocortisona; a7=Hidrocortisona
+b1=Eje suprarrenal; b2=ACTH; b3=Tiroperoxidasa; b4=Paso de T4 a T3; b5=Aldosterona
+c1=Osteoporosis; c2=Hipertensión; c3=Atrofia muscular; c4=Síntesis de T3 y T4; c5=Agranulocitosis
+d1=Insuficiencia suprarrenal aguda; d2=Insuficiencia suprarrenal primaria; d3=Hipertiroidismo
+a1>b1 inhiben el 1; a2>b1 no evita inhibir el 3; b1>d1 inhibido, expone a 1; a1>c1 producen 4; a1>c2 tienden a causar 5; a1>c3 producen 4; a3>b2 actúa como la 7; a4>b3 inhibe la 8
+b3>c4 es clave en la 8; a5>b4 inhibe el 23; a4>c5 puede causar 25; a6>b5 es análogo de la 6,18; a6>d2 trata la 6,18; a7>d2 trata la 6,18; c4>d3 está aumentada en el 8,30
+T Glucocorticoides por duración|Ejemplo
+r Corta|Hidrocortisona|10
+r Intermedia|Prednisona, metilprednisolona|10
+r Larga|Dexametasona, betametasona|10
+
+@farmacologia-41|Fármaco|Receptor o relación|Efecto|Indicación
+a1=Atosibán; a2=Octreótida; a3=Desmopresina; a4=Tolvaptán; a5=Buserelina; a6=Cetrorelix; a7=Lisurida
+b1=Receptor de oxitocina; b2=Receptor de somatostatina; b3=Receptor V2; b4=Receptor de GnRH
+c1=Efecto antidiurético; c2=LH y FSH; c3=Contracción uterina; c4=Esteroidogénesis gonadal
+d1=Parto prematuro; d2=Síndrome carcinoide; d3=Diabetes insípida central; d4=Cáncer de próstata; d5=Hiperprolactinemia
+a1>b1 bloquea el 1; b1>c3 media la 24; a1>d1 frena el 25; a2>b2 activa el 2; a2>d2 alivia el 3; a3>b3 activa el 4,20; a4>b3 bloquea el 6,23; b3>c1 media el 4,19
+a3>d3 trata la 5; a5>b4 activa el 9; a6>b4 bloquea el 14,28; a5>c2 si es continuada, frena 7; c2>c4 estimulan la 8,12; a5>d4 se usa en el 9; a7>d5 trata la 10
+T Análogos de GnRH|Acción|Ejemplo
+r Agonistas|Pico inicial y después inhibición|Buserelina, goserelina|9,12
+r Antagonistas|Bloquean el receptor|Cetrorelix, ganirelix|14,28
+
+@farmacologia-42|Fármaco|Diana o contenido|Efecto|Uso o límite
+a1=Tamsulosina; a2=Dutasterida; a3=Sildenafilo; a4=Vardenafilo; a5=Estrógenos; a6=Parche combinado; a7=DIU de levonorgestrel; a8=Implante
+b1=Receptor alfa-1; b2=5-alfa-reductasa; b3=Fosfodiesterasa 5; b4=Progestágeno
+c1=Dihidrotestosterona; c2=GMPc; c3=Dolor mamario y edema; c4=Baja exposición sistémica
+d1=Hipertrofia benigna de próstata; d2=Disfunción eréctil; d3=Nitratos; d4=Peso mayor de 90 kg
+a1>b1 bloquea el 1; a1>d1 trata la 1; a2>b2 inhibe la 2; b2>c1 forma 13; c1>d1 favorece la 13; a3>b3 inhibe la 3; a4>b3 inhibe la 16,5; b3>c2 degrada el 3,15; c2>d2 elevado, mejora la 3
+a3>d2 trata la 3; a3>d3 no se combina con 4; a5>c3 pueden causar 6; a6>d4 pierde eficacia con 7; a7>b4 libera 8; a7>c4 mantiene 8; a8>b4 libera 9
+T Inhibidores de la fosfodiesterasa 5|Duración|Detalle
+r Sildenafilo|Unas horas|Las grasas retrasan su absorción|16,18
+r Vardenafilo|Algo mayor que sildenafilo|Semivida más larga|5
+r Tadalafilo|Hasta 36 horas|-|16
+
+@farmacologia-43|Fármaco|Diana o vía|Efecto|Uso o riesgo
+a1=Alendronato; a2=Zoledronato; a3=Pamidronato; a4=Denosumab; a5=Teriparatida; a6=Furosemida; a7=Paricalcitol
+b1=Osteoclastos; b2=RANKL; b3=Osteoblastos; b4=Receptor de la vitamina D; b5=Vía subcutánea diaria
+c1=Resorción ósea; c2=Masa ósea; c3=Eliminación de calcio; c4=Esofagitis
+d1=Osteonecrosis de mandíbula; d2=Hipercalcemia tumoral; d3=Hiperparatiroidismo secundario; d4=Fracturas atípicas de fémur
+a1>c4 mal tomado, causa 1; a1>b1 inhibe a los 4,11; b1>c1 realizan la 11; a2>c1 es el que más inhibe la 3; a2>d2 trata la 10; a3>d1 se asocia a 5; a4>b2 se une al 6; b2>b1 estimula los 19
+a5>b5 se administra por 7; a5>b3 estimula los 23; b3>c2 aumentan la 7,23; a6>c3 favorece la 9; a7>b4 activa el 28; a7>d3 trata el 10; a4>d4 se asocia a 4; a1>d4 se asocia a 4
+T Osteoporosis|Efecto óseo|Administración
+r Bisfosfonatos orales|Inhiben la resorción|En ayunas|2,4
+r Denosumab|Bloquea RANKL|60 mg cada 6 meses|6,20
+r Teriparatida|Forma hueso|Diaria, subcutánea|7
+
+@farmacologia-44|Antibiótico|Grupo|Diana o espectro|Situación clínica
+a1=Penicilina G; a2=Cloxacilina; a3=Ampicilina; a4=Piperacilina-tazobactam; a5=Meropenem; a6=Ertapenem; a7=Aztreonam; a8=Avibactam
+b1=Isoxazolilpenicilinas; b2=Carbapenémicos; b3=Monobactámicos; b4=Inhibidores de betalactamasas
+c1=Pseudomonas aeruginosa; c2=Betalactamasas BLEE; c3=Metalobetalactamasas; c4=Listeria
+d1=Sífilis; d2=Meningitis; d3=Alergia a la penicilina
+a1>d1 es de primera línea en la 2; a2>b1 pertenece a las 1; a3>c4 cubre 3,17; c4>d2 puede causar 3; a4>c1 cubre 4; a5>b2 pertenece a los 9,24; a6>b2 pertenece a los 10,24; a5>c1 cubre 10
+a6>c1 no cubre 10; a5>c2 resiste a las 9; a7>b3 pertenece a los 26; a7>d3 puede usarse en la 11; a7>c3 resiste a las 31; a8>b4 pertenece a los 6,29; a8>c2 inhibe las 6; a8>c3 no inhibe las 6
+T Cefalosporinas|Ejemplo|Dato
+r Primera generación|Cefazolina|Buena en grampositivas|7,19
+r Tercera generación|Ceftriaxona|Evitar en Enterobacter|8,20
+r Cuarta generación|Cefepima|Activa en Pseudomonas|10,21
+
+@farmacologia-45|Antibiótico|Grupo o diana|Efecto|Uso o límite
+a1=Vancomicina; a2=Daptomicina; a3=Colistina; a4=Fosfomicina; a5=Metronidazol; a6=Fidaxomicina
+b1=Glucopéptidos; b2=Lipopéptidos; b3=Lipopolisacárido; b4=Precursores del peptidoglicano; b5=ADN bacteriano; b6=MCR-1
+c1=Síntesis de la pared; c2=Despolarización de membrana; c3=Radicales libres; c4=Elevación de la CPK; c5=Surfactante pulmonar
+d1=Clostridioides difficile; d2=Neumonía; d3=Infección urinaria del embarazo
+a1>b1 pertenece a los 3; a1>c1 inhibe la 1; a1>d1 por vía oral, trata 12; a2>b2 pertenece a los 4; a2>c2 produce 4; a2>c4 puede causar 6; a2>c5 se inactiva con el 5; a2>d2 no sirve en la 20
+a3>b3 actúa sobre el 7; b3>b6 se modifica por 8,25; a4>b4 impide formar 9; b4>c1 son necesarios en la 9,26; a4>d3 se usa en la 10; a5>c3 genera 11; a5>b5 daña el 11; a6>d1 trata 12
+T Espectro|Cubre|No cubre
+r Vancomicina|Grampositivas|Gramnegativas|2
+r Daptomicina|Grampositivas|Gramnegativas|19
+r Colistina|Pseudomonas aeruginosa|Grampositivas y Proteus|7,23
+
+@farmacologia-46|Antibacteriano|Diana|Efecto bacteriano|Toxicidad o uso
+a1=Quinolonas; a2=Aminoglucósidos; a3=Tetraciclina; a4=Azitromicina; a5=Linezolid; a6=Trimetoprim-sulfametoxazol; a7=Estreptomicina
+b1=ADN-girasa; b2=Subunidad 30S; b3=Subunidad 50S; b4=Síntesis de folato; b5=Monoaminooxidasa
+c1=Replicación del ADN; c2=Síntesis de proteínas; c3=Unión del aminoacil-ARNt
+d1=Nefrotoxicidad; d2=Ototoxicidad; d3=Trombopenia; d4=Neumonía por Pneumocystis; d5=Síndrome serotoninérgico
+a1>b1 inhiben la 1; b1>c1 participa en la 1; a2>b2 se unen a la 3; a3>b2 se une a la 6; a4>b3 se une a la 7; b2>c2 participa en la 3; b3>c2 participa en la 7; a3>c3 impide la 6
+a2>d1 pueden causar 4; a2>a7 incluyen la 11; a5>b5 inhibe la 8; a5>d3 puede causar 9; a5>d5 con antidepresivos, causa 8,22; a6>b4 inhibe la 27; a6>d4 es de elección en la 10; a7>d2 puede causar 5
+T Diana ribosómica|Subunidad|Toxicidad típica
+r Aminoglucósidos|30S|Renal|3,4
+r Tetraciclinas|30S|Tiñen los dientes en niños|6,14
+r Cloranfenicol|50S|Anemia aplásica|16
+
+@farmacologia-47|Fármaco|Diana o rasgo|Microorganismo o precaución|Enfermedad
+a1=Isoniazida; a2=Etambutol; a3=Bedaquilina; a4=Antimoniales; a5=Anfotericina B liposomal; a6=Artemisinina; a7=Metronidazol; a8=Mebendazol
+b1=Ácidos micólicos; b2=Pared micobacteriana; b3=ATP sintasa; b4=Tubulina del parásito; b5=Monoaminooxidasa
+c1=Micobacterias; c2=Plasmodium falciparum; c3=Entamoeba histolytica; c4=Queso curado
+d1=Tuberculosis; d2=Leishmaniosis; d3=Paludismo grave; d4=Absceso hepático; d5=Tricuriosis
+a1>b1 impide sintetizar 9; a1>b5 inhibe la 16; b5>c4 inhibida, obliga a evitar 16; a1>d1 previene la 2; a2>b2 altera la 12; a2>c1 es activo frente a 1; c1>d1 causan la 1,2; a3>b3 inhibe la 18; a3>d1 trata la 3
+a4>d2 tratan la 4; a5>d2 trata la forma visceral de 5; a6>c2 es activa frente a 6; c2>d3 causa el 6; a7>c3 es activo frente a 7; c3>d4 puede causar un 7; a8>b4 se une a la 25; a8>d5 es de elección en la 8
+T Antituberculosos|Mecanismo|Toxicidad
+r Isoniazida|Ácidos micólicos|Neuropatía periférica|9,14
+r Rifampicina|ARN polimerasa|Hepática|10,17
+r Etambutol|Arabinosil transferasa|Neuritis óptica|12
+
+@farmacologia-48|Antifúngico|Grupo|Diana|Hongo o toxicidad
+a1=Anfotericina B; a2=Caspofungina; a3=Fluconazol; a4=Voriconazol; a5=Posaconazol; a6=Ketoconazol; a7=Fluorocitosina
+b1=Polienos; b2=Equinocandinas; b3=Azoles
+c1=Membrana fúngica; c2=1,3-beta-D-glucano; c3=Síntesis de ergosterol
+d1=Nefrotoxicidad; d2=Mucormicosis; d3=Aspergilosis invasiva; d4=Ginecomastia; d5=Cryptococcus; d6=Candida
+a1>b1 pertenece a los 1; b1>c1 actúan sobre la 1; a1>d1 causa 3; a1>d2 es de elección en la 4; a2>b2 pertenece a las 8; b2>c2 impiden formar el 8; b2>d6 son fungicidas frente a 9; a3>b3 pertenece a los 6,17
+a3>c3 bloquea la 6; b3>c3 bloquean la 16,28; a4>b3 pertenece a los 18; a4>d3 trata la 7; a5>d2 es activo en la 5; a6>d4 puede causar 10; a7>d5 con anfotericina, trata 11; a5>b3 pertenece a los 5,16
+T Grupos de antifúngicos|Mecanismo|Toxicidad
+r Polienos|Poros en la membrana|Renal|2,3
+r Azoles|Bloquean el ergosterol|Hepática (voriconazol)|6,18
+r Equinocandinas|Bloquean el glucano|Las menos tóxicas|8,24
+
+@farmacologia-49|Antivírico|Diana|Función o acción|Virus o uso
+a1=Aciclovir; a2=Ganciclovir; a3=Letermovir; a4=Oseltamivir; a5=Zidovudina; a6=Cabotegravir; a7=Tenofovir; a8=Ritonavir; a9=Sofosbuvir
+b1=ADN polimerasa vírica; b2=Neuraminidasa; b3=Transcriptasa inversa; b4=Integrasa; b5=CYP3A; b6=Polimerasa NS5B; b7=Complejo terminasa
+c1=Salida del virus; c2=Forma trifosfato; c3=Niveles de ibrutinib
+d1=Citomegalovirus; d2=Gripe; d3=VIH; d4=Hepatitis B; d5=Hepatitis C
+a1>c2 se activa como 1,12; a1>b1 inhibe la 12; a2>d1 trata el 2; a3>b7 inhibe el 18; a3>d1 previene reactivar el 3; a4>b2 inhibe la 5; b2>c1 permite la 5; a4>d2 trata la 4; a5>c2 se activa como 6
+a5>b3 inhibe la 6; a6>b4 inhibe la 7; b4>d3 es una enzima del 7,25; a7>d3 trata el 9; a7>d4 trata la 9; a8>b5 inhibe el 22; b5>c3 inhibido, eleva los 22; a9>b6 inhibe la 30; a9>d5 trata la 10,31
+T Fármacos del VIH|Diana|Dato
+r Lamivudina, emtricitabina|Transcriptasa inversa|Análogos de nucleósidos|7,23
+r Bictegravir, cabotegravir|Integrasa|-|7
+r Lopinavir|Proteasa|-|7
+r Maraviroc|CCR5|-|27
+
+@farmacologia-50|Fármaco|Grupo o activación|Especie o diana|Toxicidad
+a1=Dacarbazina; a2=Procarbazina; a3=Ciclofosfamida; a4=Ifosfamida; a5=Carmustina; a6=Mitomicina C; a7=Cisplatino; a8=Mesna
+b1=Mostazas nitrogenadas; b2=Nitrosoureas; b3=Reducción de la quinona; b4=Transportador de cationes 2
+c1=Catión metildiazonio; c2=Acroleína; c3=Enlaces entre hebras del ADN; c4=Túbulo proximal
+d1=Cistitis hemorrágica; d2=Nefrotoxicidad; d3=Encefalopatía
+a1>c1 genera el 1; a2>c1 genera el 2; a3>b1 pertenece a las 15; a4>b1 pertenece a las 5,15; a3>c2 libera 21; c2>d1 causa la 4,21; a3>d1 a dosis altas, causa 3; a8>c2 inactiva la 4,22
+a5>b2 pertenece a las 6,16; b2>c3 forman 7; a6>b3 se activa por 8; a7>b4 entra por el 9; b4>c4 lo concentra en el 9; c4>d2 dañado, da 9; a4>d3 puede causar 23
+T Protectores|Protege de|Órgano
+r Mesna|Ciclofosfamida|Vejiga|4,29
+r Hidratación|Cisplatino|Riñón|24
+r Dexrazoxano|Doxorrubicina|Corazón|29
+
+@farmacologia-51|Fármaco|Diana|Efecto|Uso o toxicidad
+a1=Metotrexato; a2=5-fluorouracilo; a3=Gemcitabina; a4=Doxorrubicina; a5=Paclitaxel; a6=Irinotecán; a7=Vorinostat; a8=Dexrazoxano; a9=Leucovorin
+b1=Dihidrofolato reductasa; b2=Timidilato sintasa; b3=Hierro (Fe3+); b4=Microtúbulos; b5=Topoisomerasa I; b6=Histonas desacetilasas
+c1=Síntesis de purinas; c2=Radicales hidroxilo; c3=Transcripción génica
+d1=Cáncer de páncreas; d2=Cardiotoxicidad; d3=Cáncer de ovario; d4=Diarrea; d5=Toxicidad del metotrexato
+a1>b1 inhibe la 1; b1>c1 inhibida, frena la 1; a2>b2 inactiva la 2; a3>d1 trata el 3; a4>b3 quela 5; b3>c2 quelado, promueve 5; a4>d2 tiene como límite la 4; a8>b3 quela 22; a8>d2 previene la 22
+a5>b4 estabiliza los 7; a5>d3 trata el 7; a6>b5 inhibe la 23; a6>d4 causa 9; a7>b6 inhibe las 27; b6>c3 inhibidas, favorecen la 11; a9>d5 reduce la 10
+T Antimitóticos y topoisomerasas|Diana|Dato
+r Taxanos|Microtúbulos|Los estabilizan|7,25
+r Alcaloides de la vinca|Microtúbulos|Impiden polimerizar|26
+r Etopósido|Topoisomerasa II|Antineoplásico|8,24
+r Irinotecán|Topoisomerasa I|Diarrea|9,23
+
+@farmacologia-52|Fármaco|Diana|Tumor|Riesgo
+a1=Trastuzumab; a2=Lapatinib; a3=Cetuximab; a4=Bevacizumab; a5=Imatinib; a6=Daratumumab; a7=Rituximab; a8=Ipilimumab; a9=Anastrozol
+b1=HER2; b2=EGFR; b3=VEGF; b4=BCR-ABL; b5=CD38; b6=CD20; b7=CTLA-4; b8=Aromatasa
+c1=Cáncer de mama; c2=Leucemia mieloide crónica; c3=Mieloma múltiple; c4=Leucemia linfoide crónica
+d1=Cardiotoxicidad; d2=Fractura ósea; d3=Efectos inmunomediados; d4=Hipertensión y sangrado
+a1>b1 se une a 1; a2>b1 inhibe 1,16; b1>c1 es diana en el 1; a1>d1 puede causar 17; a3>b2 se une al 3; a4>b3 se une al 5; a4>d4 puede causar 27; a5>b4 inhibe 21; a5>c2 trata la 7
+a6>b5 se une a 10; a6>c3 trata el 10; a7>b6 se une a 24; a7>c4 trata la 9; a8>b7 bloquea 11; a8>d3 puede causar 30; a9>b8 inhibe la 31; a9>d2 aumenta el riesgo de 12
+T Alteración y fármaco|Fármaco
+r BRAF V600|Dabrafenib|6
+r EML4-ALK|Crizotinib|6
+r EGFR L858R|Gefitinib|6

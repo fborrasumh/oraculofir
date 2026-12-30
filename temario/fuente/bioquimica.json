@@ -1,0 +1,4769 @@
+{
+ "asig": "bioquimica",
+ "temas": [
+  {
+   "id": "bioquimica-01",
+   "nombre": "Agua, bioenergética y estrés oxidativo",
+   "resumen": "El medio en que ocurre la bioquímica: agua, energía libre, compuestos ricos en energía y radicales libres. El FIR pregunta por los enlaces de hidrógeno, los fosfatos de alta energía y la reacción de Fenton.",
+   "hechos": [
+    {
+     "texto": "El agua debe la mayoría de sus propiedades, y sobre todo su capacidad disolvente, a que es una molécula polar que forma enlaces de hidrógeno.",
+     "preguntas": [
+      "2010-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los seres vivos son sistemas abiertos: intercambian materia y energía con el entorno, y no sistemas cerrados.",
+     "preguntas": [
+      "2019-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los organismos toman nutrientes de alta entalpía y baja entropía, los convierten en productos de baja entalpía y alta entropía, y se mantienen alejados del equilibrio.",
+     "preguntas": [
+      "2019-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,3-bisfosfoglicerato tiene una energía libre estándar de hidrólisis negativa y mayor en valor absoluto que la del ATP; los fosfatos de glucosa, fructosa y glicerol quedan por debajo.",
+     "preguntas": [
+      "2021-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hierro genera radicales libres en el organismo mediante la reacción de Fenton.",
+     "preguntas": [
+      "2022-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido ascórbico es un antioxidante captador de radicales: cede electrones y los neutraliza.",
+     "preguntas": [
+      "2024-013"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El agua como disolvente",
+     "puntos": [
+      "El oxígeno atrae más los electrones que el hidrógeno, y la molécula, angular, tiene un dipolo permanente.",
+      "Cada molécula puede formar hasta cuatro enlaces de hidrógeno; de ahí su alto punto de ebullición, calor específico y calor de vaporización.",
+      "Su constante dieléctrica es alta, por lo que debilita la atracción entre iones y disuelve sales.",
+      "Las moléculas apolares se agrupan en agua por el efecto hidrofóbico, que ordena membranas y proteínas."
+     ]
+    },
+    {
+     "titulo": "Energía libre",
+     "puntos": [
+      "ΔG = ΔH − TΔS. Un proceso es espontáneo a presión y temperatura constantes si ΔG es negativa.",
+      "ΔG depende de las concentraciones reales: ΔG = ΔG°′ + RT ln([productos]/[reactivos]). En el equilibrio, ΔG es cero.",
+      "Una reacción endergónica avanza si se acopla a otra más exergónica, como la hidrólisis del ATP.",
+      "Trampa FIR: ΔG no informa de la velocidad; de eso se ocupan las enzimas."
+     ]
+    },
+    {
+     "titulo": "Compuestos ricos en energía",
+     "puntos": [
+      "La hidrólisis del ATP a ADP y fosfato tiene una ΔG°′ de −30,5 kJ/mol.",
+      "Superan al ATP el fosfoenolpiruvato, el 1,3-bisfosfoglicerato y la fosfocreatina: por eso pueden fosforilar el ADP.",
+      "Quedan por debajo la glucosa-6-fosfato, la fructosa-6-fosfato y el glicerol-3-fosfato.",
+      "El ATP ocupa un lugar intermedio, lo que le permite ser el transportador común de grupos fosfato."
+     ]
+    },
+    {
+     "titulo": "Radicales libres y antioxidantes",
+     "puntos": [
+      "Reacción de Fenton: Fe2+ + H2O2 → Fe3+ + OH− + radical hidroxilo, la especie más reactiva.",
+      "La superóxido dismutasa convierte el superóxido en H2O2; la catalasa y la glutatión peroxidasa eliminan el H2O2.",
+      "La glutatión peroxidasa contiene selenio. El glutatión reducido se regenera con NADPH.",
+      "Los antioxidantes preventivos evitan que se forme el radical (quelantes de metales); los captadores reaccionan con el ya formado (vitaminas C y E)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué debe el agua su poder disolvente?",
+     "r": "A su polaridad y a los enlaces de hidrógeno."
+    },
+    {
+     "p": "¿Qué tipo de sistema es un ser vivo?",
+     "r": "Un sistema abierto, alejado del equilibrio."
+    },
+    {
+     "p": "¿Qué intermediario glucolítico supera al ATP en energía de hidrólisis?",
+     "r": "El 1,3-bisfosfoglicerato (también el fosfoenolpiruvato)."
+    },
+    {
+     "p": "¿Qué metal participa en la reacción de Fenton?",
+     "r": "El hierro."
+    },
+    {
+     "p": "¿Qué clase de antioxidante es el ácido ascórbico?",
+     "r": "Captador de radicales."
+    },
+    {
+     "p": "¿Cómo son los nutrientes que ingiere un organismo?",
+     "r": "De alta entalpía y baja entropía."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-02",
+   "nombre": "Aminoácidos, péptidos y enlace peptídico",
+   "resumen": "Propiedades de los aminoácidos, su carga según el pH y la geometría del enlace peptídico. El FIR insiste en clasificar cadenas laterales, en el punto isoeléctrico y en el carácter plano del enlace.",
+   "hechos": [
+    {
+     "texto": "El enlace peptídico es plano: sus cuatro átomos definen un «plano peptídico».",
+     "preguntas": [
+      "2009-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enlace peptídico tiene carácter parcial de doble enlace por resonancia; une el α-carboxilo de un aminoácido con el α-amino del siguiente, no gira libremente y no se rompe con agentes desnaturalizantes.",
+     "preguntas": [
+      "2019-146",
+      "2009-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metionina es apolar: su cadena lateral no tiene un grupo polar sin carga, a diferencia de treonina, cisteína y glutamina.",
+     "preguntas": [
+      "2020-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alanina es un aminoácido no esencial. También lo es la glutamina; el triptófano es aromático y la metionina contiene azufre.",
+     "preguntas": [
+      "2017-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cisteína se clasifica como polar aunque su índice hidropático es positivo. No es esencial en el adulto ni absorbe de forma apreciable a 280 nm.",
+     "preguntas": [
+      "2023-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por debajo de su punto isoeléctrico, un aminoácido está sobre todo protonado, con carga neta positiva, y migra hacia el cátodo. La glicina (pI 5,97) lo hace a pH inferior a 5,97.",
+     "preguntas": [
+      "2025-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 177Lu-oxodotreotida se infunden L-lisina y L-arginina, aminoácidos básicos con carga positiva, para reducir la reabsorción del radiofármaco en el túbulo proximal.",
+     "preguntas": [
+      "2025-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heparina, muy cargada negativamente, se une a residuos básicos de las proteínas, como la lisina de la antitrombina.",
+     "preguntas": [
+      "2024-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La degradación de Edman secuencia un péptido desde el extremo amino e identifica cada aminoácido como derivado de feniltiohidantoína (PTH).",
+     "preguntas": [
+      "2012-251"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de las cadenas laterales",
+     "puntos": [
+      "Apolares: glicina, alanina, valina, leucina, isoleucina, metionina y prolina.",
+      "Aromáticas: fenilalanina, tirosina y triptófano. Tirosina y triptófano son los principales responsables de la absorción a 280 nm.",
+      "Polares sin carga: serina, treonina, cisteína, asparagina y glutamina.",
+      "Básicas: lisina, arginina e histidina. Ácidas: aspartato y glutamato."
+     ]
+    },
+    {
+     "titulo": "Aminoácidos esenciales",
+     "puntos": [
+      "Son nueve en el adulto: histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptófano y valina.",
+      "La cisteína se forma a partir de metionina y serina; la tirosina, a partir de fenilalanina. Si falta el precursor, pasan a ser esenciales.",
+      "La arginina es condicionalmente esencial, por ejemplo, durante el crecimiento."
+     ]
+    },
+    {
+     "titulo": "Carga y punto isoeléctrico",
+     "puntos": [
+      "En el pI la carga neta es cero (zwitterión) y la molécula no migra en un campo eléctrico.",
+      "pH menor que pI: carga positiva y migración al cátodo. pH mayor que pI: carga negativa y migración al ánodo.",
+      "En un aminoácido sin cadena ionizable, el pI es la media de los pKa del carboxilo y del amino.",
+      "La histidina, con un pKa cercano a 6, es la que mejor tampona cerca del pH fisiológico."
+     ]
+    },
+    {
+     "titulo": "El enlace peptídico",
+     "puntos": [
+      "Se forma con pérdida de una molécula de agua; es una amida.",
+      "El enlace C-N es más corto que un enlace sencillo C-N y más largo que uno doble.",
+      "La configuración trans es la habitual. La cadena gira alrededor de los enlaces del carbono α: ángulos phi y psi.",
+      "Trampa FIR: el glutatión es un tripéptido (γ-glutamil-cisteinil-glicina), no un tetrapéptido, y su primer enlace usa el carboxilo γ."
+     ]
+    },
+    {
+     "titulo": "Secuenciación",
+     "puntos": [
+      "El reactivo de Edman es el fenilisotiocianato, que marca el amino terminal y se libera como derivado PTH.",
+      "El método va residuo a residuo; las proteínas largas se cortan antes en fragmentos.",
+      "El reactivo de Sanger (fluorodinitrobenceno) marca el extremo amino, pero exige hidrolizar todo el péptido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué geometría tiene el enlace peptídico?",
+     "r": "Plana, con carácter parcial de doble enlace."
+    },
+    {
+     "p": "¿Hacia qué polo migra un aminoácido a pH inferior a su pI?",
+     "r": "Hacia el cátodo, porque está protonado."
+    },
+    {
+     "p": "¿Es polar la metionina?",
+     "r": "No, es apolar."
+    },
+    {
+     "p": "¿Es esencial la alanina?",
+     "r": "No."
+    },
+    {
+     "p": "¿Con qué derivado identifica Edman los aminoácidos?",
+     "r": "Con la feniltiohidantoína (PTH)."
+    },
+    {
+     "p": "¿A qué residuos se une la heparina?",
+     "r": "A los básicos, como la lisina."
+    },
+    {
+     "p": "¿Qué aminoácidos protegen el riñón con 177Lu-oxodotreotida?",
+     "r": "Lisina y arginina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-03",
+   "nombre": "Estructura y plegamiento de las proteínas. Colágeno",
+   "resumen": "Niveles estructurales, plegamiento asistido, proteínas fibrosas y globulares. El FIR repite la composición del colágeno, los puentes disulfuro y el papel de las chaperonas.",
+   "hechos": [
+    {
+     "texto": "Las chaperonas moleculares ayudan a plegar proteínas aportando microentornos en los que el plegamiento ocurre de forma controlada.",
+     "preguntas": [
+      "2009-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los puentes disulfuro son enlaces covalentes entre residuos de cisteína, una modificación postraduccional que estabiliza la estructura terciaria.",
+     "preguntas": [
+      "2025-140",
+      "2022-139"
+     ],
+     "nota": "Un disulfuro entre cadenas distintas, como pregunta 2022-139, también estabiliza la estructura cuaternaria; la respuesta oficial es «terciaria»."
+    },
+    {
+     "texto": "La α-queratina es una proteína fibrosa; quimotripsina, citocromo c, lisozima y ribonucleasa son globulares.",
+     "preguntas": [
+      "2014-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mioglobina es una proteína globular formada mayoritariamente por hélice α y sin hoja β.",
+     "preguntas": [
+      "2015-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glicina es el aminoácido más abundante del colágeno: ocupa una de cada tres posiciones.",
+     "preguntas": [
+      "2018-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colágeno repite el triplete Gly-X-Y y contiene prolina hidroxilada en las posiciones 3 y 4.",
+     "preguntas": [
+      "2019-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piridolina es un marcador de resorción ósea; la fosfatasa alcalina ósea, la osteocalcina y el propéptido del colágeno tipo 1 son marcadores de formación.",
+     "preguntas": [
+      "2022-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuerpos de Lewy están formados por α-sinucleína.",
+     "preguntas": [
+      "2022-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina se une sobre todo a fármacos ácidos, no a los básicos.",
+     "preguntas": [
+      "2009-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina se sintetiza en el hígado, mantiene la presión coloidosmótica, está a 3,5-5,5 g/dL en suero y disminuye en los quemados.",
+     "preguntas": [
+      "2009-129"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Niveles de estructura",
+     "puntos": [
+      "Primaria: la secuencia de aminoácidos. Secundaria: hélice α y hoja β, sostenidas por enlaces de hidrógeno del esqueleto peptídico.",
+      "Terciaria: el plegamiento de toda una cadena; intervienen el efecto hidrofóbico, puentes de hidrógeno, enlaces iónicos y disulfuros.",
+      "Cuaternaria: la asociación de varias subunidades.",
+      "La hélice α tiene 3,6 residuos por vuelta; la prolina la interrumpe."
+     ]
+    },
+    {
+     "titulo": "Plegamiento y enfermedad",
+     "puntos": [
+      "La secuencia determina la estructura: es la conclusión de Anfinsen con la ribonucleasa.",
+      "Las chaperonas no imponen la forma final; evitan la agregación y muchas gastan ATP.",
+      "Las proteínas mal plegadas se marcan con ubiquitina y se degradan en el proteasoma.",
+      "Agregados típicos: α-sinucleína en el párkinson, y tau y amiloide β en el alzhéimer."
+     ]
+    },
+    {
+     "titulo": "Colágeno",
+     "puntos": [
+      "Tres cadenas α levógiras se enrollan en una triple hélice dextrógira, el tropocolágeno.",
+      "La glicina es el único residuo que cabe en el centro de la triple hélice.",
+      "Las hidroxilasas de prolina y lisina necesitan vitamina C, hierro y α-cetoglutarato.",
+      "La lisil oxidasa, dependiente de cobre, inicia los entrecruzamientos entre fibras.",
+      "Trampa FIR: los puentes disulfuro no son los que empaquetan las fibras maduras, y la prolina no favorece la hélice α."
+     ]
+    },
+    {
+     "titulo": "Defectos del colágeno",
+     "puntos": [
+      "Osteogénesis imperfecta: suele deberse a mutaciones del colágeno tipo I.",
+      "Síndrome de Ehlers-Danlos: alteración de la síntesis o maduración del colágeno, con piel hiperextensible y articulaciones laxas.",
+      "Escorbuto: falla la hidroxilación por falta de vitamina C."
+     ]
+    },
+    {
+     "titulo": "Albúmina",
+     "puntos": [
+      "Es la proteína más abundante del plasma.",
+      "Transporta ácidos grasos, bilirrubina no conjugada, calcio y muchos fármacos ácidos.",
+      "Los fármacos básicos se unen sobre todo a la α1-glucoproteína ácida."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hacen las chaperonas?",
+     "r": "Crean un microentorno para que la proteína se pliegue de forma controlada."
+    },
+    {
+     "p": "¿Qué residuos forman los puentes disulfuro?",
+     "r": "Los de cisteína."
+    },
+    {
+     "p": "¿Cuál es el aminoácido más abundante del colágeno?",
+     "r": "La glicina."
+    },
+    {
+     "p": "¿Qué proteína globular carece de hoja β?",
+     "r": "La mioglobina."
+    },
+    {
+     "p": "¿De qué es marcador la piridolina?",
+     "r": "De resorción ósea."
+    },
+    {
+     "p": "¿Qué forma los cuerpos de Lewy?",
+     "r": "La α-sinucleína."
+    },
+    {
+     "p": "¿A qué fármacos se une preferentemente la albúmina?",
+     "r": "A los ácidos."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-04",
+   "nombre": "Hemoglobina, mioglobina y hemoproteínas",
+   "resumen": "Transporte de oxígeno, cooperatividad y grupo hemo. El FIR pregunta por el 2,3-BPG, el efecto Bohr, la composición de la hemoglobina fetal y qué proteínas llevan hemo.",
+   "hechos": [
+    {
+     "texto": "La hemoglobina fetal tiene la estructura α2γ2.",
+     "preguntas": [
+      "2009-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mioglobina está en el tejido muscular de la mayoría de los mamíferos; es monomérica, tiene un solo hemo y no es alostérica.",
+     "preguntas": [
+      "2010-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobina se une al oxígeno de forma cooperativa, con una curva sigmoidea; la de la mioglobina es hiperbólica.",
+     "preguntas": [
+      "2010-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unión del oxígeno a la hemoglobina induce su desprotonación. El hierro sigue en estado ferroso.",
+     "preguntas": [
+      "2014-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Bohr lo provocan el pH y el CO2: al bajar el pH o subir el CO2, la hemoglobina pierde afinidad y libera oxígeno.",
+     "preguntas": [
+      "2018-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-bisfosfoglicerato disminuye la afinidad de la hemoglobina por el oxígeno.",
+     "preguntas": [
+      "2020-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-BPG de los eritrocitos aumenta en la hipoxia.",
+     "preguntas": [
+      "2013-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metahemoglobina es la hemoglobina con el hierro ferroso (Fe2+) oxidado a férrico (Fe3+).",
+     "preguntas": [
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo hemo funcional consta de una molécula de protoporfirina y un Fe2+.",
+     "preguntas": [
+      "2015-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La catalasa, la mioglobina, los citocromos y la peroxidasa son proteínas hemínicas.",
+     "preguntas": [
+      "2017-124",
+      "2013-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La succinato deshidrogenasa no se cuenta entre las hemoproteínas: el FIR la clasifica con las proteínas de hierro no hemo (hierro-azufre).",
+     "preguntas": [
+      "2013-135",
+      "2017-124"
+     ],
+     "nota": "El complejo II de mamífero contiene además un citocromo b; la enzima se clasifica por su FAD y sus centros hierro-azufre."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mioglobina y hemoglobina",
+     "puntos": [
+      "Mioglobina: una cadena, un hemo, gran afinidad; almacena oxígeno en el músculo.",
+      "Hemoglobina: cuatro cadenas y cuatro hemos; transporta oxígeno del pulmón a los tejidos.",
+      "La curva sigmoidea permite cargar oxígeno en el pulmón y cederlo en los tejidos.",
+      "Trampa FIR: la mioglobina suelta el oxígeno a presiones menores que la hemoglobina."
+     ]
+    },
+    {
+     "titulo": "Estados T y R",
+     "puntos": [
+      "T (tenso): baja afinidad, predomina en la desoxihemoglobina. R (relajado): alta afinidad.",
+      "El oxígeno se une al Fe2+ sin oxidarlo y arrastra la histidina proximal, lo que desplaza el equilibrio hacia R.",
+      "El 2,3-BPG se aloja en la cavidad central, entre las cadenas β, y estabiliza el estado T: una molécula por tetrámero."
+     ]
+    },
+    {
+     "titulo": "Qué desplaza la curva",
+     "puntos": [
+      "A la derecha (menos afinidad): más H+, más CO2, más 2,3-BPG y más temperatura.",
+      "A la izquierda (más afinidad): lo contrario, la hemoglobina fetal y el monóxido de carbono.",
+      "La hemoglobina fetal une peor el 2,3-BPG, por lo que capta oxígeno de la sangre materna."
+     ]
+    },
+    {
+     "titulo": "Tipos de hemoglobina",
+     "puntos": [
+      "HbA (α2β2): más del 95 % en el adulto.",
+      "HbA2 (α2δ2): alrededor del 2-3 %.",
+      "HbF (α2γ2): en torno al 1 % o menos en el adulto y mayoritaria en el feto.",
+      "HbA1c: HbA con glucosa unida de forma no enzimática al extremo amino de la cadena β."
+     ]
+    },
+    {
+     "titulo": "Metahemoglobina",
+     "puntos": [
+      "No transporta oxígeno y da un color pardo a la sangre.",
+      "La citocromo b5 reductasa la devuelve al estado ferroso.",
+      "La producen nitritos y fármacos oxidantes como la dapsona o la benzocaína; se trata con azul de metileno, evitándolo en el déficit de G6PD."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué cadenas tiene la hemoglobina fetal?",
+     "r": "Dos α y dos γ."
+    },
+    {
+     "p": "¿Qué efecto tiene el 2,3-BPG sobre la afinidad por el oxígeno?",
+     "r": "La disminuye."
+    },
+    {
+     "p": "¿Qué factores causan el efecto Bohr?",
+     "r": "El pH y el CO2."
+    },
+    {
+     "p": "¿Qué es la metahemoglobina?",
+     "r": "Hemoglobina con el hierro en Fe3+."
+    },
+    {
+     "p": "¿De qué consta un hemo funcional?",
+     "r": "De protoporfirina y Fe2+."
+    },
+    {
+     "p": "¿Tiene hemo la catalasa?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Cuándo aumenta el 2,3-BPG?",
+     "r": "En la hipoxia."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-05",
+   "nombre": "Hemoglobinopatías, eritrocito, hierro y cobre",
+   "resumen": "Alteraciones de la globina, déficit de piruvato quinasa y enfermedades del hierro y del cobre. El FIR pregunta por la hemoglobina S, el origen de las talasemias y la diferencia entre Wilson y Menkes.",
+   "hechos": [
+    {
+     "texto": "La hemoglobina S es la responsable de la anemia falciforme o drepanocitosis.",
+     "preguntas": [
+      "2026-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los eritrocitos con hemoglobina S son resistentes a la infección por Plasmodium falciparum.",
+     "preguntas": [
+      "2018-065"
+     ],
+     "nota": "La protección se demuestra sobre todo en los portadores heterocigotos; en el enfermo homocigoto la malaria puede ser grave."
+    },
+    {
+     "texto": "Las talasemias se deben a un defecto cuantitativo en la síntesis de una o más cadenas de globina, no a un cambio de su estructura.",
+     "preguntas": [
+      "2018-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de piruvato quinasa produce anemia hemolítica.",
+     "preguntas": [
+      "2010-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eritrocito maduro carece de mitocondrias y, por tanto, de piruvato deshidrogenasa; sí tiene fosfofructoquinasa-1, lactato deshidrogenasa y bisfosfoglicerato mutasa.",
+     "preguntas": [
+      "2024-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemocromatosis primaria se debe a una absorción intestinal excesiva de hierro, que el organismo no puede eliminar con facilidad.",
+     "preguntas": [
+      "2013-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Wilson se asocia a un déficit de ceruloplasmina.",
+     "preguntas": [
+      "2009-172"
+     ],
+     "nota": "El origen está en mutaciones de ATP7B; la ceruloplasmina baja es una consecuencia."
+    },
+    {
+     "texto": "Un paciente con déficit en la síntesis de ceruloplasmina, como en la enfermedad de Wilson, elimina una cantidad elevada de cobre por la orina.",
+     "preguntas": [
+      "2023-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Menkes es una alteración del transporte de cobre.",
+     "preguntas": [
+      "2010-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemoglobinopatías estructurales",
+     "puntos": [
+      "HbS: cambia un glutamato por valina en la posición 6 de la cadena β. Al desoxigenarse polimeriza y deforma el hematíe.",
+      "HbC: cambia el mismo glutamato por lisina.",
+      "La anemia falciforme es autosómica recesiva y frecuente en personas de ascendencia africana.",
+      "La hidroxiurea aumenta la hemoglobina fetal, que frena la polimerización."
+     ]
+    },
+    {
+     "titulo": "Talasemias",
+     "puntos": [
+      "α-talasemia: suele deberse a deleciones. Con tres genes α perdidos aparece la hemoglobina H (β4).",
+      "β-talasemia: suele deberse a mutaciones puntuales; en el rasgo sube la HbA2.",
+      "Dan anemia microcítica con sideremia normal o alta."
+     ]
+    },
+    {
+     "titulo": "Metabolismo del eritrocito",
+     "puntos": [
+      "Obtiene ATP solo por glucólisis anaerobia, y termina en lactato.",
+      "La vía de las pentosas le da NADPH para mantener reducido el glutatión.",
+      "El desvío de Rapoport-Luebering produce 2,3-BPG a costa de un ATP; en el déficit de piruvato quinasa el 2,3-BPG se acumula."
+     ]
+    },
+    {
+     "titulo": "Hierro",
+     "puntos": [
+      "Se absorbe en el duodeno en forma Fe2+, viaja unido a transferrina como Fe3+ y se almacena en ferritina y hemosiderina.",
+      "La hepcidina hepática bloquea la ferroportina y reduce la absorción.",
+      "La hemocromatosis más común se debe a mutaciones del gen HFE, con hepcidina baja; se trata con flebotomías.",
+      "Trampa FIR: el hierro circula en la transferrina, no en la apoferritina, y el cuerpo guarda gramos, no kilos."
+     ]
+    },
+    {
+     "titulo": "Cobre: Wilson y Menkes",
+     "puntos": [
+      "Wilson: falla ATP7B en el hígado. El cobre no pasa a la bilis ni a la ceruloplasmina y se deposita en hígado, cerebro y córnea.",
+      "Menkes: falla ATP7A y el cobre no sale del enterocito. Hay déficit de cobre, pelo ensortijado y herencia ligada al X.",
+      "En Wilson, ceruloplasmina baja y cupruria alta; en Menkes, cobre bajo en suero.",
+      "Tratamiento de Wilson: penicilamina, trientina o cinc."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Casgevy (exagamglogén autotemcel), terapia celular editada con CRISPR, recibió la autorización condicional en la UE el 9 de febrero de 2024 para drepanocitosis grave y β-talasemia dependiente de transfusiones desde los 12 años.",
+     "fuente": "EMA · EPAR Casgevy",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+     "anio": 2024
+    },
+    {
+     "texto": "La FDA aprobó el 12 de enero de 2026 Zycubo (histidinato de cobre) inyectable, primer tratamiento para niños con enfermedad de Menkes: el cobre subcutáneo evita el defecto de absorción intestinal.",
+     "fuente": "FDA · First Treatment for Children With Menkes Disease",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-children-menkes-disease",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué hemoglobina causa la drepanocitosis?",
+     "r": "La hemoglobina S."
+    },
+    {
+     "p": "¿Qué defecto define a las talasemias?",
+     "r": "Un defecto cuantitativo en la síntesis de cadenas de globina."
+    },
+    {
+     "p": "¿Por qué no hay piruvato deshidrogenasa en el eritrocito?",
+     "r": "Porque carece de mitocondrias."
+    },
+    {
+     "p": "¿Qué anemia causa el déficit de piruvato quinasa?",
+     "r": "Anemia hemolítica."
+    },
+    {
+     "p": "¿Qué metal se altera en Wilson y Menkes?",
+     "r": "El cobre."
+    },
+    {
+     "p": "¿Cómo está el cobre urinario en Wilson?",
+     "r": "Elevado."
+    },
+    {
+     "p": "¿Qué causa la hemocromatosis primaria?",
+     "r": "Una absorción intestinal excesiva de hierro."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-06",
+   "nombre": "Síntesis y degradación del hemo. Porfirias",
+   "resumen": "Ruta del hemo, sus enzimas y la porfiria que da cada déficit. Casi todas las preguntas emparejan una enzima con su porfiria.",
+   "hechos": [
+    {
+     "texto": "Las porfirias se deben a defectos en la síntesis del grupo hemo; la porfiria cutánea tarda es una de ellas.",
+     "preguntas": [
+      "2012-183",
+      "2010-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de la glicina con el succinil-CoA, que da δ-aminolevulinato (ALA), es la primera de la síntesis de las porfirinas.",
+     "preguntas": [
+      "2022-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de ALA deshidratasa causa una porfiria.",
+     "preguntas": [
+      "2014-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de ferroquelatasa causa una porfiria (la protoporfiria eritropoyética).",
+     "preguntas": [
+      "2015-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de coproporfirinógeno oxidasa causa la coproporfiria hereditaria.",
+     "preguntas": [
+      "2011-150",
+      "2012-180",
+      "2016-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de ALA sintasa no causa porfiria; sí la causan los de protoporfirinógeno oxidasa, coproporfirinógeno oxidasa, uroporfirinógeno descarboxilasa y uroporfirinógeno III sintasa.",
+     "preguntas": [
+      "2015-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la porfiria eritropoyética congénita, por déficit de uroporfirinógeno III sintasa, el 5-aminolevulinato urinario es normal.",
+     "preguntas": [
+      "2012-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoactividad de la uroporfirinógeno III sintasa es la enzimopatía causante de una porfiria, la eritropoyética congénita.",
+     "preguntas": [
+      "2020-066"
+     ],
+     "nota": "El enunciado la da como causa de «las porfirias» en general; en realidad, cada porfiria tiene su propia enzima."
+    },
+    {
+     "texto": "La hemo oxigenasa rompe el hemo y produce biliverdina, Fe2+ y monóxido de carbono (CO), no CO2.",
+     "preguntas": [
+      "2018-232"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ruta de síntesis",
+     "puntos": [
+      "Empieza en la mitocondria (ALA sintasa, con piridoxal fosfato), sigue en el citosol y termina en la mitocondria.",
+      "Orden: ALA → porfobilinógeno → hidroximetilbilano → uroporfirinógeno III → coproporfirinógeno III → protoporfirinógeno IX → protoporfirina IX → hemo.",
+      "La ferroquelatasa inserta el Fe2+ en la protoporfirina IX.",
+      "La ALA sintasa es el paso limitante; en el hígado, el hemo la reprime."
+     ]
+    },
+    {
+     "titulo": "Porfirias agudas",
+     "puntos": [
+      "Son la porfiria aguda intermitente, la coproporfiria hereditaria, la porfiria variegata y el déficit de ALA deshidratasa.",
+      "Cursan con dolor abdominal y síntomas neuropsiquiátricos; suben el ALA y, salvo en el déficit de ALA deshidratasa, el porfobilinógeno.",
+      "Las desencadenan barbitúricos y otros inductores enzimáticos, el ayuno, el alcohol y cambios hormonales.",
+      "Se tratan con hemina y glucosa. El givosirán silencia la ALA sintasa 1 hepática."
+     ]
+    },
+    {
+     "titulo": "Porfirias cutáneas",
+     "puntos": [
+      "Porfiria cutánea tarda: déficit de uroporfirinógeno descarboxilasa; es la más frecuente, con ampollas en zonas expuestas al sol.",
+      "Porfiria eritropoyética congénita (Günther): déficit de uroporfirinógeno III sintasa, con fotosensibilidad grave y orina rojiza.",
+      "Protoporfiria eritropoyética: déficit de ferroquelatasa, con dolor al sol sin ampollas."
+     ]
+    },
+    {
+     "titulo": "Otras alteraciones de la ruta",
+     "puntos": [
+      "El plomo inhibe la ALA deshidratasa y la ferroquelatasa.",
+      "El déficit de ALA sintasa 2 produce anemia sideroblástica ligada al X, no una porfiria.",
+      "La isoniazida puede causar anemia sideroblástica porque interfiere con el piridoxal fosfato."
+     ]
+    },
+    {
+     "titulo": "Degradación del hemo",
+     "puntos": [
+      "Hemo → biliverdina (hemo oxigenasa) → bilirrubina (biliverdina reductasa).",
+      "En el hígado la bilirrubina se conjuga con ácido glucurónico (UGT1A1) y sale por la bilis.",
+      "En el síndrome de Gilbert la UGT1A1 tiene poca actividad; en el de Crigler-Najjar falta o es muy baja."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la primera reacción de la síntesis del hemo?",
+     "r": "Glicina y succinil-CoA dan δ-aminolevulinato."
+    },
+    {
+     "p": "¿Qué causa el déficit de coproporfirinógeno oxidasa?",
+     "r": "La coproporfiria hereditaria."
+    },
+    {
+     "p": "¿Qué déficit de la ruta NO da porfiria?",
+     "r": "El de ALA sintasa."
+    },
+    {
+     "p": "¿Qué porfiria cursa con ALA urinario normal?",
+     "r": "La eritropoyética congénita."
+    },
+    {
+     "p": "¿Qué gas libera la hemo oxigenasa?",
+     "r": "Monóxido de carbono."
+    },
+    {
+     "p": "¿Qué ruta falla en las porfirias?",
+     "r": "La síntesis del grupo hemo."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-07",
+   "nombre": "Enzimas: clasificación, catálisis y actividad",
+   "resumen": "Qué hace una enzima, cómo se clasifica y cómo se mide. El FIR pregunta por la energía de activación, las clases enzimáticas, las serina proteasas y el katal.",
+   "hechos": [
+    {
+     "texto": "Las enzimas aceleran las reacciones porque disminuyen la energía libre de activación; no cambian la constante de equilibrio.",
+     "preguntas": [
+      "2010-141",
+      "2019-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sitio activo contiene las cadenas laterales de los aminoácidos que participan en la catálisis.",
+     "preguntas": [
+      "2009-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las transferasas catalizan la transferencia de grupos entre moléculas.",
+     "preguntas": [
+      "2010-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las nucleósido monofosfato quinasas son transferasas, no isomerasas. La lactato deshidrogenasa es oxidorreductasa, la quimotripsina hidrolasa, la fumarasa liasa y la aminoacil-tRNA sintetasa ligasa.",
+     "preguntas": [
+      "2015-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El katal es la unidad del sistema internacional para la actividad enzimática.",
+     "preguntas": [
+      "2020-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad específica se calcula refiriendo la actividad al contenido de proteína (unidades por mg de proteína).",
+     "preguntas": [
+      "2010-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tripsina, la quimotripsina y la elastasa son serina proteasas; la lisozima no lo es.",
+     "preguntas": [
+      "2019-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tripsinógeno puede activarse por autocatálisis: la tripsina formada activa más tripsinógeno.",
+     "preguntas": [
+      "2016-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serina puede formar un enlace covalente con un inhibidor enzimático, gracias a su hidroxilo nucleófilo.",
+     "preguntas": [
+      "2024-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orlistat inhibe la lipasa pancreática acilando una serina de su centro activo.",
+     "preguntas": [
+      "2025-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enzima conversora de angiotensina se llama también peptidil dipeptidasa A.",
+     "preguntas": [
+      "2013-157"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las clases de enzimas",
+     "puntos": [
+      "1, oxidorreductasas: transfieren electrones. 2, transferasas: transfieren grupos; incluyen las quinasas.",
+      "3, hidrolasas: rompen enlaces con agua. 4, liasas: rompen o forman enlaces sin agua ni oxidación, a menudo con dobles enlaces.",
+      "5, isomerasas: reordenan una molécula. 6, ligasas: unen dos moléculas gastando ATP u otro nucleótido.",
+      "7, translocasas: mueven iones o moléculas a través de membranas; es la clase añadida en 2018."
+     ]
+    },
+    {
+     "titulo": "Cómo catalizan",
+     "puntos": [
+      "Estabilizan el estado de transición, al que se unen con más fuerza que al sustrato.",
+      "Mecanismos: catálisis ácido-base, covalente, por iones metálicos y por proximidad y orientación.",
+      "El modelo de ajuste inducido admite que la enzima cambia de forma al unir el sustrato.",
+      "Trampa FIR: una enzima acelera por igual la reacción directa y la inversa; no altera ΔG."
+     ]
+    },
+    {
+     "titulo": "Serina proteasas",
+     "puntos": [
+      "La tríada catalítica es serina, histidina y aspartato.",
+      "Tripsina: corta tras lisina o arginina. Quimotripsina: tras aminoácidos aromáticos. Elastasa: tras residuos pequeños.",
+      "La lisozima es una glucosidasa que rompe el peptidoglicano bacteriano."
+     ]
+    },
+    {
+     "titulo": "Zimógenos",
+     "puntos": [
+      "Son precursores inactivos que se activan por proteólisis, un proceso irreversible.",
+      "La enteropeptidasa del duodeno convierte el tripsinógeno en tripsina, y esta activa quimotripsinógeno, proelastasa y procarboxipeptidasas.",
+      "El pepsinógeno se activa con el pH ácido del estómago."
+     ]
+    },
+    {
+     "titulo": "Medida de la actividad",
+     "puntos": [
+      "1 katal transforma 1 mol de sustrato por segundo. 1 U transforma 1 µmol por minuto.",
+      "1 U equivale a 16,67 nkat.",
+      "La actividad específica sube al purificar una enzima, porque baja la proteína contaminante."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo acelera una enzima la reacción?",
+     "r": "Bajando la energía de activación."
+    },
+    {
+     "p": "¿Cambia una enzima el equilibrio?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué unidad del SI mide la actividad enzimática?",
+     "r": "El katal."
+    },
+    {
+     "p": "¿A qué clase pertenecen las quinasas?",
+     "r": "A las transferasas."
+    },
+    {
+     "p": "¿Qué aminoácido acila el orlistat?",
+     "r": "Una serina de la lipasa."
+    },
+    {
+     "p": "¿Es la lisozima una serina proteasa?",
+     "r": "No, es una glucosidasa."
+    },
+    {
+     "p": "¿Qué zimógeno se activa por autocatálisis?",
+     "r": "El tripsinógeno."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-08",
+   "nombre": "Cinética enzimática, inhibición y alosterismo",
+   "resumen": "Ecuación de Michaelis-Menten, tipos de inhibidores y enzimas alostéricas. El FIR pregunta casi siempre por la inhibición competitiva y por el significado de Km, Vmax y kcat.",
+   "hechos": [
+    {
+     "texto": "Km es la concentración de sustrato a la que la velocidad es la mitad de la máxima (½ Vmax).",
+     "preguntas": [
+      "2020-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de recambio, kcat, es el número de moléculas de sustrato que una molécula de enzima convierte en producto por unidad de tiempo.",
+     "preguntas": [
+      "2018-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un inhibidor competitivo aumenta la Km aparente (Km aparente = α·Km) y no modifica la Vmax.",
+     "preguntas": [
+      "2010-142",
+      "2020-105",
+      "2022-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inhibición competitiva se anula con concentraciones de sustrato muy superiores a la del inhibidor.",
+     "preguntas": [
+      "2017-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhibidores no competitivos reducen la Vmax.",
+     "preguntas": [
+      "2020-105"
+     ],
+     "nota": "La pregunta acepta que también modifican la Km; en el no competitivo puro la Km no cambia, y sí lo hace en el mixto."
+    },
+    {
+     "texto": "Un inhibidor mixto puede aumentar o disminuir la Km aparente, según se una con más fuerza a la enzima libre o al complejo enzima-sustrato.",
+     "preguntas": [
+      "2023-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la representación de Lineweaver-Burk la pendiente es Km/Vmax. La ordenada en el origen es 1/Vmax, y la abscisa, −1/Km.",
+     "preguntas": [
+      "2026-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pentostatina inhibe la adenosina desaminasa como análogo del estado de transición.",
+     "preguntas": [
+      "2016-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enzimas alostéricas siguen una cinética sigmoidea, no la de Michaelis-Menten.",
+     "preguntas": [
+      "2013-130",
+      "2016-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Monod-Wyman-Changeux describe la cinética de las enzimas alostéricas.",
+     "preguntas": [
+      "2010-140"
+     ],
+     "nota": "El modelo secuencial de Koshland-Némethy-Filmer, otra de las opciones, también describe el alosterismo."
+    },
+    {
+     "texto": "En una enzima alostérica, el regulador homotrópico es el propio sustrato.",
+     "preguntas": [
+      "2010-144"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Michaelis-Menten",
+     "puntos": [
+      "v = Vmax·[S]/(Km + [S]).",
+      "Con [S] muy inferior a Km, la reacción es de primer orden respecto al sustrato; con [S] saturante, es de orden cero.",
+      "Vmax = kcat·[E]total: con sustrato saturante, la velocidad es proporcional a la enzima e independiente del sustrato.",
+      "La eficiencia catalítica es kcat/Km.",
+      "Ejemplo: si [S] = 4·Km, v = 4/5 de Vmax, es decir, el 80 %."
+     ]
+    },
+    {
+     "titulo": "Inhibición reversible",
+     "puntos": [
+      "Competitiva: se une a la enzima libre. Km sube, Vmax igual.",
+      "No competitiva pura: se une por igual a la enzima libre y al complejo. Km igual, Vmax baja.",
+      "Acompetitiva: se une solo al complejo enzima-sustrato. Km y Vmax bajan en la misma proporción.",
+      "Mixta: se une a ambas formas con distinta afinidad. Vmax baja y Km cambia."
+     ]
+    },
+    {
+     "titulo": "Cómo se ven en Lineweaver-Burk",
+     "puntos": [
+      "Competitiva: las rectas se cortan en el eje de ordenadas.",
+      "No competitiva pura: se cortan en el eje de abscisas.",
+      "Acompetitiva: las rectas son paralelas."
+     ]
+    },
+    {
+     "titulo": "Inhibición irreversible y análogos",
+     "puntos": [
+      "Los irreversibles suelen unirse de forma covalente, como el ácido acetilsalicílico a la ciclooxigenasa.",
+      "Los inhibidores suicidas son sustratos que la enzima convierte en el agente que la inactiva, como el ácido clavulánico.",
+      "Los análogos del estado de transición se unen con gran afinidad porque imitan la forma que la enzima estabiliza."
+     ]
+    },
+    {
+     "titulo": "Alosterismo",
+     "puntos": [
+      "Muchas enzimas alostéricas tienen varias subunidades y centros reguladores distintos del catalítico.",
+      "Efectores homotrópicos: el sustrato. Heterotrópicos: otras moléculas, activadoras o inhibidoras.",
+      "Modelo concertado (MWC): todas las subunidades cambian a la vez entre T y R. Modelo secuencial (KNF): cambian una a una.",
+      "Suelen situarse en pasos limitantes y en puntos de ramificación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es Km?",
+     "r": "La [S] a la que la velocidad es la mitad de Vmax."
+    },
+    {
+     "p": "¿Qué cambia un inhibidor competitivo?",
+     "r": "Aumenta la Km aparente; Vmax no cambia."
+    },
+    {
+     "p": "¿Qué mide kcat?",
+     "r": "Las moléculas de sustrato que transforma cada enzima por unidad de tiempo."
+    },
+    {
+     "p": "¿Cuál es la pendiente en Lineweaver-Burk?",
+     "r": "Km/Vmax."
+    },
+    {
+     "p": "¿Qué cinética siguen las enzimas alostéricas?",
+     "r": "Sigmoidea."
+    },
+    {
+     "p": "¿Qué es un regulador homotrópico?",
+     "r": "El propio sustrato."
+    },
+    {
+     "p": "¿Cómo inhibe la pentostatina?",
+     "r": "Como análogo del estado de transición."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-09",
+   "nombre": "Coenzimas y vitaminas",
+   "resumen": "Qué grupo transfiere cada coenzima, de qué vitamina procede y qué enzimas la usan. El FIR repite el pirofosfato de tiamina, la biotina y la vitamina C.",
+   "hechos": [
+    {
+     "texto": "Una coenzima es una molécula orgánica necesaria para la actividad de una enzima.",
+     "preguntas": [
+      "2014-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vitaminas hidrosolubles actúan sobre todo como cofactores de enzimas.",
+     "preguntas": [
+      "2012-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biotina (biocitina) transporta grupos carboxilo: participa en las carboxilaciones.",
+     "preguntas": [
+      "2009-193",
+      "2022-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coenzima A participa en la transferencia de grupos acilo.",
+     "preguntas": [
+      "2016-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pirofosfato de tiamina no transfiere grupos amino, sino grupos aldehído activados; los grupos amino los transfiere el piridoxal fosfato.",
+     "preguntas": [
+      "2015-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dependen de pirofosfato de tiamina la piruvato deshidrogenasa, la piruvato descarboxilasa, la α-cetoglutarato deshidrogenasa y la transcetolasa.",
+     "preguntas": [
+      "2013-124",
+      "2014-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lactato deshidrogenasa y la transaldolasa no usan pirofosfato de tiamina.",
+     "preguntas": [
+      "2013-124",
+      "2014-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La succinato deshidrogenasa usa FAD; isocitrato, malato y lactato deshidrogenasas usan NAD+, y la glucosa-6-fosfato deshidrogenasa, NADP+.",
+     "preguntas": [
+      "2014-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina C es coenzima de las hidroxilasas que participan en la síntesis del colágeno, y su déficit la altera.",
+     "preguntas": [
+      "2010-152",
+      "2013-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma activa de la vitamina D es el 1,25-dihidroxicolecalciferol, que se genera en el riñón.",
+     "preguntas": [
+      "2017-053",
+      "2020-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido retinoico interviene en la regeneración de la epidermis. En la visión actúa otra forma de la vitamina A, el retinal.",
+     "preguntas": [
+      "2017-123"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coenzimas de oxidación y reducción",
+     "puntos": [
+      "NAD+ y NADP+ proceden de la niacina (B3): aceptan un hidruro. NAD+ sirve al catabolismo y NADPH a la biosíntesis.",
+      "FAD y FMN proceden de la riboflavina (B2): aceptan uno o dos electrones y suelen ir muy unidos a la enzima.",
+      "El lipoato transfiere electrones y grupos acilo en los complejos de tipo piruvato deshidrogenasa."
+     ]
+    },
+    {
+     "titulo": "Coenzimas de transferencia de grupos",
+     "puntos": [
+      "Tiamina (B1): pirofosfato de tiamina. Ácido pantoténico (B5): coenzima A.",
+      "Piridoxina (B6): piridoxal fosfato, para transaminar, descarboxilar aminoácidos y degradar glucógeno.",
+      "Biotina (B7): piruvato, acetil-CoA y propionil-CoA carboxilasas.",
+      "Ácido fólico (B9): tetrahidrofolato, grupos de un carbono. Cobalamina (B12): metionina sintasa y metilmalonil-CoA mutasa."
+     ]
+    },
+    {
+     "titulo": "Déficits vitamínicos",
+     "puntos": [
+      "B1: beriberi y encefalopatía de Wernicke. B3: pelagra.",
+      "C: escorbuto, con encías sangrantes y mala cicatrización.",
+      "Folato y B12: anemia megaloblástica; el de B12 añade daño neurológico y sube el ácido metilmalónico.",
+      "D: raquitismo en el niño y osteomalacia en el adulto. K: hemorragias. A: ceguera nocturna y xeroftalmia."
+     ]
+    },
+    {
+     "titulo": "Vitaminas liposolubles",
+     "puntos": [
+      "Son A, D, E y K. Se almacenan en hígado y tejido adiposo, por lo que A y D pueden ser tóxicas en exceso.",
+      "Vitamina D: se hidroxila en el carbono 25 en el hígado y en el 1 en el riñón; esta última la estimula la PTH.",
+      "Vitamina K: cofactor de la γ-carboxilación de los factores II, VII, IX y X y de las proteínas C y S.",
+      "Trampa FIR: la 25-hidroxivitamina D no es la forma activa, sino la que se mide para valorar las reservas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo transporta la biotina?",
+     "r": "El carboxilo."
+    },
+    {
+     "p": "¿Qué grupos transfiere la coenzima A?",
+     "r": "Grupos acilo."
+    },
+    {
+     "p": "¿Qué coenzima transfiere grupos amino?",
+     "r": "El piridoxal fosfato."
+    },
+    {
+     "p": "¿Qué enzima de las pentosas usa pirofosfato de tiamina?",
+     "r": "La transcetolasa, no la transaldolasa."
+    },
+    {
+     "p": "¿Qué coenzima usa la succinato deshidrogenasa?",
+     "r": "El FAD."
+    },
+    {
+     "p": "¿Qué síntesis falla sin vitamina C?",
+     "r": "La del colágeno."
+    },
+    {
+     "p": "¿Cuál es la forma activa de la vitamina D?",
+     "r": "La 1,25-dihidroxivitamina D."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-10",
+   "nombre": "Glúcidos: monosacáridos, polisacáridos y glucosaminoglucanos",
+   "resumen": "Estructura de los azúcares y de sus polímeros. El FIR pide distinguir homopolisacáridos de heteropolisacáridos y conocer los glucosaminoglucanos y los proteoglucanos.",
+   "hechos": [
+    {
+     "texto": "Los hidratos de carbono se caracterizan por tener un grupo aldehído o cetona, además de varios hidroxilos.",
+     "preguntas": [
+      "2009-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa es una aldohexosa; en solución acuosa está sobre todo en forma cíclica de piranosa, y la forma natural es la D.",
+     "preguntas": [
+      "2018-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quitina es un homopolisacárido; agarosa, hialuronano y heparina son heteropolisacáridos.",
+     "preguntas": [
+      "2016-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hialuronano es un heteropolisacárido; celulosa, quitina, dextrano y glucógeno son homopolisacáridos.",
+     "preguntas": [
+      "2014-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Queratán sulfato, dermatán sulfato, condroitín sulfato e hialuronato son glucosaminoglucanos (glicosaminoglicanos).",
+     "preguntas": [
+      "2017-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibronectina es una glucoproteína y no forma parte de los proteoglucanos; sí lo hacen el agrecán, el queratán sulfato y el hialuronano que los agrega.",
+     "preguntas": [
+      "2020-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido hialurónico no es el glucosaminoglucano habitual de la parte glucídica de los proteoglucanos: los agrega sin unirse de forma covalente a la proteína.",
+     "preguntas": [
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los proteoglucanos tienen un porcentaje de glúcidos mayor que las glucoproteínas.",
+     "preguntas": [
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glucógeno se parece más a la amilopectina del almidón que a la amilosa, porque ambos son ramificados.",
+     "preguntas": [
+      "2025-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Monosacáridos",
+     "puntos": [
+      "Aldosas: gliceraldehído, ribosa, glucosa, galactosa y manosa. Cetosas: dihidroxiacetona, ribulosa y fructosa.",
+      "D y L indican la configuración del carbono quiral más alejado del carbonilo; no predicen si el azúcar es dextrógiro o levógiro.",
+      "Al ciclarse aparece un carbono anomérico, con formas α y β que se interconvierten (mutarrotación).",
+      "Epímeros de la glucosa: galactosa en C4 y manosa en C2."
+     ]
+    },
+    {
+     "titulo": "Disacáridos y poder reductor",
+     "puntos": [
+      "Maltosa: glucosa α(1→4) glucosa. Lactosa: galactosa β(1→4) glucosa. Sacarosa: glucosa α1↔β2 fructosa.",
+      "Un azúcar es reductor si conserva libre un carbono anomérico.",
+      "La sacarosa no es reductora, porque el enlace ocupa los dos carbonos anoméricos."
+     ]
+    },
+    {
+     "titulo": "Homopolisacáridos",
+     "puntos": [
+      "Almidón: amilosa, lineal con enlaces α(1→4), y amilopectina, con ramas α(1→6).",
+      "Glucógeno: igual que la amilopectina, pero más ramificado, con ramas cada 8-12 residuos.",
+      "Celulosa: glucosa β(1→4). Quitina: N-acetilglucosamina β(1→4).",
+      "El glucógeno tiene un solo extremo reductor y muchos no reductores, por los que se añade y se retira glucosa.",
+      "Trampa FIR: almacenar glucosa como glucógeno reduce la osmolaridad, no la aumenta."
+     ]
+    },
+    {
+     "titulo": "Glucosaminoglucanos",
+     "puntos": [
+      "Son cadenas lineales de disacáridos repetidos; una de las unidades es siempre un aminoazúcar, y la otra suele ser un ácido urónico.",
+      "Su carga negativa, por sulfatos y carboxilatos, atrae agua y cationes.",
+      "El hialuronano es el único no sulfatado y el único que no se une de forma covalente a una proteína.",
+      "La heparina, el más sulfatado, potencia la antitrombina y es anticoagulante.",
+      "El fondaparinux es un pentasacárido sintético, análogo de la secuencia de la heparina que se une a la antitrombina."
+     ]
+    },
+    {
+     "titulo": "Glucoconjugados",
+     "puntos": [
+      "Proteoglucano: proteína central con cadenas de glucosaminoglucanos; predomina el glúcido.",
+      "Glucoproteína: proteína con oligosacáridos cortos; predomina la proteína.",
+      "Uniones: N-glucosídica en asparagina y O-glucosídica en serina o treonina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Es la quitina homo o heteropolisacárido?",
+     "r": "Homopolisacárido, de N-acetilglucosamina."
+    },
+    {
+     "p": "¿Qué clase de polisacárido es el hialuronano?",
+     "r": "Un heteropolisacárido, del grupo de los glucosaminoglucanos."
+    },
+    {
+     "p": "¿En qué forma cíclica está la glucosa en agua?",
+     "r": "Sobre todo como piranosa."
+    },
+    {
+     "p": "¿A qué componente del almidón se parece el glucógeno?",
+     "r": "A la amilopectina."
+    },
+    {
+     "p": "¿Es la fibronectina parte de un proteoglucano?",
+     "r": "No, es una glucoproteína."
+    },
+    {
+     "p": "¿Qué tiene más glúcido, un proteoglucano o una glucoproteína?",
+     "r": "El proteoglucano."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-11",
+   "nombre": "Lípidos: estructura, funciones y eicosanoides",
+   "resumen": "Clasificación de los lípidos y papel de cada familia. El FIR pide situar cada molécula en su grupo: ceramida, plasmalógeno, gangliósido, factor activador de plaquetas o leucotrieno.",
+   "hechos": [
+    {
+     "texto": "Las ceras contienen ésteres de alcoholes: unen un ácido graso con un alcohol, ambos de cadena larga.",
+     "preguntas": [
+      "2017-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ceramida pertenece a los esfingolípidos.",
+     "preguntas": [
+      "2026-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gangliósido GM2 es un esfingolípido; fosfatidilcolina, cardiolipina y plasmalógenos son glicerofosfolípidos.",
+     "preguntas": [
+      "2020-107",
+      "2017-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido siálico es propio de los gangliósidos.",
+     "preguntas": [
+      "2017-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los grupos sanguíneos ABO vienen determinados por glucolípidos de la membrana del eritrocito.",
+     "preguntas": [
+      "2017-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dolicoles son lípidos que transportan glúcidos.",
+     "preguntas": [
+      "2017-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido fosfatídico es precursor de los triacilgliceroles.",
+     "preguntas": [
+      "2017-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fosfatidilinositol se sintetiza por condensación de CDP-diacilglicerol e inositol.",
+     "preguntas": [
+      "2022-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfolipasa A2 hidroliza el ácido graso de la posición 2 y deja un lisofosfolípido.",
+     "preguntas": [
+      "2019-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor activador de plaquetas es un fosfoglicérido.",
+     "preguntas": [
+      "2023-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los leucotrienos son eicosanoides de 20 átomos de carbono.",
+     "preguntas": [
+      "2025-127"
+     ],
+     "nota": "La pregunta mostraba una estructura con respuesta «un leucotrieno»: cadena abierta, sin el anillo de prostaglandinas y prostaciclinas."
+    },
+    {
+     "texto": "Las prostaglandinas, que provocan inflamación y fiebre, no derivan del isopreno; sí derivan la vitamina D, la progesterona y la aldosterona.",
+     "preguntas": [
+      "2023-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Saponificables: triacilgliceroles, ceras, glicerofosfolípidos y esfingolípidos; contienen ácidos grasos esterificados o amidados.",
+      "Insaponificables: terpenos, esteroides y eicosanoides.",
+      "Los derivados del isopreno incluyen el colesterol, los esteroides, los dolicoles, la ubiquinona y las vitaminas A, D, E y K."
+     ]
+    },
+    {
+     "titulo": "Glicerofosfolípidos",
+     "puntos": [
+      "Glicerol-3-fosfato con dos ácidos grasos y un alcohol: colina, etanolamina, serina o inositol.",
+      "Los plasmalógenos tienen en C1 una cadena unida por enlace éter vinílico.",
+      "La cardiolipina es típica de la membrana mitocondrial interna, no de la membrana plasmática.",
+      "El factor activador de plaquetas tiene un éter en C1 y un acetilo en C2.",
+      "El fosfatidilinositol está en la membrana y es fuente de los segundos mensajeros IP3 y diacilglicerol."
+     ]
+    },
+    {
+     "titulo": "Esfingolípidos",
+     "puntos": [
+      "Ceramida: esfingosina con un ácido graso unido por enlace amida.",
+      "Esfingomielina: ceramida con fosfocolina.",
+      "Cerebrósido: ceramida con un azúcar. Globósido: con varios azúcares. Sulfátido: con galactosa sulfatada.",
+      "Gangliósido: ceramida con un oligosacárido que lleva ácido siálico."
+     ]
+    },
+    {
+     "titulo": "Fosfolipasas",
+     "puntos": [
+      "A1 libera el ácido graso de C1 y A2 el de C2.",
+      "C corta antes del fosfato y libera diacilglicerol; D corta después y libera ácido fosfatídico.",
+      "La A2 abunda en los venenos de abejas y serpientes. Los glucocorticoides reducen su actividad."
+     ]
+    },
+    {
+     "titulo": "Eicosanoides",
+     "puntos": [
+      "Proceden sobre todo del ácido araquidónico, de 20 carbonos y cuatro dobles enlaces.",
+      "Ciclooxigenasa: prostaglandinas, prostaciclina y tromboxanos. Los antiinflamatorios no esteroideos la inhiben.",
+      "Lipooxigenasa: leucotrienos y lipoxinas. Los cisteinil-leucotrienos contraen el bronquio.",
+      "El dolicol fosfato, en cambio, transporta el oligosacárido para la N-glucosilación de proteínas en el retículo endoplasmático."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA dio el 19 de septiembre de 2025 la aprobación acelerada a Forzinity (elamipretida), que se une a la cardiolipina mitocondrial, como primer tratamiento del síndrome de Barth, en pacientes de al menos 30 kg.",
+     "fuente": "FDA · First Treatment for Barth Syndrome",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿A qué grupo pertenece la ceramida?",
+     "r": "A los esfingolípidos."
+    },
+    {
+     "p": "¿Qué azúcar distingue a los gangliósidos?",
+     "r": "El ácido siálico."
+    },
+    {
+     "p": "¿Qué clase de lípido es un plasmalógeno?",
+     "r": "Un glicerofosfolípido."
+    },
+    {
+     "p": "¿Qué transportan los dolicoles?",
+     "r": "Glúcidos."
+    },
+    {
+     "p": "¿Qué deja la fosfolipasa A2?",
+     "r": "Un lisofosfolípido y un ácido graso libre."
+    },
+    {
+     "p": "¿De qué se forma el fosfatidilinositol?",
+     "r": "De CDP-diacilglicerol e inositol."
+    },
+    {
+     "p": "¿Qué determina los grupos sanguíneos ABO?",
+     "r": "Glucolípidos de la membrana."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-12",
+   "nombre": "Glucólisis, fermentación y entrada de azúcares",
+   "resumen": "Las diez reacciones de la glucólisis, sus tres pasos irreversibles y la diferencia entre hígado y músculo. Es una de las rutas más preguntadas: enzimas irreversibles y fructosa-2,6-bisfosfato.",
+   "hechos": [
+    {
+     "texto": "La hexoquinasa convierte la glucosa en glucosa-6-fosfato con gasto de ATP.",
+     "preguntas": [
+      "2010-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones irreversibles de la glucólisis son las de hexoquinasa (glucoquinasa en el hígado), fosfofructoquinasa-1 y piruvato quinasa.",
+     "preguntas": [
+      "2022-131",
+      "2016-136",
+      "2011-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piruvato quinasa cataliza una síntesis citosólica de ATP a partir de fosfoenolpiruvato.",
+     "preguntas": [
+      "2017-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fructosa-2,6-bisfosfato activa la fosfofructoquinasa-1, que fosforila la fructosa-6-fosfato en la posición 1.",
+     "preguntas": [
+      "2019-143",
+      "2024-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una glucemia baja inhibe la piruvato quinasa hepática, pero no la muscular.",
+     "preguntas": [
+      "2015-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso de glucosa-6-fosfato a glucosa-1-fosfato no pertenece a la glucólisis.",
+     "preguntas": [
+      "2020-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La galactosa entra en la glucólisis tras convertirse en glucosa-6-fosfato.",
+     "preguntas": [
+      "2019-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fermentación sirve para regenerar el NAD+ oxidado que necesita la glucólisis.",
+     "preguntas": [
+      "2022-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transportador de glucosa predominante en el cerebro es GLUT3.",
+     "preguntas": [
+      "2019-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fructosa intravenosa provoca una disminución intensa del ATP hepático.",
+     "preguntas": [
+      "2011-180"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Balance",
+     "puntos": [
+      "Ocurre en el citosol: diez reacciones, de glucosa a dos piruvatos.",
+      "Gasta 2 ATP y produce 4: ganancia neta de 2 ATP y 2 NADH.",
+      "El NADH lo genera la gliceraldehído-3-fosfato deshidrogenasa.",
+      "Forman ATP a nivel de sustrato la fosfoglicerato quinasa y la piruvato quinasa."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Fosfofructoquinasa-1, punto de control principal: la activan AMP y fructosa-2,6-bisfosfato; la inhiben ATP y citrato.",
+      "La insulina eleva la fructosa-2,6-bisfosfato en el hígado y el glucagón la reduce.",
+      "Piruvato quinasa hepática: la activa la fructosa-1,6-bisfosfato; la inhiben ATP, alanina y la fosforilación inducida por glucagón.",
+      "La hexoquinasa se inhibe por su producto, la glucosa-6-fosfato; la glucoquinasa, no."
+     ]
+    },
+    {
+     "titulo": "Glucoquinasa frente a hexoquinasa",
+     "puntos": [
+      "Glucoquinasa: hígado y célula β. Km alta y Vmax alta; responde a la glucosa después de comer.",
+      "Hexoquinasa: casi todos los tejidos. Km baja: trabaja aunque haya poca glucosa.",
+      "Trampa FIR: la glucoquinasa no está en el músculo esquelético."
+     ]
+    },
+    {
+     "titulo": "Entrada de otros azúcares",
+     "puntos": [
+      "Fructosa en el hígado: la fructoquinasa forma fructosa-1-fosfato, que la aldolasa B parte; se salta el control de la fosfofructoquinasa-1.",
+      "Fructosa en el músculo: la hexoquinasa forma fructosa-6-fosfato.",
+      "Manosa: manosa-6-fosfato y después fructosa-6-fosfato.",
+      "La fosforilación rápida de fructosa retiene fosfato y agota el ATP; en la intolerancia hereditaria falta la aldolasa B."
+     ]
+    },
+    {
+     "titulo": "Transportadores y destino del piruvato",
+     "puntos": [
+      "GLUT1: eritrocito y barrera hematoencefálica. GLUT2: hígado, célula β e intestino. GLUT3: neurona. GLUT4: músculo y tejido adiposo, dependiente de insulina.",
+      "SGLT1 y SGLT2 introducen glucosa junto con sodio en intestino y riñón.",
+      "Sin oxígeno, la lactato deshidrogenasa reduce el piruvato a lactato; la levadura lo convierte en etanol y CO2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tres enzimas hacen irreversible la glucólisis?",
+     "r": "Hexoquinasa, fosfofructoquinasa-1 y piruvato quinasa."
+    },
+    {
+     "p": "¿Qué enzima activa la fructosa-2,6-bisfosfato?",
+     "r": "La fosfofructoquinasa-1."
+    },
+    {
+     "p": "¿Para qué sirve la fermentación?",
+     "r": "Para regenerar NAD+."
+    },
+    {
+     "p": "¿Qué GLUT predomina en el cerebro?",
+     "r": "GLUT3."
+    },
+    {
+     "p": "¿Qué piruvato quinasa se inhibe con glucemia baja?",
+     "r": "La hepática."
+    },
+    {
+     "p": "¿Qué efecto tiene la fructosa intravenosa en el hígado?",
+     "r": "Agota el ATP."
+    },
+    {
+     "p": "¿En qué se convierte la galactosa para entrar en la glucólisis?",
+     "r": "En glucosa-6-fosfato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-13",
+   "nombre": "Gluconeogénesis",
+   "resumen": "Síntesis de glucosa a partir de precursores no glucídicos. El FIR pregunta por los precursores, la activación de la piruvato carboxilasa por acetil-CoA y la regulación de la PEPCK.",
+   "hechos": [
+    {
+     "texto": "Lactato, alanina y glicerol son precursores no glucídicos de la gluconeogénesis.",
+     "preguntas": [
+      "2017-138",
+      "2013-120",
+      "2014-133",
+      "2019-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetil-CoA y los ácidos grasos no sirven como fuente de carbono para sintetizar glucosa.",
+     "preguntas": [
+      "2013-120",
+      "2014-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetil-CoA es el activador alostérico de la piruvato carboxilasa.",
+     "preguntas": [
+      "2009-188",
+      "2026-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetil-CoA mitocondrial inhibe la piruvato deshidrogenasa y activa la piruvato carboxilasa: así el piruvato se dirige a la gluconeogénesis.",
+     "preguntas": [
+      "2022-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piruvato carboxilasa actúa solo en la gluconeogénesis; aldolasa, enolasa y fosfoglicerato quinasa participan también en la glucólisis.",
+     "preguntas": [
+      "2016-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin biotina no funciona la piruvato carboxilasa, que inicia la síntesis de glucosa desde piruvato.",
+     "preguntas": [
+      "2026-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gluconeogénesis ocurre en el hígado para mantener la glucemia; cerebro, eritrocito y músculo esquelético no la realizan.",
+     "preguntas": [
+      "2026-128",
+      "2021-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hígado puede sintetizar tanto glucógeno como glucosa por gluconeogénesis.",
+     "preguntas": [
+      "2021-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glucagón aumenta la fosfoenolpiruvato carboxiquinasa (PEPCK) hepática.",
+     "preguntas": [
+      "2016-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina disminuye la expresión del gen de la PEPCK.",
+     "preguntas": [
+      "2015-123",
+      "2020-108"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las reacciones propias",
+     "puntos": [
+      "Cuatro enzimas evitan los tres pasos irreversibles de la glucólisis.",
+      "Piruvato carboxilasa: piruvato → oxalacetato, en la mitocondria, con biotina, CO2 y ATP.",
+      "PEPCK: oxalacetato → fosfoenolpiruvato, con GTP.",
+      "Fructosa-1,6-bisfosfatasa y glucosa-6-fosfatasa: retiran fosfato por hidrólisis, sin producir ATP."
+     ]
+    },
+    {
+     "titulo": "Lugar y coste",
+     "puntos": [
+      "Tejidos: hígado y, en el ayuno prolongado, también la corteza renal.",
+      "La glucosa-6-fosfatasa está en el retículo endoplasmático de hígado y riñón. El músculo no la tiene.",
+      "Desde dos piruvatos se gastan 6 enlaces fosfato: 4 ATP y 2 GTP; además, 2 NADH.",
+      "La energía la aporta sobre todo la β-oxidación."
+     ]
+    },
+    {
+     "titulo": "Precursores",
+     "puntos": [
+      "Lactato: del eritrocito y del músculo; vuelve al hígado en el ciclo de Cori.",
+      "Alanina: del músculo; lleva carbono y nitrógeno en el ciclo glucosa-alanina.",
+      "Glicerol: de la lipólisis; entra como dihidroxiacetona fosfato.",
+      "El propionil-CoA de los ácidos grasos de cadena impar también es glucogénico, a través de succinil-CoA."
+     ]
+    },
+    {
+     "titulo": "Por qué el acetil-CoA no da glucosa",
+     "puntos": [
+      "La reacción de la piruvato deshidrogenasa es irreversible.",
+      "En el ciclo de Krebs, los dos carbonos que entran se compensan con dos CO2 que salen: no hay ganancia neta de oxalacetato.",
+      "Las plantas y muchas bacterias sí pueden, porque tienen el ciclo del glioxilato."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Glucagón: baja la fructosa-2,6-bisfosfato, con lo que se libera la fructosa-1,6-bisfosfatasa, e induce la PEPCK.",
+      "Insulina: efecto contrario, con represión de la PEPCK y de la glucosa-6-fosfatasa.",
+      "Los glucocorticoides inducen la PEPCK y aumentan el aporte de aminoácidos.",
+      "Trampa FIR: la fructosa-2,6-bisfosfato activa la glucólisis e inhibe la gluconeogénesis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué activa la piruvato carboxilasa?",
+     "r": "El acetil-CoA."
+    },
+    {
+     "p": "¿Qué tres precursores no glucídicos hay que recordar?",
+     "r": "Lactato, alanina y glicerol."
+    },
+    {
+     "p": "¿Qué vitamina necesita la piruvato carboxilasa?",
+     "r": "La biotina."
+    },
+    {
+     "p": "¿Qué hace la insulina con el gen de la PEPCK?",
+     "r": "Reduce su expresión."
+    },
+    {
+     "p": "¿Qué órgano mantiene la glucemia por gluconeogénesis?",
+     "r": "El hígado."
+    },
+    {
+     "p": "¿Se puede obtener glucosa del acetil-CoA?",
+     "r": "No."
+    },
+    {
+     "p": "¿Hace gluconeogénesis el músculo?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-14",
+   "nombre": "Metabolismo del glucógeno y glucogenosis",
+   "resumen": "Síntesis, degradación y control hormonal del glucógeno, y las enfermedades por déficit enzimático. El FIR repite von Gierke, Pompe y McArdle.",
+   "hechos": [
+    {
+     "texto": "La adrenalina y el glucagón activan la glucógeno fosforilasa por fosforilación y, con ella, la degradación del glucógeno.",
+     "preguntas": [
+      "2014-132",
+      "2019-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina en el músculo y el glucagón en el hígado ponen en marcha la cascada que activa la glucógeno fosforilasa.",
+     "preguntas": [
+      "2021-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glucagón no participa en el control del glucógeno muscular; sí lo hacen insulina, adrenalina y noradrenalina.",
+     "preguntas": [
+      "2019-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina inhibe la glucogenólisis.",
+     "preguntas": [
+      "2013-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glucagón causa en el hígado la inactivación por fosforilación de la fosfofructoquinasa-2.",
+     "preguntas": [
+      "2018-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucogenina es el cebador sobre el que la glucógeno sintasa añade moléculas de glucosa.",
+     "preguntas": [
+      "2018-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucogenosis tipo I (von Gierke) se debe al déficit de glucosa-6-fosfatasa.",
+     "preguntas": [
+      "2013-050",
+      "2015-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de von Gierke produce hipoglucemia en ayunas.",
+     "preguntas": [
+      "2017-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de von Gierke, la enzima afectada actúa sobre unidades sueltas de glucosa (glucosa-6-fosfato), no sobre el polímero.",
+     "preguntas": [
+      "2024-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucogenosis tipo II (Pompe) se debe al déficit de α-glucosidasa ácida.",
+     "preguntas": [
+      "2011-252",
+      "2016-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucogenosis tipo V (McArdle) se debe al déficit de la glucógeno fosforilasa muscular.",
+     "preguntas": [
+      "2010-257"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis",
+     "puntos": [
+      "Glucosa-6-fosfato → glucosa-1-fosfato → UDP-glucosa, el donador activado.",
+      "La glucogenina se glucosila a sí misma y sirve de inicio.",
+      "La glucógeno sintasa forma enlaces α(1→4); la enzima ramificante crea los α(1→6)."
+     ]
+    },
+    {
+     "titulo": "Degradación",
+     "puntos": [
+      "La fosforilasa rompe enlaces α(1→4) con fosfato y libera glucosa-1-fosfato; usa piridoxal fosfato.",
+      "La enzima desramificante elimina las ramas y libera algo de glucosa libre.",
+      "El hígado exporta glucosa porque tiene glucosa-6-fosfatasa; el músculo se queda la glucosa-6-fosfato para su propio uso."
+     ]
+    },
+    {
+     "titulo": "Control",
+     "puntos": [
+      "Fosforilada, la fosforilasa está activa y la sintasa inactiva: es una regulación recíproca.",
+      "Cascada: hormona → AMPc → proteína quinasa A → fosforilasa quinasa → fosforilasa.",
+      "En el músculo, el Ca2+ de la contracción y el AMP también activan la degradación.",
+      "La insulina activa la proteína fosfatasa 1 e inhibe la glucógeno sintasa quinasa 3, lo que activa la sintasa."
+     ]
+    },
+    {
+     "titulo": "Glucogenosis",
+     "puntos": [
+      "Tipo I, von Gierke: hipoglucemia en ayunas, hepatomegalia, acidosis láctica, hiperuricemia e hiperlipidemia.",
+      "Tipo II, Pompe: es lisosómica; miocardiopatía en el lactante y debilidad muscular.",
+      "Tipo III, Cori o Forbes: enzima desramificante. Tipo IV, Andersen: enzima ramificante.",
+      "Tipo V, McArdle: intolerancia al ejercicio y calambres. Tipo VI, Hers: fosforilasa hepática.",
+      "Trampa FIR: la mayoría son autosómicas recesivas; von Gierke no está ligada al sexo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Pombiliti (cipaglucosidasa alfa), autorizado en la UE el 20 de marzo de 2023, se usa junto con miglustat (Opfolda) en adultos con enfermedad de Pompe de inicio tardío; el miglustat estabiliza la enzima en sangre.",
+     "fuente": "EMA · EPAR Pombiliti",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pombiliti",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima falta en von Gierke?",
+     "r": "La glucosa-6-fosfatasa."
+    },
+    {
+     "p": "¿Qué enzima falta en Pompe?",
+     "r": "La α-glucosidasa ácida."
+    },
+    {
+     "p": "¿Qué enzima falta en McArdle?",
+     "r": "La glucógeno fosforilasa muscular."
+    },
+    {
+     "p": "¿Qué hormonas degradan glucógeno?",
+     "r": "Glucagón y adrenalina."
+    },
+    {
+     "p": "¿Actúa el glucagón sobre el glucógeno muscular?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué función tiene la glucogenina?",
+     "r": "Es el cebador de la síntesis de glucógeno."
+    },
+    {
+     "p": "¿Cuál es el signo típico de von Gierke?",
+     "r": "La hipoglucemia en ayunas."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-15",
+   "nombre": "Vía de las pentosas fosfato, déficit de G6PD y galactosemia",
+   "resumen": "Ruta que da NADPH y ribosa, y dos enfermedades del metabolismo de los azúcares. El FIR pregunta por sus dos fases y por la glucosa-6-fosfato deshidrogenasa.",
+   "hechos": [
+    {
+     "texto": "La vía de las pentosas fosfato ocurre en el citosol, no en la mitocondria.",
+     "preguntas": [
+      "2011-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Produce NADPH y precursores de nucleótidos; tiene una fase oxidativa irreversible y otra no oxidativa reversible.",
+     "preguntas": [
+      "2011-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa-6-fosfato deshidrogenasa actúa en la fase oxidativa y cataliza la etapa limitante.",
+     "preguntas": [
+      "2018-137",
+      "2011-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase no oxidativa comienza con una reacción de epimerización.",
+     "preguntas": [
+      "2024-125"
+     ],
+     "nota": "También la isomerización de ribulosa-5-fosfato a ribosa-5-fosfato parte del mismo sustrato; muchos textos la sitúan junto a la epimerización."
+    },
+    {
+     "texto": "El gliceraldehído-3-fosfato es común a la glucólisis y a la vía de las pentosas fosfato.",
+     "preguntas": [
+      "2020-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de glucosa-6-fosfato deshidrogenasa causa anemia hemolítica.",
+     "preguntas": [
+      "2009-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las variantes de G6PD que causan hemólisis se pliegan mal, y la proteína se degrada antes.",
+     "preguntas": [
+      "2022-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La galactosemia se debe al déficit de galactosa-1-fosfato uridiltransferasa.",
+     "preguntas": [
+      "2009-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cataratas de la galactosemia se deben al exceso de galactitol.",
+     "preguntas": [
+      "2018-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fase oxidativa",
+     "puntos": [
+      "Glucosa-6-fosfato → 6-fosfogluconolactona → 6-fosfogluconato → ribulosa-5-fosfato + CO2.",
+      "Rinde 2 NADPH por cada glucosa-6-fosfato.",
+      "El NADPH frena la G6PD; el NADP+ la estimula."
+     ]
+    },
+    {
+     "titulo": "Fase no oxidativa",
+     "puntos": [
+      "La epimerasa forma xilulosa-5-fosfato y la isomerasa, ribosa-5-fosfato.",
+      "La transcetolasa, con pirofosfato de tiamina, mueve dos carbonos; la transaldolasa, tres.",
+      "Devuelve fructosa-6-fosfato y gliceraldehído-3-fosfato a la glucólisis.",
+      "La actividad de la transcetolasa eritrocitaria sirve para valorar el déficit de tiamina."
+     ]
+    },
+    {
+     "titulo": "Para qué sirve el NADPH",
+     "puntos": [
+      "Síntesis de ácidos grasos y de colesterol.",
+      "Regeneración del glutatión reducido, defensa del eritrocito frente al estrés oxidativo.",
+      "NADPH oxidasa de los fagocitos y reacciones del citocromo P450.",
+      "La vía es muy activa en hígado, tejido adiposo, glándulas suprarrenales y eritrocitos."
+     ]
+    },
+    {
+     "titulo": "Déficit de G6PD",
+     "puntos": [
+      "Herencia ligada al cromosoma X.",
+      "La hemólisis la desencadenan habas, infecciones y fármacos oxidantes: primaquina, dapsona, rasburicasa o azul de metileno.",
+      "Se ven cuerpos de Heinz, que son hemoglobina precipitada.",
+      "Trampa FIR: el déficit protege frente a Plasmodium falciparum; no aumenta la susceptibilidad."
+     ]
+    },
+    {
+     "titulo": "Galactosa",
+     "puntos": [
+      "Vía de Leloir: galactoquinasa, galactosa-1-fosfato uridiltransferasa y epimerasa.",
+      "La forma clásica da ictericia, hepatomegalia, sepsis por Escherichia coli y retraso; se trata retirando la lactosa.",
+      "La aldosa reductasa convierte la galactosa en galactitol, que atrae agua al cristalino.",
+      "El déficit de galactoquinasa causa sobre todo cataratas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde ocurre la vía de las pentosas?",
+     "r": "En el citosol."
+    },
+    {
+     "p": "¿Cuál es su enzima limitante?",
+     "r": "La glucosa-6-fosfato deshidrogenasa."
+    },
+    {
+     "p": "¿Qué anemia causa el déficit de G6PD?",
+     "r": "Anemia hemolítica."
+    },
+    {
+     "p": "¿Qué enzima falta en la galactosemia clásica?",
+     "r": "La galactosa-1-fosfato uridiltransferasa."
+    },
+    {
+     "p": "¿Qué polialcohol causa la catarata de la galactosemia?",
+     "r": "El galactitol."
+    },
+    {
+     "p": "¿Qué metabolito comparten glucólisis y pentosas?",
+     "r": "El gliceraldehído-3-fosfato."
+    },
+    {
+     "p": "¿Con qué tipo de reacción empieza la fase no oxidativa?",
+     "r": "Con una epimerización."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-16",
+   "nombre": "Piruvato deshidrogenasa y ciclo de Krebs",
+   "resumen": "El complejo que une glucólisis y ciclo del ácido cítrico, y el propio ciclo. El FIR pregunta por sus coenzimas, su regulación y el balance de NADH, FADH2 y GTP.",
+   "hechos": [
+    {
+     "texto": "La piruvato deshidrogenasa cataliza: piruvato + CoA + NAD+ → acetil-CoA + CO2 + NADH + H+.",
+     "preguntas": [
+      "2020-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conecta la degradación de los hidratos de carbono con el ciclo del ácido cítrico, y la reacción es irreversible.",
+     "preguntas": [
+      "2014-130",
+      "2019-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piruvato deshidrogenasa se inhibe cuando aumenta el ATP o la relación ATP/AMP; también la inhiben el NADH y el acetil-CoA.",
+     "preguntas": [
+      "2012-188",
+      "2019-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los complejos de la piruvato y de la α-cetoglutarato deshidrogenasa necesitan pirofosfato de tiamina, lipoato, coenzima A, FAD y NAD+.",
+     "preguntas": [
+      "2022-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo de Krebs es la ruta central de oxidación de hidratos de carbono, lípidos y proteínas.",
+     "preguntas": [
+      "2020-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En cada vuelta hay cuatro oxidaciones: tres reducen NAD+ y una reduce FAD.",
+     "preguntas": [
+      "2011-173",
+      "2016-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NADH + H+ inhibe el ciclo del ácido cítrico.",
+     "preguntas": [
+      "2015-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso de isocitrato a α-cetoglutarato está sometido a regulación alostérica.",
+     "preguntas": [
+      "2023-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo oxida acetil-CoA a CO2 y genera NADH, FADH2 y GTP; la fumarasa no interviene en la formación de ninguno de ellos.",
+     "preguntas": [
+      "2023-126"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El complejo piruvato deshidrogenasa",
+     "puntos": [
+      "Está en la matriz mitocondrial y tiene tres enzimas: E1 (descarboxila), E2 (transfiere el acetilo) y E3 (reoxida el lipoato).",
+      "Una quinasa la fosforila en E1 y la inactiva; una fosfatasa la activa.",
+      "La insulina y el Ca2+ favorecen la fosfatasa. ATP, NADH y acetil-CoA favorecen la quinasa.",
+      "El arsénico trivalente bloquea el lipoato; en el déficit de tiamina falla E1."
+     ]
+    },
+    {
+     "titulo": "Pasos del ciclo",
+     "puntos": [
+      "Acetil-CoA + oxalacetato → citrato → isocitrato → α-cetoglutarato → succinil-CoA → succinato → fumarato → malato → oxalacetato.",
+      "Dan CO2 la isocitrato y la α-cetoglutarato deshidrogenasas.",
+      "La succinil-CoA sintetasa produce GTP: es la única fosforilación a nivel de sustrato del ciclo.",
+      "La succinato deshidrogenasa está en la membrana interna y es el complejo II."
+     ]
+    },
+    {
+     "titulo": "Balance",
+     "puntos": [
+      "Por acetil-CoA: 3 NADH, 1 FADH2, 1 GTP y 2 CO2, unos 10 ATP.",
+      "El oxígeno no participa de forma directa, pero hace falta para reoxidar NADH y FADH2.",
+      "Trampa FIR: el ciclo produce NADH y FADH2, no NAD+ y FAD."
+     ]
+    },
+    {
+     "titulo": "Regulación del ciclo",
+     "puntos": [
+      "Enzimas de control: citrato sintasa, isocitrato deshidrogenasa y α-cetoglutarato deshidrogenasa.",
+      "La isocitrato deshidrogenasa se activa con ADP y Ca2+ y se inhibe con ATP y NADH.",
+      "El Ca2+ activa el ciclo, no lo inhibe."
+     ]
+    },
+    {
+     "titulo": "Un ciclo anfibólico",
+     "puntos": [
+      "Sirve para degradar y para sintetizar.",
+      "El citrato sale para formar ácidos grasos, el succinil-CoA para el hemo, y el α-cetoglutarato y el oxalacetato para aminoácidos.",
+      "Las reacciones anapleróticas reponen intermediarios; la principal es la de la piruvato carboxilasa."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Voranigo (vorasidenib) inhibe las isocitrato deshidrogenasas mutadas IDH1 e IDH2. La UE lo autorizó el 17 de septiembre de 2025 para astrocitoma u oligodendroglioma de grado 2 con esas mutaciones, desde los 12 años.",
+     "fuente": "EMA · EPAR Voranigo",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/voranigo",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué produce la piruvato deshidrogenasa?",
+     "r": "Acetil-CoA, CO2 y NADH."
+    },
+    {
+     "p": "¿Qué cinco coenzimas necesita?",
+     "r": "Pirofosfato de tiamina, lipoato, coenzima A, FAD y NAD+."
+    },
+    {
+     "p": "¿Qué efecto tiene el ATP sobre ella?",
+     "r": "La inhibe."
+    },
+    {
+     "p": "¿Cuántos NAD+ y FAD se reducen por vuelta del ciclo?",
+     "r": "Tres NAD+ y un FAD."
+    },
+    {
+     "p": "¿Qué coenzima inhibe el ciclo de Krebs?",
+     "r": "El NADH."
+    },
+    {
+     "p": "¿Qué paso del ciclo es alostérico?",
+     "r": "De isocitrato a α-cetoglutarato."
+    },
+    {
+     "p": "¿Es reversible la piruvato deshidrogenasa?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-17",
+   "nombre": "Cadena respiratoria y fosforilación oxidativa",
+   "resumen": "Complejos, transportadores móviles, gradiente de protones, inhibidores y desacoplantes. El FIR insiste en el cianuro, la antimicina, el dinitrofenol y el rendimiento de ATP.",
+   "hechos": [
+    {
+     "texto": "La coenzima Q y el citocromo c son los transportadores de electrones móviles de la cadena respiratoria.",
+     "preguntas": [
+      "2009-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coenzima Q (ubiquinona) es un componente liposoluble de la cadena de transporte electrónico.",
+     "preguntas": [
+      "2013-121"
+     ],
+     "nota": "La pregunta la llama «vitamina liposoluble»; no es una vitamina, porque el organismo la sintetiza."
+    },
+    {
+     "texto": "Todos los componentes de la cadena respiratoria intercambian electrones; no todos bombean protones ni son proteínas.",
+     "preguntas": [
+      "2015-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los electrones del FADH2 de la succinato deshidrogenasa entran por el complejo II (succinato-CoQ reductasa).",
+     "preguntas": [
+      "2017-232"
+     ],
+     "nota": "La opción oficial lo extiende a todas las deshidrogenasas con FAD; la acil-CoA deshidrogenasa y la glicerol-3-fosfato deshidrogenasa ceden sus electrones a la ubiquinona sin pasar por el complejo II."
+    },
+    {
+     "texto": "Los electrones de la acil-CoA deshidrogenasa entran en la cadena a nivel de la ubiquinona.",
+     "preguntas": [
+      "2026-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La antimicina A bloquea el complejo III: los transportadores anteriores quedan reducidos y los posteriores, oxidados.",
+     "preguntas": [
+      "2021-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cianuro mata porque inhibe el complejo IV (citocromo c oxidasa) y bloquea la cadena.",
+     "preguntas": [
+      "2024-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los desacoplantes, como el 2,4-dinitrofenol, introducen H+ en la matriz y disipan el gradiente: sube el consumo de O2, pero no se sintetiza ATP.",
+     "preguntas": [
+      "2022-129",
+      "2019-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cianuro, oligomicina y termogenina interfieren con la síntesis oxidativa de ATP; el CO2 no lo hace.",
+     "preguntas": [
+      "2021-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxidación completa de la glucosa rinde 30 o 32 ATP: 5 de los 2 piruvatos, 20 de los 2 acetil-CoA y 5 o 7 de la glucólisis.",
+     "preguntas": [
+      "2021-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neuropatía óptica hereditaria de Leber se debe a una alteración de la cadena de transporte de electrones y la fosforilación oxidativa.",
+     "preguntas": [
+      "2011-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los complejos",
+     "puntos": [
+      "I: NADH-ubiquinona reductasa. II: succinato-ubiquinona reductasa. III: ubiquinona-citocromo c reductasa. IV: citocromo c oxidasa.",
+      "Bombean protones I, III y IV; el II no.",
+      "El complejo IV reduce el O2 a agua y contiene cobre y hemos a y a3.",
+      "Los electrones avanzan de menor a mayor potencial de reducción."
+     ]
+    },
+    {
+     "titulo": "Síntesis de ATP",
+     "puntos": [
+      "La ATP sintasa está en la membrana mitocondrial interna: Fo es el canal de protones y F1, la parte catalítica.",
+      "Según la teoría quimiosmótica de Mitchell, el gradiente de protones impulsa la síntesis.",
+      "Se calculan 2,5 ATP por NADH y 1,5 por FADH2.",
+      "Balance de la glucosa: 2 ATP + 2 NADH citosólicos (3 o 5 ATP) dan 5 o 7; sumados a 5 y 20, resultan 30 o 32."
+     ]
+    },
+    {
+     "titulo": "Lanzaderas del NADH citosólico",
+     "puntos": [
+      "El NADH no atraviesa la membrana mitocondrial interna.",
+      "Malato-aspartato: cede los electrones al NAD+ de la matriz; 2,5 ATP. Domina en hígado y corazón.",
+      "Glicerol-3-fosfato: los cede a la ubiquinona; 1,5 ATP. Domina en músculo y cerebro."
+     ]
+    },
+    {
+     "titulo": "Inhibidores",
+     "puntos": [
+      "Complejo I: rotenona y amital. Complejo II: malonato. Complejo III: antimicina A.",
+      "Complejo IV: cianuro, monóxido de carbono, azida y sulfuro de hidrógeno.",
+      "ATP sintasa: oligomicina, que tapa el canal Fo.",
+      "Trampa FIR: la oligomicina no bloquea el complejo II; actúa sobre la ATP sintasa."
+     ]
+    },
+    {
+     "titulo": "Desacoplantes y enfermedad",
+     "puntos": [
+      "La termogenina (UCP1) del tejido adiposo pardo disipa el gradiente en forma de calor.",
+      "El dinitrofenol hace lo mismo con un transportador químico y puede causar hipertermia mortal.",
+      "El ADN mitocondrial codifica 13 proteínas de la cadena y se hereda por vía materna.",
+      "Leber: suele deberse a mutaciones mitocondriales de genes del complejo I, con pérdida visual en adultos jóvenes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuáles son los transportadores móviles?",
+     "r": "La coenzima Q y el citocromo c."
+    },
+    {
+     "p": "¿Qué complejo inhibe el cianuro?",
+     "r": "El IV, la citocromo c oxidasa."
+    },
+    {
+     "p": "¿Qué complejo bloquea la antimicina A?",
+     "r": "El III."
+    },
+    {
+     "p": "¿Qué pasa con el O2 al añadir dinitrofenol?",
+     "r": "Aumenta su consumo, sin síntesis de ATP."
+    },
+    {
+     "p": "¿Cuántos ATP rinde la glucosa oxidada por completo?",
+     "r": "30 o 32."
+    },
+    {
+     "p": "¿Dónde entran los electrones de la acil-CoA deshidrogenasa?",
+     "r": "En la ubiquinona."
+    },
+    {
+     "p": "¿Qué enfermedad ocular es mitocondrial?",
+     "r": "La neuropatía óptica hereditaria de Leber."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-18",
+   "nombre": "β-oxidación y cuerpos cetónicos",
+   "resumen": "Entrada de los ácidos grasos en la mitocondria, su oxidación y la cetogénesis hepática. El FIR repite la carnitina, la adrenoleucodistrofia y qué órgano no usa cuerpos cetónicos.",
+   "hechos": [
+    {
+     "texto": "La β-oxidación libera de forma secuencial unidades de dos carbonos en forma de acetil-CoA.",
+     "preguntas": [
+      "2009-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carnitina es imprescindible para la β-oxidación mitocondrial: sin ella, los ácidos grasos del músculo no entran en la mitocondria.",
+     "preguntas": [
+      "2012-186",
+      "2014-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carnitina aciltransferasa I transfiere el acilo del acil-CoA a la carnitina y forma acilcarnitina y CoA.",
+     "preguntas": [
+      "2018-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos grasos de cadena impar producen propionil-CoA, que pasa a succinil-CoA mediante la metilmalonil-CoA mutasa, dependiente de coenzima B12.",
+     "preguntas": [
+      "2019-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El succinil-CoA procedente del propionil-CoA no se consume directamente en el ciclo de Krebs: es un intermediario, y para oxidarse ha de salir como malato y pasar a piruvato.",
+     "preguntas": [
+      "2019-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenoleucodistrofia se debe a una alteración de la β-oxidación de los ácidos grasos de cadena muy larga.",
+     "preguntas": [
+      "2016-069",
+      "2011-187"
+     ],
+     "nota": "En 2011-187 el enunciado dice «cadena larga»; lo correcto es «cadena muy larga», cuya oxidación es peroxisómica."
+    },
+    {
+     "texto": "En las plantas superiores, la oxidación de ácidos grasos ocurre en los peroxisomas.",
+     "preguntas": [
+      "2015-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los déficits de la β-oxidación causan falta de energía, hipoglucemia e hiperamoniemia, pero no hipercetonemia.",
+     "preguntas": [
+      "2021-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El exceso de acetil-CoA de la β-oxidación promueve la síntesis hepática de acetoacetato y β-hidroxibutirato.",
+     "preguntas": [
+      "2017-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuerpos cetónicos se sintetizan en el hígado a partir de acetil-CoA.",
+     "preguntas": [
+      "2013-129",
+      "2026-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hígado no puede usar los cuerpos cetónicos como fuente de energía; corazón, músculo, riñón y cerebro sí.",
+     "preguntas": [
+      "2012-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En condiciones normales se sintetizan pocos cuerpos cetónicos; el cerebro los usa cuando falta glucosa.",
+     "preguntas": [
+      "2019-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Entrada en la mitocondria",
+     "puntos": [
+      "El ácido graso se activa a acil-CoA en el citosol, con gasto de dos enlaces fosfato.",
+      "Carnitina aciltransferasa I en la membrana externa, translocasa y carnitina aciltransferasa II en la cara interna.",
+      "El malonil-CoA inhibe la I: cuando se sintetiza grasa, no se oxida.",
+      "Los ácidos grasos de cadena corta y media entran sin carnitina."
+     ]
+    },
+    {
+     "titulo": "Las cuatro reacciones",
+     "puntos": [
+      "Oxidación con FAD, hidratación, oxidación con NAD+ y tiólisis.",
+      "El isómero que oxida la segunda deshidrogenasa es el L-3-hidroxiacil-CoA.",
+      "El palmitato (16 carbonos) necesita 7 vueltas y da 8 acetil-CoA, 7 NADH y 7 FADH2.",
+      "Rendimiento neto: 8×10 + 7×2,5 + 7×1,5 − 2 = 106 ATP."
+     ]
+    },
+    {
+     "titulo": "Otras oxidaciones",
+     "puntos": [
+      "Peroxisoma: acorta los ácidos grasos de cadena muy larga y su primera enzima produce H2O2.",
+      "Cadena impar: propionil-CoA → metilmalonil-CoA (biotina) → succinil-CoA (B12).",
+      "En el déficit de MCAD aparece hipoglucemia sin cetosis tras un ayuno."
+     ]
+    },
+    {
+     "titulo": "Cuerpos cetónicos",
+     "puntos": [
+      "Son acetoacetato, β-hidroxibutirato y acetona, que se elimina por la respiración.",
+      "Ruta: 2 acetil-CoA → acetoacetil-CoA → HMG-CoA → acetoacetato, en la mitocondria del hepatocito.",
+      "La enzima limitante es la HMG-CoA sintasa mitocondrial.",
+      "El hígado carece de la tioforasa (succinil-CoA:3-cetoácido-CoA transferasa) y por eso no los consume."
+     ]
+    },
+    {
+     "titulo": "Cetoacidosis",
+     "puntos": [
+      "Falta de insulina con glucagón alto: lipólisis, exceso de acetil-CoA y cetogénesis.",
+      "El oxalacetato se desvía a la gluconeogénesis y el ciclo de Krebs no absorbe todo el acetil-CoA.",
+      "Trampa FIR: las tiras de orina detectan acetoacetato, no β-hidroxibutirato."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué molécula introduce los ácidos grasos en la mitocondria?",
+     "r": "La carnitina."
+    },
+    {
+     "p": "¿Qué se libera en cada vuelta de β-oxidación?",
+     "r": "Acetil-CoA."
+    },
+    {
+     "p": "¿Qué órgano no usa los cuerpos cetónicos?",
+     "r": "El hígado."
+    },
+    {
+     "p": "¿Dónde se sintetizan los cuerpos cetónicos?",
+     "r": "En el hígado, a partir de acetil-CoA."
+    },
+    {
+     "p": "¿Qué ácidos grasos se acumulan en la adrenoleucodistrofia?",
+     "r": "Los de cadena muy larga."
+    },
+    {
+     "p": "¿Qué producen los ácidos grasos de cadena impar?",
+     "r": "Propionil-CoA."
+    },
+    {
+     "p": "¿Hay hipercetonemia en los defectos de β-oxidación?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-19",
+   "nombre": "Lipogénesis, lipólisis y triacilglicéridos",
+   "resumen": "Síntesis de palmitato y movilización de la grasa. El FIR pregunta por la acetil-CoA carboxilasa, el malonil-CoA y la regulación de la lipasa sensible a hormonas.",
+   "hechos": [
+    {
+     "texto": "La síntesis de ácidos grasos no ocurre en la mitocondria de las células animales, sino en el citosol.",
+     "preguntas": [
+      "2020-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA carboxilasa, dependiente de biotina, es la etapa limitante de la síntesis de palmitato.",
+     "preguntas": [
+      "2021-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El citrato es el activador alostérico de la acetil-CoA carboxilasa.",
+     "preguntas": [
+      "2018-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El malonil-CoA que produce la acetil-CoA carboxilasa inhibe la β-oxidación.",
+     "preguntas": [
+      "2022-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetil-CoA para la síntesis de ácidos grasos procede sobre todo de la oxidación de glucosa o de algunos aminoácidos.",
+     "preguntas": [
+      "2016-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lipasa sensible a hormonas (triacilglicérido lipasa) cataliza la degradación de los triacilglicéridos almacenados en el tejido adiposo.",
+     "preguntas": [
+      "2013-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lipólisis aumenta cuando la lipasa sensible a hormonas está fosforilada; su desfosforilación no la activa.",
+     "preguntas": [
+      "2011-176",
+      "2025-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bajada de insulina y la subida de glucagón activan la lipasa sensible a hormonas.",
+     "preguntas": [
+      "2012-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de AMPc y los corticoides exógenos también favorecen su activación.",
+     "preguntas": [
+      "2025-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el tejido adiposo, el glicerol-3-fosfato para sintetizar triacilglicéridos se obtiene reduciendo la dihidroxiacetona fosfato que procede de la glucosa.",
+     "preguntas": [
+      "2021-109"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "De dónde salen los sustratos",
+     "puntos": [
+      "El acetil-CoA no atraviesa la membrana mitocondrial: sale como citrato y la citrato liasa lo libera en el citosol.",
+      "El NADPH procede de la vía de las pentosas y de la enzima málica.",
+      "Palmitato: 1 acetil-CoA + 7 malonil-CoA + 14 NADPH.",
+      "Fabricar los 7 malonil-CoA cuesta 7 ATP."
+     ]
+    },
+    {
+     "titulo": "Ácido graso sintasa",
+     "puntos": [
+      "Es una enzima multifuncional que alarga la cadena de dos en dos carbonos.",
+      "Los intermediarios van unidos a la proteína portadora de acilos (ACP), no a la coenzima A.",
+      "Repite condensación, reducción, deshidratación y reducción.",
+      "La tioesterasa libera el palmitato (16:0)."
+     ]
+    },
+    {
+     "titulo": "Regulación de la acetil-CoA carboxilasa",
+     "puntos": [
+      "La activan el citrato, la insulina y la desfosforilación.",
+      "La inhiben el palmitoil-CoA, el glucagón, la adrenalina y la fosforilación por AMPK.",
+      "Trampa FIR: la síntesis usa NADPH y es citosólica; la β-oxidación genera NADH y FADH2 y es mitocondrial."
+     ]
+    },
+    {
+     "titulo": "Elongación y desaturación",
+     "puntos": [
+      "El alargamiento ocurre en el retículo endoplasmático y también en la mitocondria.",
+      "Las desaturasas humanas no crean dobles enlaces más allá del carbono 9.",
+      "Por eso son esenciales el linoleico (omega-6) y el α-linolénico (omega-3)."
+     ]
+    },
+    {
+     "titulo": "Lipólisis",
+     "puntos": [
+      "Actúan en orden la lipasa de triacilglicéridos del adipocito (ATGL), la lipasa sensible a hormonas y la monoacilglicerol lipasa.",
+      "Adrenalina o glucagón → AMPc → proteína quinasa A → fosforilación de la lipasa y de la perilipina.",
+      "Los ácidos grasos viajan unidos a la albúmina; el glicerol va al hígado, que sí tiene glicerol quinasa.",
+      "La lipoproteína lipasa es distinta: actúa en el capilar sobre quilomicrones y VLDL, y la activa la insulina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la enzima limitante de la lipogénesis?",
+     "r": "La acetil-CoA carboxilasa."
+    },
+    {
+     "p": "¿Qué la activa de forma alostérica?",
+     "r": "El citrato."
+    },
+    {
+     "p": "¿Qué efecto tiene el malonil-CoA sobre la β-oxidación?",
+     "r": "La inhibe."
+    },
+    {
+     "p": "¿Dónde se sintetizan los ácidos grasos?",
+     "r": "En el citosol."
+    },
+    {
+     "p": "¿Cuándo está activa la lipasa sensible a hormonas?",
+     "r": "Cuando está fosforilada."
+    },
+    {
+     "p": "¿De dónde sale el glicerol-3-fosfato del adipocito?",
+     "r": "De la dihidroxiacetona fosfato, a partir de glucosa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-20",
+   "nombre": "Colesterol y hormonas esteroideas",
+   "resumen": "Síntesis, regulación y eliminación del colesterol, y hormonas que derivan de él. El FIR vuelve una y otra vez a la HMG-CoA reductasa.",
+   "hechos": [
+    {
+     "texto": "La HMG-CoA reductasa es la enzima clave y más regulada de la síntesis de colesterol.",
+     "preguntas": [
+      "2018-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principal punto de regulación es la síntesis de mevalonato, uno de los primeros intermediarios de la vía.",
+     "preguntas": [
+      "2009-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de colesterol inhibe la actividad de la HMG-CoA reductasa.",
+     "preguntas": [
+      "2013-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inhibición de la HMG-CoA reductasa reduce la concentración de colesterol.",
+     "preguntas": [
+      "2016-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HMG-CoA se forma en el citosol para la síntesis de colesterol y en la mitocondria para la de cuerpos cetónicos.",
+     "preguntas": [
+      "2021-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La principal vía de eliminación del colesterol es su transformación hepática en ácidos biliares.",
+     "preguntas": [
+      "2012-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los glucocorticoides se sintetizan a partir del colesterol.",
+     "preguntas": [
+      "2015-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La testosterona es precursora del estradiol.",
+     "preguntas": [
+      "2011-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ruta de síntesis",
+     "puntos": [
+      "Acetil-CoA → acetoacetil-CoA → HMG-CoA → mevalonato → isopentenil pirofosfato → escualeno → lanosterol → colesterol.",
+      "Los 27 carbonos del colesterol proceden del acetil-CoA.",
+      "Ocurre en el citosol y el retículo endoplasmático, sobre todo del hígado, y consume NADPH.",
+      "La vía también da ubiquinona, dolicol y los grupos farnesilo que se unen a proteínas."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Con poco colesterol, el factor SREBP-2 aumenta la transcripción de la HMG-CoA reductasa y del receptor de LDL.",
+      "Con mucho colesterol, se frena esa transcripción y se acelera la degradación de la enzima.",
+      "La AMPK la fosforila y la inactiva; la insulina favorece la forma activa.",
+      "La ACAT esterifica el colesterol sobrante dentro de la célula."
+     ]
+    },
+    {
+     "titulo": "Fármacos sobre la vía",
+     "puntos": [
+      "Estatinas: inhibidores competitivos de la HMG-CoA reductasa; aumentan los receptores de LDL.",
+      "Ácido bempedoico: inhibe la ATP citrato liasa, un paso anterior.",
+      "Ezetimiba: bloquea la absorción intestinal por NPC1L1.",
+      "Resinas: retienen ácidos biliares y obligan a gastar colesterol en fabricarlos."
+     ]
+    },
+    {
+     "titulo": "Ácidos biliares",
+     "puntos": [
+      "El anillo del colesterol no se puede oxidar a CO2 en humanos.",
+      "La 7α-hidroxilasa (CYP7A1) es la enzima limitante de los ácidos biliares.",
+      "Primarios: cólico y quenodesoxicólico. Secundarios: desoxicólico y litocólico, formados por bacterias.",
+      "Se conjugan con glicina o taurina, y la mayoría se reabsorbe en el íleon."
+     ]
+    },
+    {
+     "titulo": "Hormonas esteroideas",
+     "puntos": [
+      "Colesterol → pregnenolona (paso limitante, mitocondrial) → progesterona.",
+      "Progesterona → corticosterona → aldosterona. 17-hidroxiprogesterona → 11-desoxicortisol → cortisol.",
+      "Andrógenos → estrógenos: la aromatasa pasa testosterona a estradiol y androstenodiona a estrona.",
+      "Déficit de 21-hidroxilasa: hiperplasia suprarrenal congénita, con exceso de andrógenos.",
+      "Trampa FIR: la pregnenolona es la precursora de la progesterona, no al revés."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El CHMP recomendó el 21 de marzo de 2024 ampliar la indicación de Nilemdo (ácido bempedoico) para reducir el riesgo cardiovascular en adultos con enfermedad aterosclerótica establecida o de alto riesgo.",
+     "fuente": "EMA · Nilemdo, informe de la variación II/0031",
+     "url": "https://www.ema.europa.eu/en/documents/variation-report/nilemdo-h-c-004958-ii-0031-epar-assessment-report-variation_en.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la enzima clave de la síntesis de colesterol?",
+     "r": "La HMG-CoA reductasa."
+    },
+    {
+     "p": "¿Qué intermediario fabrica la HMG-CoA reductasa?",
+     "r": "El mevalonato."
+    },
+    {
+     "p": "¿Cómo se elimina sobre todo el colesterol?",
+     "r": "Como ácidos biliares."
+    },
+    {
+     "p": "¿Dónde se forma el HMG-CoA para los cuerpos cetónicos?",
+     "r": "En la mitocondria."
+    },
+    {
+     "p": "¿De qué molécula derivan los glucocorticoides?",
+     "r": "Del colesterol."
+    },
+    {
+     "p": "¿Qué hormona es precursora del estradiol?",
+     "r": "La testosterona."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-21",
+   "nombre": "Lipoproteínas y dislipemias",
+   "resumen": "Composición y función de cada lipoproteína, apolipoproteínas y dislipemias hereditarias. El FIR pregunta sin descanso por el déficit de lipoproteína lipasa o de apo C-II.",
+   "hechos": [
+    {
+     "texto": "El déficit de lipoproteína lipasa causa hiperquilomicronemia, la dislipemia tipo I.",
+     "preguntas": [
+      "2010-069",
+      "2015-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de apo C-II también causa hiperquilomicronemia.",
+     "preguntas": [
+      "2012-175",
+      "2016-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apo C-II activa la lipoproteína lipasa.",
+     "preguntas": [
+      "2019-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apo A-I activa la lecitina-colesterol aciltransferasa (LCAT).",
+     "preguntas": [
+      "2021-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apo(a) se parece al plasminógeno, pero carece de su actividad enzimática.",
+     "preguntas": [
+      "2022-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apo E es reconocida por receptores hepáticos de la familia del receptor de LDL y permite retirar los remanentes de quilomicrones y de VLDL.",
+     "preguntas": [
+      "2023-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quilomicrones se sintetizan en la mucosa intestinal y contienen apo B-48.",
+     "preguntas": [
+      "2017-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quilomicrones llevan los lípidos de la dieta del intestino a los tejidos periféricos.",
+     "preguntas": [
+      "2022-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las HDL son lipoproteínas de alta densidad que migran en la banda alfa de la electroforesis.",
+     "preguntas": [
+      "2019-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las mutaciones del receptor de LDL pueden causar una dislipemia de fenotipo IIa de Fredrickson.",
+     "preguntas": [
+      "2014-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las lipoproteínas",
+     "puntos": [
+      "Quilomicrones: triglicéridos exógenos; son las de mayor tamaño y menor densidad.",
+      "VLDL: triglicéridos endógenos, del hígado; llevan apo B-100. Al perderlos pasan a IDL y a LDL.",
+      "LDL: las más ricas en colesterol; lo llevan a los tejidos.",
+      "HDL: recogen colesterol de los tejidos; su apolipoproteína principal es la A-I."
+     ]
+    },
+    {
+     "titulo": "Electroforesis y densidad",
+     "puntos": [
+      "De menor a mayor densidad: quilomicrones, VLDL, IDL, LDL y HDL.",
+      "Migración: los quilomicrones quedan en el origen, LDL en banda beta, VLDL en prebeta y HDL en alfa.",
+      "Cuanta más proteína y menos triglicérido lleva una partícula, mayor es su densidad."
+     ]
+    },
+    {
+     "titulo": "Apolipoproteínas",
+     "puntos": [
+      "B-48: es la forma corta de la B-100, por edición del ARNm en el intestino; no se une al receptor de LDL.",
+      "B-100: ligando del receptor de LDL.",
+      "C-II: activa la lipoproteína lipasa. C-III: frena el aclaramiento de triglicéridos.",
+      "La lipoproteína(a) es una partícula de tipo LDL con apo(a) unida a la apo B-100 por un puente disulfuro."
+     ]
+    },
+    {
+     "titulo": "Fenotipos de Fredrickson",
+     "puntos": [
+      "I: quilomicrones. IIa: LDL. IIb: LDL y VLDL.",
+      "III: remanentes, asociada a apo E2/E2. IV: VLDL. V: VLDL y quilomicrones.",
+      "La tipo I se manifiesta con pancreatitis, xantomas eruptivos y plasma lechoso."
+     ]
+    },
+    {
+     "titulo": "Otras alteraciones",
+     "puntos": [
+      "Hipercolesterolemia familiar: mutaciones del receptor de LDL, apo B o PCSK9; xantomas tendinosos y enfermedad coronaria precoz.",
+      "Abetalipoproteinemia: falla la proteína microsomal de transferencia (MTP); no hay lipoproteínas con apo B.",
+      "Enfermedad de Tangier: falla ABCA1; HDL casi ausente.",
+      "Trampa FIR: el fenotipo I se debe a la lipasa o a la apo C-II, no al receptor de LDL."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Tryngolza (olezarsén), oligonucleótido antisentido contra la apo C-III, está autorizado en la UE, junto con la dieta, para adultos con síndrome de quilomicronemia familiar confirmado genéticamente: 80 mg subcutáneos al mes.",
+     "fuente": "EMA · EPAR Tryngolza",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué apolipoproteína activa la lipoproteína lipasa?",
+     "r": "La apo C-II."
+    },
+    {
+     "p": "¿Qué apolipoproteína activa la LCAT?",
+     "r": "La apo A-I."
+    },
+    {
+     "p": "¿Qué dislipemia da el déficit de lipoproteína lipasa?",
+     "r": "La tipo I, con hiperquilomicronemia."
+    },
+    {
+     "p": "¿Qué apolipoproteína se parece al plasminógeno?",
+     "r": "La apo(a)."
+    },
+    {
+     "p": "¿Qué apolipoproteína es propia de los quilomicrones?",
+     "r": "La apo B-48."
+    },
+    {
+     "p": "¿En qué banda electroforética migran las HDL?",
+     "r": "En la alfa."
+    },
+    {
+     "p": "¿Qué fallo da un fenotipo IIa?",
+     "r": "El del receptor de LDL."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-22",
+   "nombre": "Integración del metabolismo: insulina, ayuno, AMPK y alcohol",
+   "resumen": "Cómo cambian las rutas tras la comida, en el ayuno y con el alcohol. El FIR pregunta por los efectos de la insulina, las opciones falsas sobre el ayuno prolongado y la hiperlactacidemia alcohólica.",
+   "hechos": [
+    {
+     "texto": "La subida de glucosa en plasma hace que se secrete insulina, que en el hígado aumenta la glucólisis y la síntesis de glucógeno.",
+     "preguntas": [
+      "2011-175",
+      "2011-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina estimula en el hígado la síntesis de ácidos grasos y de triacilglicéridos.",
+     "preguntas": [
+      "2026-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina inhibe la degradación de proteínas.",
+     "preguntas": [
+      "2017-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los triacilglicéridos del tejido adiposo son la mayor reserva de energía del organismo.",
+     "preguntas": [
+      "2011-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno prolongado se activan la gluconeogénesis hepática, la lipólisis y la oxidación de ácidos grasos.",
+     "preguntas": [
+      "2016-135",
+      "2021-110",
+      "2017-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno prolongado aumenta la síntesis de cuerpos cetónicos y el pH sanguíneo tiende a bajar, no a subir.",
+     "preguntas": [
+      "2021-110",
+      "2017-149"
+     ],
+     "nota": "En 2021-110 otra opción dice que se activa la glucogenólisis; eso vale para las primeras horas, porque el glucógeno hepático se agota en alrededor de un día."
+    },
+    {
+     "texto": "La AMPK inhibe la lipogénesis al fosforilar la acetil-CoA carboxilasa.",
+     "preguntas": [
+      "2017-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AMPK activa inhibe en el hígado la síntesis de ácidos grasos y la de colesterol.",
+     "preguntas": [
+      "2023-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El consumo excesivo de alcohol causa hiperlactacidemia.",
+     "preguntas": [
+      "2017-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metabolismo del etanol aumenta el cociente lactato/piruvato y baja el pH de la sangre.",
+     "preguntas": [
+      "2025-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metabolismo hepático del etanol genera un exceso de acetil-CoA que puede usarse para sintetizar ácidos grasos.",
+     "preguntas": [
+      "2023-131"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tras la comida: insulina",
+     "puntos": [
+      "Lleva GLUT4 a la membrana del músculo y del tejido adiposo.",
+      "Activa por desfosforilación la glucógeno sintasa, la piruvato deshidrogenasa y la acetil-CoA carboxilasa.",
+      "Activa la lipoproteína lipasa del tejido adiposo y frena la lipasa sensible a hormonas.",
+      "Reprime la gluconeogénesis."
+     ]
+    },
+    {
+     "titulo": "El ayuno por etapas",
+     "puntos": [
+      "Primeras horas: glucogenólisis hepática.",
+      "Hacia un día: el glucógeno hepático se agota y manda la gluconeogénesis.",
+      "Varios días: suben los cuerpos cetónicos, el cerebro los usa y se ahorra proteína muscular.",
+      "Trampa FIR: el hígado fabrica cuerpos cetónicos, pero su propia energía procede de los ácidos grasos."
+     ]
+    },
+    {
+     "titulo": "Combustible de cada tejido",
+     "puntos": [
+      "Eritrocito: solo glucosa, hasta lactato.",
+      "Cerebro: glucosa; en el ayuno prolongado, también cuerpos cetónicos. No usa ácidos grasos del plasma.",
+      "Corazón: sobre todo ácidos grasos.",
+      "Músculo: ácidos grasos en reposo; su glucógeno y la glucosa en el esfuerzo intenso."
+     ]
+    },
+    {
+     "titulo": "AMPK",
+     "puntos": [
+      "Se activa cuando sube el AMP, señal de falta de energía.",
+      "Frena lo que gasta ATP: síntesis de ácidos grasos, colesterol y proteínas.",
+      "Estimula lo que lo produce: captación de glucosa y oxidación de ácidos grasos.",
+      "La metformina la activa de forma indirecta."
+     ]
+    },
+    {
+     "titulo": "Etanol",
+     "puntos": [
+      "Alcohol deshidrogenasa (citosol): etanol → acetaldehído. Aldehído deshidrogenasa (mitocondria): acetaldehído → acetato. Ambas generan NADH.",
+      "El exceso de NADH desvía el piruvato a lactato y el oxalacetato a malato: acidosis láctica e hipoglucemia en ayunas.",
+      "También frena la β-oxidación y favorece el hígado graso.",
+      "El lactato compite con el urato en el riñón: hiperuricemia.",
+      "El disulfiram inhibe la aldehído deshidrogenasa. El fomepizol inhibe la alcohol deshidrogenasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la mayor reserva energética del cuerpo?",
+     "r": "Los triacilglicéridos del tejido adiposo."
+    },
+    {
+     "p": "¿Cómo cambia el pH en el ayuno prolongado?",
+     "r": "Tiende a bajar por los cuerpos cetónicos."
+    },
+    {
+     "p": "¿Qué ruta hepática se activa en el ayuno?",
+     "r": "La gluconeogénesis."
+    },
+    {
+     "p": "¿Cómo frena la AMPK la lipogénesis?",
+     "r": "Fosforilando la acetil-CoA carboxilasa."
+    },
+    {
+     "p": "¿Qué metabolito ácido sube con el alcohol?",
+     "r": "El lactato."
+    },
+    {
+     "p": "¿Qué hace la insulina con la degradación de proteínas?",
+     "r": "La inhibe."
+    },
+    {
+     "p": "¿Qué sintetiza el hígado tras una comida rica en glúcidos?",
+     "r": "Glucógeno, ácidos grasos y triacilglicéridos."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-23",
+   "nombre": "Hormonas, receptores y transducción de señales",
+   "resumen": "Naturaleza química de las hormonas y cascadas que ponen en marcha. El FIR pregunta por el receptor de insulina, la adenilato ciclasa, la PKA y el aminoácido del que sale cada amina.",
+   "hechos": [
+    {
+     "texto": "La progesterona es un esteroide, sin homología con la gonadotropina coriónica; TSH, FSH y LH sí se parecen a ella.",
+     "preguntas": [
+      "2009-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La calcitonina es una hormona peptídica.",
+     "preguntas": [
+      "2016-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina se produce a partir de tirosina en la médula suprarrenal.",
+     "preguntas": [
+      "2017-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La melatonina se produce a partir de triptófano en la glándula pineal.",
+     "preguntas": [
+      "2015-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la tiroglobulina se forman monoyodotirosina y diyodotirosina, que se acoplan para dar T3 y T4, liberadas por proteólisis.",
+     "preguntas": [
+      "2012-215"
+     ],
+     "nota": "La respuesta oficial sitúa la proteólisis antes; en realidad, la yodación y el acoplamiento ocurren sobre la tiroglobulina, y la proteólisis libera después T3 y T4."
+    },
+    {
+     "texto": "El receptor de insulina tiene actividad tirosina quinasa.",
+     "preguntas": [
+      "2019-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al unirse la insulina, el receptor cataliza su propia fosforilación en tirosinas de su parte citosólica.",
+     "preguntas": [
+      "2017-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenilato ciclasa se activa al interaccionar con subunidades Gsα que han unido GTP.",
+     "preguntas": [
+      "2018-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AMPc es el activador alostérico de la proteína quinasa A (PKA).",
+     "preguntas": [
+      "2016-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina sube el AMPc y este activa la PKA.",
+     "preguntas": [
+      "2015-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenilato ciclasa está presente en mamíferos, vegetales y bacterias.",
+     "preguntas": [
+      "2016-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía JAK-STAT transmite la señal de las citocinas.",
+     "preguntas": [
+      "2013-138"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clases de hormonas",
+     "puntos": [
+      "Peptídicas: insulina, glucagón, calcitonina, PTH. Glucoproteicas: TSH, FSH, LH y hCG.",
+      "Las glucoproteicas comparten la subunidad α; la β da la especificidad.",
+      "Esteroideas: cortisol, aldosterona, estrógenos, progesterona y andrógenos.",
+      "Derivadas de aminoácidos: catecolaminas y hormonas tiroideas (tirosina), melatonina (triptófano)."
+     ]
+    },
+    {
+     "titulo": "Síntesis de aminas",
+     "puntos": [
+      "Tirosina → DOPA → dopamina → noradrenalina → adrenalina.",
+      "La tirosina hidroxilasa es el paso limitante; la metilación final (PNMT) la induce el cortisol.",
+      "Triptófano → 5-hidroxitriptófano → serotonina → melatonina."
+     ]
+    },
+    {
+     "titulo": "Receptores acoplados a proteínas G",
+     "puntos": [
+      "Gs activa la adenilato ciclasa; Gi la inhibe; Gq activa la fosfolipasa C, que da IP3 y diacilglicerol.",
+      "La proteína G está activa con GTP y se apaga al hidrolizarlo a GDP.",
+      "El AMPc se une a las subunidades reguladoras de la PKA y libera las catalíticas.",
+      "La fosfodiesterasa destruye el AMPc; la teofilina la inhibe.",
+      "La toxina colérica mantiene activa Gsα."
+     ]
+    },
+    {
+     "titulo": "Receptores enzimáticos y nucleares",
+     "puntos": [
+      "Insulina e IGF-1: tirosina quinasa propia, sustratos IRS y vías PI3K-Akt y MAP quinasas.",
+      "Citocinas, GH, prolactina y eritropoyetina: receptor sin actividad propia, asociado a JAK, que fosforila STAT.",
+      "Péptido natriurético auricular: guanilato ciclasa y GMPc.",
+      "Esteroides, hormonas tiroideas, calcitriol y retinoico: receptores intracelulares que regulan genes."
+     ]
+    },
+    {
+     "titulo": "Receptor de insulina",
+     "puntos": [
+      "Es un tetrámero α2β2 unido por puentes disulfuro.",
+      "Las cadenas α, extracelulares, unen insulina; las β atraviesan la membrana y tienen la tirosina quinasa.",
+      "Trampa FIR: no usa proteínas G ni AMPc, y se autofosforila dentro de la célula, no fuera."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué actividad tiene el receptor de insulina?",
+     "r": "Tirosina quinasa."
+    },
+    {
+     "p": "¿Qué activa la adenilato ciclasa?",
+     "r": "La subunidad Gsα unida a GTP."
+    },
+    {
+     "p": "¿Qué quinasa activa el AMPc?",
+     "r": "La proteína quinasa A."
+    },
+    {
+     "p": "¿De qué aminoácido procede la adrenalina?",
+     "r": "De la tirosina."
+    },
+    {
+     "p": "¿Dónde se produce la melatonina?",
+     "r": "En la glándula pineal, a partir de triptófano."
+    },
+    {
+     "p": "¿Quién usa la vía JAK-STAT?",
+     "r": "Las citocinas."
+    },
+    {
+     "p": "¿De qué naturaleza es la calcitonina?",
+     "r": "Peptídica."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-24",
+   "nombre": "Ciclo de la urea y sus defectos",
+   "resumen": "Eliminación del nitrógeno, enzimas mitocondriales y citosólicas, y diagnóstico de las hiperamonemias. El FIR repite la ornitina transcarbamilasa, la carbamoil-fosfato sintetasa y el papel del fumarato.",
+   "hechos": [
+    {
+     "texto": "La urea es la principal forma de eliminar el exceso de nitrógeno en humanos.",
+     "preguntas": [
+      "2011-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo de la urea ocurre de forma casi exclusiva en el hígado.",
+     "preguntas": [
+      "2023-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carbamoil-fosfato sintetasa I regula el ciclo a corto plazo de forma alostérica; la activa el N-acetilglutamato.",
+     "preguntas": [
+      "2016-131",
+      "2011-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enzimas del ciclo de la urea aumentan con una dieta rica en proteínas y en el ayuno prolongado.",
+     "preguntas": [
+      "2010-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspartato dona uno de los nitrógenos de la urea.",
+     "preguntas": [
+      "2010-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ornitina transcarbamilasa es una enzima mitocondrial; arginasa, argininosuccinasa y argininosuccinato sintetasa son citosólicas.",
+     "preguntas": [
+      "2018-142",
+      "2019-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ornitina y citrulina son los dos aminoácidos no proteicos del ciclo de la urea.",
+     "preguntas": [
+      "2015-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fumarato conecta el ciclo de la urea con el ciclo del ácido cítrico y con la gluconeogénesis.",
+     "preguntas": [
+      "2014-128",
+      "2019-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de carbamoil-fosfato sintetasa inhibe el ciclo de la urea.",
+     "preguntas": [
+      "2020-182",
+      "2021-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de argininosuccinato sintetasa altera el ciclo de la urea y da hiperamonemia con acumulación marcada de citrulina en sangre y orina.",
+     "preguntas": [
+      "2016-065",
+      "2017-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de ornitina transcarbamilasa causa hiperamonemia con ácido orótico alto en orina y citrulina baja en plasma.",
+     "preguntas": [
+      "2017-072",
+      "2023-150"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo llega el nitrógeno al hígado",
+     "puntos": [
+      "Las transaminasas, con piridoxal fosfato, pasan el grupo amino al α-cetoglutarato y forman glutamato.",
+      "La glutamato deshidrogenasa libera NH4+ en la mitocondria.",
+      "Los tejidos envían el nitrógeno como glutamina; el músculo, también como alanina."
+     ]
+    },
+    {
+     "titulo": "Las cinco reacciones",
+     "puntos": [
+      "Mitocondria: NH4+ + bicarbonato + 2 ATP → carbamoil-fosfato; carbamoil-fosfato + ornitina → citrulina.",
+      "Citosol: citrulina + aspartato → argininosuccinato → arginina + fumarato.",
+      "Citosol: arginina → urea + ornitina, que vuelve a la mitocondria.",
+      "Coste: 3 ATP, que equivalen a 4 enlaces fosfato por urea.",
+      "Los dos nitrógenos vienen uno del amonio y otro del aspartato."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico de la hiperamonemia neonatal",
+     "puntos": [
+      "Citrulina baja y ácido orótico alto: déficit de ornitina transcarbamilasa.",
+      "Citrulina baja y ácido orótico bajo o normal: déficit de carbamoil-fosfato sintetasa I o de N-acetilglutamato sintasa.",
+      "Citrulina muy alta sin argininosuccinato: déficit de argininosuccinato sintetasa (citrulinemia).",
+      "Argininosuccinato alto: déficit de argininosuccinato liasa. Arginina alta: déficit de arginasa."
+     ]
+    },
+    {
+     "titulo": "Herencia y tratamiento",
+     "puntos": [
+      "El déficit de ornitina transcarbamilasa es el más frecuente y está ligado al X; los demás son autosómicos recesivos.",
+      "El amonio es tóxico para el cerebro: letargo, vómitos y edema cerebral.",
+      "Se restringen las proteínas y se dan benzoato y fenilacetato o fenilbutirato, que eliminan nitrógeno por otra vía.",
+      "El carglumato imita al N-acetilglutamato y activa la carbamoil-fosfato sintetasa I."
+     ]
+    },
+    {
+     "titulo": "Trampas habituales",
+     "puntos": [
+      "La carbamoil-fosfato sintetasa I es mitocondrial y usa amonio; la II es citosólica, usa glutamina y sirve para las pirimidinas.",
+      "En el déficit de ornitina transcarbamilasa, el carbamoil-fosfato sale al citosol y se convierte en orotato.",
+      "En las acidemias orgánicas hay acidosis; en los defectos del ciclo de la urea no es lo típico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2025 un lactante con déficit de carbamoil-fosfato sintetasa 1 recibió la primera terapia de edición de bases CRISPR diseñada para un solo paciente, enviada al hígado en nanopartículas lipídicas; toleró más proteínas y necesitó menos medicación.",
+     "fuente": "NIH · Personalized gene therapy",
+     "url": "https://www.nih.gov/news-events/news-releases/infant-rare-incurable-disease-first-successfully-receive-personalized-gene-therapy-treatment",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Dónde ocurre el ciclo de la urea?",
+     "r": "En el hígado."
+    },
+    {
+     "p": "¿Qué activa la carbamoil-fosfato sintetasa I?",
+     "r": "El N-acetilglutamato."
+    },
+    {
+     "p": "¿Qué enzima del ciclo, junto a la carbamoil-fosfato sintetasa I, es mitocondrial?",
+     "r": "La ornitina transcarbamilasa."
+    },
+    {
+     "p": "¿Qué une el ciclo de la urea con el de Krebs?",
+     "r": "El fumarato."
+    },
+    {
+     "p": "¿Qué déficit da hiperamonemia con ácido orótico alto?",
+     "r": "El de ornitina transcarbamilasa."
+    },
+    {
+     "p": "¿Qué déficit acumula citrulina?",
+     "r": "El de argininosuccinato sintetasa."
+    },
+    {
+     "p": "¿Qué aminoácidos no proteicos tiene el ciclo?",
+     "r": "Ornitina y citrulina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-25",
+   "nombre": "Metabolismo de los aminoácidos y aminoacidopatías",
+   "resumen": "Aminoácidos cetogénicos y glucogénicos, y errores congénitos por enzima o por transportador. El FIR empareja enfermedad y defecto: fenilcetonuria, alcaptonuria, homocistinuria, cistinuria.",
+   "hechos": [
+    {
+     "texto": "Los aminoácidos cetogénicos son aquellos cuyo esqueleto se degrada hasta acetil-CoA (o acetoacetato).",
+     "preguntas": [
+      "2022-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucina y la lisina son aminoácidos cetogénicos.",
+     "preguntas": [
+      "2018-143",
+      "2020-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno, la leucina contribuye de forma importante a la cetosis.",
+     "preguntas": [
+      "2024-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los enterocitos transforman en alanina la mayoría del aspartato y del glutamato de la dieta.",
+     "preguntas": [
+      "2011-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fenilcetonuria se debe al déficit de fenilalanina hidroxilasa, que causa hiperfenilalaninemia.",
+     "preguntas": [
+      "2018-078",
+      "2012-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fenilcetonuria disminuye la tirosina.",
+     "preguntas": [
+      "2021-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alcaptonuria se debe al déficit de homogentisato 1,2-dioxigenasa.",
+     "preguntas": [
+      "2017-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El albinismo se debe al déficit de tirosinasa.",
+     "preguntas": [
+      "2010-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de enzimas del metabolismo de la tirosina causa tirosinemia.",
+     "preguntas": [
+      "2013-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La homocistinuria se debe al déficit de cistationina β-sintasa, que forma cistationina a partir de homocisteína y serina.",
+     "preguntas": [
+      "2019-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de vitamina B12 puede causar acidemia metilmalónica.",
+     "preguntas": [
+      "2017-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cistinuria es un error congénito del transporte de aminoácidos.",
+     "preguntas": [
+      "2010-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La iminoglicinuria es un defecto del transporte de glicina, prolina e hidroxiprolina.",
+     "preguntas": [
+      "2013-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Destino del esqueleto carbonado",
+     "puntos": [
+      "Solo cetogénicos: leucina y lisina.",
+      "Cetogénicos y glucogénicos: isoleucina, fenilalanina, tirosina, triptófano y treonina.",
+      "El resto son glucogénicos: dan piruvato o intermediarios del ciclo de Krebs.",
+      "Trampa FIR: dar fumarato, como la tirosina, es un destino glucogénico."
+     ]
+    },
+    {
+     "titulo": "Productos derivados de aminoácidos",
+     "puntos": [
+      "Arginina: óxido nítrico, urea y, junto con glicina y metionina, creatina.",
+      "Histidina: histamina. Glutamato: GABA. Triptófano: serotonina y niacina.",
+      "Las aminas biógenas se forman por descarboxilación, con piridoxal fosfato.",
+      "La S-adenosilmetionina dona metilos y el tetrahidrofolato, unidades de un carbono; no transfieren grupos amino."
+     ]
+    },
+    {
+     "titulo": "Ruta de fenilalanina y tirosina",
+     "puntos": [
+      "Fenilalanina → tirosina: fenilalanina hidroxilasa, con tetrahidrobiopterina.",
+      "Fenilcetonuria: discapacidad intelectual si no se trata, y olor a ratón. Dieta pobre en fenilalanina; se busca en el cribado neonatal.",
+      "Alcaptonuria: orina que se oscurece al aire, ocronosis y artropatía.",
+      "Tirosinemia tipo I: déficit de fumarilacetoacetasa; se trata con nitisinona.",
+      "Albinismo oculocutáneo: sin tirosinasa no se forma melanina."
+     ]
+    },
+    {
+     "titulo": "Aminoácidos azufrados y ramificados",
+     "puntos": [
+      "Homocistinuria: luxación del cristalino, trombosis y aspecto marfanoide; algunos pacientes responden a piridoxina.",
+      "La homocisteína vuelve a metionina con folato y B12.",
+      "Jarabe de arce: déficit de la deshidrogenasa de los cetoácidos ramificados; se acumulan leucina, isoleucina y valina.",
+      "Acidemia metilmalónica: falla la metilmalonil-CoA mutasa o su coenzima B12."
+     ]
+    },
+    {
+     "titulo": "Defectos de transporte",
+     "puntos": [
+      "Cistinuria: cistina, ornitina, lisina y arginina en orina; litiasis de cistina con cristales hexagonales.",
+      "Enfermedad de Hartnup: aminoácidos neutros, con síntomas parecidos a la pelagra.",
+      "Trampa FIR: la cistinuria es un fallo de transporte; la homocistinuria, de una enzima."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Sephience (sepiapterina) está autorizado en la UE desde el 19 de junio de 2025 para la hiperfenilalaninemia de adultos y niños con fenilcetonuria.",
+     "fuente": "EMA · EPAR Sephience",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sephience",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos aminoácidos son solo cetogénicos?",
+     "r": "Leucina y lisina."
+    },
+    {
+     "p": "¿Qué enzima falta en la fenilcetonuria?",
+     "r": "La fenilalanina hidroxilasa."
+    },
+    {
+     "p": "¿Qué aminoácido baja en la fenilcetonuria?",
+     "r": "La tirosina."
+    },
+    {
+     "p": "¿Qué enzima falta en la alcaptonuria?",
+     "r": "La homogentisato 1,2-dioxigenasa."
+    },
+    {
+     "p": "¿Qué enzima falta en la homocistinuria?",
+     "r": "La cistationina β-sintasa."
+    },
+    {
+     "p": "¿Es la cistinuria un defecto enzimático?",
+     "r": "No, es de transporte."
+    },
+    {
+     "p": "¿Qué acidemia puede causar la falta de B12?",
+     "r": "La metilmalónica."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-26",
+   "nombre": "Enfermedades lisosómicas: esfingolipidosis y mucopolisacaridosis",
+   "resumen": "Depósito en el lisosoma por falta de una hidrolasa. El FIR pide emparejar enfermedad, enzima y sustrato: Gaucher, Fabry, Tay-Sachs, Krabbe, Hurler y Sanfilippo.",
+   "hechos": [
+    {
+     "texto": "Las esfingolipidosis y las mucopolisacaridosis son enfermedades lisosómicas.",
+     "preguntas": [
+      "2015-061",
+      "2014-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Fabry se debe al déficit de α-galactosidasa.",
+     "preguntas": [
+      "2009-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Gaucher es autosómica recesiva, se debe al déficit de glucocerebrosidasa y llena los macrófagos de glucosilceramida (células de Gaucher).",
+     "preguntas": [
+      "2019-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Gaucher es una esfingolipidosis, no un trastorno de las enzimas de los hidratos de carbono.",
+     "preguntas": [
+      "2019-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de Krabbe se acumula galactosilceramida.",
+     "preguntas": [
+      "2010-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de galactosilceramidasa altera el metabolismo de los esfingolípidos.",
+     "preguntas": [
+      "2013-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Tay-Sachs es una gangliosidosis GM2.",
+     "preguntas": [
+      "2010-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de N-acetil-hexosaminidasa causa una gangliosidosis GM2.",
+     "preguntas": [
+      "2012-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de saposinas altera el metabolismo de los esfingolípidos.",
+     "preguntas": [
+      "2013-061"
+     ],
+     "nota": "El examen escribió «saponinas», que son glucósidos vegetales; se refiere a las saposinas, proteínas activadoras lisosómicas."
+    },
+    {
+     "texto": "El síndrome de Hurler es una mucopolisacaridosis.",
+     "preguntas": [
+      "2010-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acumulación lisosómica de heparán sulfato indica una mucopolisacaridosis.",
+     "preguntas": [
+      "2011-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Sanfilippo es un defecto del metabolismo de los mucopolisacáridos.",
+     "preguntas": [
+      "2019-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los déficits de N-acetilglucosaminidasa y de glucuronidasa alteran el metabolismo de los mucopolisacáridos.",
+     "preguntas": [
+      "2015-063",
+      "2016-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué es una enfermedad lisosómica",
+     "puntos": [
+      "Falta una hidrolasa ácida, su activador o su transportador, y el sustrato se acumula en el lisosoma.",
+      "La mayoría son autosómicas recesivas; Fabry y Hunter están ligadas al X.",
+      "La enfermedad de Pompe es a la vez glucogenosis y enfermedad lisosómica.",
+      "Trampa FIR: falla la degradación, no la síntesis."
+     ]
+    },
+    {
+     "titulo": "Esfingolipidosis",
+     "puntos": [
+      "Tay-Sachs: hexosaminidasa A. Mancha rojo cereza y deterioro neurológico, sin hepatoesplenomegalia.",
+      "Sandhoff: hexosaminidasas A y B.",
+      "Niemann-Pick A y B: esfingomielinasa. Leucodistrofia metacromática: arilsulfatasa A.",
+      "Krabbe: galactosilceramidasa, con pérdida de mielina."
+     ]
+    },
+    {
+     "titulo": "Gaucher y Fabry",
+     "puntos": [
+      "Gaucher: hepatoesplenomegalia, citopenias y dolor óseo; es la esfingolipidosis más frecuente.",
+      "Fabry: se acumula globotriaosilceramida (Gb3); dolor en las extremidades, angioqueratomas, insuficiencia renal y miocardiopatía.",
+      "Ambas tienen terapia enzimática sustitutiva. En Gaucher también se reduce el sustrato con miglustat o eliglustat."
+     ]
+    },
+    {
+     "titulo": "Mucopolisacaridosis",
+     "puntos": [
+      "I, Hurler y Scheie: α-L-iduronidasa. Se acumulan dermatán y heparán sulfato.",
+      "II, Hunter: iduronato-2-sulfatasa. Ligada al X y sin opacidad corneal.",
+      "III, Sanfilippo: degradación del heparán sulfato; domina el deterioro neurológico. La III B se debe a la N-acetil-α-glucosaminidasa.",
+      "VII, Sly: β-glucuronidasa.",
+      "Se sospechan por rasgos toscos, alteraciones óseas y glucosaminoglucanos en orina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima falta en la enfermedad de Fabry?",
+     "r": "La α-galactosidasa."
+    },
+    {
+     "p": "¿Qué enzima falta en la enfermedad de Gaucher?",
+     "r": "La glucocerebrosidasa."
+    },
+    {
+     "p": "¿Qué se acumula en la enfermedad de Krabbe?",
+     "r": "Galactosilceramida."
+    },
+    {
+     "p": "¿Qué tipo de enfermedad es Tay-Sachs?",
+     "r": "Una gangliosidosis GM2."
+    },
+    {
+     "p": "¿A qué grupo pertenecen Hurler y Sanfilippo?",
+     "r": "A las mucopolisacaridosis."
+    },
+    {
+     "p": "¿Qué enzima falta en una gangliosidosis GM2?",
+     "r": "La N-acetil-hexosaminidasa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-27",
+   "nombre": "Metabolismo de las purinas y ácido úrico",
+   "resumen": "Síntesis, recuperación y degradación de las purinas, y sus enfermedades. El FIR repite el síndrome de Lesch-Nyhan, la gota y el déficit de adenosina desaminasa.",
+   "hechos": [
+    {
+     "texto": "El déficit grave de hipoxantina-guanina fosforribosiltransferasa (HGPRT) causa el síndrome de Lesch-Nyhan.",
+     "preguntas": [
+      "2009-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Lesch-Nyhan es una alteración del metabolismo de las purinas.",
+     "preguntas": [
+      "2012-181",
+      "2010-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una causa de gota es la sobreproducción de fosforribosilpirofosfato (PRPP).",
+     "preguntas": [
+      "2009-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alteraciones del metabolismo de las purinas pueden cursar con gota.",
+     "preguntas": [
+      "2015-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La xantina oxidasa sintetiza ácido úrico durante el catabolismo de las purinas.",
+     "preguntas": [
+      "2017-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desaminación de la adenosina produce inosina.",
+     "preguntas": [
+      "2009-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de adenosina desaminasa, por mutación de su gen, puede causar inmunodeficiencia combinada grave.",
+     "preguntas": [
+      "2009-177",
+      "2009-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta oficial atribuye la principal fuente de nucleótidos de los linfocitos a las vías de recuperación.",
+     "preguntas": [
+      "2012-205"
+     ],
+     "nota": "Discutible: los linfocitos activados dependen de la síntesis de novo de purinas, y por eso los frena el micofenolato."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis de novo",
+     "puntos": [
+      "Parte del PRPP y construye el anillo sobre la ribosa hasta llegar al IMP.",
+      "Aportan átomos la glicina, el aspartato, la glutamina, el CO2 y el formil-tetrahidrofolato.",
+      "El paso limitante es la glutamina-PRPP amidotransferasa, inhibida por IMP, AMP y GMP.",
+      "El IMP se convierte en AMP, con GTP, o en GMP, con ATP."
+     ]
+    },
+    {
+     "titulo": "Recuperación",
+     "puntos": [
+      "La HGPRT convierte hipoxantina en IMP y guanina en GMP; la APRT, adenina en AMP.",
+      "Ahorra energía frente a la síntesis de novo.",
+      "Sin HGPRT sobra PRPP y se fabrican más purinas: sube el ácido úrico."
+     ]
+    },
+    {
+     "titulo": "Degradación",
+     "puntos": [
+      "AMP → adenosina → inosina → hipoxantina → xantina → ácido úrico.",
+      "La xantina oxidasa cataliza los dos últimos pasos y produce H2O2; contiene molibdeno.",
+      "Los humanos carecemos de uricasa, que en otros mamíferos convierte el urato en alantoína."
+     ]
+    },
+    {
+     "titulo": "Enfermedades",
+     "puntos": [
+      "Lesch-Nyhan: ligado al X; hiperuricemia, coreoatetosis, discapacidad y autolesiones.",
+      "Déficit de adenosina desaminasa: se acumula desoxiATP, que inhibe la ribonucleótido reductasa y frena a los linfocitos.",
+      "Gota: cristales de urato monosódico; la mayoría de los casos se deben a que el riñón elimina poco urato.",
+      "Trampa FIR: en el déficit de adenosina desaminasa, el desoxiATP sube, no baja."
+     ]
+    },
+    {
+     "titulo": "Fármacos",
+     "puntos": [
+      "Alopurinol y febuxostat inhiben la xantina oxidasa.",
+      "La rasburicasa es una uricasa; está contraindicada en el déficit de G6PD.",
+      "La azatioprina y la mercaptopurina las degrada la xantina oxidasa: el alopurinol aumenta su toxicidad.",
+      "El micofenolato inhibe la IMP deshidrogenasa de los linfocitos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima falta en Lesch-Nyhan?",
+     "r": "La hipoxantina-guanina fosforribosiltransferasa."
+    },
+    {
+     "p": "¿Qué enzima produce el ácido úrico?",
+     "r": "La xantina oxidasa."
+    },
+    {
+     "p": "¿Qué produce la desaminación de la adenosina?",
+     "r": "Inosina."
+    },
+    {
+     "p": "¿Qué inmunodeficiencia causa el déficit de adenosina desaminasa?",
+     "r": "La combinada grave."
+    },
+    {
+     "p": "¿Qué exceso de sustrato puede causar gota?",
+     "r": "El de PRPP."
+    },
+    {
+     "p": "¿Qué ruta falla en la gota de causa metabólica?",
+     "r": "La de las purinas."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-28",
+   "nombre": "Pirimidinas y ácidos nucleicos",
+   "resumen": "Síntesis de las pirimidinas, aciduria orótica, antimetabolitos y estructura de los ácidos nucleicos. El FIR pregunta por el orotato, el aspartato y la dihidrofolato reductasa.",
+   "hechos": [
+    {
+     "texto": "La síntesis de nucleótidos de pirimidina requiere aspartato.",
+     "preguntas": [
+      "2009-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orotato es un precursor del UMP.",
+     "preguntas": [
+      "2009-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aciduria orótica se debe al déficit grave de una enzima del metabolismo de las pirimidinas; existe una forma hereditaria.",
+     "preguntas": [
+      "2009-178",
+      "2014-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La timina es la base que tiene un grupo metilo en su estructura.",
+     "preguntas": [
+      "2012-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aminopterina y el metotrexato inhiben la dihidrofolato reductasa y reducen la síntesis de purinas y de pirimidinas.",
+     "preguntas": [
+      "2015-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tetrahidrouridina inhibe la citidina desaminasa, la enzima que inactiva la citarabina (ara-C).",
+     "preguntas": [
+      "2011-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ARN de transferencia termina en 3′ con el triplete CCA en su brazo aminoacídico.",
+     "preguntas": [
+      "2026-123"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis de pirimidinas",
+     "puntos": [
+      "Primero se forma el anillo y después se une al PRPP, al revés que en las purinas.",
+      "Glutamina + CO2 → carbamoil-fosfato; con aspartato → dihidroorotato → orotato → OMP → UMP.",
+      "La carbamoil-fosfato sintetasa II, citosólica, es el paso regulado en mamíferos: la inhibe el UTP y la activa el PRPP.",
+      "La leflunomida inhibe la dihidroorotato deshidrogenasa."
+     ]
+    },
+    {
+     "titulo": "Aciduria orótica",
+     "puntos": [
+      "La forma hereditaria se debe al déficit de UMP sintasa: anemia megaloblástica que no responde a folato ni a B12. Se trata con uridina.",
+      "También sube el orotato en el déficit de ornitina transcarbamilasa, pero con hiperamonemia.",
+      "El alopurinol también puede elevar el orotato en orina, porque un metabolito suyo inhibe la OMP descarboxilasa."
+     ]
+    },
+    {
+     "titulo": "Desoxirribonucleótidos y timidilato",
+     "puntos": [
+      "La ribonucleótido reductasa pasa los ribonucleósidos difosfato a desoxirribonucleótidos; la inhibe la hidroxiurea.",
+      "La timidilato sintasa metila el dUMP y da dTMP, usando metilentetrahidrofolato; la inhibe el fluorouracilo.",
+      "La dihidrofolato reductasa regenera el tetrahidrofolato; la bloquea el metotrexato.",
+      "La citarabina, ya fosforilada, inhibe la ADN polimerasa."
+     ]
+    },
+    {
+     "titulo": "Bases y ácidos nucleicos",
+     "puntos": [
+      "Purinas: adenina y guanina. Pirimidinas: citosina, timina (ADN) y uracilo (ARN). La timina es 5-metiluracilo.",
+      "El par G-C tiene tres enlaces de hidrógeno y el A-T, dos.",
+      "Cuanto más G + C contiene un ADN, mayor es su temperatura de fusión."
+     ]
+    },
+    {
+     "titulo": "ARN de transferencia",
+     "puntos": [
+      "Tiene estructura secundaria en trébol y terciaria en L.",
+      "El aminoácido se une al extremo 3′, en la adenosina final de CCA.",
+      "El brazo D contiene dihidrouridina, y el brazo TψC, ribotimidina.",
+      "La aminoacil-ARNt sintetasa gasta un ATP, que pasa a AMP: dos enlaces fosfato.",
+      "Trampa FIR: el aminoácido no se une al extremo 5′."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó el 3 de noviembre de 2025 Kygevvi (doxecitina y doxribtimina), primer fármaco para el déficit de timidina quinasa 2, si los síntomas empezaron a los 12 años o antes.",
+     "fuente": "FDA · 1st drug for thymidine kinase 2 deficiency",
+     "url": "https://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-1st-drug-thymidine-kinase-2-deficiency-very-rare-mitochondrial-disease",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué aminoácido se necesita para el anillo de pirimidina?",
+     "r": "El aspartato."
+    },
+    {
+     "p": "¿De qué nucleótido es precursor el orotato?",
+     "r": "Del UMP."
+    },
+    {
+     "p": "¿Qué base tiene un metilo?",
+     "r": "La timina."
+    },
+    {
+     "p": "¿Qué enzima inhibe el metotrexato?",
+     "r": "La dihidrofolato reductasa."
+    },
+    {
+     "p": "¿En qué triplete termina el ARNt por el extremo 3′?",
+     "r": "En CCA."
+    },
+    {
+     "p": "¿Por qué se asocia tetrahidrouridina a la citarabina?",
+     "r": "Porque impide que la citidina desaminasa la inactive."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-030": "bioquimica-04",
+  "2009-129": "bioquimica-03",
+  "2009-170": "bioquimica-27",
+  "2009-172": "bioquimica-05",
+  "2009-174": "bioquimica-26",
+  "2009-175": "bioquimica-27",
+  "2009-176": "bioquimica-15",
+  "2009-177": "bioquimica-27",
+  "2009-178": "bioquimica-28",
+  "2009-179": "bioquimica-18",
+  "2009-182": "bioquimica-20",
+  "2009-183": "bioquimica-03",
+  "2009-184": "bioquimica-28",
+  "2009-185": "bioquimica-27",
+  "2009-187": "bioquimica-28",
+  "2009-188": "bioquimica-13",
+  "2009-189": "bioquimica-10",
+  "2009-190": "bioquimica-17",
+  "2009-191": "bioquimica-02",
+  "2009-192": "bioquimica-07",
+  "2009-193": "bioquimica-09",
+  "2009-195": "bioquimica-27",
+  "2009-210": "bioquimica-23",
+  "2009-217": "bioquimica-15",
+  "2010-065": "bioquimica-26",
+  "2010-066": "bioquimica-03",
+  "2010-067": "bioquimica-25",
+  "2010-068": "bioquimica-26",
+  "2010-069": "bioquimica-21",
+  "2010-070": "bioquimica-05",
+  "2010-071": "bioquimica-25",
+  "2010-072": "bioquimica-06",
+  "2010-073": "bioquimica-27",
+  "2010-074": "bioquimica-26",
+  "2010-075": "bioquimica-21",
+  "2010-140": "bioquimica-08",
+  "2010-141": "bioquimica-07",
+  "2010-142": "bioquimica-08",
+  "2010-143": "bioquimica-07",
+  "2010-144": "bioquimica-08",
+  "2010-145": "bioquimica-04",
+  "2010-147": "bioquimica-08",
+  "2010-148": "bioquimica-24",
+  "2010-149": "bioquimica-10",
+  "2010-150": "bioquimica-01",
+  "2010-151": "bioquimica-04",
+  "2010-152": "bioquimica-09",
+  "2010-153": "bioquimica-07",
+  "2010-154": "bioquimica-18",
+  "2010-170": "bioquimica-12",
+  "2010-171": "bioquimica-19",
+  "2010-177": "bioquimica-05",
+  "2010-257": "bioquimica-14",
+  "2011-150": "bioquimica-06",
+  "2011-152": "bioquimica-26",
+  "2011-165": "bioquimica-15",
+  "2011-167": "bioquimica-24",
+  "2011-168": "bioquimica-25",
+  "2011-169": "bioquimica-12",
+  "2011-170": "bioquimica-20",
+  "2011-171": "bioquimica-28",
+  "2011-173": "bioquimica-16",
+  "2011-175": "bioquimica-22",
+  "2011-176": "bioquimica-19",
+  "2011-177": "bioquimica-18",
+  "2011-178": "bioquimica-22",
+  "2011-180": "bioquimica-12",
+  "2011-181": "bioquimica-22",
+  "2011-182": "bioquimica-24",
+  "2011-187": "bioquimica-18",
+  "2011-189": "bioquimica-17",
+  "2011-252": "bioquimica-14",
+  "2011-254": "bioquimica-28",
+  "2012-004": "bioquimica-28",
+  "2012-010": "bioquimica-20",
+  "2012-135": "bioquimica-08",
+  "2012-172": "bioquimica-25",
+  "2012-173": "bioquimica-14",
+  "2012-174": "bioquimica-06",
+  "2012-175": "bioquimica-21",
+  "2012-177": "bioquimica-26",
+  "2012-178": "bioquimica-26",
+  "2012-179": "bioquimica-24",
+  "2012-180": "bioquimica-06",
+  "2012-181": "bioquimica-27",
+  "2012-182": "bioquimica-18",
+  "2012-183": "bioquimica-06",
+  "2012-185": "bioquimica-20",
+  "2012-186": "bioquimica-18",
+  "2012-187": "bioquimica-19",
+  "2012-188": "bioquimica-16",
+  "2012-189": "bioquimica-09",
+  "2012-192": "bioquimica-06",
+  "2012-205": "bioquimica-27",
+  "2012-211": "bioquimica-27",
+  "2012-215": "bioquimica-23",
+  "2012-251": "bioquimica-02",
+  "2013-050": "bioquimica-14",
+  "2013-061": "bioquimica-26",
+  "2013-063": "bioquimica-26",
+  "2013-069": "bioquimica-05",
+  "2013-070": "bioquimica-05",
+  "2013-120": "bioquimica-13",
+  "2013-121": "bioquimica-17",
+  "2013-124": "bioquimica-09",
+  "2013-126": "bioquimica-19",
+  "2013-127": "bioquimica-20",
+  "2013-128": "bioquimica-14",
+  "2013-129": "bioquimica-18",
+  "2013-130": "bioquimica-08",
+  "2013-131": "bioquimica-09",
+  "2013-135": "bioquimica-04",
+  "2013-137": "bioquimica-04",
+  "2013-138": "bioquimica-23",
+  "2013-139": "bioquimica-25",
+  "2013-140": "bioquimica-25",
+  "2013-157": "bioquimica-07",
+  "2013-181": "bioquimica-08",
+  "2014-077": "bioquimica-26",
+  "2014-079": "bioquimica-06",
+  "2014-122": "bioquimica-03",
+  "2014-123": "bioquimica-09",
+  "2014-125": "bioquimica-09",
+  "2014-127": "bioquimica-10",
+  "2014-128": "bioquimica-24",
+  "2014-130": "bioquimica-16",
+  "2014-132": "bioquimica-14",
+  "2014-133": "bioquimica-13",
+  "2014-134": "bioquimica-18",
+  "2014-135": "bioquimica-04",
+  "2014-137": "bioquimica-09",
+  "2014-152": "bioquimica-21",
+  "2014-228": "bioquimica-28",
+  "2015-006": "bioquimica-28",
+  "2015-052": "bioquimica-04",
+  "2015-055": "bioquimica-23",
+  "2015-057": "bioquimica-14",
+  "2015-058": "bioquimica-21",
+  "2015-061": "bioquimica-26",
+  "2015-063": "bioquimica-26",
+  "2015-064": "bioquimica-06",
+  "2015-065": "bioquimica-27",
+  "2015-072": "bioquimica-06",
+  "2015-122": "bioquimica-07",
+  "2015-123": "bioquimica-13",
+  "2015-124": "bioquimica-12",
+  "2015-125": "bioquimica-24",
+  "2015-126": "bioquimica-10",
+  "2015-127": "bioquimica-23",
+  "2015-128": "bioquimica-19",
+  "2015-129": "bioquimica-16",
+  "2015-130": "bioquimica-20",
+  "2015-131": "bioquimica-18",
+  "2015-133": "bioquimica-09",
+  "2015-134": "bioquimica-03",
+  "2015-135": "bioquimica-17",
+  "2015-136": "bioquimica-17",
+  "2015-137": "bioquimica-17",
+  "2015-138": "bioquimica-17",
+  "2015-152": "bioquimica-28",
+  "2016-003": "bioquimica-08",
+  "2016-056": "bioquimica-23",
+  "2016-065": "bioquimica-24",
+  "2016-066": "bioquimica-14",
+  "2016-067": "bioquimica-21",
+  "2016-068": "bioquimica-26",
+  "2016-069": "bioquimica-18",
+  "2016-129": "bioquimica-25",
+  "2016-130": "bioquimica-09",
+  "2016-131": "bioquimica-24",
+  "2016-132": "bioquimica-20",
+  "2016-133": "bioquimica-16",
+  "2016-134": "bioquimica-23",
+  "2016-135": "bioquimica-22",
+  "2016-136": "bioquimica-12",
+  "2016-137": "bioquimica-08",
+  "2016-138": "bioquimica-13",
+  "2016-139": "bioquimica-23",
+  "2016-140": "bioquimica-10",
+  "2016-141": "bioquimica-07",
+  "2016-142": "bioquimica-19",
+  "2016-144": "bioquimica-13",
+  "2016-230": "bioquimica-06",
+  "2017-051": "bioquimica-23",
+  "2017-053": "bioquimica-09",
+  "2017-071": "bioquimica-25",
+  "2017-072": "bioquimica-24",
+  "2017-073": "bioquimica-14",
+  "2017-075": "bioquimica-23",
+  "2017-123": "bioquimica-09",
+  "2017-124": "bioquimica-04",
+  "2017-125": "bioquimica-22",
+  "2017-126": "bioquimica-11",
+  "2017-127": "bioquimica-10",
+  "2017-128": "bioquimica-18",
+  "2017-129": "bioquimica-27",
+  "2017-131": "bioquimica-11",
+  "2017-132": "bioquimica-11",
+  "2017-133": "bioquimica-11",
+  "2017-134": "bioquimica-11",
+  "2017-135": "bioquimica-11",
+  "2017-136": "bioquimica-22",
+  "2017-137": "bioquimica-22",
+  "2017-138": "bioquimica-13",
+  "2017-139": "bioquimica-12",
+  "2017-140": "bioquimica-08",
+  "2017-149": "bioquimica-22",
+  "2017-152": "bioquimica-21",
+  "2017-153": "bioquimica-24",
+  "2017-154": "bioquimica-25",
+  "2017-156": "bioquimica-02",
+  "2017-232": "bioquimica-17",
+  "2018-065": "bioquimica-05",
+  "2018-075": "bioquimica-05",
+  "2018-077": "bioquimica-15",
+  "2018-078": "bioquimica-25",
+  "2018-130": "bioquimica-03",
+  "2018-131": "bioquimica-04",
+  "2018-132": "bioquimica-08",
+  "2018-136": "bioquimica-23",
+  "2018-137": "bioquimica-15",
+  "2018-139": "bioquimica-14",
+  "2018-140": "bioquimica-18",
+  "2018-142": "bioquimica-24",
+  "2018-143": "bioquimica-25",
+  "2018-144": "bioquimica-19",
+  "2018-145": "bioquimica-14",
+  "2018-146": "bioquimica-20",
+  "2018-196": "bioquimica-10",
+  "2018-232": "bioquimica-06",
+  "2019-077": "bioquimica-26",
+  "2019-078": "bioquimica-25",
+  "2019-080": "bioquimica-26",
+  "2019-081": "bioquimica-26",
+  "2019-130": "bioquimica-18",
+  "2019-131": "bioquimica-24",
+  "2019-132": "bioquimica-16",
+  "2019-133": "bioquimica-14",
+  "2019-134": "bioquimica-12",
+  "2019-135": "bioquimica-01",
+  "2019-136": "bioquimica-11",
+  "2019-137": "bioquimica-07",
+  "2019-138": "bioquimica-14",
+  "2019-139": "bioquimica-16",
+  "2019-140": "bioquimica-18",
+  "2019-141": "bioquimica-23",
+  "2019-142": "bioquimica-07",
+  "2019-143": "bioquimica-12",
+  "2019-144": "bioquimica-24",
+  "2019-145": "bioquimica-17",
+  "2019-146": "bioquimica-02",
+  "2019-147": "bioquimica-13",
+  "2019-156": "bioquimica-21",
+  "2019-157": "bioquimica-12",
+  "2019-163": "bioquimica-21",
+  "2019-234": "bioquimica-03",
+  "2020-066": "bioquimica-06",
+  "2020-104": "bioquimica-02",
+  "2020-105": "bioquimica-08",
+  "2020-106": "bioquimica-10",
+  "2020-107": "bioquimica-11",
+  "2020-108": "bioquimica-13",
+  "2020-109": "bioquimica-19",
+  "2020-110": "bioquimica-25",
+  "2020-111": "bioquimica-04",
+  "2020-112": "bioquimica-08",
+  "2020-113": "bioquimica-12",
+  "2020-114": "bioquimica-15",
+  "2020-115": "bioquimica-16",
+  "2020-116": "bioquimica-16",
+  "2020-125": "bioquimica-07",
+  "2020-128": "bioquimica-09",
+  "2020-182": "bioquimica-24",
+  "2021-063": "bioquimica-25",
+  "2021-105": "bioquimica-01",
+  "2021-106": "bioquimica-17",
+  "2021-107": "bioquimica-17",
+  "2021-109": "bioquimica-19",
+  "2021-110": "bioquimica-22",
+  "2021-111": "bioquimica-13",
+  "2021-112": "bioquimica-24",
+  "2021-113": "bioquimica-14",
+  "2021-114": "bioquimica-17",
+  "2021-115": "bioquimica-19",
+  "2021-116": "bioquimica-20",
+  "2021-126": "bioquimica-21",
+  "2021-128": "bioquimica-18",
+  "2022-069": "bioquimica-03",
+  "2022-073": "bioquimica-15",
+  "2022-075": "bioquimica-01",
+  "2022-122": "bioquimica-11",
+  "2022-123": "bioquimica-19",
+  "2022-124": "bioquimica-13",
+  "2022-125": "bioquimica-16",
+  "2022-126": "bioquimica-09",
+  "2022-127": "bioquimica-06",
+  "2022-128": "bioquimica-08",
+  "2022-129": "bioquimica-17",
+  "2022-130": "bioquimica-25",
+  "2022-131": "bioquimica-12",
+  "2022-132": "bioquimica-04",
+  "2022-133": "bioquimica-12",
+  "2022-134": "bioquimica-21",
+  "2022-139": "bioquimica-03",
+  "2022-147": "bioquimica-03",
+  "2022-149": "bioquimica-21",
+  "2023-123": "bioquimica-22",
+  "2023-124": "bioquimica-16",
+  "2023-125": "bioquimica-11",
+  "2023-126": "bioquimica-16",
+  "2023-127": "bioquimica-24",
+  "2023-129": "bioquimica-10",
+  "2023-131": "bioquimica-22",
+  "2023-132": "bioquimica-21",
+  "2023-138": "bioquimica-05",
+  "2023-140": "bioquimica-02",
+  "2023-150": "bioquimica-24",
+  "2023-205": "bioquimica-11",
+  "2023-208": "bioquimica-08",
+  "2024-013": "bioquimica-01",
+  "2024-123": "bioquimica-25",
+  "2024-125": "bioquimica-15",
+  "2024-126": "bioquimica-26",
+  "2024-127": "bioquimica-12",
+  "2024-128": "bioquimica-05",
+  "2024-129": "bioquimica-02",
+  "2024-130": "bioquimica-17",
+  "2024-131": "bioquimica-14",
+  "2024-132": "bioquimica-04",
+  "2024-203": "bioquimica-07",
+  "2025-003": "bioquimica-07",
+  "2025-123": "bioquimica-22",
+  "2025-125": "bioquimica-10",
+  "2025-127": "bioquimica-11",
+  "2025-128": "bioquimica-19",
+  "2025-131": "bioquimica-02",
+  "2025-132": "bioquimica-02",
+  "2025-140": "bioquimica-03",
+  "2026-060": "bioquimica-05",
+  "2026-120": "bioquimica-03",
+  "2026-121": "bioquimica-08",
+  "2026-122": "bioquimica-11",
+  "2026-123": "bioquimica-28",
+  "2026-124": "bioquimica-17",
+  "2026-125": "bioquimica-13",
+  "2026-126": "bioquimica-22",
+  "2026-127": "bioquimica-18",
+  "2026-128": "bioquimica-13",
+  "2026-129": "bioquimica-13"
+ }
+}

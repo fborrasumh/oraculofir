@@ -1,0 +1,2982 @@
+{
+ "asig": "biofarmacia",
+ "temas": [
+  {
+   "id": "biofarmacia-01",
+   "nombre": "Liberación y disolución del fármaco",
+   "resumen": "Primer paso del LADME: cómo sale el fármaco de la forma farmacéutica y se disuelve. El FIR pregunta la etapa limitante, la velocidad de disolución y los factores f1 y f2.",
+   "hechos": [
+    {
+     "texto": "En una forma oral sólida de liberación prolongada, la etapa limitante de la absorción es la disolución (cesión) del principio activo en el medio gastrointestinal.",
+     "preguntas": [
+      "2009-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En medio acuoso, la forma hidratada de un fármaco se disuelve más despacio que la anhidra.",
+     "preguntas": [
+      "2010-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LADME son las siglas de liberación, absorción, distribución, metabolismo y excreción; la eliminación no es una de ellas, porque engloba metabolismo y excreción.",
+     "preguntas": [
+      "2017-109"
+     ],
+     "nota": "Algunos textos traducen la E como eliminación; la respuesta oficial la lee como excreción."
+    },
+    {
+     "texto": "Dos perfiles de disolución se consideran similares si el factor f2 está entre 50 y 100; por ejemplo, un valor de 80.",
+     "preguntas": [
+      "2021-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores de diferencia (f1) y de similitud (f2) sirven para comparar perfiles de disolución.",
+     "preguntas": [
+      "2026-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma farmacéutica y el tamaño de partícula influyen en la absorción oral porque condicionan la disgregación.",
+     "preguntas": [
+      "2023-103"
+     ],
+     "nota": "Discutible: el tamaño de partícula actúa sobre todo sobre la velocidad de disolución, que no estaba entre las opciones."
+    },
+    {
+     "texto": "La velocidad de disolución intrínseca es la de una sustancia pura compactada, medida manteniendo constante el área superficial.",
+     "preguntas": [
+      "2024-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo que tarda la difusión a través de una membrana en llegar al estado estacionario es proporcional al cuadrado de su espesor e inversamente proporcional al coeficiente de difusión.",
+     "preguntas": [
+      "2024-168"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Del comprimido a la disolución",
+     "puntos": [
+      "Disgregación: el comprimido se rompe en gránulos; disgregación secundaria: los gránulos se rompen en partículas.",
+      "Disolución: las moléculas pasan al medio; solo el fármaco disuelto se absorbe.",
+      "En formas convencionales de fármacos poco solubles y en formas de liberación prolongada, la disolución o cesión marca el ritmo."
+     ]
+    },
+    {
+     "titulo": "Ecuación de Noyes-Whitney",
+     "puntos": [
+      "dC/dt = D·S·(Cs − C)/(h·V): la velocidad crece con el coeficiente de difusión, la superficie y la solubilidad.",
+      "Baja al aumentar el espesor de la capa de difusión, h.",
+      "Reducir el tamaño de partícula aumenta la superficie S y acelera la disolución.",
+      "Las formas amorfas y metaestables son más solubles que las cristalinas estables."
+     ]
+    },
+    {
+     "titulo": "Condiciones del ensayo de disolución",
+     "puntos": [
+      "Condiciones sumidero (sink): la concentración en el medio se mantiene muy por debajo de la de saturación.",
+      "Aparatos más usados: cestillo y paletas.",
+      "La eficiencia de disolución compara el área bajo la curva de disolución con el rectángulo del 100 % disuelto en el mismo tiempo."
+     ]
+    },
+    {
+     "titulo": "Comparar perfiles",
+     "puntos": [
+      "f1 mide la diferencia media entre perfiles: 0 es identidad y se aceptan valores hasta 15.",
+      "f2 mide la similitud en escala logarítmica: 100 es identidad y se exige 50 o más.",
+      "Trampa FIR: f1 bajo es bueno; f2 alto es bueno."
+     ]
+    },
+    {
+     "titulo": "Difusión y tiempo de latencia",
+     "puntos": [
+      "El tiempo de latencia de una membrana es h²/(6·D).",
+      "Si el espesor se duplica, la latencia se multiplica por cuatro.",
+      "En estado estacionario el flujo sigue la primera ley de Fick."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Etapa limitante en una forma oral de liberación prolongada?",
+     "r": "La disolución o cesión del fármaco"
+    },
+    {
+     "p": "¿Qué se disuelve antes en agua, el hidrato o el anhidro?",
+     "r": "El anhidro"
+    },
+    {
+     "p": "¿Valor de f2 que indica similitud?",
+     "r": "Entre 50 y 100"
+    },
+    {
+     "p": "¿Para qué sirven f1 y f2?",
+     "r": "Para comparar perfiles de disolución"
+    },
+    {
+     "p": "¿Qué se mantiene constante en la disolución intrínseca?",
+     "r": "El área superficial"
+    },
+    {
+     "p": "¿Cómo depende la latencia de difusión del espesor?",
+     "r": "Es proporcional a su cuadrado"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-02",
+   "nombre": "Mecanismos de absorción a través de membranas",
+   "resumen": "Difusión pasiva, transportadores, pares de iones y glicoproteína P. El FIR pregunta sobre todo qué distingue la difusión facilitada del transporte activo y cómo influye la ionización.",
+   "hechos": [
+    {
+     "texto": "La difusión pasiva es el principal mecanismo de absorción de fármacos y sigue la ley de Fick.",
+     "preguntas": [
+      "2024-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para que haya paso neto por difusión pasiva hace falta una concentración más alta de fármaco no ionizado a un lado de la membrana.",
+     "preguntas": [
+      "2020-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difusión a través de poros pesa mucho más tras la administración parenteral extravascular que tras la oral.",
+     "preguntas": [
+      "2012-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difusión facilitada usa un transportador y va a favor del gradiente de concentración.",
+     "preguntas": [
+      "2018-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difusión facilitada es selectiva y saturable porque el número de transportadores es limitado, pero no consume energía metabólica.",
+     "preguntas": [
+      "2020-093",
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fármacos básicos fuertemente ionizados, como la quinina, se absorben sobre todo formando pares de iones.",
+     "preguntas": [
+      "2019-116"
+     ],
+     "nota": "Discutible: el ejemplo típico son los amonios cuaternarios; la quinina es una base cuyo grado de ionización depende del pH."
+    },
+    {
+     "texto": "Los betalactámicos como la amoxicilina se absorben por vía oral sobre todo por transporte activo.",
+     "preguntas": [
+      "2024-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glicoproteína P del enterocito dificulta la absorción porque devuelve el fármaco a la luz intestinal por secreción activa.",
+     "preguntas": [
+      "2021-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dabigatrán es sustrato de la glicoproteína P y puede requerir menos dosis si se administra con inhibidores de esta, como verapamilo o amiodarona.",
+     "preguntas": [
+      "2023-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido acetilsalicílico (pKa 3,5) está no ionizado en más del 90 % a pH 1,5, por lo que puede absorberse en el estómago en ayunas.",
+     "preguntas": [
+      "2014-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fenilbutazona, ácido de pKa 4,4, tiene una absorción gastrointestinal dependiente del pH; no así los ácidos muy débiles (pKa mayor de 8) ni las bases muy débiles.",
+     "preguntas": [
+      "2013-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Plá y Moreno para la absorción gastrointestinal relaciona la constante de absorción con el coeficiente de reparto mediante una función bihiperbólica; es el que mejor describe el proceso.",
+     "preguntas": [
+      "2016-046",
+      "2010-129"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Difusión pasiva",
+     "puntos": [
+      "No consume energía, no se satura y no es selectiva.",
+      "Vía transcelular: moléculas lipófilas y no ionizadas a través de la bicapa.",
+      "Vía paracelular: moléculas hidrófilas y pequeñas entre las células.",
+      "La velocidad depende de la superficie, el coeficiente de reparto y el gradiente, y es inversa al espesor."
+     ]
+    },
+    {
+     "titulo": "pH y reparto",
+     "puntos": [
+      "Ácido débil: pH − pKa = log(ionizado/no ionizado).",
+      "Base débil: pKa − pH = log(ionizado/no ionizado).",
+      "Ejemplo del ácido acetilsalicílico: 1,5 − 3,5 = −2, es decir, 1 parte ionizada por 100 sin ionizar (99 % no ionizado).",
+      "Trampa FIR: aunque el ácido esté sin ionizar en el estómago, el intestino absorbe más por su enorme superficie."
+     ]
+    },
+    {
+     "titulo": "Transporte con portador",
+     "puntos": [
+      "Difusión facilitada: a favor de gradiente y sin gasto de energía.",
+      "Transporte activo: contra gradiente y con gasto de energía.",
+      "Los dos son selectivos, saturables e inhibibles por competencia.",
+      "El transportador de péptidos PEPT1 capta aminopenicilinas y cefalosporinas orales."
+     ]
+    },
+    {
+     "titulo": "Glicoproteína P",
+     "puntos": [
+      "Es una bomba de expulsión dependiente de ATP de la familia ABC.",
+      "Está en intestino, hígado, riñón, barrera hematoencefálica y barrera hematotesticular.",
+      "Inhibirla sube la concentración del sustrato; inducirla, por ejemplo con rifampicina, la baja.",
+      "Trampa FIR: la amiodarona la inhibe, por lo que facilita la absorción de los sustratos."
+     ]
+    },
+    {
+     "titulo": "Modelos de absorción y lipofilia",
+     "puntos": [
+      "Al aumentar la lipofilia, la absorción sube hasta que la capa acuosa limita el paso.",
+      "En intestino delgado la relación es hiperbólica: se alcanza una meseta.",
+      "La forma bihiperbólica añade un descenso para sustancias muy lipófilas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH M12 armoniza los estudios de interacciones por enzimas y transportadores, entre ellos la glicoproteína P. Se aplica en la UE desde el 30 de noviembre de 2024.",
+     "fuente": "EMA 2024 · ICH M12, estudios de interacciones",
+     "url": "https://www.ema.europa.eu/en/ich-m12-drug-interaction-studies-scientific-guideline",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Mecanismo de absorción más frecuente?",
+     "r": "La difusión pasiva"
+    },
+    {
+     "p": "¿Gasta energía la difusión facilitada?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué fracción atraviesa la membrana por difusión pasiva?",
+     "r": "La no ionizada"
+    },
+    {
+     "p": "¿Cómo se absorbe la amoxicilina?",
+     "r": "Sobre todo por transporte activo"
+    },
+    {
+     "p": "¿Qué hace la glicoproteína P intestinal?",
+     "r": "Expulsa el fármaco a la luz por secreción activa"
+    },
+    {
+     "p": "¿Qué relación propone el modelo de Plá y Moreno?",
+     "r": "Bihiperbólica"
+    },
+    {
+     "p": "¿Qué ocurre con el dabigatrán y un inhibidor de la glicoproteína P?",
+     "r": "Se absorbe más y puede haber que bajar la dosis"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-03",
+   "nombre": "Absorción oral: vaciado gástrico, alimentos y tránsito",
+   "resumen": "Factores fisiológicos que cambian la absorción oral: vaciado gástrico, comidas, colon y formulación. Las grasas y el vaciado gástrico son lo más preguntado.",
+   "hechos": [
+    {
+     "texto": "Las grasas de la comida retrasan el vaciado gástrico.",
+     "preguntas": [
+      "2013-105",
+      "2016-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto mayor es el volumen de la ingesta, menor es la velocidad de vaciado gástrico.",
+     "preguntas": [
+      "2018-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vaciado gástrico sigue en general una cinética de orden uno aparente durante todo o casi todo el proceso.",
+     "preguntas": [
+      "2010-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alimentos, sobre todo los ricos en proteínas, aumentan la biodisponibilidad en magnitud del propranolol.",
+     "preguntas": [
+      "2009-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tetraciclinas pierden biodisponibilidad oral con hidróxido de aluminio, porque forman complejos que no se absorben.",
+     "preguntas": [
+      "2012-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la comida reduce a la mitad la constante de absorción pero se absorbe toda la dosis, cambia la concentración máxima; no cambian el área bajo la curva, la semivida, el volumen ni el aclaramiento.",
+     "preguntas": [
+      "2012-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH gástrico, el vaciado gástrico y las propiedades fisicoquímicas del fármaco modifican la absorción; el flujo sanguíneo gástrico se considera que no.",
+     "preguntas": [
+      "2017-112"
+     ],
+     "nota": "Discutible: el flujo sanguíneo gastrointestinal puede limitar la absorción de fármacos muy permeables."
+    },
+    {
+     "texto": "El colon tiene una población bacteriana abundante que puede afectar a la absorción; frente al intestino delgado, tiene menos superficie, sin microvellosidades abundantes, y menos transportadores.",
+     "preguntas": [
+      "2018-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco que se hidroliza en medio ácido tendrá más biodisponibilidad si se administra por sonda nasoyeyunal, que evita el estómago, que por vía oral, sonda nasogástrica o gastrostomía.",
+     "preguntas": [
+      "2023-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un paciente con intestino corto, conviene acelerar la liberación de un fármaco de clase I: machacar la gragea convencional y disolverla en agua puede mejorar la respuesta.",
+     "preguntas": [
+      "2025-115"
+     ],
+     "nota": "Solo es válido en formas de liberación inmediata; no se machacan las de liberación modificada ni las gastrorresistentes."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vaciado gástrico",
+     "puntos": [
+      "Lo frenan grasas, volumen alto, sólidos, acidez del contenido duodenal, opioides y anticolinérgicos.",
+      "Lo aceleran los líquidos, el ayuno, los colinérgicos y los procinéticos como la metoclopramida.",
+      "Tumbado sobre el lado izquierdo el vaciado es más lento que sobre el derecho.",
+      "Suele limitar la velocidad de absorción de los fármacos muy solubles y permeables."
+     ]
+    },
+    {
+     "titulo": "Intestino delgado",
+     "puntos": [
+      "Es el principal lugar de absorción por su superficie: pliegues, vellosidades y microvellosidades.",
+      "El tránsito por el intestino delgado dura unas 3-4 horas y cambia poco con la comida.",
+      "Una resección intestinal reduce superficie y tiempo: hay que evitar formas de liberación lenta."
+     ]
+    },
+    {
+     "titulo": "Alimentos y fármacos",
+     "puntos": [
+      "Fármacos poco solubles y lipófilos: la grasa y la bilis mejoran su disolución.",
+      "Propranolol: la comida aumenta el flujo esplácnico y reduce el efecto de primer paso.",
+      "Calcio, magnesio, aluminio y hierro quelan tetraciclinas y fluoroquinolonas.",
+      "Trampa FIR: retrasar la absorción no equivale a reducirla; baja la Cmax, pero el área puede no cambiar."
+     ]
+    },
+    {
+     "titulo": "Colon",
+     "puntos": [
+      "La absorción es más lenta, por su menor superficie, el contenido viscoso y la falta de vellosidades.",
+      "Las bacterias reducen e hidrolizan fármacos, por ejemplo la sulfasalazina.",
+      "Su tránsito largo lo hace útil para formas de liberación prolongada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué nutriente retrasa más el vaciado gástrico?",
+     "r": "Las grasas"
+    },
+    {
+     "p": "¿Cinética general del vaciado gástrico?",
+     "r": "Orden uno aparente"
+    },
+    {
+     "p": "¿Qué ocurre con las tetraciclinas y los antiácidos de aluminio?",
+     "r": "Se forma un quelato y baja la biodisponibilidad"
+    },
+    {
+     "p": "¿Qué efecto tiene la comida proteica en el propranolol?",
+     "r": "Aumenta su biodisponibilidad"
+    },
+    {
+     "p": "Si solo baja la ka, ¿qué parámetro cambia?",
+     "r": "La Cmax (y el Tmax)"
+    },
+    {
+     "p": "¿Qué rasgo del colon puede alterar un fármaco?",
+     "r": "Su abundante población bacteriana"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-04",
+   "nombre": "Sistema de clasificación biofarmacéutica y bioexención",
+   "resumen": "Las cuatro clases según solubilidad y permeabilidad, y cuándo se puede evitar un ensayo de bioequivalencia. Cae casi todos los años.",
+   "hechos": [
+    {
+     "texto": "La clase I del sistema de clasificación biofarmacéutica reúne fármacos de alta solubilidad y alta permeabilidad.",
+     "preguntas": [
+      "2019-129",
+      "2020-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fármacos de clase III, como la cimetidina, tienen alta solubilidad y baja permeabilidad.",
+     "preguntas": [
+      "2015-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la dosis máxima se disuelve en 200 mL de tampones de pH entre 1 y 7,5, la solubilidad es alta; con permeabilidad baja, el fármaco es de clase III.",
+     "preguntas": [
+      "2021-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metoprolol es de clase I: la dosis de 100 mg se disuelve en un volumen mínimo de agua y se absorbe cerca del 90 %.",
+     "preguntas": [
+      "2016-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fármaco de clase II, el factor limitante de la absorción es la velocidad de disolución in vivo, salvo que la dosis sea muy elevada.",
+     "preguntas": [
+      "2019-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un número de dosis de 1,4 (mayor de 1: baja solubilidad) y un número de absorción de 1,5 (mayor de 1: alta permeabilidad), el fármaco es de clase II.",
+     "preguntas": [
+      "2026-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puede optar a bioexención un comprimido de liberación inmediata de un fármaco de clase I; no un comprimido sublingual, un parche ni una forma de liberación prolongada.",
+     "preguntas": [
+      "2022-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las cuatro clases",
+     "puntos": [
+      "Clase I: alta solubilidad y alta permeabilidad. Ejemplos: metoprolol y propranolol.",
+      "Clase II: baja solubilidad y alta permeabilidad. Ejemplos: carbamazepina y ketoconazol.",
+      "Clase III: alta solubilidad y baja permeabilidad. Ejemplos: cimetidina y atenolol.",
+      "Clase IV: baja solubilidad y baja permeabilidad. Ejemplo: furosemida."
+     ]
+    },
+    {
+     "titulo": "Qué limita la absorción",
+     "puntos": [
+      "Clase I: el vaciado gástrico, si la disolución es rápida.",
+      "Clase II: la disolución; ayudan la micronización, las sales y las dispersiones sólidas.",
+      "Clase III: el paso a través de la membrana.",
+      "Clase IV: las dos cosas; son los candidatos orales más difíciles."
+     ]
+    },
+    {
+     "titulo": "Criterios de solubilidad y permeabilidad",
+     "puntos": [
+      "Alta solubilidad: la dosis más alta se disuelve en 250 mL o menos en todo el intervalo de pH fisiológico (1,2 a 6,8 en la guía ICH M9).",
+      "Alta permeabilidad: se absorbe al menos el 85 % de la dosis.",
+      "El criterio antiguo de permeabilidad era del 90 %.",
+      "La permeabilidad se estima en humanos o con cultivos celulares Caco-2."
+     ]
+    },
+    {
+     "titulo": "Números adimensionales",
+     "puntos": [
+      "Número de dosis (Do): dosis dividida entre 250 mL y entre la solubilidad; Do mayor de 1 indica baja solubilidad.",
+      "Número de absorción (An): compara permeabilidad con tránsito; mayor de 1 indica alta permeabilidad.",
+      "Número de disolución (Dn): compara el tiempo de tránsito con el de disolución."
+     ]
+    },
+    {
+     "titulo": "Bioexención",
+     "puntos": [
+      "Permite aprobar un medicamento con ensayos de disolución in vitro en lugar de un estudio in vivo.",
+      "La guía ICH M9 la admite en formas orales de liberación inmediata de clase I y, con más condiciones, de clase III.",
+      "Quedan fuera los fármacos de estrecho margen terapéutico y los que se absorben en la boca.",
+      "Trampa FIR: no basta la clase; también cuenta la forma farmacéutica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH M13B regula la bioexención de dosis adicionales de formas orales de liberación inmediata: si una dosis demuestra bioequivalencia in vivo, las demás pueden eximirse. Se aplica en la UE desde el 17 de marzo de 2027.",
+     "fuente": "EMA octubre de 2026 · Implantación de ICH M13B",
+     "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/considerations-regarding-implementation-ich-m13b-bioequivalence-immediate-release-solid-oral-dosage-forms_en.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué define la clase I?",
+     "r": "Alta solubilidad y alta permeabilidad"
+    },
+    {
+     "p": "¿Clase con alta solubilidad y baja permeabilidad?",
+     "r": "Clase III"
+    },
+    {
+     "p": "¿Qué limita la absorción en la clase II?",
+     "r": "La velocidad de disolución"
+    },
+    {
+     "p": "¿Qué indica un número de dosis mayor de 1?",
+     "r": "Baja solubilidad"
+    },
+    {
+     "p": "¿De qué clase es el metoprolol?",
+     "r": "De clase I"
+    },
+    {
+     "p": "¿Puede eximirse una forma de liberación prolongada?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-05",
+   "nombre": "Vías de administración distintas de la oral",
+   "resumen": "Requisitos y limitaciones de las vías nasal, ocular, transdérmica, pulmonar, sublingual y parenterales. Se repiten el aclaramiento mucociliar, el tamaño de partícula inhalada y las condiciones del parche.",
+   "hechos": [
+    {
+     "texto": "El aclaramiento mucociliar es el principal inconveniente de la vía nasal: si aumenta, baja la biodisponibilidad.",
+     "preguntas": [
+      "2018-127",
+      "2011-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metilcelulosa mejora la absorción nasal porque aumenta el tiempo de permanencia en la mucosa.",
+     "preguntas": [
+      "2016-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para atravesar la córnea el fármaco debe tener cierta lipofilia y un mínimo de hidrosolubilidad.",
+     "preguntas": [
+      "2015-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la permeación corneal influyen la ionización, la unión a proteínas lagrimales, el volumen instilado y la pigmentación ocular; la osmolaridad de la lágrima se considera que no.",
+     "preguntas": [
+      "2015-115"
+     ],
+     "nota": "Discutible: un colirio muy hipertónico o hipotónico irrita, provoca lagrimeo y puede alterar el epitelio."
+    },
+    {
+     "texto": "Un buen candidato transdérmico tiene un coeficiente de reparto octanol/agua entre 10 y 1.000.",
+     "preguntas": [
+      "2016-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para la vía transdérmica el fármaco debe tener un tamaño molecular inferior a 500 Da.",
+     "preguntas": [
+      "2026-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por vía pulmonar se suelen usar partículas de 5 μm o menos.",
+     "preguntas": [
+      "2018-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vía pulmonar, la profundidad de penetración es inversamente proporcional al tamaño y a la densidad de las partículas.",
+     "preguntas": [
+      "2022-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía sublingual se caracteriza por un inicio rápido del efecto terapéutico.",
+     "preguntas": [
+      "2026-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía oral es la que más fármaco pierde por metabolismo hepático, frente a la rectal, la percutánea y la transpulmonar.",
+     "preguntas": [
+      "2022-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía intramuscular tiene fase de absorción; la intravenosa, la intraarterial y la intracardiaca no.",
+     "preguntas": [
+      "2022-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vía parenteral extravascular, el estrato que regula la absorción se considera subcelular (la pared capilar).",
+     "preguntas": [
+      "2023-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por vía subcutánea se pueden implantar formas sólidas de cesión sostenida que liberan el fármaco durante periodos largos.",
+     "preguntas": [
+      "2018-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los péptidos y proteínas se administran habitualmente por vía intravenosa, intramuscular o subcutánea.",
+     "preguntas": [
+      "2015-120"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vía nasal y ocular",
+     "puntos": [
+      "La mucosa nasal está muy vascularizada y evita el primer paso hepático.",
+      "Promotores nasales: los viscosizantes alargan el contacto; otros, como glicolatos o EDTA, abren o alteran la barrera.",
+      "En el ojo, el lagrimeo y el drenaje nasolagrimal eliminan casi todo el colirio.",
+      "La córnea alterna capas lipófilas (epitelio y endotelio) e hidrófila (estroma): por eso pide un equilibrio."
+     ]
+    },
+    {
+     "titulo": "Vía transdérmica",
+     "puntos": [
+      "El estrato córneo es la barrera principal.",
+      "Requisitos: potencia alta (dosis diaria de pocos miligramos), menos de 500 Da, log P entre 1 y 3 y sin ionizar.",
+      "Trampa FIR: un coeficiente de reparto de 10 a 1.000 es lo mismo que un log P de 1 a 3."
+     ]
+    },
+    {
+     "titulo": "Vía pulmonar",
+     "puntos": [
+      "Partículas de más de 5 μm: se quedan en orofaringe y vías altas.",
+      "De 1 a 5 μm: llegan a bronquiolos y alveolos. Las de menos de 0,5 μm se exhalan en buena parte.",
+      "La inspiración lenta y profunda favorece el depósito profundo; respirar deprisa lo reduce.",
+      "La absorción es rápida por la gran superficie alveolar y evita el primer paso hepático."
+     ]
+    },
+    {
+     "titulo": "Vía sublingual, bucal y rectal",
+     "puntos": [
+      "Sublingual: mucosa fina y muy irrigada, drenaje a la cava superior y sin primer paso hepático.",
+      "Solo admite dosis pequeñas de fármacos potentes y lipófilos, como la nitroglicerina.",
+      "Rectal: las venas inferior y media evitan el hígado; la superior drena a la porta."
+     ]
+    },
+    {
+     "titulo": "Vías parenterales",
+     "puntos": [
+      "Subcutánea: la adrenalina, por vasoconstricción, retrasa la absorción; la hialuronidasa la acelera.",
+      "Con insulina hay que rotar el lugar de inyección para evitar lipodistrofias.",
+      "Intramuscular: el deltoides absorbe más rápido que el glúteo por su mayor riego.",
+      "Los péptidos no se dan por boca porque se degradan en el tubo digestivo y atraviesan mal el epitelio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Principal inconveniente de la vía nasal?",
+     "r": "El aclaramiento mucociliar"
+    },
+    {
+     "p": "¿Tamaño de partícula habitual por vía pulmonar?",
+     "r": "5 μm o menos"
+    },
+    {
+     "p": "¿Límite de peso molecular para un parche?",
+     "r": "Unos 500 Da"
+    },
+    {
+     "p": "¿Coeficiente de reparto ideal para vía transdérmica?",
+     "r": "Entre 10 y 1.000"
+    },
+    {
+     "p": "¿Qué aporta la vía sublingual?",
+     "r": "Un inicio rápido del efecto"
+    },
+    {
+     "p": "¿Qué vía parenteral tiene fase de absorción?",
+     "r": "La intramuscular"
+    },
+    {
+     "p": "¿Por qué vías se dan los péptidos?",
+     "r": "Intravenosa, intramuscular y subcutánea"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-06",
+   "nombre": "Distribución y unión a proteínas",
+   "resumen": "Perfusión de los tejidos, barreras y fijación a albúmina y alfa-1-glicoproteína ácida. El FIR pide ordenar órganos por flujo y saber qué se une a cada sitio de la albúmina.",
+   "hechos": [
+    {
+     "texto": "De mayor a menor perfusión: riñón, cerebro, músculo en reposo y grasa.",
+     "preguntas": [
+      "2009-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pulmón es el órgano con mayor velocidad de perfusión por mililitro de tejido, por delante de riñón, corazón, hígado y hueso.",
+     "preguntas": [
+      "2009-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de distribución (KT) limitada por la perfusión es directamente proporcional al flujo e inversamente proporcional al volumen del tejido y a su afinidad por el fármaco (KT = Q/(VT·Kp)).",
+     "preguntas": [
+      "2009-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La barrera hematoencefálica aumenta su permeabilidad cuando hay inflamación.",
+     "preguntas": [
+      "2014-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco con coeficiente de reparto octanol-agua muy alto tiende a acumularse en el tejido adiposo.",
+     "preguntas": [
+      "2020-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina fija sobre todo ácidos débiles y fármacos neutros.",
+     "preguntas": [
+      "2016-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina plasmática tiene dos sitios principales de unión para fármacos, no tres; la alfa-1-glicoproteína ácida une fármacos catiónicos como la lidocaína.",
+     "preguntas": [
+      "2011-141"
+     ],
+     "nota": "Discutible: se han descrito más sitios, por ejemplo para digitoxina y tamoxifeno; los clásicos de Sudlow son el I y el II."
+    },
+    {
+     "texto": "El diazepam es el marcador del sitio II de la albúmina.",
+     "preguntas": [
+      "2017-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina plasmática disminuye en el mieloma múltiple.",
+     "preguntas": [
+      "2014-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ultrafiltración y diálisis de equilibrio son las dos técnicas in vitro más usadas para medir la unión fármaco-proteína.",
+     "preguntas": [
+      "2011-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unión a proteínas plasmáticas regula la excreción renal, porque solo se filtra el fármaco libre.",
+     "preguntas": [
+      "2017-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En insuficiencia renal aumenta la fracción libre de fenitoína; por eso el margen terapéutico de concentraciones totales se desplaza a valores más bajos.",
+     "preguntas": [
+      "2017-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Perfusión y velocidad de reparto",
+     "puntos": [
+      "Órganos muy irrigados: pulmón, riñón, corazón, hígado y cerebro; se equilibran en minutos.",
+      "Músculo y piel ocupan una posición intermedia; grasa y hueso son los más lentos.",
+      "El tiopental entra antes en el cerebro que en el músculo por su mayor perfusión y luego se redistribuye.",
+      "La constante de distribución tiene unidades de tiempo a la inversa."
+     ]
+    },
+    {
+     "titulo": "Proteínas plasmáticas",
+     "puntos": [
+      "Albúmina: la más abundante; une ácidos (warfarina, AINE, fenitoína).",
+      "Alfa-1-glicoproteína ácida: une bases (lidocaína, propranolol); es un reactante de fase aguda y sube tras cirugía, infarto o inflamación.",
+      "Lipoproteínas: unen fármacos muy lipófilos, como la ciclosporina."
+     ]
+    },
+    {
+     "titulo": "Sitios de la albúmina",
+     "puntos": [
+      "Sitio I o de la warfarina: warfarina, fenilbutazona, furosemida.",
+      "Sitio II o del diazepam: benzodiazepinas, ibuprofeno.",
+      "La unión es reversible, saturable y sujeta a desplazamiento."
+     ]
+    },
+    {
+     "titulo": "Cuándo baja la albúmina",
+     "puntos": [
+      "Cirrosis, síndrome nefrótico, desnutrición, quemaduras, embarazo y mieloma múltiple.",
+      "En la uremia, además de bajar, la albúmina cambia y se acumulan sustancias que compiten por la unión.",
+      "Trampa FIR: con hipoalbuminemia, una fenitoína total «baja» puede ser correcta; hay que mirar la libre."
+     ]
+    },
+    {
+     "titulo": "Barrera hematoencefálica",
+     "puntos": [
+      "Endotelio con uniones estrechas y bombas de expulsión como la glicoproteína P.",
+      "Pasan mejor las moléculas pequeñas, lipófilas, no ionizadas y poco unidas a proteínas.",
+      "Es incompleta en la zona quimiorreceptora gatillo.",
+      "En la meningitis la inflamación deja pasar mejor las penicilinas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Órgano con mayor perfusión por mililitro?",
+     "r": "El pulmón"
+    },
+    {
+     "p": "¿Qué tipo de fármacos une la albúmina?",
+     "r": "Ácidos débiles y neutros"
+    },
+    {
+     "p": "¿Marcador del sitio II de la albúmina?",
+     "r": "Diazepam"
+    },
+    {
+     "p": "¿Qué proteína une la lidocaína?",
+     "r": "La alfa-1-glicoproteína ácida"
+    },
+    {
+     "p": "¿Dos técnicas para medir la unión a proteínas?",
+     "r": "Ultrafiltración y diálisis de equilibrio"
+    },
+    {
+     "p": "¿Qué hace la inflamación en la barrera hematoencefálica?",
+     "r": "Aumenta su permeabilidad"
+    },
+    {
+     "p": "¿Qué fracción de fármaco se filtra en el glomérulo?",
+     "r": "Solo la libre"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-07",
+   "nombre": "Volumen aparente de distribución",
+   "resumen": "Qué significa el volumen de distribución, de qué depende y cómo se calcula. Los problemas de dosis entre concentración son un clásico.",
+   "hechos": [
+    {
+     "texto": "Un volumen aparente de distribución elevado indica que el fármaco se fija mucho a los tejidos.",
+     "preguntas": [
+      "2009-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen de distribución depende de la fracción libre en plasma y en tejidos; puede superar el agua corporal.",
+     "preguntas": [
+      "2022-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración inicial tras un bolo intravenoso depende del volumen aparente de distribución (C0 = dosis/Vd).",
+     "preguntas": [
+      "2012-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 400 mg de fármaco y una concentración de 1 μg/mL (1 mg/L), el volumen de distribución es 400/1 = 400 L.",
+     "preguntas": [
+      "2020-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si C = 80·e^(−0,46t) en μg/mL tras 4 mg/kg en personas de 80 kg, la dosis es 320 mg y el volumen, 320/80 = 4 L (4.000 mL).",
+     "preguntas": [
+      "2013-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fármaco bicompartimental lineal, el volumen de distribución total se calcula como dosis/(AUC·β), con β como constante de disposición lenta.",
+     "preguntas": [
+      "2009-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el análisis no compartimental tras bolo intravenoso, el volumen en equilibrio estacionario es el producto del tiempo medio de residencia por el aclaramiento (Vss = MRT·Cl).",
+     "preguntas": [
+      "2011-136"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Es la constante que relaciona la cantidad de fármaco en el cuerpo con su concentración plasmática: Vd = A/C.",
+      "No es un volumen fisiológico: puede ir de unos 3 L a miles de litros.",
+      "Su valor mínimo es el del plasma, unos 3 L.",
+      "Trampa FIR: un Vd alto no dice nada por sí solo de la semivida; esta depende también del aclaramiento."
+     ]
+    },
+    {
+     "titulo": "De qué depende",
+     "puntos": [
+      "Ecuación: Vd = Vp + Vt·(fu/fut), con fu y fut como fracciones libres en plasma y tejido.",
+      "Más unión tisular o más lipofilia: Vd mayor.",
+      "Más unión a proteínas plasmáticas: Vd menor.",
+      "Ejemplo: plasma 3 L, resto de agua 37 L, 10 % libre en plasma y 1 % libre en tejido: Vd = 3 + 37·(0,1/0,01) = 373 L."
+     ]
+    },
+    {
+     "titulo": "Valores orientativos",
+     "puntos": [
+      "Cerca de 3-5 L: queda en plasma, como la heparina o la warfarina (algo mayor).",
+      "Cerca de 15 L: líquido extracelular, como los aminoglucósidos.",
+      "Cerca de 40 L: agua corporal total, como el etanol.",
+      "Cientos o miles de litros: digoxina, amiodarona, cloroquina."
+     ]
+    },
+    {
+     "titulo": "Cómo se calcula",
+     "puntos": [
+      "Bolo monocompartimental: dosis dividida entre C0, extrapolando la recta semilogarítmica a tiempo cero.",
+      "Por áreas: dosis/(AUC·constante terminal).",
+      "Por momentos: MRT por aclaramiento.",
+      "Vigila las unidades: 1 μg/mL equivale a 1 mg/L."
+     ]
+    },
+    {
+     "titulo": "Para qué sirve",
+     "puntos": [
+      "Dosis de carga = concentración deseada por Vd (y dividida entre F si no es intravenosa).",
+      "Fármacos con Vd muy alto apenas se eliminan por hemodiálisis.",
+      "En la semivida: t½ = 0,693·Vd/Cl."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sugiere un Vd muy alto?",
+     "r": "Mucha fijación a los tejidos"
+    },
+    {
+     "p": "¿Cómo se calcula el Vd tras un bolo?",
+     "r": "Dosis entre concentración inicial"
+    },
+    {
+     "p": "400 mg dan 1 μg/mL, ¿Vd?",
+     "r": "400 L"
+    },
+    {
+     "p": "¿Fórmula no compartimental del Vss?",
+     "r": "MRT por aclaramiento"
+    },
+    {
+     "p": "¿Puede el Vd superar el agua corporal?",
+     "r": "Sí, es un volumen aparente"
+    },
+    {
+     "p": "¿De qué fracciones depende el Vd?",
+     "r": "De las libres en plasma y en tejidos"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-08",
+   "nombre": "Metabolismo, primer paso y aclaramiento hepático",
+   "resumen": "Efecto de primer paso, reacciones de fase I y II y factores que gobiernan el aclaramiento hepático. La clave es distinguir los fármacos de extracción alta (dependen del flujo) de los de extracción baja (dependen de enzimas y unión a proteínas).",
+   "hechos": [
+    {
+     "texto": "El efecto de primer paso puede ocurrir en el intestino, cuyos enterocitos tienen enzimas de fase I (CYP3A4 y CYP2C9), en el hígado o en ambos.",
+     "preguntas": [
+      "2013-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El propranolol se absorbe por completo, pero su área bajo la curva oral es mucho menor que la intravenosa por un marcado efecto de primer paso hepático.",
+     "preguntas": [
+      "2011-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La morfina tiene un efecto de primer paso hepático importante, superior al 40 %; ciprofloxacino, digoxina y amoxicilina, no.",
+     "preguntas": [
+      "2017-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conjugación es una reacción de fase II; oxidación, reducción e hidrólisis son de fase I.",
+     "preguntas": [
+      "2020-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El polimorfismo genético de CYP2C9 es el factor que más contribuye a la variabilidad del metabolismo de los cumarínicos en adultos.",
+     "preguntas": [
+      "2009-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aclaramiento hepático de un fármaco con alto coeficiente de extracción (mayor de 0,7) depende del flujo sanguíneo hepático.",
+     "preguntas": [
+      "2010-124",
+      "2014-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los fármacos de alta extracción, el aclaramiento hepático no se ve influido por los cambios en la unión a proteínas plasmáticas.",
+     "preguntas": [
+      "2018-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fármaco de alta extracción, una insuficiencia cardiaca aguda reduce de forma significativa el aclaramiento hepático, porque baja el flujo hepático.",
+     "preguntas": [
+      "2024-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teofilina es un fármaco de baja extracción hepática; nitroglicerina, lidocaína, meperidina y propranolol son de alta extracción.",
+     "preguntas": [
+      "2010-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los fármacos de baja extracción, el aclaramiento hepático no depende del flujo, pero sí de los cambios en la unión a proteínas y de la actividad enzimática.",
+     "preguntas": [
+      "2025-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si aumenta el flujo hepático, un fármaco de baja extracción reduce su tasa de extracción sin que cambie su aclaramiento hepático.",
+     "preguntas": [
+      "2011-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coeficiente de extracción",
+     "puntos": [
+      "EH = (concentración de entrada − concentración de salida)/concentración de entrada.",
+      "Aclaramiento hepático = flujo hepático por EH.",
+      "Ejemplo: entran 8 y salen 4 unidades con un flujo de 90 L/h; EH = 0,5 y aclaramiento = 45 L/h.",
+      "El flujo hepático normal es de unos 1,5 L/min."
+     ]
+    },
+    {
+     "titulo": "Modelo bien agitado",
+     "puntos": [
+      "Cl = Q·fu·Clint/(Q + fu·Clint), donde Clint es el aclaramiento intrínseco.",
+      "Extracción alta (mayor de 0,7): el aclaramiento se acerca al flujo Q.",
+      "Extracción baja (menor de 0,3): el aclaramiento se acerca a fu·Clint.",
+      "Trampa FIR: un inductor como la rifampicina aumenta mucho el aclaramiento de los de baja extracción y poco el de los de alta."
+     ]
+    },
+    {
+     "titulo": "Ejemplos",
+     "puntos": [
+      "Alta extracción: propranolol, lidocaína, morfina, nitroglicerina, verapamilo.",
+      "Baja extracción: teofilina, warfarina, fenitoína, diazepam.",
+      "Los de alta extracción tienen biodisponibilidad oral baja y variable."
+     ]
+    },
+    {
+     "titulo": "Fase I y fase II",
+     "puntos": [
+      "Fase I: oxidación, reducción e hidrólisis; introduce o descubre grupos funcionales.",
+      "Fase II: glucuronidación, sulfatación, acetilación, metilación o conjugación con glutatión.",
+      "El citocromo P450 hace la mayoría de las oxidaciones; CYP3A4 es la isoforma que metaboliza más fármacos."
+     ]
+    },
+    {
+     "titulo": "Farmacogenética",
+     "puntos": [
+      "CYP2C9: warfarina, acenocumarol y fenitoína.",
+      "CYP2C19: clopidogrel y omeprazol.",
+      "CYP2D6: codeína y tamoxifeno.",
+      "En los cumarínicos influye además el gen VKORC1, que afecta a la diana y no al metabolismo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende el aclaramiento de un fármaco de alta extracción?",
+     "r": "Del flujo sanguíneo hepático"
+    },
+    {
+     "p": "¿Y el de uno de baja extracción?",
+     "r": "De la fracción libre y de la actividad enzimática"
+    },
+    {
+     "p": "¿Extracción hepática de la teofilina?",
+     "r": "Baja"
+    },
+    {
+     "p": "¿Qué tipo de reacción es la conjugación?",
+     "r": "De fase II"
+    },
+    {
+     "p": "¿Dónde puede ocurrir el primer paso?",
+     "r": "En intestino e hígado"
+    },
+    {
+     "p": "¿Qué isoenzima explica la variabilidad de los cumarínicos?",
+     "r": "CYP2C9"
+    },
+    {
+     "p": "¿Qué efecto tiene la insuficiencia cardiaca en la alta extracción?",
+     "r": "Reduce el aclaramiento hepático"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-09",
+   "nombre": "Excreción renal de fármacos",
+   "resumen": "Filtración, secreción y reabsorción, aclaramiento renal y curvas de excreción urinaria. Se repite el efecto del pH urinario y la definición de aclaramiento renal.",
+   "hechos": [
+    {
+     "texto": "El aclaramiento renal es el volumen de plasma que contiene la cantidad de fármaco que elimina el riñón por unidad de tiempo; relaciona la velocidad de excreción con la concentración plasmática.",
+     "preguntas": [
+      "2013-094",
+      "2011-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aclaramiento renal es la cantidad total de fármaco excretada inalterada en orina dividida entre el área total bajo la curva plasmática.",
+     "preguntas": [
+      "2010-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La excreción urinaria máxima es la cantidad total de fármaco que se excreta inalterada en orina tras una dosis.",
+     "preguntas": [
+      "2015-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras administración oral, la fracción excretada inalterada en orina es la excreción urinaria máxima dividida entre el producto de la dosis por la fracción absorbida.",
+     "preguntas": [
+      "2009-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curva de excreción urinaria directa o distributiva representa la velocidad de excreción frente al tiempo medio de cada intervalo de recogida.",
+     "preguntas": [
+      "2011-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad de filtración glomerular de un fármaco depende del flujo de filtración glomerular y de su concentración libre.",
+     "preguntas": [
+      "2018-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tamaño molecular es el factor que limita la filtración glomerular.",
+     "preguntas": [
+      "2011-143"
+     ],
+     "nota": "Discutible que sea el único: también influyen la unión a proteínas y la carga de la molécula."
+    },
+    {
+     "texto": "La secreción tubular tiene lugar sobre todo en el túbulo proximal, no en el distal, y va contra gradiente.",
+     "preguntas": [
+      "2009-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reabsorción tubular devuelve fármaco al plasma: no es un proceso de pérdida.",
+     "preguntas": [
+      "2020-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La filtración glomerular y la reabsorción tubular pasiva siguen cinéticas de primer orden.",
+     "preguntas": [
+      "2023-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco que se elimina por el riñón solo por filtración glomerular tiene un coeficiente de extracción renal menor de 0,3.",
+     "preguntas": [
+      "2016-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los barbitúricos, ácidos débiles, se eliminan más con la orina básica; morfina, anfetamina, nicotina y codeína, no.",
+     "preguntas": [
+      "2013-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aclaramiento renal de la metanfetamina, base débil, varía con el pH urinario: aumenta en orina ácida.",
+     "preguntas": [
+      "2011-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aclaramiento de creatinina es el mejor indicador de función renal para ajustar la dosis de los fármacos de eliminación renal.",
+     "preguntas": [
+      "2017-110"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los tres procesos",
+     "puntos": [
+      "Excreción = filtración + secreción − reabsorción.",
+      "Filtración: pasiva y solo del fármaco libre; el filtrado normal es de unos 120 mL/min.",
+      "Secreción: activa, saturable y con competencia; hay transportadores para aniones y para cationes.",
+      "Reabsorción: sobre todo pasiva y distal; exige forma no ionizada y lipófila."
+     ]
+    },
+    {
+     "titulo": "pH urinario",
+     "puntos": [
+      "Orina básica: ioniza los ácidos débiles y acelera su eliminación (salicilatos, fenobarbital).",
+      "Orina ácida: ioniza las bases débiles y acelera su eliminación (anfetaminas).",
+      "El bicarbonato se usa en la intoxicación por salicilatos y fenobarbital.",
+      "Las moléculas muy polares, como la gentamicina, no dependen del pH."
+     ]
+    },
+    {
+     "titulo": "Interpretar el aclaramiento renal",
+     "puntos": [
+      "Mayor que fu por el filtrado: hay secreción neta.",
+      "Menor que fu por el filtrado: hay reabsorción neta.",
+      "Extracción renal por filtración pura: unos 120 de filtrado entre 650 mL/min de flujo plasmático, cerca de 0,2.",
+      "Aclaramiento total = renal + extrarrenal; si el total es 15 y el renal 10 mL/min/kg, el extrarrenal es 5."
+     ]
+    },
+    {
+     "titulo": "Curvas de excreción urinaria",
+     "puntos": [
+      "Distributiva: velocidad de excreción frente al tiempo medio del intervalo.",
+      "Acumulativa: cantidad acumulada frente al tiempo final.",
+      "ARE o sigma-minus: cantidad que queda por excretar frente al tiempo.",
+      "Permiten estimar la constante de eliminación sin tomar sangre."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia renal",
+     "puntos": [
+      "La creatinina sérica sola engaña en ancianos y personas con poca masa muscular.",
+      "El ajuste usa la fracción excretada inalterada y el cociente de aclaramientos de creatinina.",
+      "Se puede bajar la dosis, alargar el intervalo o hacer ambas cosas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde predomina la secreción tubular?",
+     "r": "En el túbulo proximal"
+    },
+    {
+     "p": "¿Qué fracción se filtra?",
+     "r": "La libre"
+    },
+    {
+     "p": "¿Con qué orina se eliminan más los barbitúricos?",
+     "r": "Con orina básica"
+    },
+    {
+     "p": "¿Cómo se calcula el aclaramiento renal?",
+     "r": "Cantidad excretada inalterada entre AUC"
+    },
+    {
+     "p": "¿Extracción renal si solo hay filtración?",
+     "r": "Menor de 0,3"
+    },
+    {
+     "p": "¿Mejor indicador para ajustar dosis renal?",
+     "r": "El aclaramiento de creatinina"
+    },
+    {
+     "p": "¿Qué se representa en la curva distributiva?",
+     "r": "La velocidad de excreción frente al tiempo medio"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-10",
+   "nombre": "Excreción biliar, salival y eliminación de biológicos",
+   "resumen": "Otras vías de salida del fármaco: bilis, saliva y degradación de proteínas terapéuticas. El FIR pregunta qué moléculas van a la bilis y qué es el ciclo enterohepático.",
+   "hechos": [
+    {
+     "texto": "Un fármaco tiene ciclo enterohepático cuando se excreta por la bilis y se reabsorbe en el intestino.",
+     "preguntas": [
+      "2011-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La excreción biliar no es inespecífica: depende de la estructura molecular, y la favorecen la polaridad elevada y la conjugación con glucurónico.",
+     "preguntas": [
+      "2013-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mecanismo responsable de la excreción biliar de fármacos es el transporte activo.",
+     "preguntas": [
+      "2016-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sustancias de alto peso molecular son las que más se excretan por la bilis.",
+     "preguntas": [
+      "2025-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si un fármaco administrado por vía intravenosa aparece en heces, es que se excreta por la bilis y no se reabsorbe por completo en el intestino.",
+     "preguntas": [
+      "2019-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración de fármaco en saliva puede superar la plasmática cuando se secreta por transporte activo.",
+     "preguntas": [
+      "2026-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas terapéuticas y los anticuerpos monoclonales se eliminan sobre todo por captación celular y degradación proteolítica en los lisosomas.",
+     "preguntas": [
+      "2026-119"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Requisitos de la excreción biliar",
+     "puntos": [
+      "Peso molecular alto: en humanos, a partir de unos 500 Da.",
+      "Grupo polar fuerte, a menudo un glucurónido.",
+      "Transportadores de la membrana canalicular, como MRP2 y la glicoproteína P.",
+      "Al ser activa, puede saturarse y sufrir competencia."
+     ]
+    },
+    {
+     "titulo": "Ciclo enterohepático",
+     "puntos": [
+      "El conjugado llega al intestino, las bacterias lo hidrolizan y el fármaco libre se reabsorbe.",
+      "Alarga la semivida y puede producir picos secundarios en la curva.",
+      "Los antibióticos o el carbón activado pueden interrumpirlo.",
+      "Trampa FIR: excreción biliar no implica ciclo enterohepático; hace falta la reabsorción."
+     ]
+    },
+    {
+     "titulo": "Saliva y leche",
+     "puntos": [
+      "El paso a saliva suele ser por difusión pasiva del fármaco libre y no ionizado.",
+      "Por eso la saliva refleja la concentración libre de algunos fármacos, como la fenitoína.",
+      "A la leche, algo más ácida que el plasma, pasan mejor las bases débiles."
+     ]
+    },
+    {
+     "titulo": "Fármacos biológicos",
+     "puntos": [
+      "Los anticuerpos son demasiado grandes para filtrarse en el glomérulo y no usan el citocromo P450.",
+      "Los captan las células del sistema reticuloendotelial y los degradan a péptidos y aminoácidos.",
+      "El receptor neonatal FcRn los recicla y explica semividas de unas tres semanas en las IgG.",
+      "También pueden eliminarse al unirse a su diana, vía que se satura."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el ciclo enterohepático?",
+     "r": "Excreción biliar y reabsorción intestinal"
+    },
+    {
+     "p": "¿Mecanismo de la excreción biliar?",
+     "r": "Transporte activo"
+    },
+    {
+     "p": "¿Qué moléculas van más a la bilis?",
+     "r": "Las de alto peso molecular y polares"
+    },
+    {
+     "p": "¿Cómo se elimina un anticuerpo monoclonal?",
+     "r": "Por proteólisis intracelular"
+    },
+    {
+     "p": "¿Cuándo hay más fármaco en saliva que en plasma?",
+     "r": "Cuando hay secreción activa"
+    },
+    {
+     "p": "Dosis intravenosa y fármaco en heces, ¿qué indica?",
+     "r": "Excreción biliar sin reabsorción completa"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-11",
+   "nombre": "Cinética de orden uno: aclaramiento, constante y semivida",
+   "resumen": "Las bases del modelo monocompartimental tras un bolo intravenoso. Hay que manejar con soltura la semivida: cuántas pasan hasta una fracción y de qué parámetros depende.",
+   "hechos": [
+    {
+     "texto": "La eliminación es de primer orden cuando su velocidad depende de la concentración de fármaco en el lugar donde ocurre.",
+     "preguntas": [
+      "2010-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de eliminación expresa la velocidad de eliminación respecto a la cantidad de fármaco que queda en el organismo.",
+     "preguntas": [
+      "2010-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En cinética de orden uno, la semivida de eliminación es constante e independiente de la dosis y de la concentración inicial.",
+     "preguntas": [
+      "2010-138",
+      "2011-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un bolo monocompartimental lineal, el término e^(−kt) representa la fracción de dosis que queda en el organismo en cada momento.",
+     "preguntas": [
+      "2011-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En cinética lineal, la constante de velocidad de eliminación depende de la distribución y de la eliminación del fármaco (k = Cl/Vd), no de la dosis ni de la vía.",
+     "preguntas": [
+      "2015-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aclaramiento plasmático relaciona la velocidad de eliminación del fármaco con su concentración plasmática en ese mismo momento.",
+     "preguntas": [
+      "2021-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para bajar a la octava parte de la concentración inicial hacen falta tres semividas (1/2 · 1/2 · 1/2 = 1/8).",
+     "preguntas": [
+      "2022-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si queda el 25 % de la dosis a las 16 horas, han pasado dos semividas: la semivida es de 8 horas.",
+     "preguntas": [
+      "2026-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la eliminación es constante, de 10 mg/h (orden cero), de un bolo de 200 mg quedan 130 mg a las 7 horas; con un volumen de 10 L, la concentración es de 13 mg/L.",
+     "preguntas": [
+      "2025-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones básicas",
+     "puntos": [
+      "C = C0·e^(−kt); en logaritmo neperiano, una recta de pendiente −k.",
+      "t½ = 0,693/k = 0,693·Vd/Cl.",
+      "Cl = k·Vd = dosis/AUC en administración intravenosa.",
+      "Velocidad de eliminación = Cl·C."
+     ]
+    },
+    {
+     "titulo": "Regla de las semividas",
+     "puntos": [
+      "Queda: 50 % a una semivida, 25 % a dos, 12,5 % a tres y 6,25 % a cuatro.",
+      "A las cinco semividas se ha eliminado cerca del 97 %.",
+      "Ejemplo: dosis de 100 mg, tres semividas: se han eliminado 87,5 mg."
+     ]
+    },
+    {
+     "titulo": "Parámetros primarios y secundarios",
+     "puntos": [
+      "Primarios: aclaramiento y volumen de distribución, que reflejan la fisiología.",
+      "Secundarios: constante de eliminación y semivida, que dependen de los otros dos.",
+      "Trampa FIR: un aclaramiento y un volumen mayores a la vez no permiten saber si la semivida sube o baja."
+     ]
+    },
+    {
+     "titulo": "Orden uno frente a orden cero",
+     "puntos": [
+      "Orden uno: se elimina una fracción constante; k se mide en 1/tiempo.",
+      "Orden cero: se elimina una cantidad constante; la constante se mide en cantidad/tiempo.",
+      "Pista del enunciado: una velocidad en mg/h sin mencionar la concentración indica orden cero."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende la constante de eliminación?",
+     "r": "Del aclaramiento y del volumen de distribución"
+    },
+    {
+     "p": "¿Cuántas semividas para quedar en 1/8?",
+     "r": "Tres"
+    },
+    {
+     "p": "¿Qué representa e^(−kt)?",
+     "r": "La fracción de dosis que queda en el organismo"
+    },
+    {
+     "p": "¿Cambia la semivida con la dosis en orden uno?",
+     "r": "No"
+    },
+    {
+     "p": "Queda un 25 % a las 16 h, ¿semivida?",
+     "r": "8 horas"
+    },
+    {
+     "p": "¿Qué relaciona el aclaramiento plasmático?",
+     "r": "La velocidad de eliminación con la concentración plasmática"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-12",
+   "nombre": "Modelos compartimentales y análisis no compartimental",
+   "resumen": "Modelo bicompartimental, sus constantes y volúmenes, y el método de los momentos (MRT, MAT). El FIR pregunta definiciones exactas.",
+   "hechos": [
+    {
+     "texto": "En el modelo bicompartimental, la constante híbrida alfa rige la fase de disposición rápida y engloba distribución, retorno y eliminación.",
+     "preguntas": [
+      "2014-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo bicompartimental intravenoso, la constante del paso del compartimento uno al cero es la constante de eliminación.",
+     "preguntas": [
+      "2019-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fármaco bicompartimental, el volumen en función del área (Vβ) es mayor que el volumen en estado de equilibrio estacionario (Vss).",
+     "preguntas": [
+      "2014-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen en equilibrio estacionario, el extrapolado y el volumen beta o de área son volúmenes aparentes de distribución total.",
+     "preguntas": [
+      "2017-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Vss se calcula con las constantes de transferencia entre compartimento central y periférico, cuando la cantidad en el periférico es máxima.",
+     "preguntas": [
+      "2018-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las microconstantes de distribución, como la del compartimento 1 al 2, solo se obtienen con tratamiento compartimental.",
+     "preguntas": [
+      "2021-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis no compartimental se aplica a fármacos con cinética lineal, no a los no lineales.",
+     "preguntas": [
+      "2022-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de Michaelis-Menten es la concentración a la que la velocidad es la mitad de la máxima; no es la mitad de la velocidad máxima.",
+     "preguntas": [
+      "2022-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo medio de residencia (MRT) es el tiempo en que se elimina el 63,2 % de una dosis intravenosa.",
+     "preguntas": [
+      "2025-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo medio de absorción coincide con el tiempo medio de residencia en el lugar de absorción cuando el fármaco se administra en disolución.",
+     "preguntas": [
+      "2016-040",
+      "2020-099"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo bicompartimental",
+     "puntos": [
+      "Compartimento central: plasma y órganos muy irrigados; periférico: tejidos menos irrigados.",
+      "C = A·e^(−αt) + B·e^(−βt), con α mayor que β.",
+      "Microconstantes: k12 (distribución), k21 (retorno) y k10 (eliminación).",
+      "α + β = k12 + k21 + k10; α·β = k21·k10."
+     ]
+    },
+    {
+     "titulo": "Volúmenes en dos compartimentos",
+     "puntos": [
+      "Volumen central: Vc = dosis/(A + B).",
+      "Vss = Vc·(1 + k12/k21).",
+      "Orden de menor a mayor: Vc, Vss, Varea, Vextrapolado.",
+      "El volumen aparente crece desde Vc hasta hacerse constante en la fase terminal."
+     ]
+    },
+    {
+     "titulo": "Método de los momentos",
+     "puntos": [
+      "AUC es el momento de orden cero y AUMC, el de orden uno.",
+      "MRT = AUMC/AUC en bolo intravenoso.",
+      "En monocompartimental, MRT = 1/k: pasado ese tiempo queda e^(−1), un 36,8 %.",
+      "Ventaja: no hay que elegir un modelo; exige linealidad y eliminación desde el compartimento central."
+     ]
+    },
+    {
+     "titulo": "Tiempos medios",
+     "puntos": [
+      "MAT = MRT de la vía extravascular menos MRT intravenoso.",
+      "En una forma sólida, el MAT incluye disgregación, disolución y absorción.",
+      "El tiempo medio de disolución es la diferencia entre la forma sólida y la disolución.",
+      "Trampa FIR: en disolución no hay que liberar nada; por eso MAT y tiempo en el lugar de absorción coinciden."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué engloba la constante alfa?",
+     "r": "Distribución, retorno y eliminación"
+    },
+    {
+     "p": "¿Qué volumen es mayor, Varea o Vss?",
+     "r": "Varea"
+    },
+    {
+     "p": "¿Qué porcentaje se ha eliminado al llegar al MRT?",
+     "r": "El 63,2 %"
+    },
+    {
+     "p": "¿Qué parámetro exige modelo compartimental?",
+     "r": "Las microconstantes, como k12"
+    },
+    {
+     "p": "¿Cuándo coinciden MAT y tiempo en el lugar de absorción?",
+     "r": "Con el fármaco en disolución"
+    },
+    {
+     "p": "¿Sirve el análisis no compartimental en cinética no lineal?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué es Km?",
+     "r": "La concentración con la que la velocidad es la mitad de la máxima"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-13",
+   "nombre": "Curva plasmática extravasal: Tmax, latencia y flip-flop",
+   "resumen": "Qué determina la forma de la curva tras una vía con absorción. El fenómeno flip-flop es la pregunta estrella: la absorción es más lenta que la eliminación.",
+   "hechos": [
+    {
+     "texto": "Hay fenómeno flip-flop cuando la eliminación es más rápida que la absorción (ka mucho menor que ke), algo posible en formas orales de liberación controlada.",
+     "preguntas": [
+      "2019-121",
+      "2023-121",
+      "2026-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el flip-flop, la fase de descenso de la curva está condicionada por la semivida de absorción.",
+     "preguntas": [
+      "2012-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fármaco bicompartimental, el flip-flop corresponde al orden α mayor que β y β mayor que ka: la absorción es el proceso más lento.",
+     "preguntas": [
+      "2022-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de los residuales sí puede aplicarse con flip-flop; en ese caso la recta terminal corresponde a la absorción.",
+     "preguntas": [
+      "2019-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo de latencia es el tiempo que pasa desde la administración hasta que empieza la absorción del fármaco.",
+     "preguntas": [
+      "2010-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo de latencia se calcula con el tiempo en que se cortan las rectas semilogarítmicas extrapoladas de absorción y eliminación.",
+     "preguntas": [
+      "2023-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Tmax tras administración extravasal depende sobre todo de las constantes de absorción y de eliminación.",
+     "preguntas": [
+      "2024-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la misma dosis, volumen y biodisponibilidad, dos curvas con fases terminales paralelas comparten semivida y área bajo la curva, aunque difieran en Cmax y Tmax por distinta velocidad de absorción.",
+     "preguntas": [
+      "2024-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si disminuye el aclaramiento plasmático, aumenta el área bajo la curva.",
+     "preguntas": [
+      "2019-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorción de orden cero da concentraciones plasmáticas más constantes, con mínimas fluctuaciones, que la de orden uno.",
+     "preguntas": [
+      "2009-134"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "La curva de Bateman",
+     "puntos": [
+      "C = F·D·ka/(Vd·(ka − k))·(e^(−kt) − e^(−kat)).",
+      "En el máximo, la velocidad de absorción iguala a la de eliminación.",
+      "Tmax = ln(ka/k)/(ka − k): no depende de la dosis ni de F.",
+      "La Cmax sí depende de dosis, F, Vd, ka y k."
+     ]
+    },
+    {
+     "titulo": "Flip-flop",
+     "puntos": [
+      "Situación normal: ka mayor que k; la pendiente terminal es −k.",
+      "Flip-flop: ka menor que k; la pendiente terminal es −ka.",
+      "Se descubre comparando con la curva intravenosa, que da la k real.",
+      "Se busca a propósito en formas de liberación prolongada e inyectables de depósito."
+     ]
+    },
+    {
+     "titulo": "Método de los residuales",
+     "puntos": [
+      "Se extrapola la recta terminal y se restan los valores observados.",
+      "Los residuales, en escala semilogarítmica, dan otra recta: la del proceso más rápido.",
+      "Si las dos rectas se cortan a tiempo cero, no hay latencia; si se cortan después, ese tiempo es la latencia."
+     ]
+    },
+    {
+     "titulo": "Leer cambios en la curva",
+     "puntos": [
+      "Baja solo ka: Cmax menor, Tmax mayor, área igual.",
+      "Baja solo F: Cmax y área menores, Tmax y semivida iguales.",
+      "Baja el aclaramiento: área y semivida mayores.",
+      "Trampa FIR: el área depende de F, dosis y aclaramiento, no de ka."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el flip-flop?",
+     "r": "Absorción más lenta que la eliminación"
+    },
+    {
+     "p": "En flip-flop, ¿qué marca la fase terminal?",
+     "r": "La semivida de absorción"
+    },
+    {
+     "p": "¿Qué es el periodo de latencia?",
+     "r": "El tiempo hasta que empieza la absorción"
+    },
+    {
+     "p": "¿De qué depende el Tmax?",
+     "r": "De ka y ke"
+    },
+    {
+     "p": "¿Qué pasa con el AUC si baja el aclaramiento?",
+     "r": "Aumenta"
+    },
+    {
+     "p": "¿Ventaja de la absorción de orden cero?",
+     "r": "Concentraciones más constantes"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-14",
+   "nombre": "Biodisponibilidad y bioequivalencia",
+   "resumen": "Cantidad y velocidad con que el fármaco llega a la circulación y cómo se comparan dos medicamentos. El área bajo la curva como medida de magnitud se pregunta una y otra vez.",
+   "hechos": [
+    {
+     "texto": "La biodisponibilidad en cantidad es la fracción de la dosis administrada que alcanza la circulación sistémica.",
+     "preguntas": [
+      "2019-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biodisponibilidad en magnitud tras una dosis oral se calcula con el área bajo la curva de concentración plasmática frente al tiempo.",
+     "preguntas": [
+      "2020-097",
+      "2021-099",
+      "2022-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El área bajo la curva mide la exposición sistémica total y se expresa en concentración por tiempo, por ejemplo mg·h/L.",
+     "preguntas": [
+      "2026-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dosis múltiples y cinética lineal, la biodisponibilidad en magnitud se estima con el área de un intervalo de dosificación en estado de equilibrio.",
+     "preguntas": [
+      "2012-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio de biodisponibilidad con dosis múltiples es más largo que el de dosis única.",
+     "preguntas": [
+      "2019-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si baja la biodisponibilidad en magnitud, disminuyen el área bajo la curva y la Cmax.",
+     "preguntas": [
+      "2018-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si baja la biodisponibilidad y el aclaramiento no cambia, la semivida plasmática no se altera.",
+     "preguntas": [
+      "2020-094",
+      "2021-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si dos medicamentos con el mismo fármaco dan distinta Cmax con igual Tmax, difieren en la fracción de fármaco absorbida.",
+     "preguntas": [
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos medicamentos son bioequivalentes cuando la biodisponibilidad es similar: Cmax, Tmax y área bajo la curva prácticamente iguales.",
+     "preguntas": [
+      "2013-111",
+      "2018-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los medicamentos con el mismo principio activo pero distinta dosis o forma de dosificación son alternativas farmacéuticas.",
+     "preguntas": [
+      "2016-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ensayo cruzado de bioequivalencia, el periodo de lavado equivale generalmente a 10 semividas del fármaco.",
+     "preguntas": [
+      "2012-129"
+     ],
+     "nota": "La guía ICH M13A, vigente en la UE desde el 25 de enero de 2025, pide un lavado suficiente, por ejemplo de al menos 5 semividas."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Magnitud y velocidad",
+     "puntos": [
+      "Magnitud: F, medida con el AUC.",
+      "Velocidad: se describe con Cmax y Tmax.",
+      "Absoluta: se compara con la vía intravenosa, que tiene F = 1.",
+      "Relativa: se compara con otra formulación o vía extravasal."
+     ]
+    },
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "F absoluta = (AUC oral·dosis IV)/(AUC IV·dosis oral).",
+      "También sirve la cantidad total excretada inalterada en orina.",
+      "En equilibrio, el AUC de un intervalo coincide con el AUC de cero a infinito de una dosis única si la cinética es lineal."
+     ]
+    },
+    {
+     "titulo": "Términos que se confunden",
+     "puntos": [
+      "Equivalentes farmacéuticos: mismo principio activo, dosis y forma farmacéutica.",
+      "Alternativas farmacéuticas: mismo principio activo con distinta sal, dosis o forma.",
+      "Bioequivalentes: equivalentes o alternativas farmacéuticas con biodisponibilidad comparable.",
+      "Equivalentes terapéuticos: misma eficacia y seguridad."
+     ]
+    },
+    {
+     "titulo": "Ensayo de bioequivalencia",
+     "puntos": [
+      "Diseño habitual: cruzado, aleatorizado, dos periodos y dos secuencias, con dosis única en voluntarios sanos.",
+      "Cada sujeto es su propio control, lo que elimina la variabilidad entre individuos.",
+      "Criterio: intervalo de confianza del 90 % del cociente de AUC y Cmax entre 80 y 125 %.",
+      "El lavado evita que quede fármaco del primer periodo.",
+      "Con semividas muy largas se prefiere un diseño paralelo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH M13A fija el diseño y análisis de los estudios de bioequivalencia de formas orales sólidas de liberación inmediata. En la UE se aplica desde el 25 de enero de 2025 y sustituye en parte a la guía anterior de la EMA.",
+     "fuente": "EMA 2025 · ICH M13A",
+     "url": "https://www.ema.europa.eu/en/ich-guideline-m13a-bioequivalence-immediate-release-solid-oral-dosage-forms-scientific-guideline",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se mide la biodisponibilidad en magnitud?",
+     "r": "Con el área bajo la curva"
+    },
+    {
+     "p": "¿Unidades del AUC?",
+     "r": "Concentración por tiempo, como mg·h/L"
+    },
+    {
+     "p": "Si baja F, ¿cambia la semivida?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué son dos dosis distintas del mismo principio activo?",
+     "r": "Alternativas farmacéuticas"
+    },
+    {
+     "p": "¿Lavado según la respuesta del FIR?",
+     "r": "Unas 10 semividas"
+    },
+    {
+     "p": "Distinta Cmax e igual Tmax, ¿qué difiere?",
+     "r": "La fracción absorbida"
+    },
+    {
+     "p": "¿Qué parámetros definen la bioequivalencia?",
+     "r": "AUC, Cmax y Tmax"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-15",
+   "nombre": "Perfusión intravenosa continua y dosis de choque",
+   "resumen": "Cálculo de la concentración de equilibrio, del tiempo para llegar a ella y de la dosis de choque. Son problemas de una línea que se resuelven con K0 = Css·Cl.",
+   "hechos": [
+    {
+     "texto": "En perfusión continua, la concentración de equilibrio depende de la velocidad de perfusión y del aclaramiento (Css = K0/Cl).",
+     "preguntas": [
+      "2014-117",
+      "2015-117",
+      "2020-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una perfusión de 5 mg/h y un aclaramiento de 2 L/h, la concentración de equilibrio es 5/2 = 2,5 mg/L.",
+     "preguntas": [
+      "2009-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración de equilibrio es directamente proporcional a la velocidad de infusión.",
+     "preguntas": [
+      "2012-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si con 10 mg/h se alcanzan 40 mg/L, con 40 mg/h se alcanzan 160 mg/L en el mismo paciente con cinética lineal.",
+     "preguntas": [
+      "2022-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo para alcanzar una fracción de la concentración de equilibrio lo determina la semivida de eliminación, no la velocidad de perfusión.",
+     "preguntas": [
+      "2011-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si aumenta la semivida, suben la concentración de equilibrio y el tiempo necesario para alcanzarla.",
+     "preguntas": [
+      "2025-119"
+     ],
+     "nota": "Es así si la semivida aumenta porque baja el aclaramiento; si sube solo el volumen de distribución, la concentración de equilibrio no cambia."
+    },
+    {
+     "texto": "La dosis de choque intravenosa para llegar al equilibrio desde el inicio es el cociente entre la velocidad de perfusión y la constante de eliminación (K0/k).",
+     "preguntas": [
+      "2017-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bolo que acompaña a una perfusión depende de la concentración de equilibrio deseada y del volumen de distribución (Css·Vd).",
+     "preguntas": [
+      "2022-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con el mismo aclaramiento y velocidad de perfusión, un fármaco con el doble de volumen de distribución necesita el doble de dosis de choque.",
+     "preguntas": [
+      "2009-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un paciente de 80 kg con Vd del 25 % del peso (20 L), alcanzar 10 μg/mL (10 mg/L) exige una dosis de carga de 200 mg.",
+     "preguntas": [
+      "2024-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para dar 1 mg/kg por hora a un paciente de 60 kg con una solución de 2 mg/mL hacen falta 60/2 = 30 mL/h.",
+     "preguntas": [
+      "2018-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones",
+     "puntos": [
+      "Subida: C = (K0/Cl)·(1 − e^(−kt)).",
+      "Equilibrio: velocidad de entrada = velocidad de salida, K0 = Css·Cl.",
+      "Dosis de choque: DL = Css·Vd = K0/k.",
+      "Al parar la perfusión, la concentración cae con la semivida del fármaco."
+     ]
+    },
+    {
+     "titulo": "Tiempo hasta el equilibrio",
+     "puntos": [
+      "50 % a una semivida, 75 % a dos, 87,5 % a tres y 90 % a 3,3 semividas.",
+      "En la práctica se considera alcanzado a las 4-5 semividas.",
+      "Ejemplo: k = 0,0495 h⁻¹ equivale a una semivida de 14 h; cinco semividas son 70 h.",
+      "Cada cambio de velocidad obliga a esperar de nuevo ese tiempo."
+     ]
+    },
+    {
+     "titulo": "Qué cambia y qué no",
+     "puntos": [
+      "Doblar K0 dobla la Css, pero no acorta el tiempo.",
+      "Bajar el aclaramiento sube la Css y alarga el tiempo.",
+      "Cambiar solo el Vd modifica el tiempo y la dosis de choque, no la Css.",
+      "Trampa FIR: la dosis de choque depende del volumen; la de mantenimiento, del aclaramiento."
+     ]
+    },
+    {
+     "titulo": "Pasos para resolver",
+     "puntos": [
+      "Escribe las unidades: 1 μg/mL = 1 mg/L.",
+      "Pasa el volumen relativo a litros con el peso (0,25 L/kg por 80 kg = 20 L).",
+      "Los datos que sobran, como una semivida que no se usa, son distractores."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Fórmula de la concentración de equilibrio?",
+     "r": "Velocidad de perfusión entre aclaramiento"
+    },
+    {
+     "p": "¿De qué depende el tiempo hasta el equilibrio?",
+     "r": "De la semivida"
+    },
+    {
+     "p": "¿Fórmula de la dosis de choque?",
+     "r": "Concentración deseada por volumen de distribución"
+    },
+    {
+     "p": "5 mg/h y aclaramiento de 2 L/h, ¿Css?",
+     "r": "2,5 mg/L"
+    },
+    {
+     "p": "Si se cuadruplica la perfusión, ¿qué pasa con la Css?",
+     "r": "Se cuadruplica"
+    },
+    {
+     "p": "¿Qué fracción se alcanza a 3,3 semividas?",
+     "r": "El 90 %"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-16",
+   "nombre": "Dosis múltiples: mantenimiento, intervalo y acumulación",
+   "resumen": "Cómo elegir dosis e intervalo y cuánto se acumula el fármaco. El FIR pregunta de qué depende el factor de acumulación y cuándo la dosis de choque es el doble de la de mantenimiento.",
+   "hechos": [
+    {
+     "texto": "Para calcular la dosis oral de mantenimiento, fijados el intervalo y la concentración media deseada, basta conocer la biodisponibilidad y el aclaramiento.",
+     "preguntas": [
+      "2009-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un aclaramiento de 1 L/h, F = 1 e intervalo de 12 h, una concentración media de 10 mg/L exige 10·1·12 = 120 mg cada 12 horas.",
+     "preguntas": [
+      "2015-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración media en equilibrio disminuye si aumenta el aclaramiento.",
+     "preguntas": [
+      "2013-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de acumulación depende de la semivida del fármaco y del intervalo de dosificación, no de la dosis.",
+     "preguntas": [
+      "2018-118",
+      "2026-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dosis de choque es el producto de la dosis de mantenimiento por el factor de acumulación.",
+     "preguntas": [
+      "2014-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el intervalo coincide con la semivida, la dosis de choque es el doble de la de mantenimiento.",
+     "preguntas": [
+      "2013-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dosis de choque depende de la concentración objetivo y del volumen de distribución; no es independiente de la concentración objetivo.",
+     "preguntas": [
+      "2023-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una dosis de choque elevada con mantenimiento pequeño se atribuye a una unión a proteínas elevada.",
+     "preguntas": [
+      "2010-136"
+     ],
+     "nota": "Discutible: lo que exige una carga alta es un volumen grande, por unión tisular; y el mantenimiento bajo, un aclaramiento pequeño."
+    },
+    {
+     "texto": "El intervalo de dosificación se fija según la semivida de eliminación y el margen terapéutico.",
+     "preguntas": [
+      "2019-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia de administración se basa en la constante de eliminación del fármaco.",
+     "preguntas": [
+      "2017-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco de índice terapéutico medio-alto puede darse una vez al día si su semivida está entre 8 y 24 horas.",
+     "preguntas": [
+      "2019-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco muy seguro y de semivida corta (20 minutos a 3 horas) puede administrarse cada 3-6 semividas.",
+     "preguntas": [
+      "2022-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay estado de equilibrio cuando la cantidad eliminada en cada intervalo es igual a la dosis administrada.",
+     "preguntas": [
+      "2026-115"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones",
+     "puntos": [
+      "Css media = F·D/(Cl·τ), con τ como intervalo.",
+      "Factor de acumulación R = 1/(1 − e^(−kτ)).",
+      "Si τ es igual a la semivida, R = 1/(1 − 0,5) = 2.",
+      "Dosis de choque = dosis de mantenimiento por R."
+     ]
+    },
+    {
+     "titulo": "Llegar al equilibrio",
+     "puntos": [
+      "Tarda 4-5 semividas, sea cual sea la dosis o el intervalo.",
+      "Para el 90 % hacen falta 3,3 semividas: con una semivida de 7 días, unos 23 días.",
+      "Con dosis de choque se llega de inmediato al rango deseado."
+     ]
+    },
+    {
+     "titulo": "Elegir el intervalo",
+     "puntos": [
+      "Semivida menor de 20 minutos: perfusión continua, salvo fármacos muy seguros.",
+      "Semivida de 8 a 24 horas: cada semivida o una vez al día.",
+      "Semivida mayor de 24 horas: una vez al día o más espaciado, a menudo con dosis de choque.",
+      "Margen estrecho: intervalos cortos o liberación prolongada para reducir la fluctuación."
+     ]
+    },
+    {
+     "titulo": "Fluctuación",
+     "puntos": [
+      "Crece al alargar el intervalo respecto a la semivida.",
+      "Dividir la misma dosis diaria en más tomas mantiene la media y reduce picos y valles.",
+      "Trampa FIR: la biodisponibilidad en velocidad cambia picos y valles, no la concentración media."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende el factor de acumulación?",
+     "r": "De la semivida y del intervalo"
+    },
+    {
+     "p": "Si τ = semivida, ¿cuánto es la dosis de choque?",
+     "r": "El doble de la de mantenimiento"
+    },
+    {
+     "p": "¿Qué hace falta para la dosis oral de mantenimiento?",
+     "r": "Biodisponibilidad y aclaramiento"
+    },
+    {
+     "p": "¿Qué fija el intervalo de dosificación?",
+     "r": "La semivida y el margen terapéutico"
+    },
+    {
+     "p": "¿Cuándo hay estado de equilibrio?",
+     "r": "Cuando lo eliminado por intervalo iguala la dosis"
+    },
+    {
+     "p": "¿Semivida adecuada para una toma diaria?",
+     "r": "Entre 8 y 24 horas"
+    },
+    {
+     "p": "¿Qué pasa con la concentración media si sube el aclaramiento?",
+     "r": "Baja"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-17",
+   "nombre": "Farmacocinética no lineal",
+   "resumen": "Qué ocurre cuando un proceso se satura y los parámetros dejan de ser constantes. Hay que saber dónde se satura cada proceso y cómo cambia la curva.",
+   "hechos": [
+    {
+     "texto": "En la farmacocinética no lineal, los parámetros no se mantienen constantes: cambian con la dosis o con el tiempo.",
+     "preguntas": [
+      "2023-119",
+      "2011-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los fármacos sigue una cinética de primer orden porque las concentraciones terapéuticas son muy inferiores a la Km.",
+     "preguntas": [
+      "2017-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la eliminación de orden cero, la representación de concentración frente a tiempo sin transformar es una línea recta.",
+     "preguntas": [
+      "2017-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La saturación de la secreción tubular activa reduce el aclaramiento renal al aumentar la concentración plasmática.",
+     "preguntas": [
+      "2009-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La excreción biliar puede saturarse porque es transporte activo; la difusión pasiva no se satura.",
+     "preguntas": [
+      "2010-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La saturación de los sitios de unión en los tejidos produce no linealidad en la distribución.",
+     "preguntas": [
+      "2018-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una baja solubilidad del fármaco produce absorción no lineal: al aumentar la dosis disminuye la fracción disuelta.",
+     "preguntas": [
+      "2024-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biodisponibilidad oral puede bajar al aumentar la dosis si la solubilidad y la velocidad de disolución son limitadas.",
+     "preguntas": [
+      "2016-034"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Michaelis-Menten",
+     "puntos": [
+      "Velocidad = Vmax·C/(Km + C).",
+      "C mucho menor que Km: velocidad proporcional a C, orden uno aparente.",
+      "C mucho mayor que Km: velocidad igual a Vmax, orden cero.",
+      "El aclaramiento, Vmax/(Km + C), baja al subir la concentración."
+     ]
+    },
+    {
+     "titulo": "Dónde aparece la no linealidad",
+     "puntos": [
+      "Absorción: solubilidad limitada, transportadores o primer paso saturables.",
+      "Distribución: saturación de proteínas plasmáticas o tisulares.",
+      "Metabolismo: saturación enzimática, inducción o autoinducción.",
+      "Excreción: saturación de la secreción o de la reabsorción activas, cambios de pH o de volumen urinario."
+     ]
+    },
+    {
+     "titulo": "Efecto sobre el área bajo la curva",
+     "puntos": [
+      "Primer paso o eliminación saturados: el área crece más de lo proporcional a la dosis.",
+      "Absorción limitada por solubilidad: el área crece menos de lo proporcional.",
+      "Unión plasmática saturada: sube la fracción libre y, en fármacos de baja extracción, el aclaramiento.",
+      "Trampa FIR: si se satura la reabsorción tubular activa, el aclaramiento renal aumenta; si se satura la secreción, disminuye."
+     ]
+    },
+    {
+     "titulo": "Ejemplos",
+     "puntos": [
+      "Fenitoína: metabolismo saturable en el rango terapéutico; pequeños aumentos de dosis disparan los niveles.",
+      "Etanol: orden cero a las concentraciones habituales.",
+      "Carbamazepina: autoinducción, su aclaramiento sube con el tiempo.",
+      "Gabapentina: se absorbe menos fracción al subir la dosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué casi todos los fármacos son lineales?",
+     "r": "Porque su concentración es muy inferior a la Km"
+    },
+    {
+     "p": "¿Gráfica de orden cero sin transformar?",
+     "r": "Una línea recta"
+    },
+    {
+     "p": "¿Qué pasa si se satura la secreción tubular?",
+     "r": "Baja el aclaramiento renal"
+    },
+    {
+     "p": "¿Se satura la difusión pasiva?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué ocurre al subir la dosis de un fármaco poco soluble?",
+     "r": "Baja la fracción absorbida"
+    },
+    {
+     "p": "¿Qué caracteriza la cinética no lineal?",
+     "r": "Los parámetros cambian con la dosis o el tiempo"
+    }
+   ]
+  },
+  {
+   "id": "biofarmacia-18",
+   "nombre": "Monitorización, situaciones especiales y fármacos concretos",
+   "resumen": "Cuándo medir concentraciones, cómo cambian la obesidad y el embarazo la farmacocinética y rasgos de fármacos que han caído: digoxina, aminoglucósidos, valproico, itraconazol, fluoxetina y rosiglitazona.",
+   "hechos": [
+    {
+     "texto": "La muestra para monitorizar un fármaco se extrae cuando ya se ha alcanzado el equilibrio de distribución.",
+     "preguntas": [
+      "2015-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No está justificado monitorizar si las concentraciones no guardan una relación previsible y continua con la intensidad y duración de los efectos.",
+     "preguntas": [
+      "2019-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En pacientes obesos, la dosis de los fármacos polares se ajusta con el peso corporal ideal.",
+     "preguntas": [
+      "2012-118"
+     ],
+     "nota": "En la práctica, con los aminoglucósidos se usa el peso ajustado, que suma una parte del exceso de peso."
+    },
+    {
+     "texto": "En el embarazo bajan las proteínas plasmáticas, sobre todo la albúmina; en cambio, aumentan el agua corporal y la filtración glomerular y se enlentece el vaciado gástrico.",
+     "preguntas": [
+      "2025-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las interacciones en la distribución suelen tener poca relevancia clínica, salvo excepciones; las de metabolismo son las más importantes.",
+     "preguntas": [
+      "2012-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La principal vía de eliminación de la digoxina es la filtración glomerular.",
+     "preguntas": [
+      "2023-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aminoglucósidos se distribuyen con rapidez, no se metabolizan, casi no se absorben por vía oral y tienen una segunda fase de eliminación muy lenta.",
+     "preguntas": [
+      "2015-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unión del ácido valproico a proteínas plasmáticas depende de su concentración; la respuesta oficial da cerca del 90 % por encima de 75 μg/mL.",
+     "preguntas": [
+      "2024-121"
+     ],
+     "nota": "Discutible: es saturable y ronda el 90 % a concentraciones bajas; al subir la concentración, la unión baja y crece la fracción libre."
+    },
+    {
+     "texto": "El itraconazol tiene una biodisponibilidad oral limitada y variable, no alta; mejora con las comidas y a pH bajo, y pasa poco al líquido cefalorraquídeo.",
+     "preguntas": [
+      "2009-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluoxetina destaca entre los inhibidores selectivos de la recaptación de serotonina por su semivida prolongada.",
+     "preguntas": [
+      "2009-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rosiglitazona no requiere ajuste de dosis en la enfermedad renal; se metaboliza en el hígado y su biodisponibilidad es del 99 %.",
+     "preguntas": [
+      "2015-121"
+     ],
+     "nota": "Desfasada: su autorización en la Unión Europea se suspendió en 2010 por riesgo cardiovascular."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuándo monitorizar",
+     "puntos": [
+      "Margen terapéutico estrecho y gran variabilidad farmacocinética.",
+      "Relación clara entre concentración y efecto, y efecto difícil de medir en clínica.",
+      "Ejemplos: vancomicina, aminoglucósidos, digoxina, litio, fenitoína, ciclosporina, tacrolimus.",
+      "La concentración sola no basta: hay que interpretarla con la clínica y la hora de la muestra."
+     ]
+    },
+    {
+     "titulo": "Momento de la muestra",
+     "puntos": [
+      "En equilibrio estacionario, salvo sospecha de toxicidad.",
+      "Valle: justo antes de la siguiente dosis.",
+      "Digoxina: al menos 6-8 horas después de la dosis, porque se distribuye despacio."
+     ]
+    },
+    {
+     "titulo": "Situaciones fisiológicas",
+     "puntos": [
+      "Obesidad: los fármacos lipófilos aumentan su volumen; los polares, mucho menos.",
+      "Embarazo: más volumen de distribución, más filtrado y más fracción libre.",
+      "Ancianos: menos filtrado glomerular y más grasa corporal.",
+      "Neonatos: enzimas y riñón inmaduros y más agua corporal."
+     ]
+    },
+    {
+     "titulo": "Digoxina y aminoglucósidos",
+     "puntos": [
+      "Digoxina: volumen de distribución de unos 7 L/kg por su unión al músculo; comprimidos con biodisponibilidad cercana al 70 %.",
+      "Quinidina, verapamilo y amiodarona suben la digoxina porque inhiben la glicoproteína P.",
+      "Aminoglucósidos: volumen próximo al líquido extracelular; se acumulan en corteza renal y oído interno."
+     ]
+    },
+    {
+     "titulo": "Otros fármacos",
+     "puntos": [
+      "Fluoxetina: su metabolito activo, la norfluoxetina, alarga el efecto; hay que esperar unas 5 semanas antes de dar un IMAO.",
+      "Valproico: el fenobarbital, inductor, reduce sus niveles, mientras que el valproico sube los de fenobarbital.",
+      "Itraconazol: los antiácidos y los inhibidores de la bomba de protones reducen la absorción de las cápsulas.",
+      "Trampa FIR: desplazar un fármaco de la albúmina rara vez exige cambiar la dosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo se extrae la muestra para monitorizar?",
+     "r": "Tras alcanzar el equilibrio de distribución"
+    },
+    {
+     "p": "¿Qué peso se usa en obesos con fármacos polares?",
+     "r": "El peso ideal"
+    },
+    {
+     "p": "¿Qué pasa con la albúmina en el embarazo?",
+     "r": "Disminuye"
+    },
+    {
+     "p": "¿Cómo se elimina la digoxina?",
+     "r": "Sobre todo por filtración glomerular"
+    },
+    {
+     "p": "¿Cómo es la distribución de los aminoglucósidos?",
+     "r": "Rápida"
+    },
+    {
+     "p": "¿Qué distingue a la fluoxetina?",
+     "r": "Su semivida prolongada"
+    },
+    {
+     "p": "¿Es alta la biodisponibilidad del itraconazol?",
+     "r": "No, es limitada y variable"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-074": "biofarmacia-02",
+  "2009-086": "biofarmacia-01",
+  "2009-088": "biofarmacia-16",
+  "2009-120": "biofarmacia-06",
+  "2009-121": "biofarmacia-08",
+  "2009-122": "biofarmacia-15",
+  "2009-123": "biofarmacia-09",
+  "2009-124": "biofarmacia-18",
+  "2009-125": "biofarmacia-18",
+  "2009-126": "biofarmacia-03",
+  "2009-127": "biofarmacia-09",
+  "2009-128": "biofarmacia-06",
+  "2009-130": "biofarmacia-07",
+  "2009-131": "biofarmacia-07",
+  "2009-132": "biofarmacia-03",
+  "2009-133": "biofarmacia-15",
+  "2009-134": "biofarmacia-13",
+  "2009-135": "biofarmacia-06",
+  "2009-258": "biofarmacia-17",
+  "2010-124": "biofarmacia-08",
+  "2010-125": "biofarmacia-17",
+  "2010-126": "biofarmacia-08",
+  "2010-127": "biofarmacia-15",
+  "2010-128": "biofarmacia-16",
+  "2010-129": "biofarmacia-02",
+  "2010-130": "biofarmacia-08",
+  "2010-131": "biofarmacia-11",
+  "2010-133": "biofarmacia-01",
+  "2010-134": "biofarmacia-09",
+  "2010-135": "biofarmacia-13",
+  "2010-136": "biofarmacia-16",
+  "2010-137": "biofarmacia-11",
+  "2010-138": "biofarmacia-11",
+  "2010-139": "biofarmacia-03",
+  "2010-251": "biofarmacia-01",
+  "2011-038": "biofarmacia-02",
+  "2011-051": "biofarmacia-08",
+  "2011-133": "biofarmacia-10",
+  "2011-134": "biofarmacia-05",
+  "2011-135": "biofarmacia-09",
+  "2011-136": "biofarmacia-07",
+  "2011-137": "biofarmacia-09",
+  "2011-138": "biofarmacia-11",
+  "2011-140": "biofarmacia-08",
+  "2011-141": "biofarmacia-06",
+  "2011-143": "biofarmacia-09",
+  "2011-144": "biofarmacia-17",
+  "2011-145": "biofarmacia-06",
+  "2011-146": "biofarmacia-09",
+  "2011-147": "biofarmacia-11",
+  "2011-148": "biofarmacia-11",
+  "2011-149": "biofarmacia-08",
+  "2011-259": "biofarmacia-15",
+  "2012-117": "biofarmacia-03",
+  "2012-118": "biofarmacia-18",
+  "2012-120": "biofarmacia-18",
+  "2012-121": "biofarmacia-06",
+  "2012-122": "biofarmacia-07",
+  "2012-123": "biofarmacia-11",
+  "2012-124": "biofarmacia-13",
+  "2012-125": "biofarmacia-11",
+  "2012-126": "biofarmacia-03",
+  "2012-127": "biofarmacia-11",
+  "2012-128": "biofarmacia-14",
+  "2012-129": "biofarmacia-14",
+  "2012-130": "biofarmacia-02",
+  "2012-131": "biofarmacia-15",
+  "2012-132": "biofarmacia-07",
+  "2012-133": "biofarmacia-15",
+  "2012-134": "biofarmacia-08",
+  "2013-094": "biofarmacia-09",
+  "2013-105": "biofarmacia-03",
+  "2013-106": "biofarmacia-10",
+  "2013-107": "biofarmacia-09",
+  "2013-108": "biofarmacia-06",
+  "2013-109": "biofarmacia-16",
+  "2013-110": "biofarmacia-02",
+  "2013-111": "biofarmacia-14",
+  "2013-112": "biofarmacia-08",
+  "2013-113": "biofarmacia-04",
+  "2013-114": "biofarmacia-07",
+  "2013-116": "biofarmacia-07",
+  "2013-117": "biofarmacia-09",
+  "2013-118": "biofarmacia-16",
+  "2013-119": "biofarmacia-16",
+  "2014-096": "biofarmacia-02",
+  "2014-098": "biofarmacia-06",
+  "2014-107": "biofarmacia-06",
+  "2014-108": "biofarmacia-12",
+  "2014-109": "biofarmacia-14",
+  "2014-112": "biofarmacia-16",
+  "2014-113": "biofarmacia-12",
+  "2014-117": "biofarmacia-15",
+  "2014-118": "biofarmacia-09",
+  "2014-119": "biofarmacia-08",
+  "2014-121": "biofarmacia-08",
+  "2015-107": "biofarmacia-11",
+  "2015-108": "biofarmacia-09",
+  "2015-109": "biofarmacia-05",
+  "2015-110": "biofarmacia-04",
+  "2015-111": "biofarmacia-16",
+  "2015-112": "biofarmacia-11",
+  "2015-113": "biofarmacia-15",
+  "2015-114": "biofarmacia-01",
+  "2015-115": "biofarmacia-05",
+  "2015-116": "biofarmacia-18",
+  "2015-117": "biofarmacia-15",
+  "2015-118": "biofarmacia-18",
+  "2015-119": "biofarmacia-15",
+  "2015-120": "biofarmacia-05",
+  "2015-121": "biofarmacia-18",
+  "2016-034": "biofarmacia-17",
+  "2016-035": "biofarmacia-05",
+  "2016-036": "biofarmacia-05",
+  "2016-037": "biofarmacia-03",
+  "2016-038": "biofarmacia-14",
+  "2016-039": "biofarmacia-04",
+  "2016-040": "biofarmacia-12",
+  "2016-041": "biofarmacia-10",
+  "2016-042": "biofarmacia-09",
+  "2016-045": "biofarmacia-06",
+  "2016-046": "biofarmacia-02",
+  "2017-109": "biofarmacia-01",
+  "2017-110": "biofarmacia-09",
+  "2017-111": "biofarmacia-06",
+  "2017-112": "biofarmacia-03",
+  "2017-113": "biofarmacia-16",
+  "2017-115": "biofarmacia-08",
+  "2017-116": "biofarmacia-17",
+  "2017-117": "biofarmacia-15",
+  "2017-118": "biofarmacia-12",
+  "2017-119": "biofarmacia-06",
+  "2017-120": "biofarmacia-17",
+  "2017-122": "biofarmacia-06",
+  "2018-110": "biofarmacia-14",
+  "2018-115": "biofarmacia-12",
+  "2018-116": "biofarmacia-09",
+  "2018-117": "biofarmacia-03",
+  "2018-118": "biofarmacia-16",
+  "2018-119": "biofarmacia-02",
+  "2018-120": "biofarmacia-03",
+  "2018-121": "biofarmacia-15",
+  "2018-122": "biofarmacia-05",
+  "2018-123": "biofarmacia-14",
+  "2018-124": "biofarmacia-08",
+  "2018-125": "biofarmacia-12",
+  "2018-126": "biofarmacia-05",
+  "2018-127": "biofarmacia-05",
+  "2018-128": "biofarmacia-17",
+  "2019-116": "biofarmacia-02",
+  "2019-117": "biofarmacia-12",
+  "2019-118": "biofarmacia-16",
+  "2019-119": "biofarmacia-13",
+  "2019-120": "biofarmacia-16",
+  "2019-121": "biofarmacia-13",
+  "2019-123": "biofarmacia-04",
+  "2019-124": "biofarmacia-13",
+  "2019-125": "biofarmacia-10",
+  "2019-126": "biofarmacia-14",
+  "2019-127": "biofarmacia-18",
+  "2019-128": "biofarmacia-14",
+  "2019-129": "biofarmacia-04",
+  "2020-093": "biofarmacia-02",
+  "2020-094": "biofarmacia-14",
+  "2020-095": "biofarmacia-04",
+  "2020-096": "biofarmacia-14",
+  "2020-097": "biofarmacia-14",
+  "2020-098": "biofarmacia-08",
+  "2020-099": "biofarmacia-12",
+  "2020-100": "biofarmacia-07",
+  "2020-101": "biofarmacia-02",
+  "2020-102": "biofarmacia-15",
+  "2020-103": "biofarmacia-09",
+  "2020-180": "biofarmacia-06",
+  "2021-093": "biofarmacia-01",
+  "2021-094": "biofarmacia-14",
+  "2021-095": "biofarmacia-12",
+  "2021-096": "biofarmacia-02",
+  "2021-097": "biofarmacia-14",
+  "2021-098": "biofarmacia-11",
+  "2021-099": "biofarmacia-14",
+  "2021-101": "biofarmacia-02",
+  "2021-102": "biofarmacia-09",
+  "2021-103": "biofarmacia-14",
+  "2021-181": "biofarmacia-04",
+  "2022-111": "biofarmacia-12",
+  "2022-112": "biofarmacia-16",
+  "2022-113": "biofarmacia-05",
+  "2022-114": "biofarmacia-05",
+  "2022-115": "biofarmacia-07",
+  "2022-116": "biofarmacia-14",
+  "2022-117": "biofarmacia-15",
+  "2022-118": "biofarmacia-13",
+  "2022-119": "biofarmacia-11",
+  "2022-120": "biofarmacia-15",
+  "2022-121": "biofarmacia-04",
+  "2022-207": "biofarmacia-05",
+  "2023-103": "biofarmacia-01",
+  "2023-113": "biofarmacia-05",
+  "2023-114": "biofarmacia-03",
+  "2023-115": "biofarmacia-02",
+  "2023-117": "biofarmacia-09",
+  "2023-118": "biofarmacia-13",
+  "2023-119": "biofarmacia-17",
+  "2023-120": "biofarmacia-18",
+  "2023-121": "biofarmacia-13",
+  "2023-122": "biofarmacia-16",
+  "2024-041": "biofarmacia-01",
+  "2024-099": "biofarmacia-02",
+  "2024-116": "biofarmacia-08",
+  "2024-117": "biofarmacia-13",
+  "2024-118": "biofarmacia-02",
+  "2024-119": "biofarmacia-15",
+  "2024-120": "biofarmacia-17",
+  "2024-121": "biofarmacia-18",
+  "2024-122": "biofarmacia-13",
+  "2024-168": "biofarmacia-01",
+  "2025-098": "biofarmacia-18",
+  "2025-107": "biofarmacia-10",
+  "2025-115": "biofarmacia-03",
+  "2025-119": "biofarmacia-15",
+  "2025-120": "biofarmacia-12",
+  "2025-121": "biofarmacia-11",
+  "2025-122": "biofarmacia-08",
+  "2026-047": "biofarmacia-05",
+  "2026-100": "biofarmacia-10",
+  "2026-108": "biofarmacia-05",
+  "2026-109": "biofarmacia-04",
+  "2026-113": "biofarmacia-01",
+  "2026-114": "biofarmacia-14",
+  "2026-115": "biofarmacia-16",
+  "2026-116": "biofarmacia-14",
+  "2026-117": "biofarmacia-11",
+  "2026-118": "biofarmacia-13",
+  "2026-119": "biofarmacia-10",
+  "2026-206": "biofarmacia-16"
+ }
+}

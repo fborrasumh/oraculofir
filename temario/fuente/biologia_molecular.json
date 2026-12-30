@@ -1,0 +1,2415 @@
+{
+ "asig": "biologia_molecular",
+ "temas": [
+  {
+   "id": "biologia_molecular-01",
+   "nombre": "Estructura de los ácidos nucleicos y cromatina",
+   "resumen": "Composición y forma del DNA y del RNA, superenrollamiento y empaquetamiento con histonas. El FIR pregunta diferencias entre DNA y RNA, el papel de las topoisomerasas y cómo las proteínas leen la secuencia.",
+   "hechos": [
+    {
+     "texto": "La carga negativa del DNA se debe a los grupos fosfato.",
+     "preguntas": [
+      "2020-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tanto el DNA como el RNA son ácidos nucleicos; comparten adenina, guanina y citosina.",
+     "preguntas": [
+      "2019-153"
+     ],
+     "nota": "Discutible: también era falsa la opción 1, pues el DNA suele ser de doble cadena y el RNA de cadena simple."
+    },
+    {
+     "texto": "Uracilo y timina no aparecen juntos, como norma, en el mismo ácido nucleico: el uracilo es del RNA y la timina, del DNA.",
+     "preguntas": [
+      "2019-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La complementaria de 5’-ACG TAT AAT TAC GTA-3’ es 5’-TAC GTA ATT ATA CGT-3’: se cambia cada base por su pareja y se lee al revés, porque las hebras son antiparalelas.",
+     "preguntas": [
+      "2010-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un OH en el carbono 2’ de la pentosa haría al DNA más sensible a la hidrólisis, como le ocurre al RNA.",
+     "preguntas": [
+      "2014-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Algunos RNA forman estructuras secundarias al plegarse su única hebra sobre sí misma.",
+     "preguntas": [
+      "2017-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las conformaciones A y B del DNA son hélices dextrógiras, con giro a la derecha.",
+     "preguntas": [
+      "2023-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los palíndromos son regiones del DNA cuya secuencia, leída de 5’ a 3’, es la misma en ambas hebras.",
+     "preguntas": [
+      "2019-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas reconocen secuencias específicas del DNA al interaccionar con los pares de bases en los surcos de la doble hélice.",
+     "preguntas": [
+      "2011-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las topoisomerasas modifican el superenrollamiento del DNA y controlan su enrollamiento y desenrollamiento.",
+     "preguntas": [
+      "2011-164",
+      "2014-146",
+      "2021-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatina es característica de las células eucariotas; las histonas favorecen el enrollamiento del DNA en nucleosomas y su plegamiento.",
+     "preguntas": [
+      "2016-145",
+      "2019-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas SMC mantienen la estructura de los cromosomas condensados.",
+     "preguntas": [
+      "2015-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bases nitrogenadas alteradas o minoritarias protegen la información genética.",
+     "preguntas": [
+      "2015-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los eucariotas, el RNA se localiza sobre todo en el citoplasma.",
+     "preguntas": [
+      "2019-151"
+     ],
+     "nota": "Discutible: también hay RNA en el núcleo, las mitocondrias y los cloroplastos, que eran las demás opciones."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Piezas de un ácido nucleico",
+     "puntos": [
+      "Nucleósido: base unida a una pentosa. Nucleótido: nucleósido con uno o más fosfatos.",
+      "Púricas, de dos anillos: adenina y guanina. Pirimidínicas, de un anillo: citosina, timina y uracilo.",
+      "Los nucleótidos se unen por enlaces fosfodiéster entre el carbono 3’ de uno y el 5’ del siguiente.",
+      "Trampa FIR: la adenina es la base; la adenosina es el nucleósido."
+     ]
+    },
+    {
+     "titulo": "La doble hélice",
+     "puntos": [
+      "A se une a T con dos puentes de hidrógeno; G a C, con tres, por lo que el DNA rico en G y C funde a mayor temperatura.",
+      "La forma B es la habitual en la célula. La A es más ancha y corta, y es la propia de los dúplex de RNA y de los híbridos.",
+      "La forma Z es la única levógira de las tres clásicas.",
+      "El surco mayor expone más información química que el menor y es el más usado por las proteínas."
+     ]
+    },
+    {
+     "titulo": "RNA frente a DNA",
+     "puntos": [
+      "La pentosa del RNA es ribosa, con OH en 2’; la del DNA es desoxirribosa.",
+      "Ese OH en 2’ puede atacar al fosfato vecino en medio alcalino y romper la cadena.",
+      "El mRNA lleva el mensaje, el tRNA transporta aminoácidos y el rRNA forma el ribosoma y cataliza el enlace peptídico."
+     ]
+    },
+    {
+     "titulo": "Topología del DNA",
+     "puntos": [
+      "Topoisomerasas de tipo I: cortan una hebra y no necesitan ATP en general.",
+      "Topoisomerasas de tipo II: cortan las dos hebras y gastan ATP; la DNA girasa bacteriana introduce superhélices negativas.",
+      "Las quinolonas inhiben la girasa y la topoisomerasa IV bacterianas; el etopósido, la topoisomerasa II humana, y el irinotecán, la I.",
+      "Trampa FIR: la helicasa separa las hebras en la horquilla, pero el grado de superenrollamiento lo controla la topoisomerasa."
+     ]
+    },
+    {
+     "titulo": "De la hélice al cromosoma",
+     "puntos": [
+      "El nucleosoma es un octámero de histonas H2A, H2B, H3 y H4 con DNA enrollado; H1 sella la unión.",
+      "La cohesina mantiene juntas las cromátidas hermanas y la condensina compacta los cromosomas; ambas son complejos SMC.",
+      "La metilación protege el DNA bacteriano de sus propias enzimas de restricción y marca la hebra parental."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué se debe la carga negativa del DNA?",
+     "r": "A los grupos fosfato."
+    },
+    {
+     "p": "¿Qué enzimas controlan el superenrollamiento?",
+     "r": "Las topoisomerasas."
+    },
+    {
+     "p": "¿Hacia dónde giran las conformaciones A y B?",
+     "r": "A la derecha."
+    },
+    {
+     "p": "¿Qué es un palíndromo en el DNA?",
+     "r": "Una región con la misma secuencia en ambas hebras."
+    },
+    {
+     "p": "¿Por qué el RNA se hidroliza más fácilmente?",
+     "r": "Por el OH del carbono 2’."
+    },
+    {
+     "p": "¿Qué hacen las histonas?",
+     "r": "Favorecen el enrollamiento del DNA en nucleosomas."
+    },
+    {
+     "p": "¿Qué proteínas mantienen condensados los cromosomas?",
+     "r": "Las proteínas SMC."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-02",
+   "nombre": "Genoma, genes y telómeros",
+   "resumen": "Partes de un gen y elementos del genoma: intrones, pseudogenes, transposones, DNA satélite, telómeros y DNA mitocondrial. Son preguntas de definición, y la del intrón se repite casi cada convocatoria.",
+   "hechos": [
+    {
+     "texto": "Los intrones son regiones no codificantes que interrumpen las zonas codificantes de un gen: se transcriben, pero no se traducen.",
+     "preguntas": [
+      "2009-205",
+      "2018-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intrón está presente en el gen, pero no en el RNA mensajero maduro.",
+     "preguntas": [
+      "2010-159",
+      "2022-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El marco de lectura abierto es la secuencia comprendida entre un codón de iniciación y otro de terminación.",
+     "preguntas": [
+      "2021-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pseudogén es una copia no funcional de un gen.",
+     "preguntas": [
+      "2010-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los genes truncados son copias incompletas de un gen por pérdida de una región de uno de sus extremos, 5’ o 3’.",
+     "preguntas": [
+      "2022-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los transposones son secuencias de DNA que pueden cambiar de lugar en el genoma o insertar en otro sitio una copia de sí mismas.",
+     "preguntas": [
+      "2010-160",
+      "2022-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA satélite es una región del genoma asociada a centrómeros y telómeros.",
+     "preguntas": [
+      "2009-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los telómeros son estructuras de los extremos de los cromosomas lineales, con DNA repetitivo no codificante, que se acortan en cada replicación celular.",
+     "preguntas": [
+      "2018-133",
+      "2025-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La telomerasa, enzima que sintetiza los telómeros, es una transcriptasa inversa.",
+     "preguntas": [
+      "2009-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA mitocondrial permite investigar la línea hereditaria materna.",
+     "preguntas": [
+      "2022-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los polimorfismos genéticos son variaciones de la secuencia del genoma que diferencian a un individuo de otro.",
+     "preguntas": [
+      "2017-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Secuenciar un genoma es obtener su secuencia de nucleótidos.",
+     "preguntas": [
+      "2019-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transcriptoma incluye todo el RNA mensajero generado a partir del genoma de un organismo.",
+     "preguntas": [
+      "2016-017"
+     ],
+     "nota": "Discutible: hoy se suele llamar transcriptoma al conjunto de todos los RNA, codificantes o no, de una célula o tejido."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anatomía de un gen eucariota",
+     "puntos": [
+      "Promotor: zona donde se ensambla la maquinaria de transcripción.",
+      "Exones: partes que permanecen en el RNA maduro; incluyen también las regiones 5’ y 3’ no traducidas.",
+      "Intrones: se transcriben y se eliminan; suelen empezar por GU y acabar en AG.",
+      "Intensificadores: secuencias que aumentan la transcripción, incluso a gran distancia.",
+      "Trampa FIR: el promotor tampoco está en el mRNA maduro, pero la respuesta esperada es el intrón, que sí llega a transcribirse."
+     ]
+    },
+    {
+     "titulo": "DNA repetitivo",
+     "puntos": [
+      "Repeticiones en tándem: DNA satélite, minisatélites y microsatélites o STR.",
+      "Repeticiones dispersas: LINE, como L1, y SINE, como Alu.",
+      "Los STR son la base de la huella genética forense."
+     ]
+    },
+    {
+     "titulo": "Elementos móviles",
+     "puntos": [
+      "Transposones de DNA: se mueven por corte y pegado mediante una transposasa.",
+      "Retrotransposones: se copian a través de un RNA y una transcriptasa inversa.",
+      "En bacterias, los transposones pueden llevar genes de resistencia a antibióticos."
+     ]
+    },
+    {
+     "titulo": "Telómeros y telomerasa",
+     "puntos": [
+      "En humanos repiten la secuencia TTAGGG.",
+      "Se acortan porque la DNA polimerasa no puede completar el extremo de la hebra rezagada.",
+      "La telomerasa lleva su propio molde de RNA y alarga el extremo 3’; es activa en células germinales, madre y muchos tumores.",
+      "Trampa FIR: la telomerasa alarga los telómeros; no los acorta."
+     ]
+    },
+    {
+     "titulo": "Genoma mitocondrial y variabilidad",
+     "puntos": [
+      "El DNA mitocondrial humano es circular, tiene 37 genes y se hereda de la madre.",
+      "SNP: cambio de un solo nucleótido; es el polimorfismo más frecuente.",
+      "Los polimorfismos pueden estar en regiones codificantes y no codificantes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un intrón?",
+     "r": "Una región que se transcribe, pero no se traduce."
+    },
+    {
+     "p": "¿Qué es un pseudogén?",
+     "r": "Una copia no funcional de un gen."
+    },
+    {
+     "p": "¿Qué tipo de enzima es la telomerasa?",
+     "r": "Una transcriptasa inversa."
+    },
+    {
+     "p": "¿Qué limita un marco de lectura abierto?",
+     "r": "Un codón de iniciación y otro de terminación."
+    },
+    {
+     "p": "¿Qué es un transposón?",
+     "r": "Una secuencia de DNA capaz de cambiar de lugar en el genoma."
+    },
+    {
+     "p": "¿Qué DNA sigue la línea materna?",
+     "r": "El mitocondrial."
+    },
+    {
+     "p": "¿Dónde se encuentra el DNA satélite?",
+     "r": "En centrómeros y telómeros."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-03",
+   "nombre": "Replicación del DNA",
+   "resumen": "Copia semiconservativa del DNA y función de cada proteína de la horquilla. El FIR pide emparejar enzima y tarea, y repite una y otra vez los fragmentos de Okazaki, la primasa y la helicasa.",
+   "hechos": [
+    {
+     "texto": "La replicación es semiconservativa: da dos moléculas de DNA, cada una con una hebra original y otra complementaria nueva.",
+     "preguntas": [
+      "2016-152",
+      "2017-145",
+      "2020-121",
+      "2024-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una replicación bidireccional tiene dos horquillas que avanzan desde el origen.",
+     "preguntas": [
+      "2018-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las helicasas separan las dos hebras rompiendo los puentes de hidrógeno con la energía del ATP.",
+     "preguntas": [
+      "2018-154",
+      "2022-137",
+      "2026-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas SSB se unen al DNA de cadena sencilla de la horquilla e impiden que se renaturalice.",
+     "preguntas": [
+      "2009-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primasa sintetiza el cebador de RNA que necesita la DNA polimerasa para empezar; tiene actividad RNA polimerasa.",
+     "preguntas": [
+      "2014-145",
+      "2015-149",
+      "2018-129",
+      "2025-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fragmentos de Okazaki son trozos de DNA intermediarios en la síntesis de la hebra rezagada.",
+     "preguntas": [
+      "2009-204",
+      "2018-148",
+      "2026-136"
+     ],
+     "nota": "En 2018-148 se habla de replicar «en sentido 3’-5’»: es el avance global de la hebra; cada fragmento se sintetiza de 5’ a 3’."
+    },
+    {
+     "texto": "La DNA ligasa une los fragmentos de Okazaki y deja continua la hebra rezagada.",
+     "preguntas": [
+      "2025-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la traslación de mella se eliminan nucleótidos del extremo 5’ de un fragmento de Okazaki mientras se añaden al extremo 3’ del anterior.",
+     "preguntas": [
+      "2011-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En E. coli, la DNA polimerasa I tiene baja procesividad y baja velocidad de síntesis.",
+     "preguntas": [
+      "2015-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PCNA aumenta la capacidad de la DNA polimerasa eucariota para replicar fragmentos largos.",
+     "preguntas": [
+      "2014-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ORC, complejo de seis proteínas, participa en la replicación de los genes eucariotas reconociendo el origen.",
+     "preguntas": [
+      "2015-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de la síntesis",
+     "puntos": [
+      "Toda DNA polimerasa añade nucleótidos al extremo 3’-OH: la cadena crece de 5’ a 3’ y el molde se lee de 3’ a 5’.",
+      "Necesita molde, cebador, los cuatro dNTP y Mg2+.",
+      "Un nucleótido sin OH en 3’ corta el crecimiento de la cadena: es la base de la secuenciación de Sanger y de antivirales como el aciclovir trifosfato o la zidovudina.",
+      "Trampa FIR: es el OH en 3’, no en 2’, el que hace falta para alargar la cadena."
+     ]
+    },
+    {
+     "titulo": "El inicio",
+     "puntos": [
+      "En E. coli hay un origen, oriC, que reconoce la proteína DnaA; DnaB es la helicasa y DnaG, la primasa.",
+      "El primosoma es el complejo que reúne helicasa y primasa.",
+      "En eucariotas hay muchos orígenes; ORC, con Cdc6 y Cdt1, carga la helicasa MCM en G1."
+     ]
+    },
+    {
+     "titulo": "Las dos hebras",
+     "puntos": [
+      "Conductora: síntesis continua hacia la horquilla, con un cebador.",
+      "Rezagada: síntesis discontinua en sentido contrario al avance de la horquilla, con un cebador por fragmento.",
+      "Los fragmentos de Okazaki miden unos 1.000-2.000 nucleótidos en bacterias y unos 100-200 en eucariotas."
+     ]
+    },
+    {
+     "titulo": "Polimerasas de E. coli",
+     "puntos": [
+      "Pol III: la replicativa, rápida y muy procesiva gracias a la pinza beta.",
+      "Pol I: elimina los cebadores con su actividad exonucleasa 5’→3’ y rellena el hueco.",
+      "La exonucleasa 3’→5’ de ambas corrige los errores recién cometidos."
+     ]
+    },
+    {
+     "titulo": "Polimerasas eucariotas",
+     "puntos": [
+      "Alfa, asociada a la primasa, pone el cebador y un tramo corto de DNA.",
+      "Delta sintetiza sobre todo la rezagada; épsilon, la conductora; gamma replica el DNA mitocondrial.",
+      "El PCNA es la pinza deslizante: equivale a la subunidad beta de la Pol III bacteriana.",
+      "La endonucleasa FEN1 y la RNasa H quitan los cebadores."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué la replicación es semiconservativa?",
+     "r": "Cada molécula hija conserva una hebra original."
+    },
+    {
+     "p": "¿Qué enzima separa las dos hebras?",
+     "r": "La helicasa, con gasto de ATP."
+    },
+    {
+     "p": "¿Qué enzima sintetiza el cebador?",
+     "r": "La primasa."
+    },
+    {
+     "p": "¿En qué hebra están los fragmentos de Okazaki?",
+     "r": "En la rezagada."
+    },
+    {
+     "p": "¿Qué enzima une los fragmentos de Okazaki?",
+     "r": "La DNA ligasa."
+    },
+    {
+     "p": "¿Qué hacen las proteínas SSB?",
+     "r": "Impiden que se renaturalice el DNA de cadena sencilla."
+    },
+    {
+     "p": "¿Qué función tiene el PCNA?",
+     "r": "Aumenta la procesividad de la DNA polimerasa."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-04",
+   "nombre": "Mutaciones y reparación del DNA",
+   "resumen": "Tipos de mutación y sistemas que corrigen el DNA. El FIR pregunta qué es una mutación sin sentido, qué no es puntual y qué daño corrige cada vía: escisión de bases, de nucleótidos o de emparejamientos erróneos.",
+   "hechos": [
+    {
+     "texto": "Una mutación sin sentido cambia el codón de un aminoácido por uno de terminación.",
+     "preguntas": [
+      "2010-163",
+      "2022-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mutación sin sentido detiene antes de tiempo la traducción y produce una proteína acortada o truncada.",
+     "preguntas": [
+      "2024-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La traslocación no es una mutación puntual; sustitución, inserción y deleción de nucleótidos sí se consideran puntuales en el examen.",
+     "preguntas": [
+      "2018-152",
+      "2023-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reparación por escisión de bases la inicia una DNA glucosilasa, que retira la base dañada.",
+     "preguntas": [
+      "2025-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la reparación por escisión de bases se generan sitios apurínicos o apirimidínicos.",
+     "preguntas": [
+      "2011-161",
+      "2021-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reparación por escisión de nucleótidos (NER) corrige lesiones voluminosas que distorsionan la doble hélice.",
+     "preguntas": [
+      "2024-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reparación de emparejamientos incorrectos (mismatch) corrige los errores de la replicación y actúa después de ella.",
+     "preguntas": [
+      "2020-117",
+      "2022-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema de emparejamientos incorrectos distingue la hebra parental por su grado de metilación.",
+     "preguntas": [
+      "2024-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son sistemas de reparación la escisión de bases, la de nucleótidos y la de pares erróneos; no existe uno de «emparejamientos de la hebra simple».",
+     "preguntas": [
+      "2023-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína RecA bacteriana induce la expresión de los genes SOS.",
+     "preguntas": [
+      "2016-232"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de mutación puntual",
+     "puntos": [
+      "Silenciosa: el codón nuevo codifica el mismo aminoácido.",
+      "De cambio de sentido: codifica otro aminoácido, como la Glu6Val de la beta-globina en la anemia falciforme.",
+      "Sin sentido: aparece un codón UAA, UAG o UGA.",
+      "Inserciones y deleciones que no son múltiplo de tres cambian el marco de lectura."
+     ]
+    },
+    {
+     "titulo": "Otras clasificaciones",
+     "puntos": [
+      "Transición: purina por purina o pirimidina por pirimidina. Transversión: purina por pirimidina o al revés.",
+      "Mutaciones cromosómicas estructurales: deleción, duplicación, inversión y traslocación.",
+      "Numéricas: aneuploidías, como la trisomía 21.",
+      "Trampa FIR: «sin sentido» crea un STOP; «cambio de sentido» cambia el aminoácido."
+     ]
+    },
+    {
+     "titulo": "Escisión de bases (BER)",
+     "puntos": [
+      "Repara bases desaminadas, oxidadas o alquiladas, que apenas deforman la hélice.",
+      "La glucosilasa deja un sitio AP; la endonucleasa AP corta la hebra, la polimerasa rellena y la ligasa sella.",
+      "El uracilo que resulta de desaminar citosina lo elimina la uracilo-DNA glucosilasa."
+     ]
+    },
+    {
+     "titulo": "Escisión de nucleótidos (NER)",
+     "puntos": [
+      "Elimina un fragmento de DNA con la lesión, como los dímeros de pirimidina por luz ultravioleta.",
+      "En E. coli la realizan UvrA, UvrB y UvrC.",
+      "Su defecto hereditario causa xeroderma pigmentoso, con gran riesgo de cáncer de piel."
+     ]
+    },
+    {
+     "titulo": "Emparejamientos incorrectos (MMR)",
+     "puntos": [
+      "En E. coli, MutS detecta el error, MutL conecta y MutH corta la hebra nueva, aún sin metilar.",
+      "La metilasa Dam metila la adenina de las secuencias GATC.",
+      "En humanos, los fallos de MLH1 y MSH2 causan el síndrome de Lynch, con inestabilidad de microsatélites."
+     ]
+    },
+    {
+     "titulo": "Otras vías",
+     "puntos": [
+      "Reversión directa: la fotoliasa rompe los dímeros de pirimidina con luz azul; los mamíferos placentarios carecen de ella.",
+      "Las roturas de doble hebra se reparan por recombinación homóloga o por unión de extremos no homólogos.",
+      "Respuesta SOS: RecA, unida a DNA de cadena sencilla, favorece que el represor LexA se corte y libera los genes SOS.",
+      "Trampa FIR: RecA no fabrica LexA; provoca su autocorte."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué crea una mutación sin sentido?",
+     "r": "Un codón de terminación prematuro."
+    },
+    {
+     "p": "¿Es puntual una traslocación?",
+     "r": "No, es una alteración cromosómica."
+    },
+    {
+     "p": "¿Qué enzima inicia la escisión de bases?",
+     "r": "La DNA glucosilasa."
+    },
+    {
+     "p": "¿Qué sitios se forman en la escisión de bases?",
+     "r": "Apurínicos o apirimidínicos."
+    },
+    {
+     "p": "¿Qué corrige la NER?",
+     "r": "Lesiones voluminosas que deforman la hélice."
+    },
+    {
+     "p": "¿Qué errores corrige el sistema mismatch?",
+     "r": "Los introducidos por la replicación."
+    },
+    {
+     "p": "¿Cómo se reconoce la hebra parental?",
+     "r": "Por su grado de metilación."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-05",
+   "nombre": "Transcripción: RNA polimerasas, promotores e inhibidores",
+   "resumen": "Síntesis de RNA a partir de DNA en bacterias y eucariotas. El FIR pregunta qué fabrica cada RNA polimerasa, para qué sirve el factor sigma y qué fármaco o toxina bloquea la transcripción.",
+   "hechos": [
+    {
+     "texto": "La RNA polimerasa I sintetiza el precursor de los RNA ribosómicos 28S y 18S.",
+     "preguntas": [
+      "2013-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RNA polimerasa II sintetiza los precursores de los RNA mensajeros eucarióticos.",
+     "preguntas": [
+      "2018-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RNA polimerasa III sintetiza los precursores del RNA ribosómico 5S y de los RNA de transferencia.",
+     "preguntas": [
+      "2009-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ninguna RNA polimerasa eucariótica nuclear reconoce los promotores procariotas.",
+     "preguntas": [
+      "2009-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En procariotas basta un factor sigma para que la RNA polimerasa reconozca el promotor, se una a él de forma específica y empiece la transcripción.",
+     "preguntas": [
+      "2013-144",
+      "2025-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caja TATA o la región -10 forma parte de la zona de unión de la RNA polimerasa e interviene en el inicio de la transcripción.",
+     "preguntas": [
+      "2013-142"
+     ],
+     "nota": "Matiz: la región -10 o caja de Pribnow es bacteriana; la caja TATA eucariota se sitúa hacia -25 o -30."
+    },
+    {
+     "texto": "El factor TFIIH fosforila un dominio de la RNA polimerasa II para que comience la transcripción.",
+     "preguntas": [
+      "2016-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Durante la transcripción se forma un híbrido RNA-DNA de unos 8-10 pares de bases.",
+     "preguntas": [
+      "2009-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al transcribir el molde AGGCCTTTACGC se obtiene UCCGGAAAUGCG, con cada base emparejada y U en lugar de T.",
+     "preguntas": [
+      "2015-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actinomicina D inhibe la transcripción de procariotas y de eucariotas.",
+     "preguntas": [
+      "2015-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cordicepina es un inhibidor de la transcripción análogo de la adenosina.",
+     "preguntas": [
+      "2013-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polinucleótido fosforilasa se utilizó para deducir el código genético; forma RNA sin necesidad de molde.",
+     "preguntas": [
+      "2011-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los virus RNA de polaridad positiva hacen una copia negativa que sirve para copiar su genoma y para producir RNA mensajero.",
+     "preguntas": [
+      "2026-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las RNA polimerasas",
+     "puntos": [
+      "En bacterias hay una sola, con núcleo de dos alfa, beta, beta’ y omega; al añadirse sigma forma la holoenzima.",
+      "No necesitan cebador y sintetizan de 5’ a 3’, leyendo el molde de 3’ a 5’.",
+      "La RNA polimerasa II también produce microRNA y la mayoría de los snRNA.",
+      "Trampa FIR: I hace los rRNA grandes, II los mensajeros y III el rRNA 5S y los tRNA."
+     ]
+    },
+    {
+     "titulo": "El promotor",
+     "puntos": [
+      "Bacterias: cajas -35 (TTGACA) y -10 o de Pribnow (TATAAT).",
+      "Eucariotas: caja TATA, iniciador y otros elementos; no todos los genes tienen TATA.",
+      "TBP, parte de TFIID, se une a la caja TATA y dobla el DNA."
+     ]
+    },
+    {
+     "titulo": "Inicio en eucariotas",
+     "puntos": [
+      "La RNA polimerasa II necesita los factores generales TFIIA, B, D, E, F y H.",
+      "TFIIH es helicasa y quinasa: abre el promotor y fosforila el dominio carboxiterminal (CTD).",
+      "El CTD fosforilado atrae las enzimas que maduran el mRNA."
+     ]
+    },
+    {
+     "titulo": "Elongación y final",
+     "puntos": [
+      "Sigma se suelta poco después del inicio y se reutiliza.",
+      "En bacterias la terminación puede ser intrínseca, por una horquilla rica en GC seguida de varias U, o depender de la proteína rho.",
+      "En la hebra molde el mensaje es complementario; la hebra codificante coincide con el RNA, salvo T por U."
+     ]
+    },
+    {
+     "titulo": "Inhibidores",
+     "puntos": [
+      "Rifampicina: se une a la subunidad beta de la RNA polimerasa bacteriana y bloquea el inicio.",
+      "Alfa-amanitina: inhibe sobre todo la RNA polimerasa II eucariota.",
+      "Actinomicina D o dactinomicina: se intercala en el DNA y frena el avance de cualquier RNA polimerasa.",
+      "Cordicepina: es 3’-desoxiadenosina; al faltarle el OH en 3’, termina la cadena.",
+      "Trampa FIR: el cloranfenicol inhibe la traducción y la ciprofloxacina, la girasa; ninguno inhibe la RNA polimerasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sintetiza la RNA polimerasa III?",
+     "r": "El rRNA 5S y los tRNA."
+    },
+    {
+     "p": "¿Qué sintetiza la RNA polimerasa I?",
+     "r": "El precursor de los rRNA 28S y 18S."
+    },
+    {
+     "p": "¿Para qué sirve el factor sigma?",
+     "r": "Para que la RNA polimerasa bacteriana reconozca el promotor."
+    },
+    {
+     "p": "¿Qué hace TFIIH?",
+     "r": "Fosforila la RNA polimerasa II para iniciar la transcripción."
+    },
+    {
+     "p": "¿Qué inhibe la transcripción en procariotas y eucariotas?",
+     "r": "La actinomicina D."
+    },
+    {
+     "p": "¿De qué es análogo la cordicepina?",
+     "r": "De la adenosina."
+    },
+    {
+     "p": "¿Cuánto mide el híbrido RNA-DNA de la transcripción?",
+     "r": "Unos 8-10 pares de bases."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-06",
+   "nombre": "Regulación de la expresión génica y epigenética",
+   "resumen": "Cómo se enciende o se apaga un gen: operones, factores de transcripción, marcas de la cromatina y RNA de interferencia. El FIR pregunta la acetilación de histonas, la metilación del DNA y el operón lac.",
+   "hechos": [
+    {
+     "texto": "La expresión del operón lac requiere lactosa y AMPc.",
+     "preguntas": [
+      "2016-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un represor unido a su molécula correpresora disminuye mucho la transcripción de un gen.",
+     "preguntas": [
+      "2014-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atenuación no existe en eucariotas porque sus ribosomas nunca están en contacto con los mRNA nacientes: transcripción y traducción están separadas.",
+     "preguntas": [
+      "2010-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores de transcripción se unen al DNA.",
+     "preguntas": [
+      "2014-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cremallera de leucinas es un dominio de interacción proteína-proteína de proteínas reguladoras de la expresión.",
+     "preguntas": [
+      "2016-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los elementos de respuesta a hormonas esteroideas son secuencias de DNA que, al unirse el complejo hormona-receptor, alteran la transcripción.",
+     "preguntas": [
+      "2021-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eucromatina se asocia a regiones transcripcionalmente activas y la heterocromatina, a regiones inactivas.",
+     "preguntas": [
+      "2025-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetilación de las histonas reduce su afinidad por el DNA y facilita la transcripción.",
+     "preguntas": [
+      "2014-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las desacetilasas de histonas (HDAC) favorecen el fin de la transcripción y el silenciamiento génico.",
+     "preguntas": [
+      "2015-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metilación de las bases del DNA lo inactiva para la transcripción.",
+     "preguntas": [
+      "2016-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La impronta genómica es la supresión de la expresión de uno de los dos alelos según venga de la madre o del padre.",
+     "preguntas": [
+      "2024-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epigenómica estudia las modificaciones covalentes del DNA y las histonas y su influencia en la expresión génica.",
+     "preguntas": [
+      "2026-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo RISC participa en el silenciamiento tanto por siRNA como por microRNA.",
+     "preguntas": [
+      "2015-148"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El operón lac",
+     "puntos": [
+      "Los genes lacZ, lacY y lacA codifican beta-galactosidasa, permeasa y transacetilasa, y se transcriben juntos.",
+      "El inductor natural es la alolactosa, que forma la beta-galactosidasa a partir de lactosa y que suelta al represor del operador.",
+      "Si falta glucosa sube el AMPc, que se une a la proteína CAP y activa el promotor.",
+      "Trampa FIR: hay expresión alta con lactosa presente y glucosa ausente; el mensajero es AMPc, no GMPc."
+     ]
+    },
+    {
+     "titulo": "El operón trp",
+     "puntos": [
+      "Es represible: el triptófano actúa como correpresor.",
+      "Además se regula por atenuación, que depende de que un ribosoma traduzca el mRNA mientras se sintetiza.",
+      "Con mucho triptófano se forma la horquilla terminadora y la transcripción se detiene."
+     ]
+    },
+    {
+     "titulo": "Factores de transcripción",
+     "puntos": [
+      "Tienen un dominio de unión al DNA y otro de activación o represión.",
+      "Motivos frecuentes: hélice-giro-hélice, dedos de zinc, cremallera de leucinas y hélice-bucle-hélice.",
+      "La cremallera de leucinas permite la dimerización; la región básica contigua es la que toca el DNA.",
+      "Los receptores de esteroides son factores de transcripción con dedos de zinc."
+     ]
+    },
+    {
+     "titulo": "Marcas epigenéticas",
+     "puntos": [
+      "Las acetiltransferasas (HAT) acetilan lisinas de las histonas y neutralizan su carga positiva; las HDAC lo revierten.",
+      "El DNA de mamíferos se metila sobre todo en la citosina de los dinucleótidos CpG, por acción de las DNMT.",
+      "La metilación de histonas activa o reprime según el residuo: H3K4 activa; H3K9 y H3K27 reprimen.",
+      "Azacitidina y decitabina inhiben las DNMT; vorinostat y panobinostat, las HDAC."
+     ]
+    },
+    {
+     "titulo": "Impronta genómica",
+     "puntos": [
+      "La marca se establece en los gametos y depende del sexo del progenitor.",
+      "En la región 15q11-q13, la pérdida de la copia paterna causa Prader-Willi y la de la materna, Angelman.",
+      "Trampa FIR: aneuploidía es un número anormal de cromosomas; no tiene que ver con silenciar un alelo."
+     ]
+    },
+    {
+     "titulo": "RNA de interferencia",
+     "puntos": [
+      "Dicer, una ribonucleasa de tipo III, corta el RNA de doble cadena en fragmentos de unos 21-23 nucleótidos.",
+      "RISC conserva la hebra guía y, con una proteína Argonauta, localiza el mRNA diana.",
+      "Los siRNA suelen cortar un mRNA totalmente complementario; los microRNA frenan la traducción o desestabilizan el mRNA.",
+      "Hay medicamentos siRNA: patisirán, inclisirán o givosirán."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué necesita el operón lac para expresarse?",
+     "r": "Lactosa y AMPc."
+    },
+    {
+     "p": "¿Qué provoca la acetilación de histonas?",
+     "r": "Menor afinidad por el DNA y más transcripción."
+    },
+    {
+     "p": "¿Qué efecto tiene metilar el DNA?",
+     "r": "Lo inactiva para la transcripción."
+    },
+    {
+     "p": "¿Para qué sirve la cremallera de leucinas?",
+     "r": "Para la interacción entre proteínas reguladoras."
+    },
+    {
+     "p": "¿Qué es la impronta genómica?",
+     "r": "El silenciamiento de un alelo según el progenitor de origen."
+    },
+    {
+     "p": "¿Por qué no hay atenuación en eucariotas?",
+     "r": "Porque el ribosoma no toca el mRNA naciente."
+    },
+    {
+     "p": "¿En qué mecanismos participa RISC?",
+     "r": "En el de los siRNA y el de los microRNA."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-07",
+   "nombre": "Maduración del RNA",
+   "resumen": "Cambios que sufre el RNA tras la transcripción: caperuza 5’, corte y empalme, cola poli(A) y edición. El FIR pregunta la función de cada modificación y por qué un gen puede dar varias proteínas.",
+   "hechos": [
+    {
+     "texto": "El RNA heterogéneo nuclear o pre-mRNA tiene caperuza, cola de poliadenilato e intrones.",
+     "preguntas": [
+      "2012-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caperuza del extremo 5’ protege al mRNA eucariota de las ribonucleasas.",
+     "preguntas": [
+      "2026-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caperuza 5’ sirve para identificar el sitio de inicio de la traducción en eucariotas.",
+     "preguntas": [
+      "2009-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la formación de la caperuza intervienen fosfatasa, guanililtransferasa y metilasa, pero no topoisomerasa.",
+     "preguntas": [
+      "2024-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El corte y empalme es un proceso postranscripcional que elimina los intrones del transcrito primario.",
+     "preguntas": [
+      "2024-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espliceosoma aproxima los puntos de corte y empalme y facilita la maduración del precursor del mRNA.",
+     "preguntas": [
+      "2015-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El corte y empalme alternativo permite que un solo gen dé varias proteínas distintas.",
+     "preguntas": [
+      "2009-199",
+      "2015-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La poliadenilación es la adición de nucleótidos de adenina al extremo 3’ del RNA mensajero; la cola poli(A) es propia del mRNA maduro.",
+     "preguntas": [
+      "2016-148",
+      "2026-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La señal de poliadenilación es una secuencia del RNA mensajero que indica dónde colocar la cola poli(A).",
+     "preguntas": [
+      "2012-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mRNA maduro sale del núcleo por los poros de la membrana nuclear.",
+     "preguntas": [
+      "2011-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tRNA de eucariotas contienen intrones en sus precursores.",
+     "preguntas": [
+      "2010-166"
+     ],
+     "nota": "Matiz: solo algunos genes de tRNA los tienen, y se eliminan al madurar."
+    },
+    {
+     "texto": "En la maduración del tRNA eucariota se añade la secuencia CCA, donde se carga el aminoácido.",
+     "preguntas": [
+      "2015-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las dos isoformas de la apolipoproteína B se forman por edición del mRNA: se desamina una citosina.",
+     "preguntas": [
+      "2026-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ribozimas son moléculas de RNA con actividad catalítica.",
+     "preguntas": [
+      "2011-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "La caperuza 5’",
+     "puntos": [
+      "Es una 7-metilguanosina unida por un enlace trifosfato 5’-5’.",
+      "Se añade al poco de empezar la transcripción.",
+      "La reconoce el factor eIF4E, que ayuda a reclutar la subunidad ribosómica pequeña.",
+      "Trampa FIR: también favorece el empalme y la exportación, pero la respuesta oficial es la protección frente a ribonucleasas."
+     ]
+    },
+    {
+     "titulo": "El corte y empalme",
+     "puntos": [
+      "El espliceosoma está formado por snRNP: U1, U2, U4, U5 y U6.",
+      "Son dos transesterificaciones, y el intrón sale en forma de lazo.",
+      "Los intrones de los grupos I y II pueden eliminarse solos: son ribozimas.",
+      "El anticuerpo anti-Sm del lupus reconoce proteínas de estas partículas."
+     ]
+    },
+    {
+     "titulo": "La cola poli(A)",
+     "puntos": [
+      "La señal más habitual es AAUAAA, situada poco antes del punto de corte.",
+      "La poli(A) polimerasa añade adeninas sin necesitar molde.",
+      "Alarga la vida del mRNA y favorece su traducción.",
+      "Los mRNA de histonas dependientes de la replicación no llevan cola poli(A)."
+     ]
+    },
+    {
+     "titulo": "Maduración del tRNA",
+     "puntos": [
+      "La RNasa P, un ribozima, corta el extremo 5’.",
+      "Se añade CCA en 3’, se quitan los intrones y se modifican muchas bases, como la pseudouridina.",
+      "Trampa FIR: el tRNA lleva el anticodón; el codón está en el mRNA."
+     ]
+    },
+    {
+     "titulo": "Edición del RNA",
+     "puntos": [
+      "En el hígado se produce apoB-100, la proteína completa.",
+      "En el intestino, la desaminación de una citosina da uracilo y crea un codón UAA: resulta la apoB-48.",
+      "La apoB-100 está en las VLDL y LDL; la apoB-48, en los quilomicrones.",
+      "Trampa FIR: no es empalme alternativo, aunque salgan dos proteínas de un gen."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué protege la caperuza 5’ al mRNA?",
+     "r": "De las ribonucleasas."
+    },
+    {
+     "p": "¿Qué elimina el corte y empalme?",
+     "r": "Los intrones."
+    },
+    {
+     "p": "¿Cómo da un gen varias proteínas?",
+     "r": "Por corte y empalme alternativo."
+    },
+    {
+     "p": "¿Dónde se añade la cola poli(A)?",
+     "r": "En el extremo 3’ del mRNA."
+    },
+    {
+     "p": "¿Qué secuencia se añade al tRNA para cargar el aminoácido?",
+     "r": "CCA."
+    },
+    {
+     "p": "¿Cómo se originan las isoformas de la apoB?",
+     "r": "Por edición del mRNA."
+    },
+    {
+     "p": "¿Qué es un ribozima?",
+     "r": "Un RNA con actividad catalítica."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-08",
+   "nombre": "Código genético, tRNA y aminoacil-tRNA sintetasas",
+   "resumen": "Reglas del código genético y carga de los aminoácidos en su tRNA. El FIR repite qué significa «degenerado», cuál es el codón de inicio y qué hacen las aminoacil-tRNA sintetasas.",
+   "hechos": [
+    {
+     "texto": "El código genético es degenerado porque un aminoácido puede estar codificado por más de un codón.",
+     "preguntas": [
+      "2017-148",
+      "2020-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El código genético es universal: por eso una bacteria con DNA humano puede sintetizar una proteína humana.",
+     "preguntas": [
+      "2015-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "AUG es el codón de inicio de la traducción en eucariotas.",
+     "preguntas": [
+      "2018-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tRNA transfiere los aminoácidos al ribosoma durante la síntesis de proteínas.",
+     "preguntas": [
+      "2018-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la traducción se aparean las bases del mRNA con las del tRNA.",
+     "preguntas": [
+      "2015-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las aminoacil-tRNA sintetasas unen covalentemente cada aminoácido con su tRNA apropiado e intervienen así en la síntesis de proteínas.",
+     "preguntas": [
+      "2017-142",
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las aminoacil-tRNA sintetasas tienen capacidad de corrección: pueden eliminar un aminoácido mal unido.",
+     "preguntas": [
+      "2013-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aminoácido erróneo ya incorporado a la cadena en el ribosoma no se puede eliminar.",
+     "preguntas": [
+      "2014-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Propiedades del código",
+     "puntos": [
+      "Hay 64 codones: 61 codifican aminoácidos y tres son de terminación.",
+      "No tiene comas ni solapamiento: se lee de tres en tres desde el codón de inicio.",
+      "Metionina y triptófano tienen un solo codón; leucina, serina y arginina tienen seis.",
+      "Trampa FIR: degenerado no es ambiguo; cada codón significa un solo aminoácido."
+     ]
+    },
+    {
+     "titulo": "Excepciones a la universalidad",
+     "puntos": [
+      "En la mitocondria humana, UGA codifica triptófano y AUA, metionina.",
+      "UGA puede codificar selenocisteína si el mRNA lleva la señal SECIS.",
+      "Son desviaciones menores: se sigue diciendo que el código es universal."
+     ]
+    },
+    {
+     "titulo": "El tRNA",
+     "puntos": [
+      "Su estructura secundaria es una hoja de trébol y la terciaria tiene forma de L.",
+      "El aminoácido se une al extremo 3’, que acaba en CCA.",
+      "El anticodón se aparea con el codón de forma antiparalela.",
+      "El balanceo de la tercera base del codón permite que un tRNA lea varios codones; la inosina facilita ese apareamiento."
+     ]
+    },
+    {
+     "titulo": "Las aminoacil-tRNA sintetasas",
+     "puntos": [
+      "Hay, en general, una por cada aminoácido.",
+      "Primero activan el aminoácido con ATP y forman aminoacil-AMP; después lo pasan al tRNA.",
+      "Se consumen dos enlaces de alta energía, porque se liberan AMP y pirofosfato.",
+      "De ellas depende la fidelidad: el ribosoma comprueba el apareamiento codón-anticodón, no el aminoácido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué significa que el código es degenerado?",
+     "r": "Que un aminoácido puede tener varios codones."
+    },
+    {
+     "p": "¿Cuál es el codón de inicio?",
+     "r": "AUG."
+    },
+    {
+     "p": "¿Qué hace el tRNA?",
+     "r": "Lleva los aminoácidos al ribosoma."
+    },
+    {
+     "p": "¿Qué hacen las aminoacil-tRNA sintetasas?",
+     "r": "Unen cada aminoácido a su tRNA."
+    },
+    {
+     "p": "¿Se puede corregir un aminoácido ya incorporado en el ribosoma?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué demuestra que una bacteria fabrique una proteína humana?",
+     "r": "Que el código genético es universal."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-09",
+   "nombre": "Ribosoma, traducción y destino de las proteínas",
+   "resumen": "Etapas de la traducción en bacterias y eucariotas, y modificaciones posteriores de la proteína. El FIR pregunta los sitios del ribosoma, la secuencia de Shine-Dalgarno, los factores de liberación y, en 2026, la prenilación y el anclaje GPI.",
+   "hechos": [
+    {
+     "texto": "La traducción es la síntesis de proteínas: el ribosoma se une al mRNA, el anticodón del tRNA se empareja con el codón y se añade un aminoácido.",
+     "preguntas": [
+      "2020-118",
+      "2025-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ribosomas eucarióticos contienen la subunidad 40S.",
+     "preguntas": [
+      "2011-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ribosoma tiene tres sitios para el tRNA: A de aminoacilo, P de peptidilo y E de salida.",
+     "preguntas": [
+      "2015-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secuencia de Shine-Dalgarno del mRNA de E. coli es complementaria del extremo 3’ del RNA ribosómico y permite elegir el codón de inicio.",
+     "preguntas": [
+      "2009-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer aminoácido de las proteínas humanas es la metionina.",
+     "preguntas": [
+      "2011-174"
+     ],
+     "nota": "Matiz: es el primero que se incorpora; a menudo se elimina después."
+    },
+    {
+     "texto": "Los enlaces peptídicos se forman en la fase de elongación.",
+     "preguntas": [
+      "2016-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La peptidil transferasa es un ribozima.",
+     "preguntas": [
+      "2013-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En eucariotas, un solo factor, eRF1, reconoce los tres codones de parada; no hacen falta dos factores de reconocimiento, como en bacterias.",
+     "preguntas": [
+      "2010-162",
+      "2026-138"
+     ],
+     "nota": "Discutible en 2026-138: con eRF1 colabora eRF3, una GTPasa, por lo que muchos textos hablan de dos factores."
+    },
+    {
+     "texto": "Los mRNA policistrónicos se encuentran en procariotas y virus, pero no en eucariotas.",
+     "preguntas": [
+      "2023-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las secuencias de localización nuclear pueden estar en cualquier posición de la secuencia primaria de la proteína.",
+     "preguntas": [
+      "2016-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una proteína puede prenilarse si tiene una cisteína a cuatro residuos del final, como en -Cys-Ala-Leu-Leu (motivo CaaX).",
+     "preguntas": [
+      "2026-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anclaje GPI tiene una parte oligosacarídica con tres residuos de manosa y uno de glucosamina.",
+     "preguntas": [
+      "2026-131"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El ribosoma",
+     "puntos": [
+      "Bacterias: 70S, con subunidades 30S (rRNA 16S) y 50S (rRNA 23S y 5S).",
+      "Eucariotas: 80S, con subunidades 40S (rRNA 18S) y 60S (rRNA 28S, 5,8S y 5S).",
+      "El centro peptidil transferasa está en el rRNA 23S bacteriano o 28S eucariota.",
+      "Trampa FIR: 80S es el ribosoma completo, no una subunidad."
+     ]
+    },
+    {
+     "titulo": "Inicio",
+     "puntos": [
+      "Bacterias: la Shine-Dalgarno se aparea con el rRNA 16S y se empieza con formilmetionina.",
+      "Eucariotas: la subunidad 40S entra por la caperuza 5’ y busca el primer AUG en un contexto Kozak favorable.",
+      "El tRNA iniciador ocupa directamente el sitio P."
+     ]
+    },
+    {
+     "titulo": "Elongación",
+     "puntos": [
+      "El aminoacil-tRNA entra en el sitio A llevado por EF-Tu en bacterias o eEF1A en eucariotas, con gasto de GTP.",
+      "El péptido pasa al aminoácido del sitio A y se forma el enlace.",
+      "EF-G o eEF2 mueve el ribosoma un codón: es la translocación.",
+      "La toxina diftérica inactiva eEF2 por ADP-ribosilación."
+     ]
+    },
+    {
+     "titulo": "Terminación",
+     "puntos": [
+      "Los codones de parada son UAA, UAG y UGA; ningún tRNA normal los lee.",
+      "En bacterias, RF1 reconoce UAA y UAG; RF2, UAA y UGA.",
+      "El factor de liberación provoca la hidrólisis del enlace entre el péptido y el tRNA."
+     ]
+    },
+    {
+     "titulo": "Lípidos que anclan proteínas",
+     "puntos": [
+      "Prenilación: unión de farnesilo o geranilgeranilo a la cisteína de un motivo CaaX del extremo C-terminal, como en Ras.",
+      "Miristoilación: en una glicina N-terminal. Palmitoilación: en cisteínas y reversible.",
+      "GPI: se une al extremo C-terminal y deja la proteína en la cara externa de la membrana de células eucariotas.",
+      "El defecto adquirido de anclaje GPI en células sanguíneas causa la hemoglobinuria paroxística nocturna."
+     ]
+    },
+    {
+     "titulo": "Señales de destino",
+     "puntos": [
+      "Secuencia de localización nuclear: rica en lisina y arginina; no se elimina tras el transporte.",
+      "Péptido señal: extremo N-terminal; lleva al retículo endoplásmico.",
+      "La importina reconoce la señal nuclear y Ran-GTP libera la carga dentro del núcleo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tres sitios tiene el ribosoma?",
+     "r": "A, P y E."
+    },
+    {
+     "p": "¿Qué subunidad pequeña tienen los eucariotas?",
+     "r": "La 40S."
+    },
+    {
+     "p": "¿Para qué sirve la secuencia de Shine-Dalgarno?",
+     "r": "Para colocar el codón de inicio en el ribosoma bacteriano."
+    },
+    {
+     "p": "¿En qué fase se forman los enlaces peptídicos?",
+     "r": "En la elongación."
+    },
+    {
+     "p": "¿Qué naturaleza tiene la peptidil transferasa?",
+     "r": "Es un ribozima."
+    },
+    {
+     "p": "¿Qué factor reconoce los codones de parada en eucariotas?",
+     "r": "eRF1."
+    },
+    {
+     "p": "¿Dónde está la cisteína que se prenila?",
+     "r": "A cuatro residuos del extremo C-terminal."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-10",
+   "nombre": "Enzimas de restricción, DNA recombinante y clonación",
+   "resumen": "Herramientas para cortar, unir y copiar DNA en una célula huésped. El FIR pregunta dónde cortan las enzimas de restricción, qué extremos dejan y qué vectores se usan y con qué capacidad.",
+   "hechos": [
+    {
+     "texto": "Las endonucleasas de restricción reconocen y cortan secuencias palindrómicas del DNA.",
+     "preguntas": [
+      "2011-162",
+      "2012-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enzimas de restricción rompen los enlaces fosfodiéster de las dos hebras del DNA, no solo de una.",
+     "preguntas": [
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la enzima, los extremos resultantes pueden ser romos o cohesivos.",
+     "preguntas": [
+      "2023-133",
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enzimas de restricción sí se emplean en la clonación: su corte en secuencias específicas las hace adecuadas para fabricar DNA recombinante.",
+     "preguntas": [
+      "2012-201",
+      "2023-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metilación de las bases impide que se una la enzima de restricción; así la bacteria no hidroliza su propio DNA.",
+     "preguntas": [
+      "2017-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clonación molecular consiste en aislar un fragmento de DNA e introducirlo en un vector de clonación para estudiarlo.",
+     "preguntas": [
+      "2019-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pueden usarse como vectores de clonación plásmidos, fagos y cromosomas de levadura.",
+     "preguntas": [
+      "2012-197",
+      "2022-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cromosomas artificiales de levadura (YAC) son los vectores de clonación con mayor capacidad.",
+     "preguntas": [
+      "2021-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un plásmido necesita un origen de replicación para replicarse de forma autónoma en la célula huésped.",
+     "preguntas": [
+      "2025-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la PCR-RFLP de la leptina con HhaI (diana GCG^C), el alelo G se reconoce por el patrón de bandas de corte; en la imagen oficial estaba en las calles 3 y 4.",
+     "preguntas": [
+      "2025-146"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las enzimas de restricción",
+     "puntos": [
+      "Son defensas bacterianas frente a DNA extraño, como el de los fagos.",
+      "Las de tipo II cortan en su diana o muy cerca y no gastan ATP; son las usadas en el laboratorio.",
+      "Su nombre viene de la bacteria: EcoRI procede de E. coli.",
+      "Las dianas suelen tener de cuatro a ocho pares de bases."
+     ]
+    },
+    {
+     "titulo": "Los extremos",
+     "puntos": [
+      "Cohesivos: con bases desapareadas, como los de EcoRI; se unen con facilidad a otros iguales.",
+      "Romos: sin bases desapareadas, como los de SmaI; se ligan peor.",
+      "Isoesquizómeros: enzimas distintas que reconocen la misma secuencia.",
+      "Trampa FIR: el extremo sin bases desapareadas es el romo, no el cohesivo."
+     ]
+    },
+    {
+     "titulo": "Pasos de una clonación",
+     "puntos": [
+      "Cortar vector e inserto con enzimas compatibles.",
+      "Unirlos con DNA ligasa.",
+      "Introducir el DNA recombinante en la célula huésped.",
+      "Seleccionar los clones, por ejemplo con un gen de resistencia a un antibiótico."
+     ]
+    },
+    {
+     "titulo": "Los vectores",
+     "puntos": [
+      "Plásmido: hasta unas 10 kilobases. Cósmido: unas 45 kilobases.",
+      "BAC: hasta unas 300 kilobases. YAC: hasta unas 1.000 kilobases o más.",
+      "Un vector de expresión añade promotor y sitio de unión al ribosoma para fabricar la proteína."
+     ]
+    },
+    {
+     "titulo": "Entrada del DNA en la célula",
+     "puntos": [
+      "Transformación: entrada de DNA libre en bacterias. Transducción: mediante un virus.",
+      "Transfección: introducción de DNA en células eucariotas.",
+      "Trampa FIR: la opción que cambia transformación por transfección es falsa."
+     ]
+    },
+    {
+     "titulo": "La técnica RFLP",
+     "puntos": [
+      "Se amplifica por PCR la zona del polimorfismo y se digiere con la enzima.",
+      "Si el alelo conserva la diana, el fragmento se corta y aparecen bandas más pequeñas; si la pierde, queda entero.",
+      "Un heterocigoto muestra a la vez la banda entera y las cortadas.",
+      "HhaI corta en GCGC: el cambio de G por A en la diana impide el corte."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué secuencias reconocen las enzimas de restricción?",
+     "r": "Secuencias palindrómicas de DNA."
+    },
+    {
+     "p": "¿Cuántas hebras cortan las enzimas de restricción?",
+     "r": "Las dos."
+    },
+    {
+     "p": "¿Qué extremos pueden dejar?",
+     "r": "Romos o cohesivos."
+    },
+    {
+     "p": "¿Cómo protege la bacteria su propio DNA?",
+     "r": "Metilando sus bases."
+    },
+    {
+     "p": "¿Qué vector admite los insertos más grandes?",
+     "r": "El YAC."
+    },
+    {
+     "p": "¿Qué necesita un plásmido para replicarse solo?",
+     "r": "Un origen de replicación."
+    },
+    {
+     "p": "¿Qué es la clonación molecular?",
+     "r": "Aislar un fragmento de DNA e introducirlo en un vector."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-11",
+   "nombre": "Técnicas de análisis: PCR, blots e hibridación",
+   "resumen": "Métodos para amplificar, detectar y localizar ácidos nucleicos y proteínas. El FIR pregunta en qué consiste la PCR y qué molécula detecta cada técnica.",
+   "hechos": [
+    {
+     "texto": "La PCR es una técnica de amplificación in vitro que genera múltiples copias de una secuencia específica de DNA.",
+     "preguntas": [
+      "2018-149",
+      "2021-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PCR necesita dos oligonucleótidos cebadores de DNA, cada uno complementario de una de las cadenas; no necesita un RNA complementario.",
+     "preguntas": [
+      "2026-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PCR emplea una DNA polimerasa termorresistente y calienta el DNA hasta separar sus dos cadenas.",
+     "preguntas": [
+      "2026-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transcriptasa inversa permite obtener cDNA a partir de mRNA.",
+     "preguntas": [
+      "2017-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Northern blot sirve para identificar RNA.",
+     "preguntas": [
+      "2009-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunoprecipitación de la cromatina (ChIP) analiza los sitios de unión de proteínas al DNA.",
+     "preguntas": [
+      "2014-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hibridación in situ fluorescente (FISH) puede combinar cultivo celular y microscopía.",
+     "preguntas": [
+      "2024-136"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El ciclo de la PCR",
+     "puntos": [
+      "Desnaturalización a unos 95 °C: se separan las cadenas.",
+      "Hibridación a unos 50-65 °C: se unen los cebadores.",
+      "Extensión a unos 72 °C: la polimerasa Taq copia.",
+      "En teoría, cada ciclo duplica el DNA: tras n ciclos hay 2 elevado a n copias."
+     ]
+    },
+    {
+     "titulo": "Variantes de la PCR",
+     "puntos": [
+      "RT-PCR: parte de RNA, que se pasa antes a cDNA.",
+      "qPCR o en tiempo real: mide la fluorescencia en cada ciclo; cuanto menor es el Ct, más molde había.",
+      "PCR digital: reparte la muestra en miles de microrreacciones y permite cuantificar sin curva patrón.",
+      "Trampa FIR: RT puede significar transcriptasa inversa o tiempo real; léelo en su contexto."
+     ]
+    },
+    {
+     "titulo": "Los blots",
+     "puntos": [
+      "Southern: DNA con sonda de ácido nucleico.",
+      "Northern: RNA con sonda de ácido nucleico.",
+      "Western: proteínas con anticuerpos.",
+      "Todos separan por electroforesis y transfieren a una membrana."
+     ]
+    },
+    {
+     "titulo": "Hibridación y secuenciación",
+     "puntos": [
+      "FISH: sondas fluorescentes sobre cromosomas o células; detecta traslocaciones y aneuploidías.",
+      "Micromatrices: miles de sondas fijas para estudiar expresión o variantes.",
+      "Sanger: dideoxinucleótidos que terminan la cadena. Secuenciación masiva: millones de fragmentos en paralelo."
+     ]
+    },
+    {
+     "titulo": "Técnicas de cromatina y edición",
+     "puntos": [
+      "ChIP: se fija la proteína al DNA, se fragmenta, se precipita con un anticuerpo y se analiza el DNA.",
+      "El ensayo de retardo en gel (EMSA) detecta la unión de una proteína a un fragmento de DNA.",
+      "CRISPR-Cas9: un RNA guía lleva la nucleasa Cas9 a una secuencia del DNA y la corta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Casgevy (exagamglogén autotemcel) es el primer medicamento con edición CRISPR/Cas9 autorizado en la UE; se indica desde los 12 años en beta-talasemia dependiente de transfusiones y anemia falciforme grave.",
+     "fuente": "EMA 2024 · First gene editing therapy to treat beta thalassemia and severe sickle cell disease",
+     "url": "https://www.ema.europa.eu/en/news/first-gene-editing-therapy-treat-beta-thalassemia-and-severe-sickle-cell-disease",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Para qué sirve la PCR?",
+     "r": "Para amplificar in vitro una secuencia de DNA."
+    },
+    {
+     "p": "¿Qué cebadores usa la PCR?",
+     "r": "Dos oligonucleótidos de DNA, uno por cadena."
+    },
+    {
+     "p": "¿Qué enzima pasa mRNA a cDNA?",
+     "r": "La transcriptasa inversa."
+    },
+    {
+     "p": "¿Qué detecta el Northern blot?",
+     "r": "RNA."
+    },
+    {
+     "p": "¿Qué técnica localiza sitios de unión de proteínas al DNA?",
+     "r": "La inmunoprecipitación de la cromatina."
+    },
+    {
+     "p": "¿Qué combina la FISH?",
+     "r": "Cultivo celular y microscopía."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-12",
+   "nombre": "Enfermedades hereditarias",
+   "resumen": "Gen, proteína y herencia de las enfermedades monogénicas y mitocondriales más preguntadas. El FIR pide emparejar enfermedad y defecto, y reconocer el tipo de transmisión.",
+   "hechos": [
+    {
+     "texto": "La osteogénesis imperfecta se origina por mutaciones en el colágeno de tipo I.",
+     "preguntas": [
+      "2009-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colágeno está implicado en Ehlers-Danlos, Goodpasture y osteogénesis imperfecta, pero no en el síndrome de Kearns-Sayre, que es mitocondrial.",
+     "preguntas": [
+      "2025-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Leigh es una enfermedad mitocondrial.",
+     "preguntas": [
+      "2015-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Zellweger es una alteración de la biogénesis de los peroxisomas.",
+     "preguntas": [
+      "2013-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pérdida de tres genes de la cadena alfa de globina causa la enfermedad por hemoglobina H.",
+     "preguntas": [
+      "2014-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobina H está ligada a la alfa-talasemia.",
+     "preguntas": [
+      "2014-076"
+     ],
+     "nota": "Discutible: la pregunta la da como origen, pero la HbH es consecuencia de la falta de cadenas alfa."
+    },
+    {
+     "texto": "La fenilcetonuria, por déficit de fenilalanina hidroxilasa, se transmite de forma autosómica recesiva.",
+     "preguntas": [
+      "2017-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrosis quística se debe a mutaciones en el gen del canal de cloruro CFTR.",
+     "preguntas": [
+      "2019-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia muscular de Duchenne se produce por la carencia de distrofina.",
+     "preguntas": [
+      "2020-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercolesterolemia familiar habitual es autosómica dominante, no recesiva; suele deberse a mutaciones del receptor de LDL.",
+     "preguntas": [
+      "2020-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Fabry es recesiva ligada al cromosoma X, por déficit de alfa-galactosidasa A.",
+     "preguntas": [
+      "2020-065"
+     ],
+     "nota": "Matiz: las mujeres heterocigotas también pueden enfermar, por lo que hoy se evita llamarla recesiva sin más."
+    },
+    {
+     "texto": "La hipertermia maligna se hereda de forma autosómica dominante.",
+     "preguntas": [
+      "2023-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La expansión del triplete CTG en el cromosoma 19 es propia de la distrofia miotónica.",
+     "preguntas": [
+      "2024-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma más frecuente de atrofia muscular espinal es la de tipo 1, presente al nacer o en los primeros años de vida.",
+     "preguntas": [
+      "2025-066"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrones de herencia",
+     "puntos": [
+      "Autosómica dominante: basta un alelo alterado; suele afectar a todas las generaciones.",
+      "Autosómica recesiva: hacen falta dos alelos; dos portadores tienen un 25 % de riesgo en cada embarazo.",
+      "Ligada al X recesiva: afecta sobre todo a varones y nunca pasa de padre a hijo varón.",
+      "Mitocondrial: la transmite la madre a todos sus hijos, con gravedad variable por heteroplasmia."
+     ]
+    },
+    {
+     "titulo": "Alfa-talasemia según genes perdidos",
+     "puntos": [
+      "Un gen: portador silente. Dos: rasgo alfa-talasémico.",
+      "Tres: enfermedad por hemoglobina H, formada por cuatro cadenas beta.",
+      "Cuatro: hidropesía fetal con hemoglobina de Bart, de cuatro cadenas gamma.",
+      "Trampa FIR: la enfermedad de Cooley es la beta-talasemia mayor."
+     ]
+    },
+    {
+     "titulo": "Enfermedades neuromusculares",
+     "puntos": [
+      "Duchenne: ligada al X; la distrofia de Becker es la variante más leve, con distrofina parcialmente funcional.",
+      "Atrofia muscular espinal: autosómica recesiva, por pérdida del gen SMN1 en el cromosoma 5; mueren motoneuronas.",
+      "Distrofia miotónica tipo 1: gen DMPK, autosómica dominante, con anticipación.",
+      "Huntington: expansión CAG en el cromosoma 4.",
+      "Hipertermia maligna: gen RYR1 en la mayoría; la desencadenan anestésicos halogenados y succinilcolina, y se trata con dantroleno."
+     ]
+    },
+    {
+     "titulo": "Hemocromatosis hereditaria",
+     "puntos": [
+      "La forma clásica es autosómica recesiva y se debe al gen HFE, en el cromosoma 6.",
+      "La mutación más importante es C282Y: cisteína 282 por tirosina.",
+      "Se sospecha con ferritina y saturación de transferrina altas y se trata con flebotomías."
+     ]
+    },
+    {
+     "titulo": "Metabolismo y orgánulos",
+     "puntos": [
+      "Hipercolesterolemia familiar: genes LDLR, APOB y PCSK9; sube el colesterol y los triglicéridos suelen ser normales.",
+      "Fabry: enfermedad lisosomal con acúmulo de globotriaosilceramida; daña riñón, corazón y nervio.",
+      "Fibrosis quística: la mutación más frecuente es F508del, y el test clásico es el cloro en sudor.",
+      "Zellweger: mutaciones en genes PEX, con aumento de ácidos grasos de cadena muy larga."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA autorizó Itvisma, la forma intratecal de onasemnogén abeparvovec en dosis única, para la atrofia muscular espinal con mutación bialélica en SMN1 desde los 2 años.",
+     "fuente": "EMA 2026 · Itvisma, EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma",
+     "anio": 2026
+    },
+    {
+     "texto": "La UE denegó en 2025 la autorización de Elevidys (delandistrogén moxeparvovec), terapia génica para Duchenne, porque no se demostró beneficio en el movimiento.",
+     "fuente": "EMA 2025 · Elevidys, EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elevidys",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué colágeno falla en la osteogénesis imperfecta?",
+     "r": "El de tipo I."
+    },
+    {
+     "p": "¿Cuántos genes alfa faltan en la enfermedad por hemoglobina H?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué canal falla en la fibrosis quística?",
+     "r": "El canal de cloruro CFTR."
+    },
+    {
+     "p": "¿Cómo se hereda la fenilcetonuria?",
+     "r": "De forma autosómica recesiva."
+    },
+    {
+     "p": "¿Qué enzima falta en la enfermedad de Fabry?",
+     "r": "La alfa-galactosidasa A."
+    },
+    {
+     "p": "¿Qué triplete se expande en la distrofia miotónica?",
+     "r": "CTG, en el cromosoma 19."
+    },
+    {
+     "p": "¿Cómo se hereda la hipertermia maligna?",
+     "r": "De forma autosómica dominante."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-13",
+   "nombre": "Genética del cáncer y farmacogenética",
+   "resumen": "Alteraciones genéticas que definen tumores y variantes que cambian la respuesta a los fármacos. El FIR pide emparejar traslocación y enfermedad, distinguir oncogén de supresor de tumores y elegir el gen que hay que genotipar.",
+   "hechos": [
+    {
+     "texto": "El reordenamiento BCR/ABL es el hallazgo más característico de la leucemia mieloide crónica.",
+     "preguntas": [
+      "2020-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucemia promielocítica aguda se asocia a un cambio que afecta al gen del receptor alfa del ácido retinoico.",
+     "preguntas": [
+      "2022-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el linfoma del manto, la t(11;14) lleva a la producción de ciclina D1, que empuja a la célula hacia la fase S.",
+     "preguntas": [
+      "2015-069"
+     ],
+     "nota": "Matiz: no se forma una proteína de fusión, como dice el enunciado; se sobreexpresa la ciclina D1 normal."
+    },
+    {
+     "texto": "La policitemia vera se caracteriza por la mutación del gen JAK2.",
+     "preguntas": [
+      "2013-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alrededor del 95 % de los pacientes con policitemia vera tiene la mutación V617F en el exón 14 de JAK2.",
+     "preguntas": [
+      "2026-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gen del retinoblastoma y el de p53 son genes supresores de tumores.",
+     "preguntas": [
+      "2021-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mutación de BRCA1 se asocia a alto riesgo de cáncer de mama.",
+     "preguntas": [
+      "2015-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las mutaciones del gen VHL son de pérdida de función: el HIF-1 alfa no se degrada y aumentan los factores angiogénicos.",
+     "preguntas": [
+      "2022-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de dar capecitabina se pide el estudio del gen de la DPD; si la actividad es baja, se puede empezar con dosis reducida para evitar efectos adversos.",
+     "preguntas": [
+      "2024-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante toxicidad por clomipramina a dosis habituales, se recomienda genotipar CYP2C19.",
+     "preguntas": [
+      "2025-114"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Oncogenes y supresores",
+     "puntos": [
+      "Oncogén: versión activada de un protooncogén; basta un alelo alterado, como en RAS, MYC o ABL.",
+      "Supresor de tumores: frena la división; en general han de perderse los dos alelos, según la hipótesis de Knudson.",
+      "p53 es el gen más mutado en el cáncer humano; su mutación germinal causa el síndrome de Li-Fraumeni.",
+      "BRCA1 y BRCA2 participan en la recombinación homóloga; su pérdida hace al tumor sensible a los inhibidores de PARP."
+     ]
+    },
+    {
+     "titulo": "Traslocaciones que hay que saber",
+     "puntos": [
+      "t(9;22), cromosoma Filadelfia: BCR-ABL1, tirosina cinasa siempre activa; se trata con imatinib y derivados.",
+      "t(15;17): PML-RARA, en la leucemia promielocítica; se trata con ácido all-trans retinoico y trióxido de arsénico.",
+      "t(11;14): ciclina D1, linfoma del manto. t(14;18): BCL2, linfoma folicular. t(8;14): MYC, linfoma de Burkitt.",
+      "Trampa FIR: la tirosina cinasa hiperactiva es de la mieloide crónica, no de la promielocítica."
+     ]
+    },
+    {
+     "titulo": "La vía VHL-HIF",
+     "puntos": [
+      "Con oxígeno, HIF-1 alfa se hidroxila, VHL lo ubiquitina y el proteosoma lo degrada.",
+      "Si VHL falla, HIF se acumula como si hubiera hipoxia y sube el VEGF.",
+      "El síndrome de von Hippel-Lindau da carcinoma renal de células claras, hemangioblastomas y feocromocitoma."
+     ]
+    },
+    {
+     "titulo": "Fluoropirimidinas y DPD",
+     "puntos": [
+      "La DPD, codificada por el gen DPYD, elimina la mayor parte del 5-fluorouracilo.",
+      "Capecitabina y tegafur son profármacos de 5-fluorouracilo.",
+      "Su déficit provoca mucositis, diarrea, neutropenia y neurotoxicidad graves.",
+      "Trampa FIR: el gen de la UGT1A1 se estudia con irinotecán, no con capecitabina."
+     ]
+    },
+    {
+     "titulo": "Otras parejas de fármaco y gen",
+     "puntos": [
+      "Clomipramina: CYP2C19 y CYP2D6. Clopidogrel: CYP2C19, necesario para activarlo.",
+      "Codeína y tramadol: CYP2D6. Azatioprina y mercaptopurina: TPMT y NUDT15.",
+      "Abacavir: HLA-B*57:01. Carbamazepina: HLA-B*15:02 en población asiática."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA actualizó las fichas de capecitabina y fluorouracilo: indican buscar variantes del gen DPYD antes de empezar, salvo que haya que tratar de inmediato.",
+     "fuente": "FDA 2026 · Safety labeling update: capecitabine and fluorouracil",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/safety-labeling-update-capecitabine-and-fluorouracil-5-fu-risks-associated-dihydropyrimidine",
+     "anio": 2026
+    },
+    {
+     "texto": "Belzutifán (Welireg), inhibidor de HIF-2 alfa, tiene autorización condicional en la UE para tumores asociados a la enfermedad de von Hippel-Lindau y para carcinoma renal avanzado.",
+     "fuente": "EMA 2025 · Welireg, EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/welireg",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué reordenamiento define la leucemia mieloide crónica?",
+     "r": "BCR/ABL."
+    },
+    {
+     "p": "¿Qué gen muta en la policitemia vera?",
+     "r": "JAK2, con V617F en cerca del 95 %."
+    },
+    {
+     "p": "¿Qué proteína aumenta en el linfoma del manto?",
+     "r": "La ciclina D1."
+    },
+    {
+     "p": "¿Qué tipo de genes son RB y p53?",
+     "r": "Supresores de tumores."
+    },
+    {
+     "p": "¿Qué receptor se altera en la leucemia promielocítica?",
+     "r": "El receptor alfa del ácido retinoico."
+    },
+    {
+     "p": "¿Qué gen se estudia antes de dar capecitabina?",
+     "r": "El de la DPD."
+    },
+    {
+     "p": "¿Qué se genotipa ante toxicidad por clomipramina?",
+     "r": "CYP2C19."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-171": "biologia_molecular-12",
+  "2009-186": "biologia_molecular-04",
+  "2009-194": "biologia_molecular-09",
+  "2009-196": "biologia_molecular-03",
+  "2009-197": "biologia_molecular-05",
+  "2009-198": "biologia_molecular-07",
+  "2009-199": "biologia_molecular-07",
+  "2009-200": "biologia_molecular-02",
+  "2009-201": "biologia_molecular-11",
+  "2009-202": "biologia_molecular-05",
+  "2009-203": "biologia_molecular-05",
+  "2009-204": "biologia_molecular-03",
+  "2009-205": "biologia_molecular-02",
+  "2009-259": "biologia_molecular-02",
+  "2010-077": "biologia_molecular-12",
+  "2010-156": "biologia_molecular-02",
+  "2010-157": "biologia_molecular-01",
+  "2010-159": "biologia_molecular-02",
+  "2010-160": "biologia_molecular-02",
+  "2010-161": "biologia_molecular-06",
+  "2010-162": "biologia_molecular-09",
+  "2010-163": "biologia_molecular-04",
+  "2010-166": "biologia_molecular-07",
+  "2010-255": "biologia_molecular-06",
+  "2011-064": "biologia_molecular-05",
+  "2011-158": "biologia_molecular-07",
+  "2011-159": "biologia_molecular-03",
+  "2011-160": "biologia_molecular-01",
+  "2011-161": "biologia_molecular-04",
+  "2011-162": "biologia_molecular-10",
+  "2011-163": "biologia_molecular-07",
+  "2011-164": "biologia_molecular-01",
+  "2011-172": "biologia_molecular-09",
+  "2011-174": "biologia_molecular-09",
+  "2012-197": "biologia_molecular-10",
+  "2012-199": "biologia_molecular-03",
+  "2012-200": "biologia_molecular-07",
+  "2012-201": "biologia_molecular-10",
+  "2012-203": "biologia_molecular-07",
+  "2013-062": "biologia_molecular-12",
+  "2013-066": "biologia_molecular-12",
+  "2013-067": "biologia_molecular-13",
+  "2013-141": "biologia_molecular-05",
+  "2013-142": "biologia_molecular-05",
+  "2013-143": "biologia_molecular-05",
+  "2013-144": "biologia_molecular-05",
+  "2013-145": "biologia_molecular-09",
+  "2013-147": "biologia_molecular-08",
+  "2013-148": "biologia_molecular-07",
+  "2013-149": "biologia_molecular-05",
+  "2014-062": "biologia_molecular-12",
+  "2014-076": "biologia_molecular-12",
+  "2014-138": "biologia_molecular-11",
+  "2014-140": "biologia_molecular-01",
+  "2014-141": "biologia_molecular-03",
+  "2014-142": "biologia_molecular-06",
+  "2014-143": "biologia_molecular-08",
+  "2014-144": "biologia_molecular-06",
+  "2014-145": "biologia_molecular-03",
+  "2014-146": "biologia_molecular-01",
+  "2014-231": "biologia_molecular-06",
+  "2015-059": "biologia_molecular-13",
+  "2015-066": "biologia_molecular-12",
+  "2015-069": "biologia_molecular-13",
+  "2015-139": "biologia_molecular-07",
+  "2015-140": "biologia_molecular-06",
+  "2015-141": "biologia_molecular-07",
+  "2015-142": "biologia_molecular-03",
+  "2015-143": "biologia_molecular-03",
+  "2015-144": "biologia_molecular-05",
+  "2015-145": "biologia_molecular-08",
+  "2015-146": "biologia_molecular-08",
+  "2015-147": "biologia_molecular-05",
+  "2015-148": "biologia_molecular-06",
+  "2015-149": "biologia_molecular-03",
+  "2015-150": "biologia_molecular-03",
+  "2015-151": "biologia_molecular-09",
+  "2015-154": "biologia_molecular-07",
+  "2015-155": "biologia_molecular-01",
+  "2015-156": "biologia_molecular-01",
+  "2016-017": "biologia_molecular-02",
+  "2016-145": "biologia_molecular-01",
+  "2016-146": "biologia_molecular-05",
+  "2016-147": "biologia_molecular-06",
+  "2016-148": "biologia_molecular-07",
+  "2016-149": "biologia_molecular-09",
+  "2016-150": "biologia_molecular-09",
+  "2016-151": "biologia_molecular-06",
+  "2016-152": "biologia_molecular-03",
+  "2016-153": "biologia_molecular-06",
+  "2016-232": "biologia_molecular-04",
+  "2017-074": "biologia_molecular-12",
+  "2017-141": "biologia_molecular-01",
+  "2017-142": "biologia_molecular-08",
+  "2017-143": "biologia_molecular-10",
+  "2017-144": "biologia_molecular-02",
+  "2017-145": "biologia_molecular-03",
+  "2017-146": "biologia_molecular-11",
+  "2017-147": "biologia_molecular-01",
+  "2017-148": "biologia_molecular-08",
+  "2018-129": "biologia_molecular-03",
+  "2018-133": "biologia_molecular-02",
+  "2018-135": "biologia_molecular-05",
+  "2018-147": "biologia_molecular-08",
+  "2018-148": "biologia_molecular-03",
+  "2018-149": "biologia_molecular-11",
+  "2018-150": "biologia_molecular-03",
+  "2018-151": "biologia_molecular-02",
+  "2018-152": "biologia_molecular-04",
+  "2018-153": "biologia_molecular-08",
+  "2018-154": "biologia_molecular-03",
+  "2019-079": "biologia_molecular-12",
+  "2019-149": "biologia_molecular-10",
+  "2019-150": "biologia_molecular-01",
+  "2019-151": "biologia_molecular-01",
+  "2019-152": "biologia_molecular-01",
+  "2019-153": "biologia_molecular-01",
+  "2019-154": "biologia_molecular-01",
+  "2019-155": "biologia_molecular-02",
+  "2020-058": "biologia_molecular-13",
+  "2020-063": "biologia_molecular-12",
+  "2020-064": "biologia_molecular-12",
+  "2020-065": "biologia_molecular-12",
+  "2020-117": "biologia_molecular-04",
+  "2020-118": "biologia_molecular-09",
+  "2020-119": "biologia_molecular-01",
+  "2020-121": "biologia_molecular-03",
+  "2020-122": "biologia_molecular-08",
+  "2021-064": "biologia_molecular-13",
+  "2021-104": "biologia_molecular-08",
+  "2021-108": "biologia_molecular-06",
+  "2021-117": "biologia_molecular-02",
+  "2021-118": "biologia_molecular-10",
+  "2021-119": "biologia_molecular-11",
+  "2021-120": "biologia_molecular-01",
+  "2021-121": "biologia_molecular-04",
+  "2022-072": "biologia_molecular-13",
+  "2022-074": "biologia_molecular-13",
+  "2022-135": "biologia_molecular-02",
+  "2022-136": "biologia_molecular-02",
+  "2022-137": "biologia_molecular-03",
+  "2022-138": "biologia_molecular-02",
+  "2022-140": "biologia_molecular-04",
+  "2022-141": "biologia_molecular-02",
+  "2022-142": "biologia_molecular-10",
+  "2022-143": "biologia_molecular-04",
+  "2023-072": "biologia_molecular-12",
+  "2023-133": "biologia_molecular-10",
+  "2023-134": "biologia_molecular-09",
+  "2023-135": "biologia_molecular-04",
+  "2023-136": "biologia_molecular-01",
+  "2023-137": "biologia_molecular-04",
+  "2024-073": "biologia_molecular-12",
+  "2024-115": "biologia_molecular-13",
+  "2024-133": "biologia_molecular-03",
+  "2024-134": "biologia_molecular-04",
+  "2024-135": "biologia_molecular-07",
+  "2024-136": "biologia_molecular-11",
+  "2024-137": "biologia_molecular-04",
+  "2024-138": "biologia_molecular-07",
+  "2024-139": "biologia_molecular-04",
+  "2024-140": "biologia_molecular-06",
+  "2024-141": "biologia_molecular-10",
+  "2025-066": "biologia_molecular-12",
+  "2025-114": "biologia_molecular-13",
+  "2025-133": "biologia_molecular-05",
+  "2025-134": "biologia_molecular-04",
+  "2025-135": "biologia_molecular-09",
+  "2025-136": "biologia_molecular-03",
+  "2025-137": "biologia_molecular-06",
+  "2025-138": "biologia_molecular-03",
+  "2025-139": "biologia_molecular-10",
+  "2025-141": "biologia_molecular-02",
+  "2025-146": "biologia_molecular-10",
+  "2025-202": "biologia_molecular-12",
+  "2026-026": "biologia_molecular-05",
+  "2026-063": "biologia_molecular-13",
+  "2026-130": "biologia_molecular-09",
+  "2026-131": "biologia_molecular-09",
+  "2026-132": "biologia_molecular-11",
+  "2026-133": "biologia_molecular-06",
+  "2026-134": "biologia_molecular-07",
+  "2026-135": "biologia_molecular-03",
+  "2026-136": "biologia_molecular-03",
+  "2026-137": "biologia_molecular-07",
+  "2026-138": "biologia_molecular-09",
+  "2026-142": "biologia_molecular-07"
+ }
+}

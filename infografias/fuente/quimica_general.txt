@@ -1,0 +1,136 @@
+@quimica_general-01|Tema|Regla o especie|Orden o rasgo|Ejemplo o consecuencia
+a1=Espectro del hidrógeno; a2=Orbitales de una capa; a3=Llenado de orbitales; a4=Especies de un electrón; a5=Magnetismo
+b1=Serie de Balmer; b2=Constante de Rydberg; b3=Penetración; b4=Apantallamiento; b5=Regla de Hund; b6=Diamagnético; b7=Paramagnético; b8=Li2+
+c1=Energía del electrón; c2=Orden s, p, d, f; c3=Electrones desapareados; c4=Electrones apareados; c5=2s y 2p con igual energía; c6=Mayor energía de ionización
+d1=Sodio; d2=Mg, Cl− y Zn; d3=Cromo 3d5 4s1; d4=Mayor carga nuclear
+a1>b1 incluye la 1; a1>b2 se interpreta con la 2; a2>b3 se diferencian por su 3; a2>b4 se diferencian por su 4; a3>b5 sigue la 8; a3>d3 tiene como excepción el 9; a4>c5 tienen 6; a4>b8 incluyen el 7; a5>b6 puede ser 10; a5>b7 puede ser 28
+b2>c1 permite calcular la 2; b3>c2 decrece en el 3; b4>c2 decrece en el 4; b5>c3 da primero 8; b6>c4 tiene todos sus 10; b7>c3 tiene 28; b8>c6 tiene la 7; c3>d1 aparecen en el 11; c4>d2 aparecen en 11; c6>d4 se debe a su 7
+T Series del hidrógeno|Nivel final|Región
+r Lyman|1|Ultravioleta|19
+r Balmer|2|Visible|1,19
+r Paschen|3|Infrarrojo|19
+
+@quimica_general-02|Propiedad o bloque|Tendencia o tipo|Causa o regla|Ejemplo
+a1=Tabla periódica; a2=Radio atómico; a3=Radio iónico; a4=Afinidad electrónica
+b1=Número atómico; b2=Elemento representativo; b3=Metal de transición; b4=Baja hacia la derecha; b5=Catión; b6=Anión; b7=Sexto período
+c1=Espectros de rayos X; c2=Bloques s y p; c3=Bloque d; c4=Más carga efectiva; c5=Menor que su átomo; c6=Mayor que su átomo
+d1=Moseley; d2=Teluro; d3=Hierro; d4=Flúor, mínimo del grupo; d5=Na+; d6=O2−; d7=Cloro, máximo del grupo; d8=Bario
+a1>b1 se ordena por 13; a1>b2 contiene el tipo 4,15; a1>b3 contiene el tipo 5,15; a1>b7 contiene el 20; a2>b4 en un período 6; a2>d4 en halógenos señala al 7; a3>b5 disminuye en el 8; a3>b6 aumenta en el 9; a4>d7 en halógenos señala al 11
+b1>c1 se comprobó con 1; b2>c2 está en los 15; b3>c3 está en el 15; b4>c4 se debe a 21; b5>c5 es 8; b6>c6 es 9; b7>d8 incluye el 2; c1>d1 son obra de 1; c2>d2 incluyen el 4,16; c3>d3 incluye el 5; c5>d5 es el caso del 8; c6>d6 es el caso del 10
+T Tendencias|Hacia la derecha|Hacia abajo
+r Radio atómico|Disminuye|Aumenta|6,21,22
+r Energía de ionización|Aumenta|Disminuye|29
+r Número de capas|Igual|Aumenta|21,22
+
+@quimica_general-03|Modelo|Concepto|Regla|Ejemplo
+a1=Estructura de Lewis; a2=Orbitales moleculares; a3=Fortaleza del enlace
+b1=Carga formal; b2=Excepción al octeto; b3=Orbital sigma enlazante; b4=Orbital sigma antienlazante; b5=Orden de enlace; b6=Enlace covalente simple
+c1=Átomo libre menos asignados; c2=Electrones impares; c3=Octeto incompleto; c4=Octeto expandido; c5=Menor energía; c6=Mayor energía; c7=Distancia menor si sube
+d1=NO; d2=BF3; d3=SF6; d4=N2+ más largo que N2; d5=O-H; d6=Enlace de hidrógeno
+a1>b1 permite calcular la 1; a1>b2 admite alguna 2; a2>b3 al unir dos s dan un 5; a2>b4 al unir dos s dan un 5; a2>b5 permiten calcular el 22; a3>b5 aumenta con el 15; a3>b6 se compara en el 3,4
+b1>c1 cuenta electrones: 1; b2>c2 puede deberse a 2; b2>c3 puede deberse a 12; b2>c4 puede deberse a 13; b3>c5 tiene 20; b4>c6 tiene 20; b5>c7 hace la 6,15; b6>d6 es más fuerte que el 3; b6>d5 es muy fuerte en 4; c2>d1 aparecen en el 2; c3>d2 aparece en 12; c4>d3 aparece en 13; c7>d4 explica 6
+T Orden de enlace|Orden|Detalle
+r N2|3|Enlace triple|6,16
+r N2+|2,5|Pierde un electrón enlazante|6,23
+r O2|2|Paramagnético|24
+r F2|1|Enlace sencillo|16,26
+
+@quimica_general-04|Grupos de electrones|Hibridación|Geometría|Molécula
+a1=Dos grupos; a2=Tres grupos; a3=Cuatro grupos; a4=Cinco grupos; a5=Seis grupos
+b1=sp; b2=sp2; b3=sp3; b4=sp3d; b5=sp3d2
+c1=Lineal; c2=Trigonal plana; c3=Angular; c4=Piramidal trigonal; c5=Forma de T; c6=Octaédrica; c7=Cuadrada plana
+d1=CO2; d2=Ion nitrato; d3=SO2; d4=NH3; d5=ClF3; d6=SF6; d7=XeF4; d8=H2O
+a1>b1 corresponden a 14; a2>b2 corresponden a 15; a3>b3 corresponden a 16; a4>b4 corresponden a 18,19; a5>b5 corresponden a 8,21; b1>c1 da geometría 14; b2>c2 sin par libre da 15; b2>c3 con un par libre da 15; b3>c4 con un par libre da 16; b3>c3 con dos pares libres da 16; b4>c5 con dos pares libres da 19; b5>c6 sin par libre da 2,21; b5>c7 con dos pares libres da 8,23
+c1>d1 es la del 4,5; c2>d2 es la del 6; c3>d3 es la del 5; c3>d8 es la del 16; c4>d4 es la del 7,16; c5>d5 es la del 3; c6>d6 es la del 21; c7>d7 es la del 8
+T Ángulos de enlace|Pares libres|Ángulo
+r CO2|Ninguno|180º|4,25
+r CH4|Ninguno|109,5º|13
+r NH3|Uno|107º|13,16
+r H2O|Dos|104,5º|13,16
+
+@quimica_general-05|Tipo de molécula|Ejemplo|Rasgo|Fuerza característica
+a1=Apolar con enlaces polares; a2=Apolar sin enlaces polares; a3=Polar
+b1=CO2; b2=BF3; b3=N2 y Cl2; b4=Helio; b5=H2O y NH3; b6=SO2; b7=Clorometano
+c1=Lineal; c2=Triangular; c3=Par libre central; c4=H unido a carbono; c5=H unido a F, O o N; c6=Puede licuarse
+d1=Fuerzas de London; d2=Dipolo-dipolo; d3=Enlace de hidrógeno
+a1>b1 es el caso del 1,12; a1>b2 es el caso del 2,3; a2>b3 es el caso de 13; a3>b5 es el caso de 4; a3>b6 es el caso del 4,5; a3>b7 es el caso del 7,20; b1>c1 es 12; b2>c2 es 12; b3>d1 solo tienen 17; b4>c6 es un gas que 6
+b5>c3 tienen 14; b6>c3 tiene 14; b5>c5 tienen 22,25; b7>c4 tiene el 23; b7>d2 se atrae por fuerzas 7; b6>d2 se atrae por fuerzas 20; c6>d1 gracias a las 6; c5>d3 permite el 22
+T Fuerzas intermoleculares|Entre qué actúan|Ejemplo
+r London|Todas las moléculas|Helio|6,17
+r Dipolo-dipolo|Moléculas polares|Clorometano|7,20
+r Enlace de hidrógeno|H unido a F, O o N|H2O|22,25
+r Ion-dipolo|Iones y moléculas polares|Sales en agua|21
+
+@quimica_general-06|Tipo de sólido|Ejemplo|Rasgo|Dato
+a1=Compuesto iónico; a2=Metal; a3=Alótropos del carbono; a4=Otros alótropos
+b1=CaF2; b2=MgO; b3=Litio; b4=Diamante; b5=Grafito; b6=Fullerenos; b7=O2 y O3; b8=Azufre
+c1=Quebradizo; c2=Mayor energía reticular; c3=Conductividad; c4=Mayor punto de fusión; c5=Carbono sp3; c6=Carbono sp2; c7=Anillo de ocho átomos
+d1=Iones de carga 2; d2=Baja al calentar; d3=Aislante eléctrico; d4=Conduce la electricidad
+a1>c1 es 1,12; a1>b1 tiene como ejemplo el 2; a1>b2 tiene como ejemplo el 3; a2>c3 tiene alta 19; a2>b3 si es alcalino, destaca el 5; a3>b4 incluyen el 6; a3>b5 incluyen el 6; a3>b6 incluyen los 6; a4>b7 incluyen la pareja 7; a4>b8 incluyen los del 9
+b2>c2 destaca por su 3; b3>c4 tiene, entre alcalinos, el 5; b4>c5 está hecho de 23; b5>c6 está hecho de 24; b5>b4 a alta presión da 8; b8>c7 forma un 9; c2>d1 se explica por sus 3,17; c3>d2 en los metales 4,20; c5>d3 forma en el diamante un 23; c6>d4 en láminas de grafito 24
+T Diamante y grafito|Hibridación|Conducción eléctrica
+r Diamante|sp3|Aislante|23
+r Grafito|sp2|Conductor|24
+r Metales|-|Baja al calentar|4,20
+
+@quimica_general-07|Materia de partida|Proceso o rasgo|Producto|Dato
+a1=Corteza terrestre; a2=Aire líquido; a3=N2 e hidrógeno; a4=Sales fundidas; a5=SO2; a6=Halógenos; a7=Permanganato
+b1=Destilación fraccionada; b2=Proceso Haber; b3=Electrólisis; b4=Proceso de contacto; b5=Haluros de hidrógeno; b6=Poder oxidante; b7=Potencial de reducción alto
+c1=Silicio; c2=Dinitrógeno; c3=Amoniaco; c4=Sodio; c5=SO3; c6=Flúor; c7=HI
+d1=Segundo más abundante; d2=Líquido a temperatura ambiente; d3=El más oxidante; d4=El más ácido del grupo
+a1>c1 contiene 1,9; a2>b1 se separa por 2,10; a3>b2 reaccionan en el 4,13; a4>b3 se someten a 3; a5>b4 se oxida en el 14; a6>b5 forman 8; a6>b6 se comparan por su 5,18; a7>b7 tiene un 6
+b1>c2 permite obtener 2; b2>c3 produce 4; b3>c4 produce 3; b4>c5 forma 14; b5>c7 alcanzan la máxima acidez en 8; b6>c6 es máximo en el 5; b6>b7 aumenta con un 17; c1>d1 es el elemento 1; c5>d2 es 7; c6>d3 es el halógeno 5; c7>d4 es 8
+T Procesos industriales|Producto|Clave
+r Haber|Amoniaco|Catalizador de hierro|4,13
+r Contacto|Ácido sulfúrico|V2O5|14
+r Ostwald|Ácido nítrico|Oxidación del amoniaco|15
+r Solvay|Carbonato sódico|-|16
+
+@quimica_general-08|Concepto|Tipo|Característica|Ejemplo o uso
+a1=Ligando; a2=Complejo octaédrico; a3=Complejo Ca-EDTA
+b1=Monodentado; b2=Polidentado; b3=Ambidentado; b4=Quelato; b5=Bajo espín; b6=Alto espín; b7=Constante condicional
+c1=Campo fuerte; c2=Campo débil; c3=Forma un anillo; c4=Aumenta con el pH; c5=Dos átomos dadores posibles; c6=Un solo átomo dador
+d1=Oxalato; d2=Quelatoterapia; d3=Co3+ sin desapareados; d4=Más Y4− libre; d5=Nitrito; d6=NH3
+a1>b1 puede ser 8; a1>b2 puede ser 8; a1>b3 puede ser 10; a2>b5 puede ser de 4,17; a2>b6 puede ser de 17; a3>b7 se mide por su 5; b2>b4 si cierra un anillo es 2; b2>d1 tiene como ejemplo el 1; b2>d2 es el ligando usado en 3
+b1>c6 se une por 8; b3>c5 tiene 10; b4>c3 al unirse al metal 2; b5>c1 se da con 17; b6>c2 se da con 17; b5>d3 deja al 4,6; b7>c4 en el complejo 5; c4>d4 porque hay 21; c5>d5 los tiene el 10; c6>d6 es el caso del 8
+T Tipos de ligando|Cómo se une|Ejemplo
+r Monodentado|Por un átomo|NH3|8
+r Polidentado|Por varios átomos|Oxalato|1,8
+r Ambidentado|Por uno u otro átomo|Nitrito|10
+
+@quimica_general-09|Disolución|Clave de cálculo|Resultado|Caso
+a1=Tampón; a2=Sal anfótera; a3=Ácido muy diluido; a4=Valoración de ácido débil; a5=Ácido diprótico
+b1=Henderson-Hasselbalch; b2=Capacidad máxima; b3=Semisuma de pKa; b4=Autoionización del agua; b5=Punto de equivalencia; b6=pH entre los dos pKa
+c1=pH igual a pKa; c2=Cociente base/ácido; c3=Casi independiente de la concentración; c4=pH 7; c5=pH básico; c6=Predomina HA−
+d1=Ácido acético para pH 5; d2=100 a 1 con pH 7 y pKa 5; d3=Bicarbonato sódico; d4=Dihidrógeno fosfato; d5=HCl 1 nM
+a1>b1 se calcula con 3; a1>b2 tiene su 4; a2>b3 se estima con la 11,12,23; a3>b4 está dominado por la 8,19; a4>b5 llega a su 9; a5>b6 puede quedar a un 7; b1>c2 relaciona pH y 25; b2>c1 se da con 4; b3>c3 da un pH 10,23; b4>c4 fija el 8
+b5>c5 tiene 9; b6>c6 indica que 7; c1>d1 orienta a elegir 5; c2>d2 vale 6; c3>d3 es lo que ocurre con el 10; b3>d4 da 4,68 en el 12; c4>d5 es el del 8
+T Valoración|pH en la equivalencia
+r Ácido débil con base fuerte|Básico|9,29
+r Base débil con ácido fuerte|Ácido|29
+r Fuerte con fuerte|7|29
+
+@quimica_general-10|Materia|Concepto|Regla|Ejemplo
+a1=Equilibrio químico; a2=Solubilidad; a3=Electrolitos; a4=Gases; a5=Fórmulas y magnitudes
+b1=Precipitación; b2=Gas inerte a V constante; b3=Ion común; b4=Fuerza iónica; b5=Conductividad; b6=Ley de Graham; b7=Fórmula empírica; b8=Culombio
+c1=Equilibrio heterogéneo; c2=Sin desplazamiento; c3=Menos solubilidad; c4=Concentración por carga al cuadrado; c5=Más iones, más corriente; c6=Velocidad de efusión; c7=Mínima relación entera; c8=Carga eléctrica
+d1=AgCl en AgNO3; d2=NaCl mejor que etanol; d3=CH2O de la glucosa; d4=2A en B más C
+a1>b1 incluye la 2; a1>b2 no cambia con 1; a2>b3 baja con un 3; a3>b4 determinan la 4; a3>b5 determinan la 5,21; a4>b6 al escapar siguen la 8; a5>b7 incluyen la 9; a5>b8 incluyen el 10; b1>c1 es un 2; b2>c2 deja el equilibrio 1
+b3>c3 provoca 3; b4>c4 suma la mitad de 4; b5>c5 sigue la regla 21; b6>c6 explica la 8; b7>c7 expresa la 9; b8>c8 es la unidad de 10; c2>d4 es lo que pasa en 1; c3>d1 es lo que tiene el 3; c5>d2 explica que conduzca 5; c7>d3 es la de 28
+T Sulfato en disolución|Concentración de sal|[SO4 2−]
+r Al2(SO4)3|0,080 M|0,24 M|6
+r MgSO4|0,22 M|0,22 M|6
+r Na2SO4|0,15 M|0,15 M|6
+
+@quimica_general-11|Núcleo o radiación|Emisión|Efecto o rasgo|Aplicación o dato
+a1=Tritio; a2=Carbono 14; a3=Emisor alfa; a4=Emisor gamma; a5=Emisor de positrones
+b1=2 neutrones y 1 protón; b2=Partícula beta negativa; b3=Partícula alfa; b4=Radiación gamma; b5=Partícula beta positiva
+c1=Z sube 1; c2=Z baja 2; c3=Z baja 1; c4=Mayor penetración; c5=Menor penetración; c6=Penetración intermedia
+d1=Nitrógeno 14; d2=Plomo u hormigón; d3=Hoja de papel; d4=PET con 18F; d5=Gammagrafía con 99mTc
+a1>b1 contiene 1; a1>b2 emite una 10; a2>b2 emite una 3; a3>b3 emite una 11; a4>b4 emite 14; a5>b5 emite una 13; b2>c1 hace que 2,12; b3>c2 hace que 11; b5>c3 hace que 13; b4>c4 tiene la 4,5; b3>c5 tiene la 4; b2>c6 tiene una 4
+c1>d1 convierte el carbono 14 en 3,6; c4>d2 obliga a usar 18; c5>d3 permite pararla con una 16; b5>d4 es la base de la 26; b4>d5 se usa en 25
+T Tipos de desintegración|Cambio de Z|Cambio de A
+r Alfa|Baja 2|Baja 4|11
+r Beta negativa|Sube 1|No cambia|2,12
+r Beta positiva|Baja 1|No cambia|13
+r Gamma|No cambia|No cambia|14

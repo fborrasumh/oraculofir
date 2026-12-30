@@ -1,0 +1,113 @@
+@quimica_organica-01|Clase|Tipo|Definición o rasgo|Ejemplo
+a1=Estereoisómeros; a2=Isómeros constitucionales; a3=Ciclohexano
+b1=Enantiómeros; b2=Diastereómeros; b3=Compuesto meso; b4=Conformación de silla; b5=Alcanos C5H12
+c1=Imágenes especulares; c2=No son imágenes especulares; c3=Plano de simetría; c4=Rotación de signo opuesto; c5=Racémico; c6=Anómeros; c7=Posición ecuatorial
+d1=trans-1,3-dibromociclohexanos; d2=cis y trans-dietilestilbestrol; d3=2,3-butanodiol; d4=Terc-butilo; d5=Monosacárido cíclico; d6=Tres isómeros; d7=trans-1,2-dimetilo
+a1>b1 incluyen los 15; a1>b2 incluyen los 3,15; a1>b3 incluyen el 1; a2>b5 son los 9,13; a3>b4 prefiere la 10; b1>c1 son 15; b1>c4 tienen 8,26; b1>c5 al 50 % forman un 5; b2>c2 son estereoisómeros que 3; b2>c6 incluyen los 6; b3>c3 tiene un 1; b4>c7 ofrece la 31
+b5>d6 son 9; c2>d2 es el caso de 4; c4>d1 distingue los dos 8; c3>d3 hace aquiral un isómero del 2; c6>d5 aparecen en el 6; c7>d4 es la preferida del 12; c7>d7 alberga los dos metilos del 11
+T Estereoisómeros|¿Imagen especular?|¿Quiral?
+r Enantiómeros|Sí|Sí|15,17
+r Diastereómeros|No|Unos sí y otros no|3,15
+r Meso|Es superponible con la suya|No|1,17
+
+@quimica_organica-02|Grupo o concepto|Compuesto|Rasgo|Causa o reactivo
+a1=Grupo atrayente; a2=Grupo dador; a3=Ácidos de C-H; a4=Aminas; a5=Aromaticidad; a6=Alcoholes
+b1=Ácido p-nitrobenzoico; b2=Ácido p-metoxibenzoico; b3=2,4-pentanodiona; b4=Alquino terminal; b5=Pirrolidina; b6=Pirrol; b7=Piridina; b8=Dietilamina
+c1=Menor pKa; c2=Ácido más débil; c3=Muy ácida; c4=Muy básica; c5=Apenas básico; c6=4n + 2 electrones π; c7=Alcóxidos
+d1=Carga entre dos carbonilos; d2=NaNH2; d3=Par libre en el sexteto; d4=Sodio o potasio metálico
+a1>c1 da al ácido un 1; a1>b1 es el nitro del 2; a2>b2 es el metoxi del 3; a3>b3 incluyen la 6; a3>b4 incluyen el 7; a4>b5 incluyen la 10; a4>b6 incluyen el 10; a4>b8 incluyen la 9; a5>b7 es propia de la 11; a5>c6 exige 30; a6>c7 dan 8
+b1>c1 tiene 2; b2>c2 es un 3; b3>c3 es 6; b5>c4 es 10; b8>c4 es 9; b6>c5 es 10; b7>c6 tiene 11,30; b4>d2 se desprotona con 7; c3>d1 por repartir su 20; c5>d3 por tener su 27; c7>d4 se preparan con 8
+T Basicidad creciente|pKa del ácido conjugado|Par libre
+r Pirrol|-|En el sexteto aromático|10,27
+r Piridina|5,2|Orbital sp2|10,28,29
+r Imidazol|7|-|10,28
+r Pirrolidina|11,3|Orbital sp3|10,28,29
+
+@quimica_organica-03|Sustrato|Reactivo o reacción|Rasgo|Producto
+a1=Alcano; a2=Alqueno; a3=Alquino; a4=Ciclohexanol; a5=Dieno
+b1=Exceso de oxígeno; b2=Hidrógeno y platino; b3=Hidroboración; b4=Agua y ácido; b5=Bromo; b6=Catalizador de Lindlar; b7=Diels-Alder; b8=Ácido sulfúrico
+c1=Combustión; c2=Anti-Markovnikov y sin; c3=Carbocatión; c4=Adición anti; c5=Concertada; c6=Más estable si es sustituido
+d1=CO2 y agua; d2=Alqueno cis; d3=Ciclohexeno; d4=Dibromuro vecinal; d5=Isobutano
+a1>b1 reacciona con 1; a2>b2 se hidrogena con 2; a2>b3 se hidrata por 5; a2>b4 se hidrata con 6; a2>b5 adiciona 8; a2>c6 es 4; a3>b6 se reduce con 3; a4>b8 se deshidrata con 9; a5>b7 participa en la 10; a2>b7 participa en la 10
+b1>c1 produce la 1,13; b2>d5 desde 2-metilpropeno da 2; b3>c2 es 5; b4>c3 actúa a través de un 6; b5>c4 sigue una 8; b6>d2 da un 3,25; b7>c5 es 11; b8>d3 da 9; c1>d1 da 1; c4>d4 da un 8
+T Orientación de las adiciones|Orientación|Clave
+r Ácido y agua|Markovnikov|Carbocatión|6,20
+r Hidroboración-oxidación|Anti-Markovnikov|Adición sin|5,21
+r HBr con peróxidos|Anti-Markovnikov|Radicales|23
+
+@quimica_organica-04|Mecanismo o especie|Rasgo|Condición|Ejemplo
+a1=SN2; a2=SN1; a3=Eliminación; a4=Mostaza nitrogenada; a5=Ácido sulfúrico
+b1=Una sola etapa; b2=Carbocatión; b3=Inversión de configuración; b4=Catión aziridinio; b5=Doble enlace; b6=Metanol
+c1=Disolvente aprótico polar; c2=Disolvente prótico polar; c3=Especie electrófila; c4=Base en alcohol; c5=Alquilación del ADN; c6=Sulfato de metilo
+d1=Pentanonitrilo; d2=Propeno; d3=Ciclohexeno; d4=N-7 de la guanina
+a1>b1 ocurre en 1; a1>b3 produce 10; a1>c1 se favorece en 4,12; a2>b2 forma un 2; a2>c2 se favorece en 17; a3>b5 crea un 22; a3>c4 se favorece con 6; a4>b4 forma un 7; a5>b6 reacciona con 8
+b2>c3 es una 3; b4>c5 causa la 7; b6>c6 da 8; c1>d1 con cianuro lleva a 4; c4>d2 con bromuro de propilo da 6; c4>d3 con bromuro de ciclohexilo da 5; c5>d4 ocurre en el 28
+T SN1 y SN2|SN1|SN2
+r Etapas|Con carbocatión intermedio|Una, concertada|1,2
+r Velocidad|Solo el sustrato|Sustrato y nucleófilo|9,13
+r Mejor sustrato|Terciario|Metilo y primario|11,16
+r Estereoquímica|Racemización|Inversión|10,15
+
+@quimica_organica-05|Reacción|Sustrato o reactivo|Efecto|Producto
+a1=Sustitución electrófila; a2=Sustitución nucleófila; a3=Reacción radicalaria; a4=Reducción del nitro; a5=Diazotación
+b1=Nitración; b2=Friedel-Crafts; b3=Metoxibenceno; b4=Bromobenceno; b5=Piridina; b6=Trinitroclorobenceno; b7=Tolueno con cloro y luz; b8=p-nitrotolueno; b9=Amina aromática primaria
+c1=Activado, orto y para; c2=Desactivado, orto y para; c3=Mejor que el benceno; c4=Halogenación del metilo; c5=Hidrógeno y níquel
+d1=2- y 4-nitrofenol; d2=p-toluidina; d3=Sal de arenodiazonio
+a1>b1 incluye la 1; a1>b2 incluye la 2; a1>b3 es fácil en el 4; a1>b4 es más lenta en el 5; a2>b5 es posible en la 7; a2>b6 con NaOH ocurre en el 8; a3>b7 es la del 9; a4>b8 convierte el 10; a5>b9 transforma una 11
+b1>d1 en el fenol da 6; b3>c1 está 3,16; b4>c2 está 5; b5>c3 reacciona con nucleófilos 7; b7>c4 da 9; b8>c5 reacciona con 10; b9>d3 da una 11; c5>d2 da 10
+T Orientación de sustituyentes|Reactividad|Posición
+r OH, OCH3, NH2|Activan|Orto y para|3,16
+r Halógenos|Desactivan|Orto y para|5,17
+r NO2, CN, COOH|Desactivan|Meta|18
+
+@quimica_organica-06|Partida|Reacción o proceso|Clave|Producto
+a1=Aldehído o cetona; a2=Éster; a3=2,5-hexanodiona; a4=Acetoacetato de etilo; a5=Carbonilo conjugado; a6=Difenilcetona
+b1=Adición nucleofílica; b2=Reacción aldólica; b3=Condensación de Claisen; b4=Anelación de Robinson; b5=Tautomería; b6=Aldólica intramolecular; b7=Adición 1,4
+c1=Medio básico; c2=Metil vinil cetona; c3=Ácidos o bases; c4=Sin hidrógeno alfa; c5=Menor frecuencia IR; c6=Borohidruro sódico
+d1=β-hidroxicarbonilo; d2=β-cetoéster; d3=3-metil-2-ciclopentenona; d4=Ciclohexenona; d5=Enol
+a1>b1 da sobre todo 1; a1>b2 da la 6; a1>b5 presenta 4; a2>b3 da la 8,28; a3>b6 con NaOH da la 9; a4>b4 participa en la 10; a5>b7 admite la 16; a5>c5 absorbe a 3; a6>c4 está 5
+b1>c6 ocurre con el hidruro del 2; b2>c1 necesita 6; b2>d1 da un 7; b3>d2 da un 8; b4>c2 usa 10; b4>d4 da una 10; b5>c3 se cataliza con 4; b5>d5 interconvierte ceto y 20; b6>d3 da 9; c4>d5 no puede formarse el 5
+T Condensaciones|Reactivos|Producto
+r Aldólica|Aldehídos o cetonas|β-hidroxicarbonilo|6,7
+r Claisen|Dos ésteres|β-cetoéster|8,28
+r Robinson|Michael y aldólica|Ciclohexenona|10,29
+r Cannizzaro|Aldehído sin H alfa|Alcohol y ácido|27
+
+@quimica_organica-07|Sustrato|Reactivo|Proceso o intermedio|Producto
+a1=Ácido carboxílico; a2=Cloruro de ácido; a3=Éster; a4=Amida; a5=Epóxido; a6=Nitrilo
+b1=Alcohol con ácido; b2=Alcohol isobutílico; b3=Agua con ácido o base; b4=LiAlH4; b5=Reactivo de Grignard; b6=Otro alcohol
+c1=Esterificación de Fischer; c2=Hidrólisis; c3=Transesterificación; c4=Ion iminio; c5=Enlace carbono-metal; c6=Imina hidrolizada
+d1=Éster nuevo; d2=Acetato de isobutilo; d3=Ácido libre; d4=Alcohol primario; d5=Alcohol de cadena abierta; d6=Cetona; d7=Amina
+a1>b1 reacciona con 1; a2>b2 si es de acetilo, con 2; a2>b3 reacciona con 4; a2>b4 se reduce con 5; a3>b6 se intercambia con 3; a4>b4 se reduce con 6; a5>b5 se abre con un 8; a6>b5 reacciona con un 9
+b1>c1 da la 1; b2>d2 da 2; b3>c2 produce la 4; b6>c3 da la 3; b4>d4 con haluro de acilo da 5; b4>c4 con amidas forma un 6; b5>c5 tiene un 7; b5>d5 con epóxidos da 8; b5>c6 con nitrilos pasa por 26; c1>d1 da un 1; c3>d1 da un 3; c2>d3 da el 4; c4>d7 acaba en 6,20; c6>d6 da la 9,26
+T Grignard según el sustrato|Producto tras la hidrólisis
+r Formaldehído|Alcohol primario|23
+r Cetona|Alcohol terciario|23
+r CO2|Ácido carboxílico|24
+r Nitrilo|Cetona|9,26
+r Epóxido|Alcohol de cadena abierta|8
+
+@quimica_organica-08|Objetivo|Método o grupo|Reactivo o partida|Resultado
+a1=Preparar aminas; a2=Preparar α-aminoácidos; a3=Proteger el grupo amino; a4=Preparar péptidos
+b1=Síntesis de Gabriel; b2=Síntesis de Strecker; b3=Aminación reductora; b4=Fmoc; b5=Boc; b6=Cbz; b7=Síntesis de Merrifield
+c1=Ftalimida potásica; c2=Aldehído, NH3 y HCN; c3=Ácido 2-oxopropanoico; c4=Piperidina; c5=Ácido trifluoroacético; c6=Cloroformiato de bencilo; c7=Soporte polimérico insoluble
+d1=Amina primaria; d2=α-aminonitrilo; d3=Alanina racémica; d4=Amina libre; d5=Lavado sencillo
+a1>b1 se logra con la 2; a2>b2 se logra con la 3; a2>b3 se logra con la 5; a3>b4 se logra con 6; a3>b5 se logra con 7; a3>b6 se logra con 8; a4>b7 se logra con la 9; b1>c1 usa 12; b2>c2 parte de 4; b3>c3 parte del 5
+b4>c4 se elimina con 6; b5>c5 se elimina con 7; b6>c6 se introduce con 8; b7>c7 usa un 9; c1>d1 acaba dando 12; c2>d2 forman un 14; c3>d3 da 5; c4>d4 deja la 6; c5>d4 deja la 7; c7>d5 permite un 27
+T Protectores de la amina|Se elimina con|Estable a
+r Boc|Ácido trifluoroacético|Bases|7,19
+r Fmoc|Piperidina|Ácidos|6,20
+r Cbz|Hidrogenólisis|-|21
+
+@quimica_organica-09|Fármaco o núcleo|Reacción|Partida|Clave
+a1=Sulfonamidas; a2=Fenotiazinas; a3=Barbitúricos; a4=Quinolinas; a5=Indoles; a6=6-APA y 7-ACA; a7=Oripavinas; a8=Progesterona; a9=Ariloxipropilaminas
+b1=Clorosulfonación; b2=Reacción de Bernthsen; b3=Síntesis de Skraup; b4=Síntesis de Fischer; b5=PCl5 y metanol; b6=Cicloadición [4+2]; b7=Oxidación de Oppenauer
+c1=Acetanilida; c2=Difenilamina y azufre; c3=Éster malónico y urea; c4=Anilina y glicerina; c5=Fenilhidrazina; c6=Tebaína; c7=Pregnenolona; c8=Epiclorhidrina
+d1=Iminoéter; d2=Apertura con aminas; d3=Alcóxido de aluminio
+a1>b1 se obtienen por 1,2; a2>b2 se obtienen por la 7; a3>c3 se obtienen de 8; a4>b3 se obtienen por la 9; a5>b4 se obtienen por la 10; a6>b5 se obtienen con 6; a7>b6 se obtienen por 11; a8>b7 se obtiene por 3; a9>c8 se obtienen con 4
+b1>c1 se hace sobre la 2; b2>c2 parte de 7; b3>c4 parte de 9; b4>c5 parte de la 10; b5>d1 convierten la amida en 6; b6>c6 se hace sobre la 11; b7>c7 se aplica a la 3; b7>d3 usa un 3; c8>d2 forma un epóxido y sigue la 4
+T Ácido úrico a guanina|Qué hace
+r POCl3|Carbonilos a cloruros|12,30
+r NaOH|Sustituye el cloro 6|12,31
+r NH3|Sustituye el cloro 2|12,31
+r H2 y níquel Raney|Elimina el cloro 8|12,31

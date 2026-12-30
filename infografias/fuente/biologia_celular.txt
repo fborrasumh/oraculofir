@@ -1,0 +1,58 @@
+@biologia_celular-01|Proteína o vía|Mecanismo|Señal o sustrato|Destino o efecto
+a1=Proteína de secreción; a2=Proteína integral; a3=Difusión facilitada; a4=Bomba Na+/K+ ATPasa; a5=Receptor acoplado a proteína G; a6=Caveolina
+b1=Ribosomas del retículo; b2=Dominios hidrofóbicos; b3=Proteínas transportadoras; b4=Transporte activo primario; b5=GRK
+c1=Péptido señal; c2=Lípidos de membrana; c3=Gradiente favorable; c4=ATP; c5=Serinas y treoninas; c6=Colesterol; c7=SUMO; c8=Ubiquitina
+d1=Membrana del retículo; d2=Localización intracelular; d3=Proteosoma 26S; d4=Desensibilización
+a1>b1 se sintetiza en 2; a1>c1 lleva 1; c1>d1 fija la proteína a 1; a2>b2 se ancla por 4; b2>c2 interaccionan con 4; a3>b3 utiliza 6; b3>c3 transportan con 6,16; a4>b4 realiza 18; b4>c4 gasta 18; a5>b5 es fosforilado por 30; b5>c5 fosforilan 9,30; c5>d4 fosforiladas, inducen 30; a5>c5 tiene 9; a6>c6 interacciona con 8; c7>d2 es señal de 3; c8>d3 marca para el 26
+T Tipos de transporte|Gradiente|Gasto de energía
+r Difusión simple|A favor|No usa proteína|15
+r Difusión facilitada|A favor|Sin ATP|6,16
+r Canal iónico|A favor|Paso muy rápido|17
+r Activo primario|-|Gasta ATP directamente|18
+r Activo secundario|Usa el de otro soluto|-|19
+@biologia_celular-02|Estructura o fase|Componente|Estado o acción|Resultado
+a1=Nucleolo; a2=Heterocromatina; a3=Eucromatina; a4=Nucleosoma; a5=Proteína Rb; a6=p53
+b1=RNA polimerasa I; b2=Centrómeros; b3=Octámero de histonas; b4=Factor E2F; b5=CDK4 y CDK6
+c1=RNA ribosómico; c2=Cromatina condensada; c3=Cromatina laxa; c4=Carga positiva; c5=p21
+d1=Subunidades ribosómicas; d2=Represión génica; d3=Transcripción; d4=Proliferación celular; d5=Paso de G1 a S
+a1>c1 sintetiza 1; a1>b1 contiene la 7; b1>c1 transcribe 7; a1>d1 ensambla 9; a2>b2 se asocia a 4; a2>c2 es 2; c2>d2 causa 3; a3>c3 es 14; c3>d3 es accesible a la 14; a4>b3 contiene un 10; b3>c4 tiene 12; a5>d4 suprime la 5; a5>b4 retiene al 21; b4>d5 permite el 21,22; a5>b5 es fosforilada por 22; a6>c5 induce 23
+T Tipos de cromatina|Aspecto|Transcripción
+r Heterocromatina|Condensada|Inactiva|2,3
+r Constitutiva|Siempre condensada|-|15
+r Facultativa|Según el tipo celular|-|16
+r Eucromatina|Laxa|Accesible|14
+@biologia_celular-03|Región o célula|Estructura|Relación|Ejemplo o función
+a1=Tarso; a2=Carpo; a3=Etmoides; a4=Esfenoides; a5=Tríceps braquial; a6=Raíz dentaria; a7=Placa epifisaria; a8=Filamento fino
+b1=Astrágalo; b2=Crista galli; b3=Silla turca; b4=Olécranon; b5=Gonfosis; b6=Condrocitos; b7=Tropomiosina; b8=Troponina C; b9=Pisiforme
+c1=Hipófisis; c2=Cúbito; c3=Alvéolo óseo; c4=Actina; c5=Calcio; c6=Senos paranasales
+d1=Crecimiento en longitud; d2=Unión con la miosina
+a1>b1 incluye el 1; a2>b9 incluye el 1; a3>b2 tiene la 2; a3>c6 contiene 4; a4>c6 contiene 4; a4>b3 tiene la 3; b3>c1 aloja la 3; a5>b4 se inserta en el 7; b4>c2 pertenece al 7; a6>b5 forma una 5; b5>c3 fija el diente al 5; a7>b6 contiene 9; b6>d1 producen 9; a8>b7 contiene 27; a8>b8 contiene 12,27; b7>c4 se asocia a la 10,11; b8>c5 se une al 12; b7>d2 impide la 10; c4>d2 tiene puntos de 10
+T Articulaciones|Clase|Ejemplo
+r Gonfosis|Fibrosa|Diente y alvéolo|5,17
+r Enartrosis|Sinovial|Cadera y hombro|6,20
+r Gínglimo|Sinovial|Humerocubital|21
+r Trocoide|Sinovial|Radiocubital proximal|22
+r Artrodia|Sinovial|Entre huesos del carpo|23
+r Sincondrosis|Cartilaginosa|Placa de crecimiento|18
+@biologia_celular-04|Órgano|Parte|Estructura o célula|Relación o función
+a1=Tronco del encéfalo; a2=Glía central; a3=Glía periférica; a4=Ojo; a5=Oído
+b1=Mesencéfalo; b2=Protuberancia; b3=Bulbo; b4=Oligodendrocitos; b5=Células de Schwann; b6=Túnica fibrosa; b7=Retina; b8=Estribo
+c1=Centros vitales; c2=Mielina; c3=Córnea; c4=Células ganglionares; c5=Ventana oval
+d1=Cámara anterior; d2=Nervio óptico; d3=Escala vestibular
+a1>b1 incluye el 1; a1>b2 incluye la 1,2; a1>b3 incluye el 1; b3>c1 contiene 9; a2>b4 incluye 3; a3>b5 incluye 3; b4>c2 forman 11; b5>c2 forman 12; a4>b6 tiene la 5; b6>c3 incluye la 5; c3>d1 limita por delante la 19; a4>b7 contiene la 18; b7>c4 contiene 4; c4>d2 envían señales por el 4,23; a5>b8 contiene el 24; b8>c5 contacta con la 6; c5>d3 contacta con la 6
+T Células de sostén|Sistema nervioso|Función
+r Schwann|Periférico|Mielina periférica|3,12
+r Oligodendrocito|Central|Mielina central|3,11
+r Astrocito|Central|Sostén y K+ extracelular|3,13
+r Microglía|Central|Fagocitosis|3,14
+@biologia_celular-05|Órgano|Estructura|Célula o conducto|Función o destino
+a1=Hígado; a2=Tórax; a3=Estómago; a4=Duodeno; a5=Riñón; a6=Aparato genital masculino; a7=Tronco celíaco
+b1=Tríada portal; b2=Sinusoides; b3=Mediastino; b4=Glándulas gástricas; b5=Glándulas de Brunner; b6=Cálices mayores; b7=Conductos de Wolff
+c1=Vena porta; c2=Células de Kupffer; c3=Arteria hepática; c4=Células parietales; c5=Conducto biliar
+d1=Factor intrínseco; d2=Moco; d3=Pelvis renal; d4=Sangre del tubo digestivo; d5=Fagocitosis; d6=Entre los sacos pleurales
+a1>b1 contiene la 4; b1>c1 tiene rama de 4; b1>c3 tiene rama de 4; b1>c5 tiene rama de 4; c1>d4 lleva al hígado 3; a1>b2 contiene 2; b2>c2 contienen 2; c2>d5 son macrófagos y hacen 2; a2>b3 tiene en el centro el 1; b3>d6 se sitúa 1; a3>b4 contiene 7; b4>c4 contienen 7; c4>d1 secretan 7; a4>b5 contiene 8; b5>d2 secretan 8; a5>b6 contiene 10; b6>d3 confluyen en la 10; a6>b7 deriva de los 12; a7>c3 da origen a la 6
+T Glándulas y células digestivas|Lugar|Producto
+r Parietales|Estómago|Factor intrínseco y ácido|7,24
+r Principales|Estómago|Pepsinógeno|25
+r Brunner|Duodeno|Moco|8
+r Paneth|Criptas de Lieberkühn|Péptidos antimicrobianos|26

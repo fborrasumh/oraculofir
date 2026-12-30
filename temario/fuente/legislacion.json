@@ -1,0 +1,1217 @@
+{
+ "asig": "legislacion",
+ "temas": [
+  {
+   "id": "legislacion-01",
+   "nombre": "Organización sanitaria y reparto de competencias",
+   "resumen": "Quién hace qué en la sanidad española: Estado, comunidades autónomas, Consejo Interterritorial, AEMPS y Ministerio. El FIR repite qué órgano autoriza medicamentos, cuál comunica a los servicios de salud y quién planifica las farmacias.",
+   "hechos": [
+    {
+     "texto": "La AEMPS es la que evalúa, autoriza y califica los productos en fase de investigación clínica.",
+     "preguntas": [
+      "2009-062"
+     ],
+     "nota": "La AEMPS tiene nuevo Estatuto (Real Decreto 1036/2026), que deroga el Real Decreto 1275/2011; la competencia sigue siendo suya."
+    },
+    {
+     "texto": "El Consejo Interterritorial del Sistema Nacional de Salud es el órgano permanente de comunicación e información de los servicios de salud, entre ellos y con la Administración del Estado.",
+     "preguntas": [
+      "2009-064",
+      "2010-239",
+      "2018-213",
+      "2021-163"
+     ],
+     "nota": "Vigente: artículo 69 de la Ley 16/2003, que le añade las funciones de coordinación y cooperación."
+    },
+    {
+     "texto": "Las condiciones especiales de prescripción y dispensación de medicamentos en el SNS las determina la Dirección General del Ministerio de Sanidad encargada de la cartera de servicios del SNS y farmacia.",
+     "preguntas": [
+      "2014-234"
+     ],
+     "nota": "En el examen se llamaba «de Cartera Básica»; hoy es la Dirección General de Cartera Común de Servicios del SNS y Farmacia."
+    },
+    {
+     "texto": "La planificación farmacéutica (dónde y cuándo se abren oficinas de farmacia) es competencia de las comunidades autónomas.",
+     "preguntas": [
+      "2015-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El módulo de población mínimo para abrir una oficina de farmacia es, con carácter general, de 2.800 habitantes por establecimiento, según la legislación estatal.",
+     "preguntas": [
+      "2014-215",
+      "2017-215"
+     ],
+     "nota": "Vigente: artículo 2 de la Ley 16/1997. Las comunidades pueden elevarlo hasta 4.000 habitantes."
+    },
+    {
+     "texto": "La sanidad exterior es competencia del Estado, según el reparto que hace la Constitución.",
+     "preguntas": [
+      "2017-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ordenación y autorización de los servicios de farmacia hospitalaria corresponde a las comunidades autónomas.",
+     "preguntas": [
+      "2019-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AEMPS asigna el código nacional que identifica cada presentación de un medicamento.",
+     "preguntas": [
+      "2010-240",
+      "2011-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La denominación oficial española (DOE) de cada principio activo la otorga la AEMPS.",
+     "preguntas": [
+      "2016-215"
+     ],
+     "nota": "Se mantiene en el Estatuto de 2026: la AEMPS establece y publica las DOE procurando que coincidan con las DCI de la OMS."
+    },
+    {
+     "texto": "En el hospital, la gestión de las compras de productos sanitarios es responsabilidad del servicio de farmacia hospitalaria.",
+     "preguntas": [
+      "2017-211"
+     ],
+     "nota": "El Real Decreto Legislativo 1/2015 dice que el servicio de farmacia «participa y coordina» esas compras; en la práctica muchos hospitales las llevan desde suministros."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reparto constitucional",
+     "puntos": [
+      "Corresponden al Estado en exclusiva la sanidad exterior, las bases y coordinación general de la sanidad y la legislación sobre productos farmacéuticos (artículo 149.1.16.ª de la Constitución).",
+      "Las comunidades autónomas ejecutan esa legislación, gestionan su servicio de salud y ordenan las farmacias de su territorio.",
+      "Trampa FIR: «legislar» sobre medicamentos es estatal; «planificar» farmacias y «autorizar» servicios de farmacia hospitalaria es autonómico."
+     ]
+    },
+    {
+     "titulo": "Órganos del Estado",
+     "puntos": [
+      "AEMPS: autoriza medicamentos y ensayos clínicos, asigna código nacional y DOE, coordina la farmacovigilancia e inspecciona.",
+      "Ministerio de Sanidad: financiación, condiciones de dispensación en el SNS y nomenclátor.",
+      "Instituto de Salud Carlos III: investigación biomédica; aparece como distractor habitual.",
+      "INGESA: gestiona la asistencia sanitaria en Ceuta y Melilla."
+     ]
+    },
+    {
+     "titulo": "Consejo Interterritorial",
+     "puntos": [
+      "Lo regula la Ley 16/2003, de cohesión y calidad del SNS.",
+      "Lo preside la persona titular del Ministerio de Sanidad y lo integran los consejeros autonómicos de sanidad.",
+      "Sirve para coordinar, cooperar, comunicar e informar; no autoriza medicamentos ni fija precios."
+     ]
+    },
+    {
+     "titulo": "Ordenación de las oficinas de farmacia",
+     "puntos": [
+      "La Ley 16/1997 fija el marco básico y cada comunidad autónoma tiene su propia ley de ordenación.",
+      "Módulo general: 2.800 habitantes por oficina, ampliable por la comunidad hasta 4.000.",
+      "Superadas esas proporciones, cabe otra farmacia por fracción superior a 2.000 habitantes.",
+      "La distancia mínima general entre farmacias es de 250 metros."
+     ]
+    },
+    {
+     "titulo": "Farmacia hospitalaria",
+     "puntos": [
+      "Asume la responsabilidad técnica de adquisición, calidad, conservación, custodia y dispensación de los medicamentos del hospital.",
+      "Participa en la gestión de compras de medicamentos y productos sanitarios para asegurar su eficiencia.",
+      "Su autorización y ordenación dependen de la comunidad autónoma, no de la AEMPS."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AEMPS estrena Estatuto: el Real Decreto 1036/2026 deroga el de 2011, crea una Dirección Adjunta y le encarga elaborar el listado de medicamentos estratégicos.",
+     "fuente": "BOE 27 de noviembre de 2026 · Real Decreto 1036/2026",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24908",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué órgano comunica de forma permanente a los servicios de salud entre sí?",
+     "r": "El Consejo Interterritorial del SNS"
+    },
+    {
+     "p": "¿Quién asigna el código nacional de un medicamento?",
+     "r": "La AEMPS"
+    },
+    {
+     "p": "¿Quién otorga la denominación oficial española?",
+     "r": "La AEMPS"
+    },
+    {
+     "p": "¿De quién es competencia la planificación farmacéutica?",
+     "r": "De las comunidades autónomas"
+    },
+    {
+     "p": "¿Módulo general de población para abrir una farmacia?",
+     "r": "2.800 habitantes por establecimiento"
+    },
+    {
+     "p": "¿A quién corresponde la sanidad exterior?",
+     "r": "Al Estado"
+    },
+    {
+     "p": "¿Quién autoriza los servicios de farmacia hospitalaria?",
+     "r": "La comunidad autónoma"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-02",
+   "nombre": "Autorización, patentes, genéricos y huérfanos",
+   "resumen": "Cómo llega un medicamento industrial al mercado: procedimientos de autorización, vigencia, patente, certificado complementario, genéricos y huérfanos. El FIR insiste en los cinco años de validez y en qué autoriza la Agencia Europea.",
+   "hechos": [
+    {
+     "texto": "La primera autorización de comercialización de un medicamento de fabricación industrial tiene una validez de cinco años.",
+     "preguntas": [
+      "2011-241",
+      "2018-211",
+      "2021-162",
+      "2024-192"
+     ],
+     "nota": "Vigente (artículo 21 del Real Decreto Legislativo 1/2015); tras renovarla es indefinida. La Directiva (UE) 2026/2649, aplicable desde el 24 de diciembre de 2028, la hará indefinida desde el inicio."
+    },
+    {
+     "texto": "Los medicamentos obtenidos por métodos biotecnológicos, como los de hibridomas (anticuerpos monoclonales), se autorizan por la Agencia Europea de Medicamentos en procedimiento centralizado.",
+     "preguntas": [
+      "2013-215"
+     ],
+     "nota": "En rigor, la EMA evalúa y es la Comisión Europea la que concede la autorización."
+    },
+    {
+     "texto": "La autorización de comercialización de los medicamentos declarados huérfanos está reservada a la Agencia Europea de Medicamentos (procedimiento centralizado).",
+     "preguntas": [
+      "2017-213"
+     ],
+     "nota": "La EMA emite el dictamen y la Comisión Europea dicta la decisión."
+    },
+    {
+     "texto": "Si el medicamento no tiene ninguna autorización previa y se solicita a la vez en varios países de la UE, el procedimiento es el descentralizado.",
+     "preguntas": [
+      "2023-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El certificado complementario de protección prolonga la protección de la patente de un medicamento durante un máximo de cinco años.",
+     "preguntas": [
+      "2014-216"
+     ],
+     "nota": "Vigente (Reglamento (CE) 469/2009). Puede sumarse una prórroga de seis meses por estudios pediátricos."
+    },
+    {
+     "texto": "El certificado complementario exige que el producto esté protegido por una patente base en vigor y que haya obtenido, como medicamento, una autorización de comercialización conforme a la normativa comunitaria.",
+     "preguntas": [
+      "2017-214"
+     ],
+     "nota": "Además debe ser la primera autorización y no haber tenido ya otro certificado."
+    },
+    {
+     "texto": "Tener la patente de un fármaco no equivale a poder venderlo: ningún laboratorio, ni siquiera el titular, puede comercializarlo sin la correspondiente autorización de comercialización.",
+     "preguntas": [
+      "2026-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un genérico tiene la misma composición cualitativa y cuantitativa en principios activos y la misma forma farmacéutica que el de referencia, y bioequivalencia demostrada con estudios adecuados de biodisponibilidad.",
+     "preguntas": [
+      "2026-189"
+     ],
+     "nota": "Vigente: artículo 2.g del Real Decreto Legislativo 1/2015."
+    },
+    {
+     "texto": "Los medicamentos sin interés comercial son aquellos con ausencia o insuficiencia de suministro en el mercado nacional que son necesarios para tratar determinadas enfermedades.",
+     "preguntas": [
+      "2016-214"
+     ],
+     "nota": "Vigente: artículo 3.3 del Real Decreto Legislativo 1/2015."
+    },
+    {
+     "texto": "El director técnico del laboratorio firma los documentos técnico-sanitarios relacionados con el registro de los medicamentos de fabricación industrial.",
+     "preguntas": [
+      "2009-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Procedimientos de autorización",
+     "puntos": [
+      "Nacional: un solo Estado; en España resuelve la AEMPS.",
+      "Centralizado: una solicitud a la EMA y una autorización de la Comisión válida en toda la UE; obligatorio en biotecnológicos, terapias avanzadas y huérfanos.",
+      "Reconocimiento mutuo: parte de una autorización ya concedida en un Estado miembro.",
+      "Descentralizado: solicitud simultánea en varios Estados sin autorización previa en ninguno."
+     ]
+    },
+    {
+     "titulo": "Vida de la autorización",
+     "puntos": [
+      "Validez inicial de cinco años y renovación previa reevaluación de la relación beneficio-riesgo.",
+      "Una vez renovada es indefinida, salvo que razones de farmacovigilancia aconsejen otra renovación.",
+      "Caduca si el medicamento no se comercializa de forma efectiva durante tres años, salvo razones sanitarias.",
+      "Trampa FIR: a la pregunta por la «primera autorización» se responde cinco años, no indefinida."
+     ]
+    },
+    {
+     "titulo": "Patente y certificado complementario",
+     "puntos": [
+      "La patente dura veinte años desde la solicitud y da derecho a impedir que otros exploten la invención.",
+      "El certificado complementario compensa parte del tiempo perdido entre la solicitud de patente y la autorización.",
+      "Patente (propiedad industrial) y autorización (control sanitario) son independientes: hacen falta las dos vías."
+     ]
+    },
+    {
+     "titulo": "Genéricos",
+     "puntos": [
+      "Se identifican con las siglas EFG.",
+      "Las distintas sales, ésteres o isómeros cuentan como el mismo principio activo salvo que cambien mucho la seguridad o la eficacia.",
+      "Las formas orales de liberación inmediata se consideran una misma forma farmacéutica.",
+      "El solicitante no aporta ensayos propios de eficacia: se apoya en el expediente del medicamento de referencia una vez vencida la protección de datos."
+     ]
+    },
+    {
+     "titulo": "Huérfanos y sin interés comercial",
+     "puntos": [
+      "Huérfano: destinado a una afección grave que no afecta a más de cinco personas por cada diez mil en la Unión Europea.",
+      "La designación de huérfano da incentivos como la exclusividad comercial.",
+      "Trampa FIR: el huérfano se define por la rareza de la enfermedad; el «sin interés comercial», por la falta de suministro."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Nuevo código europeo: la Directiva (UE) 2026/2649 sustituye a la Directiva 2001/83/CE, hace indefinida la autorización y fija ocho años de protección de datos más uno de protección comercial, ampliables. Se aplica desde el 24 de diciembre de 2028.",
+     "fuente": "DOUE 3 de diciembre de 2026 · Directiva (UE) 2026/2649",
+     "url": "https://www.boe.es/doue/2026/2649/L00001-00296.pdf",
+     "anio": 2026
+    },
+    {
+     "texto": "El Reglamento (UE) 2026/2648 modula la exclusividad comercial de los huérfanos: nueve años en general, once para los huérfanos de vanguardia y cuatro para los de uso bien establecido.",
+     "fuente": "DOUE 3 de diciembre de 2026 · Reglamento (UE) 2026/2648",
+     "url": "https://www.boe.es/doue/2026/2648/L00001-00204.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale la primera autorización de un medicamento?",
+     "r": "Cinco años"
+    },
+    {
+     "p": "¿Procedimiento si se solicita a la vez en varios países sin autorización previa?",
+     "r": "Descentralizado"
+    },
+    {
+     "p": "¿Quién autoriza un anticuerpo monoclonal o un huérfano?",
+     "r": "La Agencia Europea, por procedimiento centralizado"
+    },
+    {
+     "p": "¿Duración máxima del certificado complementario de protección?",
+     "r": "Cinco años"
+    },
+    {
+     "p": "¿Basta la patente para comercializar un fármaco?",
+     "r": "No, hace falta autorización de comercialización"
+    },
+    {
+     "p": "¿Qué debe demostrar un genérico frente al de referencia?",
+     "r": "Bioequivalencia"
+    },
+    {
+     "p": "¿Qué es un medicamento sin interés comercial?",
+     "r": "El necesario que falta o escasea en el mercado nacional"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-03",
+   "nombre": "Fórmulas magistrales y medicamentos especiales",
+   "resumen": "Medicamentos que no siguen el circuito industrial habitual: fórmulas magistrales, preparados oficinales, homeopáticos y terapias avanzadas, además de los productos sanitarios. La definición de preparado oficinal es la más repetida.",
+   "hechos": [
+    {
+     "texto": "El preparado oficinal lo elabora y garantiza un farmacéutico (o se hace bajo su dirección), está enumerado y descrito en el Formulario Nacional, se dispensa en farmacia y se entrega directamente a los enfermos que abastece.",
+     "preguntas": [
+      "2012-058",
+      "2013-217",
+      "2015-214"
+     ],
+     "nota": "Vigente: artículo 2.j del Real Decreto Legislativo 1/2015."
+    },
+    {
+     "texto": "La Real Farmacopea Española recoge las normas específicas de calidad que deben cumplir los principios activos y excipientes que entran en la composición de los medicamentos de uso humano y veterinario.",
+     "preguntas": [
+      "2012-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fórmulas magistrales, la lactosa, la glucosa y el almidón de maíz se consideraban excipientes de declaración obligatoria; la dextrinomaltosa, no.",
+     "preguntas": [
+      "2017-032"
+     ],
+     "nota": "Desfasada: la AEMPS remite hoy al anexo de la guía europea de excipientes, que incluye lactosa, glucosa y almidón de trigo, pero no el de maíz."
+    },
+    {
+     "texto": "La elaboración y el control de las fórmulas magistrales deben hacerse en un local o zona de preparación situado en el interior de la oficina de farmacia.",
+     "preguntas": [
+      "2017-033"
+     ],
+     "nota": "Vigente: Real Decreto 175/2001. La normativa permite encargar la elaboración a otra entidad autorizada."
+    },
+    {
+     "texto": "Los medicamentos homeopáticos sin indicación terapéutica aprobada (registro simplificado) solo pueden administrarse por vía oral o externa.",
+     "preguntas": [
+      "2013-216"
+     ],
+     "nota": "Vigente: artículo 56 del Real Decreto 1345/2007."
+    },
+    {
+     "texto": "En España los medicamentos homeopáticos tienen la consideración legal de medicamentos especiales.",
+     "preguntas": [
+      "2018-214"
+     ],
+     "nota": "Vigente: artículo 50 del Real Decreto Legislativo 1/2015."
+    },
+    {
+     "texto": "Un medicamento de terapia avanzada de fabricación no industrial solo puede usarse en la institución hospitalaria autorizada: no puede exportarse ni enviarse a otros hospitales.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": "Vigente: Real Decreto 477/2014."
+    },
+    {
+     "texto": "Las terapias avanzadas son la terapia génica, la celular somática, la ingeniería tisular y las combinadas; las células CAR-T son un ejemplo.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido nitroso medicinal es un medicamento (gas medicinal); en cambio, el software médico, los reactivos de glucemia y los desinfectantes de productos sanitarios se regulan como productos sanitarios.",
+     "preguntas": [
+      "2024-191"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmula magistral y preparado oficinal",
+     "puntos": [
+      "Fórmula magistral: para un paciente individualizado y a partir de una prescripción que detalla los principios activos.",
+      "Preparado oficinal: descrito en el Formulario Nacional y destinado a los pacientes de esa farmacia; no nace de una prescripción individual detallada.",
+      "Trampa FIR: si el enunciado dice «Formulario Nacional», es preparado oficinal; si dice «paciente individualizado», fórmula magistral.",
+      "En ambos responde un farmacéutico, que puede apoyarse en personal bajo su supervisión."
+     ]
+    },
+    {
+     "titulo": "Farmacopea y Formulario Nacional",
+     "puntos": [
+      "La Farmacopea fija la calidad de las sustancias y los métodos de análisis.",
+      "El Formulario Nacional contiene las fórmulas magistrales tipificadas y los preparados oficinales, con sus indicaciones y su preparación.",
+      "La Real Farmacopea Española incorpora las monografías de la Farmacopea Europea."
+     ]
+    },
+    {
+     "titulo": "Normas de correcta elaboración",
+     "puntos": [
+      "El Real Decreto 175/2001 regula personal, locales, utillaje, documentación, materias primas y control.",
+      "La zona de preparación está dentro de la farmacia y permite una supervisión eficaz del farmacéutico.",
+      "Los preparados estériles exigen una zona diferenciada y aislada con condiciones ambientales controladas."
+     ]
+    },
+    {
+     "titulo": "Homeopáticos",
+     "puntos": [
+      "Pueden autorizarse con indicación terapéutica (procedimiento general) o registrarse sin ella (procedimiento simplificado).",
+      "El simplificado exige vía oral o externa, ausencia de indicación en la etiqueta y un grado de dilución que garantice la inocuidad.",
+      "En ese caso no puede haber más de una parte por 10.000 de tintura madre."
+     ]
+    },
+    {
+     "titulo": "Productos sanitarios",
+     "puntos": [
+      "Se rigen por los Reglamentos (UE) 2017/745, de productos sanitarios, y 2017/746, de diagnóstico in vitro, con el Real Decreto 192/2023 en España.",
+      "Logran su efecto principal por medios que no son farmacológicos, inmunológicos ni metabólicos.",
+      "Un programa informático es producto sanitario si su fabricante lo destina a una finalidad médica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué medicamento está descrito en el Formulario Nacional y se entrega en la farmacia?",
+     "r": "El preparado oficinal"
+    },
+    {
+     "p": "¿Qué texto fija la calidad de principios activos y excipientes?",
+     "r": "La Real Farmacopea Española"
+    },
+    {
+     "p": "¿Vías permitidas en homeopáticos sin indicación aprobada?",
+     "r": "Oral o externa"
+    },
+    {
+     "p": "¿Puede exportarse una terapia avanzada no industrial?",
+     "r": "No, solo se usa en el hospital autorizado"
+    },
+    {
+     "p": "¿Dónde se elabora una fórmula magistral?",
+     "r": "En un local o zona dentro de la oficina de farmacia"
+    },
+    {
+     "p": "¿El óxido nitroso es producto sanitario?",
+     "r": "No, es un medicamento (gas medicinal)"
+    },
+    {
+     "p": "¿Un ejemplo de terapia avanzada?",
+     "r": "Las células CAR-T"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-04",
+   "nombre": "Ensayos clínicos, uso compasivo y farmacovigilancia",
+   "resumen": "Uso de medicamentos en investigación, fuera de ficha técnica o no autorizados, y vigilancia de su seguridad. El FIR pregunta qué cabe en el Real Decreto 1015/2009 y qué hace cada figura del ensayo.",
+   "hechos": [
+    {
+     "texto": "El Real Decreto 1015/2009, de disponibilidad de medicamentos en situaciones especiales, regula la adquisición de medicamentos extranjeros.",
+     "preguntas": [
+      "2017-210"
+     ],
+     "nota": "Vigente."
+    },
+    {
+     "texto": "El Real Decreto 1015/2009 regula tres situaciones: uso compasivo, uso en condiciones distintas de las autorizadas y medicamentos no autorizados en España. No regula el acceso dentro de un ensayo clínico.",
+     "preguntas": [
+      "2023-189"
+     ],
+     "nota": "Los ensayos clínicos van por el Real Decreto 1090/2015."
+    },
+    {
+     "texto": "La legislación española contempla que se apliquen medicamentos no autorizados a pacientes que no participan en un ensayo clínico: es el uso compasivo.",
+     "preguntas": [
+      "2018-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Uso compasivo es utilizar un medicamento antes de su autorización en España en pacientes sin alternativa autorizada satisfactoria, siempre que esté en investigación clínica o pendiente de autorización.",
+     "preguntas": [
+      "2020-165",
+      "2025-191"
+     ],
+     "nota": "La norma exige además enfermedad crónica o gravemente debilitante, o que ponga en peligro la vida."
+    },
+    {
+     "texto": "Todo ensayo clínico con medicamentos requiere el dictamen favorable de un Comité de Ética de la Investigación con medicamentos (CEIm).",
+     "preguntas": [
+      "2020-164"
+     ],
+     "nota": "Vigente: Real Decreto 1090/2015. El antiguo nombre CEIC quedó sustituido por CEIm."
+    },
+    {
+     "texto": "El monitor del ensayo no puede formar parte del equipo investigador.",
+     "preguntas": [
+      "2022-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El monitor verifica que el investigador cumple el protocolo y todas sus modificaciones aprobadas.",
+     "preguntas": [
+      "2026-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ensayos con menores, a partir de los 12 años el propio menor debe prestar su consentimiento, además del de los padres o representantes legales.",
+     "preguntas": [
+      "2023-191"
+     ],
+     "nota": "Vigente: Real Decreto 1090/2015."
+    },
+    {
+     "texto": "Un estudio observacional con medicamentos recoge datos individuales de salud de personas, por ejemplo para conocer los patrones de utilización de los medicamentos en la población, sin cumplir las condiciones de un ensayo clínico.",
+     "preguntas": [
+      "2023-193"
+     ],
+     "nota": "Vigente: Real Decreto 957/2020."
+    },
+    {
+     "texto": "Una reacción adversa que prolonga la hospitalización se considera siempre reacción adversa grave.",
+     "preguntas": [
+      "2020-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Sistema Español de Farmacovigilancia lo forman la AEMPS y las comunidades autónomas, con la notificación de profesionales sanitarios y ciudadanos; la industria farmacéutica no está integrada en él.",
+     "preguntas": [
+      "2019-211"
+     ],
+     "nota": "Discutible: el titular de la autorización sí tiene obligaciones de farmacovigilancia (Real Decreto 577/2013), pero no forma parte del sistema público."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Real Decreto 1015/2009: tres situaciones",
+     "puntos": [
+      "Uso compasivo de medicamentos en investigación: lo autoriza la AEMPS, con informe clínico, consentimiento informado y conformidad del centro.",
+      "Uso fuera de ficha técnica: medicamento ya autorizado, uso excepcional justificado en la historia clínica e información al paciente; no requiere autorización individual de la AEMPS.",
+      "Medicamentos extranjeros: autorizados en otros países pero no en España.",
+      "Trampa FIR: «fuera de indicación» no es uso compasivo."
+     ]
+    },
+    {
+     "titulo": "Quién es quién en el ensayo",
+     "puntos": [
+      "Promotor: persona o entidad que inicia, gestiona y organiza la financiación.",
+      "Investigador principal: responsable de la realización del ensayo en un centro.",
+      "Monitor: lo elige el promotor, sigue directamente el ensayo y enlaza al promotor con el investigador.",
+      "El protocolo describe objetivos, diseño y metodología; el manual del investigador reúne los datos del medicamento en investigación."
+     ]
+    },
+    {
+     "titulo": "Requisitos del ensayo",
+     "puntos": [
+      "Autorización de la AEMPS y dictamen favorable y único de un CEIm.",
+      "Consentimiento informado por escrito y seguro o garantía por los daños.",
+      "Marco legal: Reglamento (UE) 536/2014 y Real Decreto 1090/2015."
+     ]
+    },
+    {
+     "titulo": "Estudios observacionales",
+     "puntos": [
+      "El medicamento se prescribe según la práctica clínica habitual; la asignación no la decide el estudio.",
+      "Pueden buscar efectividad, seguridad o patrones de utilización.",
+      "También necesitan el dictamen favorable de un CEIm."
+     ]
+    },
+    {
+     "titulo": "Farmacovigilancia",
+     "puntos": [
+      "La estructura es descentralizada y la coordina la AEMPS; cada comunidad tiene su centro autonómico.",
+      "Las sospechas de reacciones adversas se registran en la base de datos FEDRA y pasan a EudraVigilance.",
+      "Es grave la reacción que causa muerte, amenaza la vida, exige o prolonga la hospitalización, produce discapacidad importante o una anomalía congénita.",
+      "«Grave» no es lo mismo que «intensa» ni que «inesperada»."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué norma regula los medicamentos extranjeros?",
+     "r": "El Real Decreto 1015/2009"
+    },
+    {
+     "p": "¿Es uso compasivo un uso fuera de ficha técnica?",
+     "r": "No, exige un medicamento aún no autorizado en España"
+    },
+    {
+     "p": "¿Qué comité informa un ensayo con medicamentos?",
+     "r": "El CEIm"
+    },
+    {
+     "p": "¿Puede el monitor ser del equipo investigador?",
+     "r": "No, nunca"
+    },
+    {
+     "p": "¿Desde qué edad consiente también el menor?",
+     "r": "Desde los 12 años"
+    },
+    {
+     "p": "¿Cómo es una reacción que prolonga el ingreso?",
+     "r": "Reacción adversa grave"
+    },
+    {
+     "p": "¿Qué verifica el monitor?",
+     "r": "Que se cumple el protocolo y sus modificaciones"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-05",
+   "nombre": "Estupefacientes, receta, etiquetado y publicidad",
+   "resumen": "Control de estupefacientes y psicótropos, validez de la receta, siglas del envase, muestras gratuitas y publicidad. Conviene distinguir las listas de los convenios de 1961 y 1971 y saber qué siglas siguen en uso.",
+   "hechos": [
+    {
+     "texto": "Las sustancias de la Lista I del Convenio de Viena de 1971 sobre psicótropos tienen el uso prohibido, salvo el autorizado con fines médicos o científicos bajo fiscalización directa del Gobierno.",
+     "preguntas": [
+      "2010-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sustancias de la Lista IV del Convenio Único de 1961 están sometidas a un control muy estricto y no pueden dispensarse.",
+     "preguntas": [
+      "2011-240"
+     ],
+     "nota": "La Lista IV es un subgrupo de la Lista I con riesgo especial; el cannabis salió de la Lista IV en diciembre de 2020 y sigue en la Lista I."
+    },
+    {
+     "texto": "En el libro de contabilidad de estupefacientes se anotan fecha, número de receta o vale, entrada o salida y proveedor o prescriptor; no exige código nacional, lote ni caducidad.",
+     "preguntas": [
+      "2018-210"
+     ],
+     "nota": "Vigente: artículo 20 del Real Decreto 1675/2012."
+    },
+    {
+     "texto": "La dispensación de medicamentos con sustancias de la Lista I de 1961 debe registrarse en el libro de contabilidad de estupefacientes.",
+     "preguntas": [
+      "2026-187"
+     ],
+     "nota": "Vigente: Real Decreto 1675/2012. Requieren receta oficial de estupefacientes o vale si es en centros sanitarios."
+    },
+    {
+     "texto": "La codeína en comprimidos se prescribe en receta médica ordinaria, sin receta oficial de estupefacientes, porque está en la Lista II de 1961; petidina, oxicodona y fentanilo (Lista I) sí la exigen.",
+     "preguntas": [
+      "2024-193"
+     ],
+     "nota": "Vigente: Real Decreto 1675/2012, para las Listas II y III."
+    },
+    {
+     "texto": "La receta médica es válida en todo el territorio nacional.",
+     "preguntas": [
+      "2016-216"
+     ],
+     "nota": "Vigente: Real Decreto 1718/2010."
+    },
+    {
+     "texto": "Las siglas MTP del envase identifican los medicamentos tradicionales a base de plantas.",
+     "preguntas": [
+      "2012-059"
+     ],
+     "nota": "Vigente: anexo IV del Real Decreto 1345/2007."
+    },
+    {
+     "texto": "Las siglas ECM identificaban los medicamentos de especial control médico.",
+     "preguntas": [
+      "2014-214"
+     ],
+     "nota": "Derogada: el Real Decreto 717/2019 suprimió las siglas ECM y su leyenda del etiquetado."
+    },
+    {
+     "texto": "La sigla H del embalaje identifica un medicamento de uso hospitalario.",
+     "preguntas": [
+      "2018-212"
+     ],
+     "nota": "Vigente."
+    },
+    {
+     "texto": "En el etiquetado son obligatorios el principio activo, el titular de la autorización y la caducidad; el número de serie no se consideraba obligatorio.",
+     "preguntas": [
+      "2019-210"
+     ],
+     "nota": "Hoy sí lo es en los medicamentos con dispositivos de seguridad (casi todos los de receta), según el Real Decreto 717/2019."
+    },
+    {
+     "texto": "Las muestras gratuitas solo pueden entregarse durante un máximo de dos años desde la fecha de autorización del medicamento.",
+     "preguntas": [
+      "2015-215"
+     ],
+     "nota": "Vigente: Real Decreto 1416/1994, con un máximo de 10 muestras por medicamento, año y prescriptor."
+    },
+    {
+     "texto": "La publicidad al público de medicamentos no sujetos a prescripción no requiere autorización administrativa previa.",
+     "preguntas": [
+      "2026-188"
+     ],
+     "nota": "Vigente: artículo 80 del Real Decreto Legislativo 1/2015. El texto del Real Decreto 1416/1994 aún habla de autorización previa, pero manda la ley."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las listas internacionales",
+     "puntos": [
+      "Estupefacientes: Convención Única de Nueva York de 1961, con cuatro listas.",
+      "Psicótropos: Convenio de Viena de 1971, también con cuatro listas; la I es la más restrictiva.",
+      "Trampa FIR: en estupefacientes, las más estrictas son la I y la IV; en psicótropos, solo la I."
+     ]
+    },
+    {
+     "titulo": "Dispensar estupefacientes",
+     "puntos": [
+      "Lista I: receta oficial de estupefacientes, comprobar la identidad de quien recoge y anotar en el libro de contabilidad.",
+      "Listas II y III: receta ordinaria; la contabilidad de la Lista II también se lleva en el libro de estupefacientes.",
+      "Los servicios y las farmacias adquieren estupefacientes mediante vales oficiales."
+     ]
+    },
+    {
+     "titulo": "Siglas y símbolos del envase",
+     "puntos": [
+      "H: uso hospitalario. DH: diagnóstico hospitalario o prescripción por determinados especialistas.",
+      "TLD: medicamento de dispensación renovable (tratamiento de larga duración).",
+      "MTP: medicamento tradicional a base de plantas. EFG: equivalente farmacéutico genérico.",
+      "ECM ya no figura en el anexo de siglas desde 2019."
+     ]
+    },
+    {
+     "titulo": "Verificación de medicamentos",
+     "puntos": [
+      "El Reglamento Delegado (UE) 2016/161 obliga a llevar identificador único y dispositivo contra manipulaciones.",
+      "El identificador único incluye el código de producto y el número de serie en un código bidimensional.",
+      "Afecta sobre todo a los medicamentos de receta; se comprueba y desactiva al dispensar."
+     ]
+    },
+    {
+     "titulo": "Publicidad y muestras",
+     "puntos": [
+      "Solo se anuncian al público medicamentos no financiados, sin receta y que no sean estupefacientes ni psicótropos.",
+      "El mensaje debe dejar claro que es un medicamento, invitar a leer el prospecto y recomendar consultar al farmacéutico.",
+      "No puede usar como argumento que el producto tiene autorización sanitaria ni asegurar la curación.",
+      "Las muestras se entregan solo a prescriptores, previa petición escrita, en la presentación más pequeña."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Real Decreto 468/2026 prevé que el identificador único sustituya al cupón precinto cuando el sistema español de verificación esté plenamente implantado; hasta entonces conviven.",
+     "fuente": "BOE 11 de junio de 2026 · Real Decreto 468/2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-12611",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué receta necesita la codeína en comprimidos?",
+     "r": "Receta médica ordinaria"
+    },
+    {
+     "p": "¿Dónde se registra la dispensación de un opioide de Lista I?",
+     "r": "En el libro de contabilidad de estupefacientes"
+    },
+    {
+     "p": "¿Qué significa MTP?",
+     "r": "Medicamento tradicional a base de plantas"
+    },
+    {
+     "p": "¿Qué significa la H del envase?",
+     "r": "Uso hospitalario"
+    },
+    {
+     "p": "¿Siguen vigentes las siglas ECM?",
+     "r": "No, se suprimieron en 2019"
+    },
+    {
+     "p": "¿Hasta cuándo se dan muestras gratuitas?",
+     "r": "Hasta dos años desde la autorización"
+    },
+    {
+     "p": "¿Dónde es válida una receta?",
+     "r": "En todo el territorio nacional"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-06",
+   "nombre": "Financiación, precio y aportación del usuario",
+   "resumen": "Cómo decide el SNS qué paga y a qué precio, y cuánto paga el paciente en la farmacia. En mayo de 2026 cambiaron los porcentajes y topes de aportación: conviene aprender los vigentes.",
+   "hechos": [
+    {
+     "texto": "En un medicamento de aportación reducida el paciente paga el 10 % del PVP con un tope por envase: con un PVP de 62,40 euros, el 10 % serían 6,24, pero solo pagaba el máximo de 4,24 euros.",
+     "preguntas": [
+      "2016-211"
+     ],
+     "nota": "Desfasada: el tope es ahora de 4,98 euros (Real Decreto-ley 12/2026, en vigor desde el 28 de mayo de 2026)."
+    },
+    {
+     "texto": "Los pensionistas de MUGEJU sí pagan aportación; están exentos los afectados de síndrome tóxico, los tratamientos por enfermedad profesional y los parados que agotaron el derecho al subsidio.",
+     "preguntas": [
+      "2016-212"
+     ],
+     "nota": "Vigente: los mutualistas de MUFACE, ISFAS y MUGEJU aportan el 30 %."
+    },
+    {
+     "texto": "Los perceptores de una pensión no contributiva están exentos y son quienes menos pagan; el parado con subsidio, el mutualista de MUFACE y el trabajador activo sí aportan.",
+     "preguntas": [
+      "2016-213"
+     ],
+     "nota": "Vigente: artículo 102.8 del Real Decreto Legislativo 1/2015."
+    },
+    {
+     "texto": "El código TSI 001 corresponde a los usuarios exentos de aportación.",
+     "preguntas": [
+      "2018-216",
+      "2021-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Comisión Interministerial de Precios de los Medicamentos la integran representantes de la Administración (Sanidad, Hacienda, comunidades autónomas y otros); la industria farmacéutica no forma parte.",
+     "preguntas": [
+      "2019-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El precio notificado lo fija libremente el laboratorio, que se limita a comunicarlo; se aplica fuera de la financiación pública.",
+     "preguntas": [
+      "2019-212"
+     ],
+     "nota": "El artículo 94.4 permite al Ministerio oponerse por razones de interés público."
+    },
+    {
+     "texto": "Uno de los criterios para incluir un medicamento en la financiación selectiva del SNS es su valor terapéutico y social.",
+     "preguntas": [
+      "2017-212"
+     ],
+     "nota": "Vigente: artículo 92, que añade beneficio clínico incremental y relación coste-efectividad."
+    },
+    {
+     "texto": "El Nomenclátor oficial es la base de datos del Ministerio de Sanidad sobre la prestación farmacéutica del SNS.",
+     "preguntas": [
+      "2022-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los medicamentos huérfanos tienen una deducción del 4 % en las compras de los servicios sanitarios públicos.",
+     "preguntas": [
+      "2025-192"
+     ],
+     "nota": "Vigente: Real Decreto-ley 8/2010; la deducción general es del 7,5 %."
+    },
+    {
+     "texto": "La compra directa de medicamentos mediante contrato menor tiene como límite 15.000 euros.",
+     "preguntas": [
+      "2019-214"
+     ],
+     "nota": "Vigente: el artículo 118 de la Ley 9/2017 exige un valor estimado inferior a 15.000 euros en suministros."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autorizar, financiar y poner precio",
+     "puntos": [
+      "La AEMPS o la Comisión Europea autorizan por calidad, seguridad y eficacia; el Ministerio decide después si se financia.",
+      "La Comisión Interministerial fija el precio de financiación.",
+      "Trampa FIR: seguridad y eficacia son criterios de autorización; el valor terapéutico y social lo es de financiación.",
+      "Un medicamento no financiado se vende a precio notificado o, si no lleva receta, a precio libre."
+     ]
+    },
+    {
+     "titulo": "Criterios de financiación selectiva",
+     "puntos": [
+      "Gravedad, duración y secuelas de la enfermedad, y necesidades de colectivos concretos.",
+      "Valor terapéutico y social, beneficio clínico incremental y coste-efectividad.",
+      "Racionalización del gasto e impacto presupuestario.",
+      "Existencia de alternativas más baratas y grado de innovación."
+     ]
+    },
+    {
+     "titulo": "Aportación vigente desde mayo de 2026",
+     "puntos": [
+      "Activos: 40 % con renta menor de 18.000 euros, 45 % de 18.000 a 60.000, 50 % de 60.000 a 100.000 y 60 % desde 100.000.",
+      "Pensionistas de la Seguridad Social: 10 %, o 60 % si su renta llega a 100.000 euros.",
+      "Tope mensual del pensionista: 8,23, 13,37, 18,52 o 61,75 euros según la renta.",
+      "Los activos con renta inferior a 35.000 euros tienen por primera vez tope mensual: 8,23, 18,52 o 61,75 euros.",
+      "Mutualistas: 30 %."
+     ]
+    },
+    {
+     "titulo": "Exentos de aportación",
+     "puntos": [
+      "Síndrome tóxico, rentas de integración social, ingreso mínimo vital y pensiones no contributivas.",
+      "Parados sin derecho a subsidio y tratamientos por accidente de trabajo o enfermedad profesional.",
+      "Menores con discapacidad reconocida del 33 % o más.",
+      "Pensionistas de la Seguridad Social que cobran complemento por mínimos."
+     ]
+    },
+    {
+     "titulo": "Deducciones y compras públicas",
+     "puntos": [
+      "El Real Decreto-ley 8/2010 impone una deducción general del 7,5 % y del 4 % en huérfanos.",
+      "El contrato menor de suministros se adjudica directamente si su valor estimado es inferior a 15.000 euros; en obras, a 40.000.",
+      "Los medicamentos con exclusividad suelen comprarse por procedimiento negociado sin publicidad."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La aportación farmacéutica cambia: el Real Decreto-ley 11/2026 amplía los tramos de renta, crea topes mensuales para activos con renta inferior a 35.000 euros y exime a los pensionistas con complemento por mínimos.",
+     "fuente": "BOE 13 de mayo de 2026 · Real Decreto-ley 11/2026",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-10324",
+     "anio": 2026
+    },
+    {
+     "texto": "Está en el Congreso el proyecto de ley de los medicamentos y productos sanitarios, que sustituirá al Real Decreto Legislativo 1/2015. Hasta que se publique en el BOE, rige la norma de 2015.",
+     "fuente": "Boletín Oficial de las Cortes Generales 2026 · Proyecto de ley 121/000109",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-110-1.PDF",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Tope por envase en aportación reducida hoy?",
+     "r": "4,98 euros"
+    },
+    {
+     "p": "¿Qué indica el código TSI 001?",
+     "r": "Usuario exento de aportación"
+    },
+    {
+     "p": "¿Quién fija el precio notificado?",
+     "r": "El laboratorio, libremente"
+    },
+    {
+     "p": "¿Está la industria en la Comisión Interministerial de Precios?",
+     "r": "No"
+    },
+    {
+     "p": "¿Deducción de los medicamentos huérfanos?",
+     "r": "El 4 %"
+    },
+    {
+     "p": "¿Límite del contrato menor para medicamentos?",
+     "r": "15.000 euros"
+    },
+    {
+     "p": "¿Cuánto aporta un mutualista de MUFACE?",
+     "r": "El 30 %"
+    }
+   ]
+  },
+  {
+   "id": "legislacion-07",
+   "nombre": "Farmacoeconomía, contabilidad y tecnologías sanitarias",
+   "resumen": "Tipos de evaluación económica, conceptos contables básicos de la farmacia y evaluación de tecnologías sanitarias. El FIR pregunta cuándo toca un coste-utilidad y qué es activo, pasivo y patrimonio.",
+   "hechos": [
+    {
+     "texto": "Si un tratamiento alarga la supervivencia pero empeora la calidad de vida, la comparación exige un análisis coste-utilidad, que integra cantidad y calidad de vida.",
+     "preguntas": [
+      "2009-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una evaluación económica se incluyen también costes sin precio de mercado, además de medicamentos, personal, pérdida de productividad y efectos a largo plazo.",
+     "preguntas": [
+      "2009-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El patrimonio es el conjunto de bienes, derechos y obligaciones de una empresa.",
+     "preguntas": [
+      "2009-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las existencias almacenadas forman parte del activo circulante.",
+     "preguntas": [
+      "2011-237"
+     ],
+     "nota": "El Plan General de Contabilidad de 2007 lo llama «activo corriente»."
+    },
+    {
+     "texto": "El pasivo recoge las deudas de la empresa, como los créditos a favor de terceros; el dinero en bancos, lo que deben los clientes y el local son activo.",
+     "preguntas": [
+      "2014-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la ley de Pareto, el 20 % de los medicamentos supone el 80 % del gasto farmacéutico.",
+     "preguntas": [
+      "2025-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Reglamento (UE) 2021/2282 son tecnologías sanitarias los medicamentos, los productos sanitarios, los de diagnóstico in vitro, los procedimientos médicos y las medidas de prevención, diagnóstico o tratamiento.",
+     "preguntas": [
+      "2025-189"
+     ],
+     "nota": "Vigente y aplicable desde el 12 de enero de 2025."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de evaluación económica",
+     "puntos": [
+      "Minimización de costes: resultados iguales; se elige lo más barato.",
+      "Coste-efectividad: resultados en unidades clínicas (años de vida ganados, mmHg reducidos).",
+      "Coste-utilidad: resultados en años de vida ajustados por calidad (AVAC).",
+      "Coste-beneficio: costes y resultados en unidades monetarias.",
+      "Trampa FIR: si aparece «calidad de vida», la respuesta es coste-utilidad."
+     ]
+    },
+    {
+     "titulo": "Costes",
+     "puntos": [
+      "Directos sanitarios: medicamentos, personal, pruebas e ingresos.",
+      "Directos no sanitarios: transporte o cuidados en casa.",
+      "Indirectos: pérdida de productividad.",
+      "Intangibles: dolor o sufrimiento, difíciles de valorar en dinero."
+     ]
+    },
+    {
+     "titulo": "Comparar opciones",
+     "puntos": [
+      "La razón coste-efectividad incremental es la diferencia de costes dividida por la diferencia de efectos.",
+      "Una opción es dominante si es más eficaz y más barata.",
+      "La perspectiva del estudio (hospital, SNS o sociedad) decide qué costes se incluyen."
+     ]
+    },
+    {
+     "titulo": "Balance de la farmacia",
+     "puntos": [
+      "Activo: lo que la empresa tiene o le deben. Pasivo: lo que debe.",
+      "Activo fijo o inmovilizado: local, mobiliario, programas informáticos.",
+      "Activo circulante: existencias, deudas de clientes y tesorería.",
+      "Patrimonio neto es activo menos pasivo."
+     ]
+    },
+    {
+     "titulo": "Gestión de existencias",
+     "puntos": [
+      "El análisis ABC aplica la ley de Pareto: pocos artículos (grupo A) concentran la mayor parte del valor.",
+      "Los artículos A se controlan de cerca, con recuentos frecuentes y pocas existencias.",
+      "Los artículos C son muchos y de poco valor; se controlan de forma más sencilla."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "España regula su propia evaluación: el Real Decreto 415/2026 establece cómo se evalúan las tecnologías sanitarias y lo alinea con el Reglamento (UE) 2021/2282.",
+     "fuente": "BOE 29 de mayo de 2026 · Real Decreto 415/2026",
+     "url": "https://www.boe.es/eli/es/rd/2026/05/27/415",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué análisis integra supervivencia y calidad de vida?",
+     "r": "El coste-utilidad"
+    },
+    {
+     "p": "¿Qué es el patrimonio?",
+     "r": "El conjunto de bienes, derechos y obligaciones"
+    },
+    {
+     "p": "¿Dónde van las existencias en el balance?",
+     "r": "En el activo circulante"
+    },
+    {
+     "p": "¿Los créditos a favor de terceros son activo o pasivo?",
+     "r": "Pasivo"
+    },
+    {
+     "p": "¿Qué dice la ley de Pareto en farmacia?",
+     "r": "El 20 % de los medicamentos genera el 80 % del gasto"
+    },
+    {
+     "p": "¿Se cuentan solo costes con precio de mercado?",
+     "r": "No, también los que no lo tienen"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-062": "legislacion-01",
+  "2009-063": "legislacion-02",
+  "2009-064": "legislacion-01",
+  "2009-153": "legislacion-07",
+  "2009-154": "legislacion-07",
+  "2009-155": "legislacion-07",
+  "2010-238": "legislacion-05",
+  "2010-239": "legislacion-01",
+  "2010-240": "legislacion-01",
+  "2011-237": "legislacion-07",
+  "2011-240": "legislacion-05",
+  "2011-241": "legislacion-02",
+  "2011-242": "legislacion-01",
+  "2012-057": "legislacion-02",
+  "2012-058": "legislacion-03",
+  "2012-059": "legislacion-05",
+  "2012-060": "legislacion-03",
+  "2012-061": "legislacion-05",
+  "2013-215": "legislacion-02",
+  "2013-216": "legislacion-03",
+  "2013-217": "legislacion-03",
+  "2014-213": "legislacion-07",
+  "2014-214": "legislacion-05",
+  "2014-215": "legislacion-01",
+  "2014-216": "legislacion-02",
+  "2014-234": "legislacion-01",
+  "2015-214": "legislacion-03",
+  "2015-215": "legislacion-05",
+  "2015-216": "legislacion-01",
+  "2016-211": "legislacion-06",
+  "2016-212": "legislacion-06",
+  "2016-213": "legislacion-06",
+  "2016-214": "legislacion-02",
+  "2016-215": "legislacion-01",
+  "2016-216": "legislacion-05",
+  "2017-032": "legislacion-03",
+  "2017-033": "legislacion-03",
+  "2017-210": "legislacion-04",
+  "2017-211": "legislacion-01",
+  "2017-212": "legislacion-06",
+  "2017-213": "legislacion-02",
+  "2017-214": "legislacion-02",
+  "2017-215": "legislacion-01",
+  "2017-216": "legislacion-01",
+  "2018-210": "legislacion-05",
+  "2018-211": "legislacion-02",
+  "2018-212": "legislacion-05",
+  "2018-213": "legislacion-01",
+  "2018-214": "legislacion-03",
+  "2018-215": "legislacion-04",
+  "2018-216": "legislacion-06",
+  "2019-209": "legislacion-06",
+  "2019-210": "legislacion-05",
+  "2019-211": "legislacion-04",
+  "2019-212": "legislacion-06",
+  "2019-213": "legislacion-01",
+  "2019-214": "legislacion-06",
+  "2020-163": "legislacion-04",
+  "2020-164": "legislacion-04",
+  "2020-165": "legislacion-04",
+  "2020-166": "legislacion-03",
+  "2021-162": "legislacion-02",
+  "2021-163": "legislacion-01",
+  "2021-164": "legislacion-06",
+  "2022-189": "legislacion-06",
+  "2022-190": "legislacion-04",
+  "2022-191": "legislacion-03",
+  "2023-189": "legislacion-04",
+  "2023-190": "legislacion-02",
+  "2023-191": "legislacion-04",
+  "2023-193": "legislacion-04",
+  "2024-190": "legislacion-05",
+  "2024-191": "legislacion-03",
+  "2024-192": "legislacion-02",
+  "2024-193": "legislacion-05",
+  "2025-189": "legislacion-07",
+  "2025-190": "legislacion-04",
+  "2025-191": "legislacion-04",
+  "2025-192": "legislacion-06",
+  "2025-193": "legislacion-07",
+  "2026-185": "legislacion-02",
+  "2026-186": "legislacion-04",
+  "2026-187": "legislacion-05",
+  "2026-188": "legislacion-05",
+  "2026-189": "legislacion-02"
+ }
+}

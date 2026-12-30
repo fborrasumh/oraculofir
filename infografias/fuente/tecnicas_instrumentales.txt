@@ -1,0 +1,228 @@
+@tecnicas_instrumentales-01|Tarea|Característica|Cómo se expresa|Qué significa
+a1=Validación; a2=Error aleatorio; a3=Error sistemático; a4=Lectura de volumen
+b1=Precisión; b2=Exactitud; b3=Robustez; b4=Límite de detección; b5=Límite de cuantificación; b6=Error de paralaje; b7=Selectividad
+c1=Coeficiente de variación; c2=Error relativo; c3=Cambios deliberados pequeños; c4=Señal distinta del blanco; c5=Blanco más 10 desviaciones; c6=Sesgo
+d1=Dispersión de réplicas; d2=Cercanía al valor real
+a1>b1 comprueba la 5,20; a1>b2 comprueba la 5,7; a1>b3 comprueba la 5,8; a1>b4 establece el 9,21; a1>b5 establece el 10,21; a1>b7 comprueba la 24; a2>b1 empeora la 1; a3>b2 empeora la 2,19; a3>c6 produce 2; a4>b6 puede tener 3; b1>c1 se mide con el 6,28; b2>c2 se mide con el 16,29; b3>c3 se prueba con 8,31; b4>c4 corresponde a una 9; b5>c5 equivale a 10; c1>d1 expresa la 6,18; c2>d2 expresa la 7,16
+T Tipos de error|Causa|Efecto
+r Sistemático|Asignable|Sesgo|2,12
+r Aleatorio|Factores incontrolables|Dispersión|1,13
+r Bruto|Ocasional|Valores atípicos|14
+
+@tecnicas_instrumentales-02|Método|Qué se hace|Qué se obtiene|Para qué
+a1=Curva de calibrado; a2=Adición estándar; a3=Patrón interno; a4=Promediado de señales; a5=Fusión con Na2CO3
+b1=Patrones conocidos; b2=Analito sobre la muestra; b3=Sustancia en cantidad fija; b4=Silicatos
+c1=Pendiente de la recta; c2=Abscisa en el origen; c3=Cociente de señales; c4=Relación señal/ruido
+d1=Sensibilidad; d2=Concentración desconocida; d3=Menor efecto matriz; d4=Menor error instrumental; d5=Calidad del espectro
+a1>b1 se construye con 1,2; a2>b2 añade 15; a3>b3 añade una 19; a5>b4 disgrega los 10,31; a4>c4 aumenta la 9,27; b1>c1 permiten hallar la 1,11; b2>c2 permite hallar la 7,17; b3>c3 permite usar un 20; c1>d1 es la 3,23; a1>d2 permite calcular la 2; c2>d2 da la 7,17; a2>d3 consigue un 6,16; c3>d4 consigue un 5,20; c4>d5 define la 8
+T Elegir calibración|Qué corrige|Cuándo
+r Curva externa|Señal del blanco|Matriz sin influencia|12,14
+r Adición estándar|Efecto matriz|Muestras complejas|6,18
+r Patrón interno|Fluctuaciones|Volumen inyectado variable|5,18,22
+
+@tecnicas_instrumentales-03|Método|Reactivo o útil|Proceso|Qué determina
+a1=Gravimetría; a2=Método de Kjeldahl; a3=Karl Fischer; a4=DSC; a5=Termogravimetría
+b1=Dimetilglioxima; b2=8-hidroxiquinolina; b3=Crisol de Gooch; b4=H2SO4 concentrado; b5=Yodo
+c1=Filtración del precipitado; c2=Digestión a NH4+; c3=Flujo de calor; c4=Cambio de masa; c5=Generación culombimétrica
+d1=Níquel; d2=Cationes metálicos; d3=Nitrógeno orgánico; d4=Agua; d5=Endotérmico o exotérmico
+a1>b1 usa como precipitante 3; a1>b2 usa como precipitante 4; a1>b3 usa como filtro el 2; a2>b4 usa 26; a3>b5 usa 30; b3>c1 sirve para la 2; b4>c2 realiza la 26; b1>d1 precipita el 3,18; b2>d2 precipita 4,19; a2>d3 determina el 6; a3>d4 determina el 7; b5>d4 reacciona con el 30; b5>c5 se obtiene por 8,31; c5>d4 permite medir el 8; a4>c3 mide el 24; c3>d5 indica si es 5; a5>c4 mide el 22
+T Análisis térmico|Qué mide
+r TGA|Masa frente a temperatura|22
+r DTA|Diferencia de temperatura|23
+r DSC|Flujo de calor|5,24
+
+@tecnicas_instrumentales-04|Volumetría|Método|Indicador o reactivo|Punto final
+a1=Precipitación con plata; a2=Ácido-base; a3=Gráficas de Gran
+b1=Método de Mohr; b2=Método de Volhard; b3=Método de Fajans; b4=Base y ácido fuertes; b5=Carbonato de sodio
+c1=Ion cromato; c2=Fe3+; c3=Tiocianato; c4=Indicador de adsorción; c5=Rojo de metilo; c6=Exceso de Ag+
+d1=Precipitado rojo; d2=Complejo rojo; d3=pH 7 en la equivalencia; d4=Volumen de equivalencia
+a1>b1 incluye el 5,24; a1>b2 incluye el 6; a1>b3 incluye el 8; a2>b4 puede enfrentar 2,13; a2>b5 usa de patrón primario 1,10; a2>c5 puede indicarse con 3,17; a3>d4 localizan el 4,21; b1>c1 usa como indicador el 5; b2>c2 usa como indicador 7,28; b2>c6 mide el 6; b3>c4 usa un 8,26; c3>c6 valora el 6,28; c1>d1 forma con la plata un 24; c2>d2 forma con tiocianato un 7; b4>d3 tienen 2,13
+T Argentometrías|Indicador|Medio
+r Mohr|Cromato|Neutro o algo alcalino|5,24
+r Volhard|Fe3+|Ácido|7,25
+r Fajans|De adsorción|-|8,26
+
+@tecnicas_instrumentales-05|Punto de partida|Especie o reactivo|Condición|Aplicación
+a1=EDTA; a2=Medio alcalino; a3=Indicadores metalocrómicos; a4=Valoración por desplazamiento
+b1=Seis posiciones de unión; b2=Especie Y4-; b3=Complejante auxiliar; b4=Negro de eriocromo T; b5=Murexida; b6=Naranja de xilenol; b7=Complejo Mg-EDTA
+c1=Complejo 1:1; c2=Metal en disolución; c3=pH 10; c4=Mg2+ liberado; c5=Constante K''
+d1=Dureza del agua; d2=Mercurio
+a1>b1 tiene 1,12; a2>b2 favorece la 2; a2>b3 puede requerir un 3; a3>b4 incluyen el 8; a3>b5 incluyen la 9; a3>b6 incluyen el 9; a4>b7 usa exceso de 11,30; b2>c1 forma con el metal un 2,13; b3>c2 mantiene el 3,21; b3>c5 influye en la 5,19; b4>c3 se usa a 8,25; b7>c4 da lugar a 11,30; b4>d1 indica el final en la 7; a4>d2 sirve para valorar 11; c3>d1 es el medio para la 33
+T Constantes de formación|Qué incluye|Comparación
+r KF absoluta|Solo Y4- y metal libre|La mayor|17,20
+r K'|pH|Menor que KF|18,20
+r K''|pH y complejante auxiliar|Menor que K'|5,19,20
+
+@tecnicas_instrumentales-06|Valorante o sistema|Reactivo asociado|Indicador o electrodo|Uso
+a1=Yodometría; a2=Yodimetría; a3=Permanganato; a4=Ce4+; a5=Dicromato; a6=Reductor de Jones
+b1=Yoduro potásico; b2=Yodo; b3=Oxalato de sodio; b4=Zinc amalgamado; b5=Tiosulfato de sodio
+c1=Almidón; c2=Ferroína; c3=Electrodo de platino; c4=Reducción previa del analito
+d1=Vitamina C; d2=Fe(II); d3=Complejo azul oscuro
+a1>b1 usa exceso de 2,15; a1>b2 genera 2; a2>b2 usa como valorante el 14; a2>b5 se estandariza con 6; a3>b3 se estandariza con 7,20; a4>c2 usa como indicador la 11; a5>c3 detecta el final con un 13; a5>d2 valora el 13; a6>b4 está formado por 9; b4>c4 sirve para la 8,25; b2>b5 se valora con 2,16; b2>c1 se detecta con el 3; b5>d1 valora por retroceso la 5; c1>d3 forma con el yodo un 17; a2>d1 puede determinar la 14
+T Valorantes|Electrones que capta|Cómo se ve el final
+r Permanganato|5|Autoindicador|19
+r Dicromato|6|Electrodo de platino|13,22
+r Ce4+|1|Ferroína|11,23
+
+@tecnicas_instrumentales-07|Técnica|Electrodo o ley|Membrana o señal|Aplicación o error
+a1=Potenciometría; a2=Culombimetría; a3=Polarografía; a4=Potencial controlado
+b1=Electrodo de vidrio; b2=Electrodo de LaF3; b3=Membrana líquida; b4=Ley de Faraday; b5=Electrodo auxiliar; b6=Gotas de mercurio; b7=Electrodo de hidrógeno
+c1=Actividad de H+; c2=Membrana cristalina; c3=Moles de analito; c4=Platino inerte; c5=Respuesta al Na+
+d1=Fluoruro; d2=Calcio en suero; d3=Error alcalino; d4=pH menor que el real
+a1>b1 emplea el 2,14; a1>b2 emplea el 1,19; a1>b3 emplea la 4,20; a2>b4 se basa en la 11,29; a3>b6 usa 34; a4>b5 hace pasar corriente al 12; b1>c1 responde a la 3; b1>c5 puede tener 7,18; b2>c2 tiene una 1,19; b3>d2 sirve para el 4,20; b4>c3 permite calcular los 11,29; b7>c4 contiene 10; c2>d1 responde al 1,19; c5>d3 causa el 7,22; d3>d4 da un 8,22
+T Electrodos selectivos|Membrana|Ion
+r Vidrio|Vidrio|H+|2,18
+r LaF3|Sólida cristalina|F-|1,19
+r Con ionóforo|Líquida|K+|20
+r Con intercambiador|Líquida|Ca2+|4,20
+
+@tecnicas_instrumentales-08|Parte del equipo|Dispositivo|Elemento clave|Resultado
+a1=Selector; a2=Detector de fotones; a3=Detector térmico; a4=Radiación parásita; a5=Haz doble
+b1=Monocromador; b2=Fotomultiplicador; b3=Serie de diodos; b4=Termopar; b5=Cubeta de referencia
+c1=Red de difracción; c2=Cátodo fotosensible; c3=Dínodos; c4=Dos metales distintos; c5=Transmitancia alta en exceso
+d1=Mayor resolución; d2=Cascada de electrones; d3=Espectro completo a la vez; d4=Señal del infrarrojo; d5=Absorbancia baja en exceso; d6=Más líneas por milímetro
+a1>b1 puede ser un 1,14; a2>b2 puede ser un 3,19; a2>b3 puede ser una 5,21; a3>b4 puede ser un 6,24; a4>c5 causa una 8; a5>b5 incluye una 9,27; b1>c1 puede llevar una 2,15; b2>c2 contiene un 3; b2>c3 contiene 3,4; b3>d3 registra el 5,21; b4>c4 une 25; b4>d4 mide la 6; c1>d6 resuelve mejor con 2; d6>d1 dan 2,16; c2>c3 envía electrones a los 3; c3>d2 producen una 3,4; c5>d5 equivale a una 8
+T Fuentes de radiación|Zona o técnica
+r Deuterio|Ultravioleta|10
+r Wolframio|Visible|10
+r Globar|Infrarrojo|11
+r Cátodo hueco|Absorción atómica|12
+
+@tecnicas_instrumentales-09|Concepto|Factor|Efecto|Consecuencia
+a1=Absorbancia; a2=Molécula que absorbe; a3=Valoración fotométrica; a4=Haz policromático
+b1=-log T; b2=Paso óptico; b3=Concentración; b4=Absortividad molar; b5=Cromóforos conjugados; b6=Solo absorbe el valorante; b7=Solo absorbe el producto
+c1=Cambio electrónico; c2=Efecto batocrómico; c3=Efecto hipercrómico; c4=Plana y luego sube; c5=Sube y luego queda plana; c6=Distintas absortividades
+d1=Mayor longitud de onda; d2=Mayor intensidad; d3=Desviación de la ley de Beer
+a1>b1 es igual a 1; a1>b2 es proporcional al 2,13; a1>b3 es proporcional a la 2,13; a1>b4 depende de la 2,13; a2>c1 sufre un 5; a2>b5 puede tener 8; a3>b6 puede ser de tipo 11,32; a3>b7 puede ser de tipo 12,33; a4>c6 abarca 7,19; b5>c2 producen un 8; b5>c3 producen un 8; b6>c4 da una curva 11,32; b7>c5 da una curva 33; c2>d1 desplaza a 24; c3>d2 supone 25; c6>d3 causan 7
+T Cambios del espectro|Qué cambia|Sentido
+r Batocrómico|Longitud de onda|Mayor|24
+r Hipsocrómico|Longitud de onda|Menor|9,24
+r Hipercrómico|Intensidad|Mayor|25
+r Hipocrómico|Intensidad|Menor|25
+
+@tecnicas_instrumentales-10|Factor|Proceso|Estado|Resultado
+a1=Fotones UV o visibles; a2=Temperatura alta; a3=Oxígeno disuelto; a4=Diclorometano; a5=Disolvente viscoso; a6=Rigidez del fluoreno
+b1=Absorción; b2=Conversión externa; b3=Cruce entre sistemas; b4=Fluorescencia; b5=Fosforescencia
+c1=Singlete excitado; c2=Triplete; c3=Sin cambio de multiplicidad; c4=Cambio de multiplicidad
+d1=Más fluorescencia; d2=Menos fluorescencia
+a1>b1 provocan la 1; b1>c1 lleva a un 11; a2>b2 favorece la 21; a4>b3 favorece el 9,23; b3>c2 lleva al 6,14; b4>c3 ocurre 2,20; b5>c4 implica un 17,20; b3>c4 implica un 6; b2>d2 causa 15,21; a2>d2 causa 7,21; a3>d2 causa 7,22; a4>d2 causa 9; a5>d1 favorece 8; a6>d1 favorece 10,26; b3>d2 causa 9
+T Desactivación|Emite luz|Cambia el espín
+r Fluorescencia|Sí|No|2,5
+r Fosforescencia|Sí|Sí|5,17
+r Conversión interna|No|No|5,13
+r Cruce entre sistemas|No|Sí|5,6,14
+
+@tecnicas_instrumentales-11|Técnica|Componente o requisito|Muestra o enlace|Resultado
+a1=Infrarrojo; a2=Transformada de Fourier; a3=Equipo dispersivo; a4=Raman
+b1=Tensión y flexión; b2=Interferómetro; b3=Red de difracción; b4=Cambio de momento dipolar; b5=Dispersión inelástica; b6=Disco de KBr
+c1=Grupo carbonilo; c2=Molécula de Cl2; c3=CO2 del aire; c4=Sólidos; c5=Constante de fuerza alta; c6=Cambio de polarizabilidad
+d1=Banda cerca de 1.700 cm-1; d2=Sin absorción infrarroja; d3=Interferencia; d4=Número de onda alto; d5=Huella dactilar
+a1>b1 estudia la 1,14; a1>b4 exige un 13; a2>b2 usa un 7,25; a3>b3 usa una 8; a4>b5 se basa en la 11,31; a4>c6 exige un 33; b6>c4 permite medir 6,28; a1>b6 usa para la muestra un 6; c1>d1 da una 5,22; c2>d2 es una molécula 9; c3>d3 causa 10; c5>d4 da un 2,17; b1>c5 vibra más alto si hay 2,17; a1>d5 proporciona la 4,23
+T Bandas características|Número de onda (cm-1)
+r O-H y N-H|3.200-3.600|20
+r Triple enlace|2.100-2.260|21
+r C=O|1.650-1.800|22
+r C=C|Cerca de 1.650|22
+
+@tecnicas_instrumentales-12|Concepto|Elemento|Propiedad|Lectura
+a1=Resonancia magnética; a2=TMS; a3=Protones vecinos; a4=Átomo electronegativo
+b1=Radiofrecuencia; b2=Núcleos con espín; b3=Silicio electropositivo; b4=Acoplamiento espín-espín; b5=12C y 16O
+c1=1H, 13C y 15N; c2=Protones apantallados; c3=Protones desapantallados; c4=Espín cero; c5=Regla n + 1
+d1=0 ppm; d2=Desplazamiento mayor; d3=Señal desdoblada; d4=Núcleos inactivos
+a1>b1 absorbe 1,6; a1>b2 necesita 2,6; b2>c1 son, por ejemplo, 2,8; b5>c4 tienen 2; c4>d4 es propio de 2,9; a2>b3 contiene 3; b3>c2 deja los 3; a2>d1 define el valor 10; a3>b4 causan el 4; b4>c5 sigue la 13; b4>d3 da una 4,16; c5>d3 predice la 13; a4>c3 deja los 11; c3>d2 tienen un 11
+T Lectura del espectro|Qué informa
+r Número de señales|Tipos de protones|17
+r Área|Número de protones|18
+r Posición|Entorno electrónico|19
+r Multiplicidad|Protones vecinos|4,19
+
+@tecnicas_instrumentales-13|Técnica|Qué usa|Qué mide|Aplicación
+a1=Turbidimetría; a2=Nefelometría; a3=Citometría de flujo; a4=Contador Coulter; a5=Electroquimioluminiscencia
+b1=Detector alineado; b2=Detector a 90 grados; b3=Láser; b4=NaCl al 0,9 % en agua; b5=Complejo de rutenio
+c1=Luz transmitida; c2=Luz dispersada; c3=Resistencia eléctrica; c4=Dispersión lateral
+d1=Suspensiones concentradas; d2=Suspensiones diluidas; d3=Recuento de células; d4=Volumen de partícula; d5=Máxima sensibilidad
+a1>b1 usa un 6; a2>b2 usa un 7; a3>b3 usa un 11; a4>b4 usa como electrolito 4; a5>b5 usa un 21; b1>c1 recibe la 6; b2>c2 recibe la 2,7; a1>c2 se basa en la 1; a3>c4 registra la 3,12; a4>c3 mide la 16,18; a1>d1 conviene en 8; a2>d2 conviene en 8; a3>d3 permite el 3; c3>d4 informa del 17; a5>d5 da la 5
+T Inmunoanálisis|Marcador
+r RIA|Isótopo en el antígeno|19
+r IRMA|Anticuerpo marcado|19
+r ELISA|Enzima|20
+r Electroquimioluminiscencia|Rutenio|21
+
+@tecnicas_instrumentales-14|Parte o factor|Tipo|Efecto|Resultado
+a1=Atomizador; a2=Fuente; a3=Temperatura alta; a4=Interferencias
+b1=Llama; b2=Horno de grafito; b3=Vapor frío; b4=Generación de hidruros; b5=Lámpara de cátodo hueco; b6=Químicas; b7=Espectrales
+c1=Movimiento de los átomos; c2=Agentes quelantes; c3=Corrección de fondo; c4=Atomización más eficaz; c5=Micromuestras
+d1=Ensanchamiento Doppler; d2=Mercurio; d3=Arsénico y plomo; d4=Mayor sensibilidad
+a1>b1 puede ser la 3; a1>b2 puede ser el 4; a1>b3 puede ser de 7; a1>b4 puede usar la 6; a2>b5 es la 2; a3>c1 aumenta el 10,31; a3>c4 permite una 9; a4>b6 pueden ser 12,26; a4>b7 pueden ser 13,28; b2>c5 es útil para 4,20; b2>d4 da 5; b3>d2 mide solo 7,24; b4>d3 mide 6,23; b6>c2 se reducen con 12; b7>c3 se resuelven con 13,29; c1>d1 causa el 10,31; c4>d4 da 9
+T Atomizadores|Ventaja|Muestra
+r Llama|Reproducible|Mucha|19,22
+r Horno de grafito|Sensible|Microlitros|5,20,22
+r Vapor frío|Sin calentar|Mercurio|7,24
+
+@tecnicas_instrumentales-15|Técnica|Componente|Característica|Aplicación
+a1=Emisión con ICP; a2=ICP-MS; a3=Fotometría de llama
+b1=Antorcha; b2=Plasma de argón; b3=Doble red de difracción; b4=Separación por m/z; b5=Llama poco caliente
+c1=Tres tubos concéntricos; c2=Aerosol por el tubo central; c3=Atomización más completa; c4=Buena resolución; c5=Sin lámpara externa; c6=Límites de detección bajos
+d1=Análisis multielemental; d2=Elementos metálicos; d3=Sodio y potasio; d4=Menos interferencia química
+a1>b1 usa una 6; a1>b3 usa una 8; b1>b2 produce el 6,16; b1>c1 está formada por 6; b1>c2 recibe la muestra como 7; b2>c3 consigue una 2; b3>c4 logra una 8; a1>c5 funciona 5,15; b2>c5 excita los átomos 5; c3>d4 supone 2; a1>d1 es adecuada para el 3; a2>b4 añade la 23; a2>c6 alcanza 24; a2>d2 es de elección para 10; a3>b5 usa una 27; a3>d3 determina 11,28
+T ICP frente a absorción atómica|ICP|Absorción
+r Fuente externa|No|Cátodo hueco|5,15
+r Multielemental|Sí|-|3
+r Antorcha|Sí|-|6
+r Intervalo de concentración|Varios órdenes|-|4
+
+@tecnicas_instrumentales-16|Parte|Tipo|Fundamento|Resultado
+a1=Fuente de iones; a2=Analizador de masas; a3=Espectro de masas
+b1=MALDI; b2=Ionización química; b3=Electronebulización; b4=Impacto electrónico; b5=Tiempo de vuelo; b6=Ciclotrón iónico; b7=Pico base; b8=Ion molecular
+c1=Láser y matriz; c2=Iones gaseosos reactivos; c3=Aerosol de gotas cargadas; c4=Electrones de 70 eV; c5=Separación por m/z
+d1=Ion con un protón más; d2=Iones ligeros primero; d3=Intensidad 100; d4=Masa molecular; d5=Mucha fragmentación
+a1>b1 puede ser 8,22; a1>b2 puede ser de 9; a1>b3 puede ser de 11,23; a1>b4 puede ser de 18; a2>b5 puede ser de 5,28; a2>b6 puede ser de 6,29; a2>c5 realiza la 4; a3>b7 contiene el 2; a3>b8 puede mostrar el 3,30; b1>c1 utiliza 8; b2>c2 utiliza 9; b3>c3 forma un 23; b4>c4 utiliza 18; c2>d1 forman un 10,19; b5>d2 detecta los 5,28; b7>d3 tiene 2; b8>d4 informa de la 30; c4>d5 producen 18
+T Ionización|Tipo|Agente
+r Impacto electrónico|Dura|Electrones|18
+r Química|Blanda|Gas reactivo|9,19
+r MALDI|Desorción|Láser y matriz|8,22
+r ESI|Desorción|Gotas cargadas|23
+
+@tecnicas_instrumentales-17|Factor|Término o parámetro|Qué cambia|Resultado
+a1=Partícula pequeña; a2=Relleno homogéneo; a3=Capa líquida fina; a4=Más difusión en la fase; a5=Velocidad de fase móvil
+b1=Término A; b2=Término B; b3=Término C; b4=Ecuación de Van Deemter; b5=Factor de selectividad
+c1=Altura de plato baja; c2=Número de platos alto; c3=Picos estrechos; c4=Valor igual a 1
+d1=Mayor eficacia; d2=Mejor resolución; d3=Picos superpuestos
+a1>b1 reduce el 4,6; a2>b1 reduce el 5,23; a3>d1 da 8,24; a4>b3 reduce el 7,25; a5>b2 modifica el peso del 20; a5>b3 modifica el peso del 21; b1>b4 es parte de la 4,18; b2>b4 es parte de la 18; b3>b4 es parte de la 18; b4>c1 ayuda a lograr una 2,22; c1>c2 equivale a un 15; c1>c3 da 3; c2>d1 indica 1; c3>d2 permiten una 3; b5>c4 puede tener un 9; c4>d3 significa 9,29
+T Términos de Van Deemter|Significado|Cuándo pesa
+r A|Caminos múltiples|En columnas de relleno|4,19
+r B|Difusión longitudinal|A velocidad baja|20
+r C|Transferencia de masa|A velocidad alta|21
+
+@tecnicas_instrumentales-18|Modalidad o parte|Elemento|Condición|Resultado
+a1=Fase inversa; a2=Fase normal; a3=Elución en gradiente; a4=Inyector; a5=Detectores
+b1=Relleno C18; b2=Relleno polar; b3=Válvula de seis vías; b4=Índice de refracción; b5=Fluorimétrico; b6=Amperométrico; b7=Masas
+c1=Fase móvil con más agua; c2=Fase móvil más polar; c3=Composición variable; c4=Propiedad del soluto; c5=Corriente eléctrica
+d1=Mayor retención; d2=Menor retención; d3=Reproducibilidad; d4=Detector universal; d5=Identificación de compuestos
+a1>b1 usa un 2,15; a2>b2 usa un 3,14; a3>c3 tiene una 1,19; a4>b3 puede ser una 7; a5>b4 incluyen el de 8; a5>b5 incluyen el 11; a5>b6 incluyen el 12; a5>b7 incluyen el de 13; b1>c1 retiene más con 5,16; b2>c2 retiene menos con 4; c1>d1 produce 5,16; c2>d2 en fase normal da 4,17; b3>d3 mejora la 7; b4>d4 se considera un 8; b5>c4 mide una 11; b6>c5 mide la 12; b7>d5 permite la 13
+T Fase normal e inversa|Fase estacionaria|Fase móvil|Eluye antes
+r Normal|Polar|Poco polar|Lo menos polar|3,14
+r Inversa|No polar|Polar|Lo más polar|2,15
+
+@tecnicas_instrumentales-19|Modalidad|Fase o reactivo|Mecanismo|Resultado
+a1=Exclusión por tamaño; a2=Intercambio iónico; a3=Cromatografía iónica; a4=Afinidad; a5=Electroforesis capilar
+b1=Poro controlado; b2=Grupo carboxílico; b3=Grupo sulfónico; b4=Columna supresora; b5=Ligando específico; b6=Micelas; b7=Flujo electroosmótico
+c1=Sin interacción química; c2=Catiónico débil; c3=Catiónico fuerte; c4=Menor señal de fondo; c5=Unión muy específica; c6=Perfil plano
+d1=Grandes primero; d2=Macromoléculas biológicas; d3=Moléculas neutras; d4=Bandas más estrechas
+a1>b1 usa partículas con 2; a1>c1 separa 3; b1>d1 hace salir a las 1,14; a2>b2 puede usar el 5; a2>b3 puede usar el 15; a3>b3 puede usar el 6; a3>b4 usa una 7; b2>c2 es un intercambiador 5,15; b3>c3 es un intercambiador 15; b4>c4 consigue una 20,21; a4>b5 usa un 23; b5>c5 establece una 8,23; c5>d2 permite separar 8; a5>b6 puede emplear 9,32; a5>b7 presenta un 10,27; b6>d3 permiten separar 32; b7>c6 tiene un 10; c6>d4 da 28
+T Intercambiadores|Fuerte|Débil
+r Catiónico|Ácido sulfónico|Ácido carboxílico|5,15
+r Aniónico|Amonio cuaternario|Aminas primarias o secundarias|16
+r Eluir|Fuerza iónica|pH|18
+
+@tecnicas_instrumentales-20|Parte|Tipo|Propiedad|Aplicación
+a1=Gas portador; a2=Columna; a3=Temperatura; a4=Detector; a5=Muestra
+b1=Nitrógeno; b2=De relleno; b3=Capilar abierta; b4=Rampa; b5=Ionización de llama; b6=Captura de electrones; b7=Microextracción en fase sólida; b8=Índice de Kovats
+c1=Más capacidad de carga; c2=Más eficacia; c3=Puntos de ebullición distintos; c4=Desorción térmica
+d1=Compuestos orgánicos; d2=Plaguicidas clorados; d3=Identificación de solutos
+a1>b1 puede ser 1,11; a2>b2 puede ser 6,15; a2>b3 puede ser 13; a3>b4 puede variar en 4,18; a4>b5 puede ser de 2,21; a4>b6 puede ser de 3,23; a5>b7 se prepara por 8,28; a5>b8 da para cada soluto un 7,30; b2>c1 tiene 6,16; b3>c2 tiene 13,16; b4>c3 conviene con 4; b7>c4 termina con la 8; b5>d1 detecta 2,21; b6>d2 detecta 23; b8>d3 sirve para la 7
+T Detectores de gases|Responde a
+r Ionización de llama|Orgánicos con C-H|2,21
+r Conductividad térmica|Universal|22
+r Captura de electrones|Halógenos y nitrilos|3,23
+r Fotométrico de llama|Azufre y fósforo|24

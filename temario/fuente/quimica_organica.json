@@ -1,0 +1,1559 @@
+{
+ "asig": "quimica_organica",
+ "temas": [
+  {
+   "id": "quimica_organica-01",
+   "nombre": "Isomería, estereoquímica y análisis conformacional",
+   "resumen": "Tipos de isómeros, quiralidad, compuestos meso y conformaciones del ciclohexano. El FIR insiste en reconocer compuestos meso y en distinguir enantiómeros de diastereómeros.",
+   "hechos": [
+    {
+     "texto": "Los compuestos meso son aquirales, aunque tengan centros estereogénicos, porque poseen un plano de simetría.",
+     "preguntas": [
+      "2009-148",
+      "2018-194",
+      "2024-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-butanodiol puede tener un estereoisómero meso, porque sus dos centros estereogénicos llevan los mismos sustituyentes.",
+     "preguntas": [
+      "2021-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diastereómeros son estereoisómeros que no son imágenes especulares entre sí.",
+     "preguntas": [
+      "2020-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cis- y el trans-dietilestilbestrol son diastereómeros.",
+     "preguntas": [
+      "2025-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un racémico o racemato es una mezcla al 50 % de los dos enantiómeros.",
+     "preguntas": [
+      "2017-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anómeros son los diastereoisómeros que se producen en la ciclación de un monosacárido.",
+     "preguntas": [
+      "2019-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-dibromobutano con los dos bromos en cuña en el dibujo en zigzag es quiral; son aquirales el ácido tartárico meso, los epóxidos cis con sustituyentes iguales y los ciclohexanos 1,4-disustituidos.",
+     "preguntas": [
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dos trans-1,3-dibromociclohexanos son enantiómeros: tienen rotación óptica específica de signo opuesto.",
+     "preguntas": [
+      "2026-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fórmula C5H12 corresponde a tres alcanos isómeros: pentano, 2-metilbutano y 2,2-dimetilpropano.",
+     "preguntas": [
+      "2009-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conformación más estable del ciclohexano es la de silla.",
+     "preguntas": [
+      "2020-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre cis-1,2-, trans-1,2-, trans-1,3- y cis-1,4-dimetilciclohexano, el de silla más estable es el trans-1,2, con los dos metilos ecuatoriales.",
+     "preguntas": [
+      "2021-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo terc-butilo tiene más preferencia por la posición ecuatorial del ciclohexano que metilo, cloro o hidroxilo.",
+     "preguntas": [
+      "2022-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mapa de los isómeros",
+     "puntos": [
+      "Isómeros constitucionales: misma fórmula molecular y distinta conectividad.",
+      "Estereoisómeros: misma conectividad y distinta disposición espacial. Se dividen en enantiómeros y diastereómeros.",
+      "Enantiómeros: imágenes especulares no superponibles. Diastereómeros: el resto, incluidos los isómeros cis-trans.",
+      "Epímeros: diastereómeros que difieren en un solo centro. Anómeros: epímeros en el carbono anomérico (α y β)."
+     ]
+    },
+    {
+     "titulo": "Quiralidad",
+     "puntos": [
+      "Una molécula es quiral si no se puede superponer con su imagen especular.",
+      "No es imprescindible un centro estereogénico: hay quiralidad axial, como en ciertos alenos y bifenilos.",
+      "Con n centros estereogénicos hay como máximo 2^n estereoisómeros; los meso reducen el número.",
+      "El ácido tartárico tiene tres: (R,R), (S,S) y meso.",
+      "La actividad óptica es propia de las sustancias quirales no racémicas."
+     ]
+    },
+    {
+     "titulo": "Reconocer un compuesto meso",
+     "puntos": [
+      "Busca dos o más centros con los mismos sustituyentes repartidos de forma simétrica.",
+      "En proyección de Fischer, los grupos iguales al mismo lado delatan el plano de simetría.",
+      "En el dibujo en zigzag de una cadena con dos centros vecinos, es meso si uno va en cuña y el otro en trazos.",
+      "Trampa FIR: meso no significa «quiral pero inactivo»; es aquiral."
+     ]
+    },
+    {
+     "titulo": "Propiedades de los estereoisómeros",
+     "puntos": [
+      "Los enantiómeros comparten punto de ebullición, solubilidad en disolventes aquirales y módulo de la rotación; cambia su signo.",
+      "Se distinguen ante la luz polarizada y en medios quirales, como los receptores.",
+      "Los diastereómeros tienen propiedades físicas distintas y se pueden separar por métodos corrientes.",
+      "Un racémico se resuelve formando sales diastereómeras o por cromatografía quiral."
+     ]
+    },
+    {
+     "titulo": "Conformaciones del ciclohexano",
+     "puntos": [
+      "Estabilidad: silla > bote torcido > bote > media silla.",
+      "En la silla cada carbono tiene un enlace axial y otro ecuatorial, que se intercambian al voltear el anillo.",
+      "El sustituyente voluminoso prefiere la posición ecuatorial para evitar las interacciones 1,3-diaxiales.",
+      "Pueden tener los dos sustituyentes ecuatoriales: trans-1,2, cis-1,3 y trans-1,4."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Es quiral un compuesto meso?",
+     "r": "No, tiene un plano de simetría."
+    },
+    {
+     "p": "¿Qué es un racémico?",
+     "r": "Una mezcla al 50 % de los dos enantiómeros."
+    },
+    {
+     "p": "Definición de diastereómeros",
+     "r": "Estereoisómeros que no son imágenes especulares."
+    },
+    {
+     "p": "Relación entre cis- y trans-dietilestilbestrol",
+     "r": "Diastereómeros."
+    },
+    {
+     "p": "Conformación más estable del ciclohexano",
+     "r": "La silla."
+    },
+    {
+     "p": "¿Cuántos alcanos tienen la fórmula C5H12?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué son los anómeros?",
+     "r": "Diastereoisómeros formados al ciclarse un monosacárido."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-02",
+   "nombre": "Acidez, basicidad y aromaticidad",
+   "resumen": "Efecto de los sustituyentes y de la resonancia sobre la acidez y la basicidad, bases para desprotonar compuestos concretos y regla de Hückel. Predominan las preguntas de ordenar compuestos.",
+   "hechos": [
+    {
+     "texto": "Un grupo atrayente de electrones estabiliza la base conjugada y baja el pKa de un ácido aunque no esté conjugado con el carboxilo: basta el efecto inductivo.",
+     "preguntas": [
+      "2009-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido p-nitrobenzoico es más ácido que el benzoico y tiene menor pKa.",
+     "preguntas": [
+      "2015-190",
+      "2024-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido p-metoxibenzoico es más débil que los ácidos benzoico, p-nitrobenzoico y p-bromobenzoico.",
+     "preguntas": [
+      "2019-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo metoxi en posición 4 disminuye la acidez del fenol, porque es dador de electrones.",
+     "preguntas": [
+      "2009-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El p-clorofenol es más ácido que el p-aminofenol, el 2,2,2-trifluoroetanol y el etanol.",
+     "preguntas": [
+      "2022-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 2,4-pentanodiona es más ácida que el metanol, el acetaldehído y el acetato de etilo.",
+     "preguntas": [
+      "2023-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para desprotonar por completo un alquino terminal, como el 1-butino, hace falta amiduro de sodio (NaNH2); no bastan NaOH ni etóxido de sodio.",
+     "preguntas": [
+      "2026-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcóxidos se pueden preparar tratando los alcoholes con sodio o potasio metálico.",
+     "preguntas": [
+      "2012-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dietilamina es más básica que la metilamina, la anilina y la 4-metilanilina.",
+     "preguntas": [
+      "2022-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de basicidad creciente: pirrol < piridina < imidazol < pirrolidina.",
+     "preguntas": [
+      "2025-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piridina es aromática según la regla de Hückel; no lo son el ciclobutadieno, el ciclooctatetraeno ni el ciclopentadieno.",
+     "preguntas": [
+      "2020-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué hace fuerte a un ácido",
+     "puntos": [
+      "Todo lo que estabiliza la base conjugada baja el pKa: electronegatividad, resonancia, efecto inductivo e hibridación.",
+      "Más carácter s, más acidez del C-H: alquino terminal (sp) > alqueno (sp2) > alcano (sp3).",
+      "pKa aproximados: ácidos sulfónicos, por debajo de 0; carboxílicos, 5; fenoles, 10; alcoholes, 16; alquinos terminales, 25; alcanos, 50.",
+      "Por encima de su pKa, el ácido está ionizado y es más soluble en agua; las bases se solubilizan al bajar el pH."
+     ]
+    },
+    {
+     "titulo": "Sustituyentes en benzoicos y fenoles",
+     "puntos": [
+      "Atrayentes (NO2, CN, halógenos) aumentan la acidez; dadores (OCH3, NH2, alquilo en para) la disminuyen.",
+      "El nitro en para actúa por inducción y por resonancia: es de los más potentes.",
+      "El metoxi en para cede electrones por resonancia más de lo que los retira por inducción.",
+      "Trampa FIR: más ácido es menor pKa."
+     ]
+    },
+    {
+     "titulo": "Hidrógenos alfa y bases",
+     "puntos": [
+      "Los compuestos 1,3-dicarbonílicos son muy ácidos (pKa 9 la 2,4-pentanodiona), porque la carga se reparte entre dos carbonilos.",
+      "Aldehídos y cetonas, pKa cercano a 17-20; ésteres, cercano a 25.",
+      "El equilibrio ácido-base va hacia el ácido más débil, el de mayor pKa.",
+      "NH3 tiene pKa de unos 35-38: por eso NaNH2 desprotona del todo un alquino terminal; el etanol, 16, y el agua, 15,7, no permiten hacerlo.",
+      "El NaOH apenas convierte un alcohol en alcóxido; se usa Na, K o NaH."
+     ]
+    },
+    {
+     "titulo": "Basicidad de las aminas",
+     "puntos": [
+      "Alquilaminas > anilinas: en la anilina el par libre está deslocalizado en el anillo.",
+      "En agua, las aminas alifáticas secundarias pequeñas suelen ser algo más básicas que las primarias.",
+      "Pirrol: su par libre forma parte del sexteto aromático y casi no es básico.",
+      "pKa de los ácidos conjugados: piridina 5,2; imidazol 7; pirrolidina 11,3.",
+      "En la piridina el par está en un orbital sp2, menos disponible que el sp3 de la pirrolidina."
+     ]
+    },
+    {
+     "titulo": "Aromaticidad",
+     "puntos": [
+      "Regla de Hückel: anillo plano, conjugación completa y 4n + 2 electrones π.",
+      "Aromáticos: benceno, piridina, pirrol, furano, tiofeno e imidazol.",
+      "El ciclobutadieno, con 4 electrones π, es antiaromático; el ciclooctatetraeno, con 8, no es plano y es no aromático.",
+      "El ciclopentadieno tiene un carbono sp3 y no es aromático, pero su anión sí lo es."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace un nitro en para con el pKa del ácido benzoico?",
+     "r": "Lo baja: el ácido es más fuerte."
+    },
+    {
+     "p": "¿Qué hace un metoxi en para con la acidez del fenol?",
+     "r": "La disminuye."
+    },
+    {
+     "p": "Base para desprotonar del todo un alquino terminal",
+     "r": "NaNH2."
+    },
+    {
+     "p": "Orden de basicidad de pirrol, piridina, imidazol y pirrolidina",
+     "r": "Pirrol < piridina < imidazol < pirrolidina."
+    },
+    {
+     "p": "Regla de Hückel",
+     "r": "Anillo plano, conjugado y con 4n + 2 electrones π."
+    },
+    {
+     "p": "¿Cómo se prepara un alcóxido?",
+     "r": "Con el alcohol y sodio o potasio metálico."
+    },
+    {
+     "p": "¿Necesita estar conjugado un grupo atrayente para aumentar la acidez?",
+     "r": "No, basta el efecto inductivo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-03",
+   "nombre": "Alcanos, alquenos, alquinos y cicloadiciones",
+   "resumen": "Reacciones de adición a enlaces múltiples, con su orientación y estereoquímica, combustión y reacción de Diels-Alder. Hay que saber qué producto da cada reactivo.",
+   "hechos": [
+    {
+     "texto": "Los alcanos con exceso de oxígeno se oxidan a dióxido de carbono y agua.",
+     "preguntas": [
+      "2013-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrogenación del 2-metilpropeno con platino da 2-metilpropano (isobutano).",
+     "preguntas": [
+      "2010-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-butino con hidrógeno y catalizador de Lindlar da cis-2-buteno.",
+     "preguntas": [
+      "2012-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los grupos alquilo unidos a los carbonos del doble enlace aumentan la estabilidad del alqueno.",
+     "preguntas": [
+      "2012-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidroboración-oxidación hidrata los alquenos con orientación anti-Markovnikov y estereoquímica sin.",
+     "preguntas": [
+      "2012-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidratación de alquenos catalizada por ácido transcurre a través de carbocationes.",
+     "preguntas": [
+      "2012-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la adición electrofílica a alquenos se forman carbocationes como intermedios.",
+     "preguntas": [
+      "2022-174"
+     ],
+     "nota": "Es así con ácidos (HX, H2O/H+); con bromo el intermedio es un ion bromonio cíclico."
+    },
+    {
+     "texto": "El bromo se adiciona al ciclopenteno por un mecanismo anti y da 1,2-dibromociclopentano.",
+     "preguntas": [
+      "2015-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclohexeno se obtiene por deshidratación del ciclohexanol con ácido sulfúrico.",
+     "preguntas": [
+      "2011-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Diels-Alder es una reacción entre un dieno y un alqueno.",
+     "preguntas": [
+      "2017-187",
+      "2018-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Diels-Alder es concertada y estereoespecífica.",
+     "preguntas": [
+      "2015-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Alcanos",
+     "puntos": [
+      "Son poco reactivos: sus enlaces C-C y C-H son fuertes y apenas polares.",
+      "Combustión completa: CO2 y H2O. Con poco oxígeno se forma CO.",
+      "Halogenación por radicales con luz o calor: iniciación, propagación y terminación.",
+      "Estabilidad de radicales: bencílico y alílico > terciario > secundario > primario."
+     ]
+    },
+    {
+     "titulo": "Estabilidad y formación de alquenos",
+     "puntos": [
+      "Más sustituido, más estable: tetrasustituido > trisustituido > disustituido > monosustituido.",
+      "El isómero trans suele ser más estable que el cis por tener menos impedimento.",
+      "Regla de Zaitsev: la eliminación da sobre todo el alqueno más sustituido.",
+      "La deshidratación ácida de alcoholes secundarios y terciarios pasa por carbocationes (E1)."
+     ]
+    },
+    {
+     "titulo": "Orientación y estereoquímica de las adiciones",
+     "puntos": [
+      "HX y H2O con ácido: Markovnikov, el H va al carbono con más hidrógenos. Puede haber transposición.",
+      "Hidroboración (BH3 y después H2O2/OH−): anti-Markovnikov, sin, sin transposición.",
+      "Br2: adición anti por ion bromonio. H2 con Pt, Pd o Ni: adición sin.",
+      "HBr con peróxidos: anti-Markovnikov por radicales.",
+      "OsO4: diol sin. Epoxidación con perácido y apertura con agua: diol anti."
+     ]
+    },
+    {
+     "titulo": "Alquinos",
+     "puntos": [
+      "Lindlar (paladio envenenado): alqueno cis.",
+      "Sodio en amoniaco líquido: alqueno trans.",
+      "H2 con Pt o Pd sin envenenar: alcano.",
+      "Hidratación con ácido y Hg2+: cetona, tras la tautomería del enol."
+     ]
+    },
+    {
+     "titulo": "Diels-Alder",
+     "puntos": [
+      "Cicloadición [4+2]: dieno conjugado en conformación s-cis más dienófilo, para dar un ciclohexeno.",
+      "Un solo paso, sin intermedios: conserva la geometría del dienófilo, cis o trans.",
+      "Se acelera con dienos ricos en electrones y dienófilos con grupos atrayentes.",
+      "Trampa FIR: la cicloadición 1,3-dipolar es [3+2]; no usa un dieno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da el 2-butino con H2 y Lindlar?",
+     "r": "Cis-2-buteno."
+    },
+    {
+     "p": "Orientación y estereoquímica de la hidroboración-oxidación",
+     "r": "Anti-Markovnikov y sin."
+    },
+    {
+     "p": "Estereoquímica de la adición de bromo a un cicloalqueno",
+     "r": "Anti."
+    },
+    {
+     "p": "Reactivos de una Diels-Alder",
+     "r": "Un dieno y un alqueno."
+    },
+    {
+     "p": "¿Cómo influye la sustitución en la estabilidad del alqueno?",
+     "r": "Más grupos alquilo, más estable."
+    },
+    {
+     "p": "Intermedio de la hidratación ácida de alquenos",
+     "r": "Un carbocatión."
+    },
+    {
+     "p": "¿Cómo se obtiene ciclohexeno del ciclohexanol?",
+     "r": "Por deshidratación con ácido sulfúrico."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-04",
+   "nombre": "Sustitución nucleófila, eliminación e intermedios de reacción",
+   "resumen": "Mecanismos SN1, SN2 y E2, competencia entre sustitución y eliminación y carácter de los carbocationes. Incluye el catión aziridinio de las mostazas nitrogenadas.",
+   "hechos": [
+    {
+     "texto": "La reacción SN2 es un proceso concertado que transcurre en una sola etapa.",
+     "preguntas": [
+      "2020-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la reacción SN1 se forman carbocationes como especies intermedias.",
+     "preguntas": [
+      "2018-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un carbocatión es una especie de carbono con déficit electrónico y carácter electrofílico.",
+     "preguntas": [
+      "2013-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-clorobutano con cianuro de sodio en dimetilsulfóxido da pentanonitrilo por sustitución nucleofílica.",
+     "preguntas": [
+      "2010-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromuro de ciclohexilo con etóxido de potasio da ciclohexeno.",
+     "preguntas": [
+      "2009-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromuro de n-propilo con potasa alcohólica da propeno.",
+     "preguntas": [
+      "2010-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las mostazas nitrogenadas alquilan el ADN a través de un catión aziridinio.",
+     "preguntas": [
+      "2009-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido sulfúrico con 1 mol de metanol da sulfato de metilo y agua.",
+     "preguntas": [
+      "2013-193"
+     ],
+     "nota": "El producto con 1 mol es el hidrogenosulfato de metilo, CH3OSO3H; con 2 moles se forma sulfato de dimetilo."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "SN2",
+     "puntos": [
+      "Velocidad = k[sustrato][nucleófilo]: orden dos.",
+      "Ataque por el lado opuesto al grupo saliente, con inversión de la configuración (Walden).",
+      "Reactividad: metilo > primario > secundario; los terciarios no reaccionan así.",
+      "La favorecen los disolventes apróticos polares (DMSO, DMF, acetona); los próticos solvatan y frenan al nucleófilo."
+     ]
+    },
+    {
+     "titulo": "SN1",
+     "puntos": [
+      "Velocidad = k[sustrato]: no depende del nucleófilo.",
+      "La etapa lenta es la salida del grupo saliente, que deja un carbocatión plano.",
+      "Conduce a racemización, a menudo parcial, y puede haber transposiciones.",
+      "Reactividad: terciario > secundario > primario; también reaccionan los bencílicos y alílicos.",
+      "La favorecen los disolventes próticos polares."
+     ]
+    },
+    {
+     "titulo": "Grupos salientes e intermedios",
+     "puntos": [
+      "Reactividad de los haluros: I > Br > Cl > F, por la fuerza del enlace C-X.",
+      "Estabilidad de carbocationes: terciario > secundario > primario > metilo; la resonancia los estabiliza.",
+      "Los carbaniones, al contrario, son nucleófilos y bases fuertes.",
+      "Un epóxido es un éter cíclico de tres miembros, reactivo por la tensión del anillo."
+     ]
+    },
+    {
+     "titulo": "Eliminación",
+     "puntos": [
+      "La deshidrohalogenación quita el halógeno y un hidrógeno del carbono vecino y forma un doble enlace.",
+      "E2: concertada, con base fuerte y disposición anti del H y el grupo saliente.",
+      "E1: a través de carbocatión; compite con SN1.",
+      "La base voluminosa, la temperatura alta y el sustrato más sustituido favorecen la eliminación.",
+      "Trampa FIR: el mismo haluro con KOH acuosa tiende a dar alcohol, y con KOH alcohólica, alqueno."
+     ]
+    },
+    {
+     "titulo": "Mostazas nitrogenadas",
+     "puntos": [
+      "El nitrógeno ataca al carbono que lleva el cloro y lo desplaza dentro de la misma molécula: se forma el anillo de aziridinio.",
+      "Ese catión de tres miembros, muy tenso, es atacado por el N-7 de la guanina.",
+      "Con dos brazos de cloroetilo pueden entrecruzar las dos cadenas del ADN.",
+      "Son mostazas nitrogenadas la ciclofosfamida, el clorambucilo, el melfalán y la bendamustina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas etapas tiene la SN2?",
+     "r": "Una: es concertada."
+    },
+    {
+     "p": "Intermedio de la SN1",
+     "r": "Un carbocatión."
+    },
+    {
+     "p": "Carácter de un carbocatión",
+     "r": "Electrófilo, con déficit de electrones."
+    },
+    {
+     "p": "1-clorobutano y NaCN en DMSO",
+     "r": "Pentanonitrilo."
+    },
+    {
+     "p": "Bromuro de n-propilo y KOH alcohólica",
+     "r": "Propeno."
+    },
+    {
+     "p": "Especie alquilante de las mostazas nitrogenadas",
+     "r": "El catión aziridinio."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-05",
+   "nombre": "Compuestos aromáticos y sales de diazonio",
+   "resumen": "Sustitución electrófila aromática y efecto de los sustituyentes, sustitución nucleófila aromática, reactividad de la piridina y de las cadenas laterales. Es de lo más preguntado de la asignatura.",
+   "hechos": [
+    {
+     "texto": "La nitración del benzaldehído con ácido nítrico fumante es una sustitución electrofílica aromática.",
+     "preguntas": [
+      "2009-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones de Friedel-Crafts con AlCl3, tanto la acilación del bromobenceno con cloruro de acetilo como la alquilación del benceno con cloruro de terc-butilo, son sustituciones electrofílicas aromáticas.",
+     "preguntas": [
+      "2012-144",
+      "2014-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sustituyente activante dirige la sustitución electrófila a las posiciones orto y para.",
+     "preguntas": [
+      "2026-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metoxibenceno es mejor sustrato para la sustitución electrófila aromática que el benceno, el nitrobenceno y la piridina.",
+     "preguntas": [
+      "2018-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromo desactiva el anillo de benceno, pero orienta a orto y para.",
+     "preguntas": [
+      "2019-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nitración del fenol da una mezcla de los isómeros orto (2-nitrofenol) y para (4-nitrofenol).",
+     "preguntas": [
+      "2017-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piridina experimenta la sustitución nucleófila con mayor facilidad que el benceno.",
+     "preguntas": [
+      "2013-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,4,6-trinitroclorobenceno puede sufrir sustitución nucleofílica aromática con NaOH acuoso.",
+     "preguntas": [
+      "2023-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tolueno con cloro y luz se halogena sobre el metilo por vía radicalaria.",
+     "preguntas": [
+      "2011-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La p-toluidina se obtiene del p-nitrotolueno con hidrógeno y níquel como catalizador.",
+     "preguntas": [
+      "2012-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conversión de una amina aromática primaria en una sal de arenodiazonio se llama diazotación.",
+     "preguntas": [
+      "2010-215"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sustitución electrófila aromática",
+     "puntos": [
+      "Mecanismo: el electrófilo ataca al anillo, se forma un catión no aromático (complejo sigma) y se pierde H+.",
+      "Nitración: el electrófilo es NO2+, de HNO3 y H2SO4. Halogenación: X2 con FeX3 o AlX3.",
+      "Alquilación de Friedel-Crafts: puede haber transposición y polialquilación; la acilación las evita.",
+      "Friedel-Crafts no funciona en anillos muy desactivados, como el nitrobenceno."
+     ]
+    },
+    {
+     "titulo": "Efecto de los sustituyentes",
+     "puntos": [
+      "Activantes, orto y para: NH2, OH, OCH3, NHCOCH3 y alquilos.",
+      "Desactivantes, orto y para: los halógenos.",
+      "Desactivantes, meta: NO2, CN, SO3H, CHO, COR, COOH y NR3+.",
+      "Trampa FIR: los halógenos son la excepción; retiran electrones por inducción y los ceden por resonancia."
+     ]
+    },
+    {
+     "titulo": "Sustitución nucleófila aromática",
+     "puntos": [
+      "Requiere un buen grupo saliente y grupos atrayentes fuertes en orto o para respecto a él.",
+      "Mecanismo de adición-eliminación, con un anión intermedio (complejo de Meisenheimer).",
+      "Un nitro en meta no estabiliza la carga por resonancia.",
+      "La piridina reacciona con nucleófilos en las posiciones 2 y 4; con electrófilos lo hace mal y en la 3."
+     ]
+    },
+    {
+     "titulo": "Cadena lateral y reducción de nitro",
+     "puntos": [
+      "Con luz, el cloro reacciona en la posición bencílica por radicales; con ácido de Lewis, en el anillo.",
+      "El permanganato oxida las cadenas alquílicas con H bencílico a ácido benzoico.",
+      "El grupo nitro se reduce a amina con H2 y catalizador, o con Fe o Sn en ácido.",
+      "Toluidina es el nombre de la metilanilina."
+     ]
+    },
+    {
+     "titulo": "Sales de diazonio",
+     "puntos": [
+      "Diazotación: amina aromática primaria con NaNO2 y HCl a 0-5 °C.",
+      "Sandmeyer: sales de cobre(I) para introducir Cl, Br o CN.",
+      "Con agua en caliente dan fenoles; con H3PO2, el grupo se cambia por H.",
+      "Con fenoles y anilinas forman azocompuestos, muchos de ellos colorantes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo orienta un sustituyente activante?",
+     "r": "A orto y para."
+    },
+    {
+     "p": "Efecto del bromo en el anillo",
+     "r": "Desactiva y orienta a orto y para."
+    },
+    {
+     "p": "Tolueno con cloro y luz",
+     "r": "Halogenación del metilo por radicales."
+    },
+    {
+     "p": "¿Qué es la diazotación?",
+     "r": "El paso de amina aromática primaria a sal de diazonio."
+    },
+    {
+     "p": "Productos de la nitración del fenol",
+     "r": "2-nitrofenol y 4-nitrofenol."
+    },
+    {
+     "p": "¿Qué favorece la sustitución nucleofílica aromática?",
+     "r": "Grupos nitro en orto y para respecto al grupo saliente."
+    },
+    {
+     "p": "¿Con qué reacciona mejor la piridina que el benceno?",
+     "r": "Con nucleófilos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-06",
+   "nombre": "Aldehídos, cetonas y enolatos",
+   "resumen": "Adición nucleófila al carbonilo, tautomería y condensaciones por el carbono alfa. La reacción aldólica es la más repetida de toda la asignatura.",
+   "hechos": [
+    {
+     "texto": "Los aldehídos y las cetonas dan sobre todo reacciones de adición nucleofílica por su grupo carbonilo.",
+     "preguntas": [
+      "2014-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidruro sódico (NaH) no actúa como nucleófilo frente a aldehídos y cetonas: es una base. Los donadores de hidruro son reactivos como el borohidruro sódico.",
+     "preguntas": [
+      "2009-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conjugación de un alqueno con un carbonilo disminuye la frecuencia de absorción del grupo C=O en el infrarrojo.",
+     "preguntas": [
+      "2009-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tautomería de las cetonas puede ser catalizada por ácidos y por bases.",
+     "preguntas": [
+      "2023-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difenilcetona no puede tener tautómero enólico, porque carece de hidrógenos en alfa.",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción aldólica es la de aldehídos o cetonas alifáticos en medio básico.",
+     "preguntas": [
+      "2017-191",
+      "2019-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción aldólica sirve para sintetizar compuestos beta-hidroxicarbonílicos.",
+     "preguntas": [
+      "2021-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los β-cetoésteres se preparan principalmente por la condensación de Claisen.",
+     "preguntas": [
+      "2015-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 2,5-hexanodiona, calentada con NaOH en metanol, da 3-metil-2-ciclopentenona por condensación aldólica intramolecular.",
+     "preguntas": [
+      "2025-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetoacetato de etilo con metil vinil cetona y etóxido de sodio da una ciclohexenona: es una anelación de Robinson.",
+     "preguntas": [
+      "2025-178"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Adición al carbonilo",
+     "puntos": [
+      "El carbono del C=O es electrófilo; el oxígeno, rico en electrones, se protona al final.",
+      "Los aldehídos son más reactivos que las cetonas, por menor impedimento y menos cesión electrónica.",
+      "Con agua, hidratos; con alcoholes, hemiacetales y acetales; con HCN, cianhidrinas.",
+      "Con aminas primarias, iminas; con secundarias, enaminas; con iluros de fósforo, alquenos (Wittig)."
+     ]
+    },
+    {
+     "titulo": "Carbonilos conjugados",
+     "puntos": [
+      "Adición 1,2: al carbonilo; propia de nucleófilos duros y del control cinético.",
+      "Adición 1,4 o conjugada: al carbono beta; propia de nucleófilos blandos y del control termodinámico.",
+      "La adición conjugada de un enolato es la reacción de Michael.",
+      "La conjugación da carácter sencillo al C=O y baja su banda infrarroja: de unos 1.715 a unos 1.685 cm−1 en cetonas."
+     ]
+    },
+    {
+     "titulo": "Tautomería ceto-enólica",
+     "puntos": [
+      "Los tautómeros son isómeros constitucionales en equilibrio: cambia la posición de un H. No son formas resonantes.",
+      "En las cetonas simples predomina con mucho la forma ceto.",
+      "Las 1,3-dicetonas tienen bastante enol, estabilizado por conjugación y enlace de hidrógeno interno.",
+      "Para enolizar hace falta al menos un H en alfa: benzaldehído, formaldehído y benzofenona no pueden."
+     ]
+    },
+    {
+     "titulo": "Reacción aldólica",
+     "puntos": [
+      "Un enolato ataca al carbonilo de otra molécula: β-hidroxialdehído o β-hidroxicetona.",
+      "Al calentar pierde agua y da el compuesto α,β-insaturado (condensación aldólica).",
+      "Dos aldehídos distintos con H en alfa dan una mezcla de cuatro productos.",
+      "La intramolecular prefiere anillos de cinco o seis miembros.",
+      "Sin H en alfa, los aldehídos dan la reacción de Cannizzaro en base concentrada: alcohol y ácido."
+     ]
+    },
+    {
+     "titulo": "No confundir",
+     "puntos": [
+      "Claisen: dos ésteres, da un β-cetoéster. Dieckmann: Claisen intramolecular.",
+      "Michael: adición conjugada. Robinson: Michael seguida de aldólica intramolecular.",
+      "Trampa FIR: si el producto es una ciclohexenona a partir de metil vinil cetona, piensa en Robinson; Diels-Alder daría un ciclohexeno en un paso, sin base."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reacción típica de aldehídos y cetonas",
+     "r": "Adición nucleofílica."
+    },
+    {
+     "p": "¿Actúa el NaH como nucleófilo ante un carbonilo?",
+     "r": "No, como base."
+    },
+    {
+     "p": "Producto de la reacción aldólica",
+     "r": "Un compuesto beta-hidroxicarbonílico."
+    },
+    {
+     "p": "Método principal para obtener β-cetoésteres",
+     "r": "Condensación de Claisen."
+    },
+    {
+     "p": "¿Por qué no se enoliza la difenilcetona?",
+     "r": "Porque no tiene hidrógenos en alfa."
+    },
+    {
+     "p": "Pasos de la anelación de Robinson",
+     "r": "Adición de Michael y aldólica intramolecular."
+    },
+    {
+     "p": "Efecto de la conjugación en la banda IR del C=O",
+     "r": "Baja su frecuencia."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-07",
+   "nombre": "Ácidos carboxílicos, derivados y organometálicos",
+   "resumen": "Interconversión de los derivados de ácido, reducciones con hidruros y reactivos de Grignard. Se pregunta el producto de cada combinación.",
+   "hechos": [
+    {
+     "texto": "Los ácidos carboxílicos reaccionan con los alcoholes con catálisis ácida para dar ésteres: es la esterificación de Fischer.",
+     "preguntas": [
+      "2010-217",
+      "2015-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloruro de acetilo con alcohol isobutílico da acetato de isobutilo.",
+     "preguntas": [
+      "2011-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transesterificación es la reacción entre un éster y un alcohol para dar un nuevo éster.",
+     "preguntas": [
+      "2013-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cloruros de ácido se transforman en ácidos carboxílicos por hidrólisis catalizada por un ácido o una base.",
+     "preguntas": [
+      "2014-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un haluro de acilo con exceso de hidruro de litio y aluminio da el alcohol primario.",
+     "preguntas": [
+      "2010-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los sustratos que reduce el LiAlH4 (aldehídos, cetonas, ésteres, amidas y ácidos), solo las amidas originan un ion iminio como intermedio.",
+     "preguntas": [
+      "2011-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los compuestos organometálicos tienen enlaces covalentes entre átomos de carbono y átomos de metal.",
+     "preguntas": [
+      "2014-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los reactivos de Grignard atacan a los epóxidos y dan, tras la hidrólisis, alcoholes de cadena abierta.",
+     "preguntas": [
+      "2015-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un reactivo de Grignard con un nitrilo da una cetona tras la hidrólisis ácida.",
+     "preguntas": [
+      "2017-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reactividad de los derivados de ácido",
+     "puntos": [
+      "Orden: cloruro de ácido > anhídrido > éster y ácido > amida.",
+      "Reaccionan por sustitución nucleófila en el acilo: adición y expulsión del grupo saliente.",
+      "Un derivado se convierte con facilidad en otro menos reactivo, no al revés.",
+      "Los nitrilos se consideran derivados de ácido porque su hidrólisis da amidas y después ácidos."
+     ]
+    },
+    {
+     "titulo": "Ésteres",
+     "puntos": [
+      "Fischer es un equilibrio: se desplaza con exceso de alcohol o retirando el agua.",
+      "La hidrólisis básica (saponificación) es irreversible, porque forma el carboxilato.",
+      "La transesterificación necesita catálisis ácida o básica.",
+      "Para nombrarlos: acetato de isobutilo procede del ácido acético y el alcohol isobutílico."
+     ]
+    },
+    {
+     "titulo": "Reducciones",
+     "puntos": [
+      "LiAlH4: reduce aldehídos, cetonas, ésteres, ácidos, cloruros de ácido y amidas. Se usa en éter anhidro.",
+      "NaBH4: más suave; reduce aldehídos y cetonas y, en condiciones habituales, no ácidos ni amidas.",
+      "Productos con LiAlH4: ésteres, ácidos y cloruros dan alcohol primario; las amidas, aminas.",
+      "El DIBAL-H a baja temperatura detiene la reducción del éster en el aldehído."
+     ]
+    },
+    {
+     "titulo": "Reactivos de Grignard",
+     "puntos": [
+      "Se preparan con un haluro orgánico y magnesio en éter anhidro. El carbono es nucleófilo y muy básico.",
+      "Formaldehído: alcohol primario. Otros aldehídos: secundario. Cetonas: terciario.",
+      "Ésteres con dos equivalentes: alcohol terciario. CO2: ácido carboxílico. Óxido de etileno: alcohol primario con dos carbonos más.",
+      "Agua, alcoholes y ácidos los destruyen y dan el hidrocarburo.",
+      "Trampa FIR: con nitrilos dan cetona, a través de una imina que se hidroliza."
+     ]
+    },
+    {
+     "titulo": "Espectroscopia de estos compuestos",
+     "puntos": [
+      "En 13C-RMN hay una señal por cada tipo de carbono distinto; la simetría reduce su número.",
+      "El ácido hexanodioico, simétrico, tiene tres señales: CO2H, CH2 en alfa y CH2 en beta.",
+      "El C=O de ácidos y derivados aparece hacia 160-185 ppm; el de aldehídos y cetonas, hacia 190-220 ppm.",
+      "En infrarrojo, el C=O del éster absorbe a unos 1.740 cm−1 y el de la amida, a unos 1.650-1.690 cm−1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ácido carboxílico + alcohol con catálisis ácida",
+     "r": "Éster."
+    },
+    {
+     "p": "Haluro de acilo con exceso de LiAlH4",
+     "r": "Alcohol primario."
+    },
+    {
+     "p": "Grignard + nitrilo e hidrólisis ácida",
+     "r": "Cetona."
+    },
+    {
+     "p": "Grignard + epóxido e hidrólisis",
+     "r": "Alcohol de cadena abierta."
+    },
+    {
+     "p": "¿Qué sustrato pasa por un ion iminio con LiAlH4?",
+     "r": "La amida."
+    },
+    {
+     "p": "Transesterificación",
+     "r": "Éster + alcohol para dar otro éster."
+    },
+    {
+     "p": "Cloruro de acetilo + alcohol isobutílico",
+     "r": "Acetato de isobutilo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-08",
+   "nombre": "Aminas, aminoácidos, péptidos y grupos protectores",
+   "resumen": "Carácter nucleófilo y síntesis de aminas, preparación de α-aminoácidos y química de péptidos en fase sólida. Boc y Fmoc, y cómo se quitan, son fijos del examen.",
+   "hechos": [
+    {
+     "texto": "Por el par de electrones no enlazantes de su nitrógeno, una amina puede considerarse un nucleófilo.",
+     "preguntas": [
+      "2014-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de Gabriel se emplea para preparar aminas.",
+     "preguntas": [
+      "2021-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Strecker es la adecuada para sintetizar α-aminoácidos.",
+     "preguntas": [
+      "2019-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de Strecker parte de aldehídos, que se tratan con NH3 y HCN; después se hidroliza.",
+     "preguntas": [
+      "2023-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alanina racémica se obtiene por aminación reductora del ácido 2-oxopropanoico (pirúvico).",
+     "preguntas": [
+      "2022-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo protector Fmoc se elimina con piperidina.",
+     "preguntas": [
+      "2010-004",
+      "2019-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo protector Boc se elimina con ácido trifluoroacético.",
+     "preguntas": [
+      "2017-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloroformiato de bencilo (Cl-Cbz) se usa en la síntesis de péptidos para proteger un grupo amino.",
+     "preguntas": [
+      "2021-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de péptidos desde un aminoácido anclado a un soporte polimérico insoluble es la síntesis de Merrifield.",
+     "preguntas": [
+      "2022-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aminas",
+     "puntos": [
+      "Son bases y nucleófilos: el nitrógeno cede su par libre. No son electrófilos ni ácidos de Lewis.",
+      "La alquilación directa de amoniaco da mezclas de aminas primarias, secundarias, terciarias y sales de amonio cuaternario.",
+      "Gabriel lo evita: ftalimida potásica, haluro de alquilo y liberación con hidrazina. Da aminas primarias.",
+      "Otras vías: reducción de nitrilos, amidas y nitrocompuestos, y aminación reductora."
+     ]
+    },
+    {
+     "titulo": "Síntesis de α-aminoácidos",
+     "puntos": [
+      "Strecker: aldehído + NH3 + HCN da un α-aminonitrilo, que se hidroliza a aminoácido.",
+      "El aldehído aporta la cadena lateral: el acetaldehído da alanina.",
+      "Aminación reductora: α-cetoácido + NH3 con un reductor suave, como NaBH3CN.",
+      "Otras: aminación de α-haloácidos y síntesis con acetamidomalonato.",
+      "Sin inductor quiral se obtienen racematos."
+     ]
+    },
+    {
+     "titulo": "Grupos protectores de la amina",
+     "puntos": [
+      "Boc (terc-butoxicarbonilo): lábil a ácidos (ácido trifluoroacético) y estable a bases.",
+      "Fmoc (9-fluorenilmetoxicarbonilo): lábil a bases (piperidina) y estable a ácidos.",
+      "Cbz (benciloxicarbonilo): se quita por hidrogenólisis o con HBr en ácido acético.",
+      "Los tres son carbamatos: bajan la nucleofilia del nitrógeno.",
+      "Trampa FIR: Boc va con ácido; Fmoc, con base. Son ortogonales."
+     ]
+    },
+    {
+     "titulo": "Síntesis en fase sólida",
+     "puntos": [
+      "El primer aminoácido se une por su carboxilo a la resina; la cadena crece del extremo C al N.",
+      "Ciclo: desprotección, lavado, acoplamiento con el siguiente aminoácido activado y lavado.",
+      "Agentes de acoplamiento: carbodiimidas como DCC o DIC, y HBTU o HATU.",
+      "Los excesos de reactivo se eliminan filtrando y lavando. Al final se separa el péptido de la resina."
+     ]
+    },
+    {
+     "titulo": "Otros grupos protectores",
+     "puntos": [
+      "Alcoholes: éteres de sililo, con cloruros de trialquilsililo; se quitan con fluoruro o ácido.",
+      "Aldehídos y cetonas: acetales cíclicos con etilenglicol, estables a bases.",
+      "Ácidos carboxílicos: ésteres metílicos, bencílicos o terc-butílicos.",
+      "Un buen protector se introduce y se elimina con alto rendimiento sin afectar al resto de la molécula."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se elimina Fmoc?",
+     "r": "Con piperidina."
+    },
+    {
+     "p": "¿Cómo se elimina Boc?",
+     "r": "Con ácido trifluoroacético."
+    },
+    {
+     "p": "¿Para qué sirve el cloroformiato de bencilo?",
+     "r": "Para proteger grupos amino."
+    },
+    {
+     "p": "Producto de partida de la síntesis de Strecker",
+     "r": "Un aldehído."
+    },
+    {
+     "p": "¿Qué se prepara con la síntesis de Gabriel?",
+     "r": "Aminas."
+    },
+    {
+     "p": "Síntesis de péptidos en fase sólida",
+     "r": "Síntesis de Merrifield."
+    },
+    {
+     "p": "α-Cetoácido que da alanina por aminación reductora",
+     "r": "Ácido 2-oxopropanoico (pirúvico)."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-09",
+   "nombre": "Síntesis de fármacos y heterociclos",
+   "resumen": "Reacciones con nombre propio y rutas de preparación de grupos de fármacos: sulfonamidas, β-lactámicos, barbitúricos, fenotiazinas, β-bloqueantes y opioides.",
+   "hechos": [
+    {
+     "texto": "La clorosulfonación es una reacción habitual en la síntesis de las arilsulfonamidas antibacterianas.",
+     "preguntas": [
+      "2011-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sulfonamidas antibacterianas se sintetizan por clorosulfonación de la acetanilida, aminólisis y posterior hidrólisis.",
+     "preguntas": [
+      "2026-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxidación de Oppenauer convierte alcoholes secundarios en cetonas con un alcóxido de aluminio y una cetona como acetona o ciclohexanona; así la pregnenolona pasa a progesterona.",
+     "preguntas": [
+      "2011-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ariloxipropilaminas hipotensoras se preparan acoplando un fenóxido con epiclorhidrina y abriendo el epóxido con aminas.",
+     "preguntas": [
+      "2013-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epoxidación enantioselectiva de alcoholes alílicos se llama epoxidación de Sharpless.",
+     "preguntas": [
+      "2018-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos 6-aminopenicilánico y 7-aminocefalosporánico se obtienen protegiendo el carboxilo y tratando con PCl5 y después metanol: la amida pasa a un iminoéter hidrolizable.",
+     "preguntas": [
+      "2019-004",
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Bernthsen, entre difenilaminas y azufre con yodo como catalizador, da el núcleo de las fenotiazinas.",
+     "preguntas": [
+      "2017-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los derivados del ácido barbitúrico se obtienen de un éster malónico sustituido y urea.",
+     "preguntas": [
+      "2022-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de Skraup prepara quinolinas con anilina, ácido sulfúrico y glicerina en presencia de nitrobenceno.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de indoles de Fischer parte de un derivado de fenilhidrazina.",
+     "preguntas": [
+      "2024-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las oripavinas se obtienen de la tebaína por una cicloadición [4+2] sobre su dieno conjugado.",
+     "preguntas": [
+      "2023-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido úrico tratado con POCl3, NaOH (1 equiv.), NH3 (1 equiv.) y H2 con níquel Raney da guanina.",
+     "preguntas": [
+      "2024-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sulfonamidas",
+     "puntos": [
+      "La amina de la anilina se protege como acetamida para que no reaccione con el ácido clorosulfónico ni con el cloruro de sulfonilo.",
+      "El grupo acetamido orienta la clorosulfonación a la posición para.",
+      "La aminólisis del cloruro de sulfonilo con R-NH2 introduce el sustituyente del nitrógeno del sulfonamido.",
+      "La hidrólisis final retira el acetilo y libera la amina aromática en para, imprescindible para la actividad."
+     ]
+    },
+    {
+     "titulo": "Penicilinas y cefalosporinas semisintéticas",
+     "puntos": [
+      "6-APA y 7-ACA son los núcleos a los que se unen nuevas cadenas laterales por acilación.",
+      "PCl5 transforma la amida secundaria de la cadena en cloruro de imidoílo; el metanol lo convierte en iminoéter, que se hidroliza en condiciones suaves.",
+      "La amida del β-lactámico no reacciona así porque su nitrógeno no tiene hidrógeno.",
+      "La penicilina G también se hidroliza a 6-APA con la enzima penicilina acilasa, que es la vía industrial preferente."
+     ]
+    },
+    {
+     "titulo": "Oxidación, epoxidación y β-bloqueantes",
+     "puntos": [
+      "Oppenauer es la reacción inversa de la reducción de Meerwein-Ponndorf-Verley y es reversible.",
+      "En los esteroides, el doble enlace Δ5 se isomeriza a Δ4 y queda conjugado con la cetona.",
+      "Sharpless: tetraisopropóxido de titanio, terc-butilhidroperóxido y un éster de tartrato quiral.",
+      "Ruta de las ariloxipropanolaminas: ArO− + epiclorhidrina, y apertura del epóxido con isopropilamina o terc-butilamina por el carbono menos impedido."
+     ]
+    },
+    {
+     "titulo": "Heterociclos con nombre propio",
+     "puntos": [
+      "Skraup: quinolinas; la glicerina se deshidrata a acroleína y el nitrobenceno oxida.",
+      "Fischer: indoles, a partir de una arilhidrazina y un aldehído o cetona enolizable en medio ácido.",
+      "Bernthsen: fenotiazinas. Hantzsch: 1,4-dihidropiridinas, con β-cetoéster, aldehído y amoniaco.",
+      "Biginelli: dihidropirimidinonas. Paal-Knorr: pirroles, furanos y tiofenos desde compuestos 1,4-dicarbonílicos.",
+      "Trampa FIR: malonato con urea da barbitúricos; acetilacetato, aldehído y amoniaco da dihidropiridinas."
+     ]
+    },
+    {
+     "titulo": "Purinas y opioides",
+     "puntos": [
+      "POCl3 convierte los carbonilos del ácido úrico en cloruros: 2,6,8-tricloropurina.",
+      "NaOH sustituye el cloro 6; NH3, el 2; el hidrógeno elimina el 8. Resulta la 2-amino-6-hidroxipurina, tautómero de la guanina.",
+      "La tebaína tiene un dieno conjugado que reacciona con dienófilos como la metil vinil cetona.",
+      "De esa ruta proceden opioides potentes, como la etorfina y la buprenorfina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reacción clave en la síntesis de sulfonamidas",
+     "r": "La clorosulfonación de la acetanilida."
+    },
+    {
+     "p": "¿En qué se convierte la amida al tratar con PCl5 y metanol?",
+     "r": "En un iminoéter."
+    },
+    {
+     "p": "¿Qué da la reacción de Bernthsen?",
+     "r": "El núcleo de fenotiazina."
+    },
+    {
+     "p": "Reactivos para obtener barbitúricos",
+     "r": "Un éster malónico sustituido y urea."
+    },
+    {
+     "p": "Síntesis de Skraup",
+     "r": "Quinolinas desde anilina y glicerina."
+    },
+    {
+     "p": "Producto de partida del indol de Fischer",
+     "r": "Un derivado de fenilhidrazina."
+    },
+    {
+     "p": "Epoxidación enantioselectiva de alcoholes alílicos",
+     "r": "La de Sharpless."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-009": "quimica_organica-04",
+  "2009-145": "quimica_organica-06",
+  "2009-146": "quimica_organica-02",
+  "2009-147": "quimica_organica-06",
+  "2009-148": "quimica_organica-01",
+  "2009-149": "quimica_organica-01",
+  "2009-150": "quimica_organica-02",
+  "2009-151": "quimica_organica-04",
+  "2009-152": "quimica_organica-05",
+  "2010-004": "quimica_organica-08",
+  "2010-210": "quimica_organica-04",
+  "2010-211": "quimica_organica-03",
+  "2010-212": "quimica_organica-08",
+  "2010-213": "quimica_organica-07",
+  "2010-214": "quimica_organica-06",
+  "2010-215": "quimica_organica-05",
+  "2010-216": "quimica_organica-07",
+  "2010-217": "quimica_organica-07",
+  "2010-218": "quimica_organica-04",
+  "2011-004": "quimica_organica-09",
+  "2011-006": "quimica_organica-09",
+  "2011-210": "quimica_organica-08",
+  "2011-211": "quimica_organica-04",
+  "2011-212": "quimica_organica-07",
+  "2011-214": "quimica_organica-02",
+  "2011-215": "quimica_organica-03",
+  "2011-216": "quimica_organica-07",
+  "2011-217": "quimica_organica-05",
+  "2011-218": "quimica_organica-06",
+  "2012-144": "quimica_organica-05",
+  "2012-145": "quimica_organica-04",
+  "2012-146": "quimica_organica-05",
+  "2012-147": "quimica_organica-02",
+  "2012-148": "quimica_organica-03",
+  "2012-149": "quimica_organica-03",
+  "2012-150": "quimica_organica-03",
+  "2012-151": "quimica_organica-03",
+  "2012-152": "quimica_organica-04",
+  "2013-006": "quimica_organica-09",
+  "2013-190": "quimica_organica-05",
+  "2013-191": "quimica_organica-03",
+  "2013-192": "quimica_organica-04",
+  "2013-193": "quimica_organica-04",
+  "2013-194": "quimica_organica-07",
+  "2013-230": "quimica_organica-04",
+  "2014-189": "quimica_organica-06",
+  "2014-190": "quimica_organica-05",
+  "2014-191": "quimica_organica-07",
+  "2014-192": "quimica_organica-07",
+  "2014-193": "quimica_organica-08",
+  "2015-188": "quimica_organica-06",
+  "2015-189": "quimica_organica-03",
+  "2015-190": "quimica_organica-02",
+  "2015-191": "quimica_organica-03",
+  "2015-192": "quimica_organica-07",
+  "2015-193": "quimica_organica-07",
+  "2017-002": "quimica_organica-08",
+  "2017-009": "quimica_organica-09",
+  "2017-187": "quimica_organica-03",
+  "2017-188": "quimica_organica-01",
+  "2017-189": "quimica_organica-05",
+  "2017-190": "quimica_organica-07",
+  "2017-191": "quimica_organica-06",
+  "2018-012": "quimica_organica-09",
+  "2018-193": "quimica_organica-05",
+  "2018-194": "quimica_organica-01",
+  "2018-195": "quimica_organica-04",
+  "2018-197": "quimica_organica-03",
+  "2019-004": "quimica_organica-09",
+  "2019-006": "quimica_organica-08",
+  "2019-192": "quimica_organica-08",
+  "2019-193": "quimica_organica-01",
+  "2019-194": "quimica_organica-02",
+  "2019-195": "quimica_organica-06",
+  "2019-196": "quimica_organica-05",
+  "2020-149": "quimica_organica-01",
+  "2020-150": "quimica_organica-01",
+  "2020-151": "quimica_organica-04",
+  "2020-152": "quimica_organica-02",
+  "2021-006": "quimica_organica-08",
+  "2021-149": "quimica_organica-01",
+  "2021-150": "quimica_organica-06",
+  "2021-151": "quimica_organica-01",
+  "2021-152": "quimica_organica-08",
+  "2022-009": "quimica_organica-09",
+  "2022-011": "quimica_organica-08",
+  "2022-173": "quimica_organica-01",
+  "2022-174": "quimica_organica-03",
+  "2022-175": "quimica_organica-02",
+  "2022-176": "quimica_organica-08",
+  "2022-177": "quimica_organica-02",
+  "2023-004": "quimica_organica-09",
+  "2023-016": "quimica_organica-09",
+  "2023-175": "quimica_organica-06",
+  "2023-176": "quimica_organica-05",
+  "2023-177": "quimica_organica-08",
+  "2023-178": "quimica_organica-02",
+  "2024-002": "quimica_organica-09",
+  "2024-008": "quimica_organica-09",
+  "2024-175": "quimica_organica-01",
+  "2024-176": "quimica_organica-06",
+  "2024-177": "quimica_organica-02",
+  "2024-178": "quimica_organica-09",
+  "2025-175": "quimica_organica-06",
+  "2025-176": "quimica_organica-01",
+  "2025-177": "quimica_organica-02",
+  "2025-178": "quimica_organica-06",
+  "2025-205": "quimica_organica-01",
+  "2026-002": "quimica_organica-09",
+  "2026-170": "quimica_organica-01",
+  "2026-171": "quimica_organica-02",
+  "2026-172": "quimica_organica-05"
+ }
+}

@@ -1,0 +1,209 @@
+@analisis_clinicos-01|Causa|Muestra o medida|Efecto|Solución o significado
+a1=Hemólisis; a2=Exposición a la luz; a3=Actividad enzimática muy alta; a4=Glucólisis en el tubo; a5=Ponerse de pie; a6=Déficit de yodo
+b1=Potasio; b2=LDH; b3=Pruebas de coagulación; b4=Bilirrubina; b5=Sustrato; b6=Lactato; b7=Proteínas séricas; b8=Catecolaminas en orina
+c1=Resultado falsamente alto; c2=Resultado falsamente bajo; c3=Hipotiroidismo y bocio; c4=Agua fuera del vaso
+d1=Índice sérico; d2=Diluir y repetir; d3=Fluoruro sódico; d4=Ácido clorhídrico; d5=Proteger de la luz
+a1>b1 eleva mucho 4; a1>b2 eleva 3; a1>b3 activa y altera 6; a1>d1 se detecta con el 1; a2>b4 degrada la 5; b4>c2 expuesta a la luz da 5; b4>d5 se debe 27; a3>b5 agota el 2,32; b5>c2 agotado da 2; b5>d2 agotado obliga a 2,33; b1>c1 con hemólisis da 4; b2>c1 con hemólisis da 3; a4>b6 aumenta el 30; b6>d3 se estabiliza con 7; a5>b7 concentra las 9; a5>c4 causa la salida de 9; b8>d4 se estabilizan con 8; a6>c3 causa 12
+T Tubos de extracción|Mecanismo|Uso
+r Citrato sódico|Quela calcio, reversible|Coagulación|17
+r EDTA|Quela calcio con fuerza|Hemograma|18
+r Heparina|Potencia la antitrombina|Plasma y gasometría|19
+r Fluoruro sódico|Inhibe la enolasa|Glucosa y lactato|7,20
+
+@analisis_clinicos-02|Situación|Proteína|Banda o fracción|Interpretación
+a1=Inflamación aguda; a2=Shock séptico; a3=Mieloma múltiple; a4=Waldenström; a5=Hemólisis intravascular; a6=Inmunodeficiencia
+b1=Haptoglobina; b2=Albúmina; b3=Transferrina; b4=Procalcitonina; b5=Alfa-1-antitripsina; b6=Inmunoglobulina monoclonal; b7=Prealbúmina
+c1=Zona alfa-2; c2=Zona beta; c3=Zona gamma; c4=Zona alfa-1
+d1=Reactante negativo; d2=Reactante positivo; d3=Banda no visible en suero
+a1>b2 disminuye la 3,17; a1>b3 disminuye la 4; a1>b1 aumenta la 4; a1>b5 aumenta la 4; a2>b4 aumenta la 6; a2>b7 disminuye la 6; a3>b6 produce 11; a4>b6 produce 10; a5>b1 consume 21; a6>c3 reduce la 8; b1>c1 migra en la 2; b3>c2 migra en la 2,15; b5>c4 predomina en la 9,13; b6>c3 eleva la 10,11; b2>d1 es un 3,24; b3>d1 es un 4,24; b1>d2 es un 5,23; b7>d3 suele ser una 7
+T Métodos para proteínas|Fundamento|Papel
+r Kjeldahl|Nitrógeno proteico|Referencia|1,29
+r Biuret|Cu2+ y enlace peptídico|Uso habitual|1,30
+r Lowry|Cobre y reactivo de Folin|Más sensible que Biuret|31
+r Verde de bromocresol|Se une a la albúmina|Medir albúmina|32
+
+@analisis_clinicos-03|Muestra o cálculo|Hallazgo|Indica|Clave
+a1=Orina; a2=Tira reactiva; a3=Suero; a4=Líquido sinovial; a5=Cockcroft-Gault
+b1=Beta-2-microglobulina; b2=Microalbuminuria; b3=Nitritos positivos; b4=Esterasa leucocitaria; b5=Cistatina C; b6=Cristales de urato; b7=Ácido úrico cristalizado; b8=Fosfatos amorfos
+c1=Proteinuria tubular; c2=Nefropatía diabética; c3=Infección urinaria; c4=Filtración glomerular; c5=Gota; c6=pH ácido; c7=pH alcalino
+d1=No depende de la masa muscular; d2=Toda célula nucleada
+a1>b1 puede contener 2; a1>b2 puede mostrar 4; a1>b7 puede mostrar 9; a1>b8 puede mostrar 10; a2>b3 detecta 7,8; a2>b4 detecta 8; a3>b5 permite medir 5; a4>b6 puede contener 11; a5>c4 estima la 6; b1>c1 en orina indica 2; b1>d2 se encuentra en 3; b2>c2 predice 4; b3>c3 sugieren 7,8; b4>c3 sugiere 8; b5>c4 refleja la 5; b5>d1 como marcador 5; b6>c5 son propios de la 11,31; b7>c6 se forma a 9; b8>c7 aparecen a 10
+T Tipos de proteinuria|Proteína que se pierde
+r Glomerular selectiva|Sobre todo albúmina|1,19
+r Glomerular no selectiva|También inmunoglobulinas|1,20
+r Tubular|Beta-2-microglobulina|1,2,21
+r Por sobrecarga|Bence-Jones, hemoglobina|22
+
+@analisis_clinicos-04|Concepto|Se calcula o valora con|Se altera en|Consecuencia
+a1=Osmolaridad plasmática; a2=Hiato aniónico; a3=Osmolalidad urinaria; a4=Gasometría arterial
+b1=Sodio; b2=Glucosa; b3=Urea; b4=Cloruro; b5=Bicarbonato; b6=Hormona antidiurética; b7=Jeringa con heparina
+c1=Acidosis láctica; c2=Diarrea; c3=Secreción inadecuada de ADH; c4=Diabetes insípida; c5=Retraso del análisis
+d1=Hiato alto; d2=Hiato normal; d3=Orina concentrada; d4=Orina diluida; d5=pH bajo y pCO2 alta; d6=Aniones no medidos
+a1>b1 depende sobre todo del 1,6; a1>b2 incluye la 1,6; a1>b3 incluye la 1,6; a2>b1 se calcula con 3,10; a2>b4 se calcula restando 3,10; a2>b5 se calcula restando 3,10; a2>d6 representa los 2,12; a3>b6 depende de la 17; a4>b7 requiere 22; c1>d1 cursa con 14; c2>d2 cursa con 15; b6>c3 en exceso causa la 4,18; b6>c4 si falta causa 19; c3>d3 cursa con 4; c4>d4 cursa con 4; a4>c5 se falsea por 23; c5>d5 produce 23
+T Osmolalidad de la orina|Respecto al plasma
+r Secreción inadecuada de ADH|Mayor|4
+r Diabetes insípida|Menor|4
+r Potomanía|Menor|4
+r Insuficiencia renal crónica|Similar (isostenuria)|21
+
+@analisis_clinicos-05|Ámbito|Prueba|Se altera en|Dato clave
+a1=Diabetes; a2=Lípidos; a3=Tiroides; a4=Suprarrenal; a5=Hueso y calcio
+b1=Péptido C; b2=Fructosamina; b3=Fórmula de Friedewald; b4=Colesterol no-HDL; b5=TSH; b6=Cortisol libre en orina; b7=Parathormona; b8=Fosfatasa alcalina; b9=Telopéptidos del colágeno I
+c1=Anemia hemolítica; c2=Triglicéridos altos; c3=Hipotiroidismo secundario; c4=Síndrome de Cushing; c5=Hiperparatiroidismo primario; c6=Enfermedad de Paget
+d1=Secreción propia de insulina; d2=LDL infraestimado; d3=Formación ósea; d4=Resorción ósea; d5=Quilomicrones, VLDL, IDL y LDL
+a1>b1 se estudia con 3; a1>b2 se controla con 4; a2>b3 se estudian con 5; a2>b4 se estudian con 6; a3>b5 se explora con 7; a4>b6 se explora con 9; a5>b7 se estudian con 10; a5>b8 se estudian con 12; b1>d1 refleja la 3; b2>c1 es preferible en 4; b3>c2 falla con 5; c2>d2 dan un 5; b4>d5 engloba 6; b5>c3 no detecta por sí sola el 7; b6>c4 sirve para detectar 9; b7>c5 está elevada en 10; b8>c6 está elevada en 11; b8>d3 marca la 12; b9>d4 marcan la 12
+T Hormonas y su patrón|Hormona reguladora|Producto o ion
+r Hipotiroidismo primario|TSH alta|T4 libre baja|26
+r Hipotiroidismo secundario|TSH baja|T4 libre baja|8,28
+r Hiperparatiroidismo primario|PTH alta|Calcio alto|10,30
+r Hipercalcemia tumoral|PTH suprimida|Calcio alto|32
+
+@analisis_clinicos-06|Enfermedad|Dato en sangre|Dato en orina|Explicación
+a1=Hepatitis aguda; a2=Obstrucción del colédoco; a3=Hemólisis; a4=Síndrome de Gilbert; a5=Pancreatitis aguda; a6=Hepatopatía avanzada
+b1=ALT y AST altas; b2=Bilirrubina directa alta; b3=Bilirrubina indirecta alta; b4=LDH alta; b5=Lipasa alta; b6=Amilasa alta; b7=Fibrinógeno y haptoglobina bajos
+c1=Urobilinógeno ausente; c2=Urobilinógeno alto; c3=Sin bilirrubina en orina; c4=Amilasa en orina
+d1=Conjugada: se filtra; d2=No conjugada: no se filtra; d3=Reabsorción tubular; d4=Menor síntesis hepática
+a1>b1 cursa siempre con 1; a2>b2 cursa con 5; a2>c1 cursa con 5; a3>b3 cursa con 4,21; a3>b4 cursa con 9; a3>c2 cursa con 4,21; a3>c3 cursa con 4; a4>b3 cursa con 6; a5>b5 cursa con 10,32; a5>b6 cursa con 10,32; a6>b7 cursa con 7; b7>d4 se deben a 7,16; b2>d1 corresponde a fracción 23,24; b3>d2 corresponde a fracción 24; b5>d3 no pasa a orina por 11; b6>c4 da lugar a 11
+T Tipos de ictericia|Bilirrubina en orina|Urobilinógeno en orina|Bilirrubina en sangre
+r Prehepática|Negativa|Alto|Indirecta|4,21
+r Hepatocelular|Positiva|-|Mixta|22
+r Obstructiva|Positiva|Ausente|Directa|5,23
+
+@analisis_clinicos-07|Situación|Marcador|Propiedad|Matiz
+a1=Infarto agudo de miocardio; a2=Insuficiencia cardíaca aguda; a3=Miocarditis; a4=Tratamiento con sacubitrilo; a5=Reinfarto
+b1=Troponinas T e I; b2=Mioglobina; b3=CK-MB; b4=NT-proBNP; b5=BNP; b6=LDH
+c1=Primero en elevarse; c2=El más utilizado; c3=Más específica que LDH y AST; c4=El más tardío; c5=Distensión ventricular
+d1=También en músculo esquelético; d2=Percentil 99; d3=Sustrato de la neprilisina; d4=Eliminación renal
+a1>b1 se diagnostica con 1,9; a1>b2 eleva pronto la 2; a1>b3 eleva la 3; a1>b6 eleva tarde la 15; a2>b4 se diagnostica con 4; a3>b1 puede elevar las 11; a4>b4 se sigue mejor con 22; a5>b3 se detecta con 13; b2>c1 es el marcador 2; b1>c2 son el marcador 1; b3>c3 es 3; b6>c4 es el marcador 15; b4>c5 aumenta por la 19; b5>c5 aumenta por la 19; b2>d1 está 12; b3>d1 está en parte 17; b1>d2 se interpretan con el 9; b5>d3 es 22; b4>d4 tiene 20
+T Cronología del infarto|Inicio|Normalización
+r Mioglobina|1-3 horas|Un día|2,12
+r CK-MB|3-6 horas|2-3 días|13
+r Troponinas|3-6 horas|Una a dos semanas|14
+
+@analisis_clinicos-08|Enfermedad|Hallazgo en el líquido|Qué representa|Cómo se estudia
+a1=Esclerosis múltiple; a2=Creutzfeldt-Jakob; a3=Hemorragia subaracnoidea; a4=Meningitis bacteriana; a5=Alzheimer; a6=Barrera dañada
+b1=Bandas oligoclonales de IgG; b2=Proteína 14-3-3; b3=Xantocromía; b4=Glucosa baja; b5=Lactato alto; b6=Tau fosforilada; b7=Albúmina elevada
+c1=Síntesis intratecal; c2=Presencia de bilirrubina; c3=Paso desde la sangre; c4=Marcador de demencia
+d1=Isoelectroenfoque; d2=Comparación con el suero; d3=Cociente de albúmina; d4=Sobrenadante centrifugado
+a1>b1 suele mostrar 2; a2>b2 suele mostrar 3,24; a3>b3 produce 6; a4>b4 produce 5,15; a4>b5 produce 5,15; a5>b6 cursa con más 6,23; a6>b7 permite 1,7; b1>c1 ausentes en suero indican 2,13; b3>c2 se debe a la 4; b7>c3 indica 7; b6>c4 es un 6; b1>d1 se detectan por 12; b1>d2 se interpretan por 2,13; b7>d3 se valora con el 1; b3>d4 se observa en el 19
+T Líquido según la meningitis|Células|Glucosa
+r Bacteriana|Neutrófilos|Baja|5,15
+r Vírica|Linfocitos|Normal|5,16
+r Tuberculosa|Linfocitos|Baja|17
+
+@analisis_clinicos-09|Tumor o situación|Marcador|Uso|Precaución
+a1=Cáncer de próstata; a2=Cáncer colorrectal; a3=Hepatocarcinoma; a4=Cáncer de mama avanzado; a5=Cáncer de ovario; a6=Defecto del tubo neural
+b1=PSA; b2=CEA; b3=Alfa-fetoproteína; b4=CA 15-3 y CA 27.29; b5=CA 125; b6=Sangre oculta en heces
+c1=Diagnóstico y seguimiento; c2=Pronóstico y recidiva; c3=Cribado prenatal; c4=Cribado de colon; c5=Eficacia del tratamiento
+d1=Baja con finasterida; d2=Sube en fumadores; d3=Sube en endometriosis
+a1>b1 se sigue con 1; a2>b2 se sigue con 3; a2>b6 se sospecha por 8; a3>b3 se sigue con 5; a4>b4 se sigue con 9; a5>b5 se asocia a 7; a6>b3 se criba con 6; b1>c1 sirve para 1; b2>c2 informa de 3,4; b3>c1 sirve para 5; b3>c3 sirve para 6; b4>c5 informan de la 9; b6>c4 sirve para 8,28; b1>d1 es un marcador que 2,16; b2>d2 es un marcador que 18; b5>d3 es un marcador que 24
+T Otros marcadores|Tumor
+r CA 72.4|Carcinoma gástrico|7,21
+r CA 19-9|Páncreas y vía biliar|19
+r Beta-hCG|Coriocarcinoma, germinales|25
+r Calcitonina|Medular de tiroides|26
+
+@analisis_clinicos-10|Serie|Precursor|Célula siguiente o final|Dato
+a1=Serie roja; a2=Serie granulocítica; a3=Serie megacariocítica
+b1=Proeritroblasto; b2=Eritroblasto basófilo; b3=Eritroblasto policromático; b4=Eritroblasto ortocromático; b5=Mieloblasto; b6=Promielocito; b7=Mielocito; b8=Metamielocito; b9=CFU-Meg
+c1=Reticulocito; c2=Hematíe; c3=Cayado; c4=Neutrófilo segmentado; c5=Plaqueta
+d1=Actividad eritropoyética; d2=120 días de vida; d3=Última célula que se divide; d4=Leucocito más abundante
+a1>b1 empieza por 1; a2>b5 empieza por 5; a3>b9 empieza por 8; b1>b2 madura a 1; b2>b3 madura a 1; b3>b4 madura a 1; b4>c1 madura a 1,15; c1>c2 madura a 1,2; b5>b6 madura a 5; b6>b7 madura a 5; b7>b8 madura a 5; b8>c3 madura a 5; c3>c4 madura a 5; b9>c5 da lugar a la 8; c1>d1 informa de la 3; c2>d2 tiene unos 4; b7>d3 es la 6; c4>d4 es el 7
+T Índices eritrocitarios|Cociente|Valor normal
+r VCM|Hematocrito / hematíes|80-100 fL|10,22
+r HCM|Hemoglobina / hematíes|27-33 pg|9,23
+r CCMH|Hemoglobina / hematocrito|32-36 g/dL|10,24
+
+@analisis_clinicos-11|Línea celular|Hallazgo|Aspecto o composición|Se asocia a
+a1=Hematíe; a2=Neutrófilo; a3=Blasto mieloide; a4=Célula plasmática
+b1=Dacriocito; b2=Equinocito; b3=Acantocito; b4=Estomatocito; b5=Cuerpos de Heinz; b6=Anomalía de Pelger-Huët; b7=Pleocariocito; b8=Cuerpos de Döhle; b9=Bastones de Auer; b10=Célula de Mott
+c1=Forma de lágrima; c2=Espículas cortas y regulares; c3=Espículas largas e irregulares; c4=Hemoglobina desnaturalizada; c5=Núcleo bilobulado; c6=Grande e hipersegmentado; c7=Aspecto de mórula
+d1=Hepatopatía grave; d2=Xerocitosis hereditaria; d3=Mielofibrosis
+a1>b1 puede ser un 2; a1>b2 puede ser un 3; a1>b3 puede ser un 4; a1>b4 puede ser un 5; a1>b5 puede contener 1; a2>b6 puede tener la 8; a2>b7 si es gigante es un 9; a2>b8 puede contener 6; a3>b9 puede contener 7; a4>b10 con inclusiones es la 11; b1>c1 tiene 2; b2>c2 tiene 3; b3>c3 tiene 4; b5>c4 están hechos de 1; b6>c5 produce 8; b7>c6 es un granulocito 9; b10>c7 tiene 11; b1>d3 es típico de 16; b3>d1 aparece en 4; b4>d2 predomina en la 5
+T Inclusiones|Célula|Composición
+r Heinz|Hematíe|Hemoglobina precipitada|1,22
+r Howell-Jolly|Hematíe|Restos de ADN|7,21
+r Pappenheimer|Hematíe|Hierro|6,23
+r Döhle|Neutrófilo|Retículo rugoso|6,28
+r Russell|Célula plasmática|Inmunoglobulina|10,33
+
+@analisis_clinicos-12|Enfermedad|Dato analítico|Mecanismo|Clave
+a1=Ferropenia; a2=Anemia inflamatoria; a3=Beta-talasemia menor; a4=Hemocromatosis; a5=Anemia perniciosa; a6=Blackfan-Diamond
+b1=Transferrina alta; b2=Transferrina baja; b3=Ferritina alta; b4=HbA2 alta; b5=VCM bajo; b6=Vitamina B12 baja; b7=Hematíes altos
+c1=Bloqueo en macrófagos; c2=Falta de factor intrínseco; c3=Fallo congénito de serie roja; c4=Hepcidina alta
+d1=Saturación baja; d2=Saturación alta; d3=Artritis reumatoide; d4=Interleucina 6
+a1>b1 cursa con 1,14; a1>d1 cursa con 1,14; a2>b2 cursa con 3,15; a2>b3 cursa con 3; a2>c1 se debe al 2; a2>d3 es frecuente en la 4; a3>b4 cursa con 7,21; a3>b5 cursa con 6; a3>b7 cursa con 6,18; a4>b2 cursa con 5; a4>d2 cursa con 5,30; a5>b6 cursa con 8; a5>c2 se debe a la 24; a6>c3 es un 9,27; c4>d4 se debe a la 13; a2>c4 cursa con 13
+T Perfil férrico|Ferritina|Transferrina|Saturación
+r Ferropenia|Baja|Alta|Baja|1,14
+r Anemia inflamatoria|Normal o alta|Baja|Baja o normal|3,15
+r Hemocromatosis|Alta|Baja|Alta|5,30
+
+@analisis_clinicos-13|Causa|Mecanismo|Efecto|Prueba o dato
+a1=Hemoglobinuria paroxística nocturna; a2=Déficit de G6PDH; a3=Déficit de piruvato quinasa; a4=Hemoglobina S; a5=Autoanticuerpos; a6=Crioaglutininas; a7=Tóxicos oxidantes
+b1=Mutación adquirida de PIGA; b2=Herencia ligada al X; b3=Falta de ATP; b4=Agrupación de hematíes; b5=Hierro férrico
+c1=Hemólisis; c2=Células falciformes; c3=Metahemoglobina; c4=Macrocitosis falsa; c5=Esferocitos
+d1=Haptoglobina baja; d2=LDH alta; d3=Bilirrubina indirecta alta; d4=Reticulocitos altos; d5=Orina sin bilirrubina
+a1>b1 se debe a una 4,24; a2>b2 tiene 5; a2>c1 con fármacos causa 6; a3>b3 produce 23; a3>c1 causa 7; a4>c2 produce 8; a5>c1 causan 9; a5>c5 dan lugar a 9; a6>b4 causan la 10; b4>c4 da una 10; a7>c3 producen 11; b5>c3 es propio de la 29; c1>d1 cursa con 1; c1>d2 cursa con 2,7; c1>d3 cursa con 2; c1>d4 cursa con 2,12; c1>d5 cursa con 3
+T Clasificación|Origen|Lugar del defecto
+r G6PDH y piruvato quinasa|Hereditario|Corpuscular|5,17
+r Hemoglobina S|Hereditario|Corpuscular|8,17
+r Hemoglobinuria paroxística nocturna|Adquirido|Corpuscular|4,18
+r Autoinmune|Adquirido|Extracorpuscular|9,19
+
+@analisis_clinicos-14|Sistema o prueba|Elemento|Función|Situación
+a1=Sistema ABO; a2=Sistema Rh; a3=Coombs directo; a4=Coombs indirecto
+b1=Grupo AB; b2=Grupo 0; b3=Antígeno D; b4=Anticuerpos unidos al hematíe; b5=Anticuerpos libres en suero; b6=Anti-D de tipo IgG
+c1=Receptor universal de hematíes; c2=Donante universal de hematíes; c3=Paso por la placenta
+d1=Transfusión y trasplante; d2=Hemólisis de origen inmune; d3=Embarazada Rh negativa; d4=Enfermedad hemolítica neonatal
+a1>b1 incluye el 2,10; a1>b2 incluye el 10; a1>d1 es el más importante en 1; a2>b3 se define por el 16; b1>c1 es el 2,12; b2>c2 si es Rh negativo es 12; b2>b5 tiene anti-A y anti-B como 10; a3>b4 detecta 4,21; a4>b5 detecta 7,22; b4>d2 son la clave en 5,6; a3>d2 es la prueba de la 5,6; a4>d3 se pide en la 7; b3>b6 puede inducir 17; b6>c3 tienen 18; b6>d4 causan la 18; d3>d4 puede tener un hijo con 18
+T Grupos ABO|Antígeno|Anticuerpo en suero
+r A|A|Anti-B|9
+r B|B|Anti-A|9
+r AB|A y B|Ninguno|2,10
+r 0|Ninguno|Anti-A y anti-B|10
+
+@analisis_clinicos-15|Enfermedad o causa|Defecto|Efecto|Pista
+a1=Enfermedad de von Willebrand; a2=Bernard-Soulier; a3=Glanzmann; a4=Púrpura trombótica; a5=Trombocitopenia por heparina; a6=Trombocitopenia inmune; a7=EDTA
+b1=Falta de factor von Willebrand; b2=Falta de GPIb-IX-V; b3=Falta de GPIIb/IIIa; b4=Déficit de ADAMTS-13; b5=Anti-heparina-factor 4; b6=Autoanticuerpos plaquetarios
+c1=Adhesión reducida; c2=Agregación reducida; c3=Factor VIII menos estable; c4=Microtrombos; c5=Trombocitopenia; c6=Satelitismo plaquetar
+d1=Esquistocitos; d2=Coagulación normal; d3=Séptimo día de heparina
+a1>b1 se debe a 2,23; b1>c1 causa 2; b1>c3 deja el 3; a2>b2 se debe a 5,19; b2>c1 causa 5; a3>b3 se debe a 20; b3>c2 causa 20; a4>b4 se debe a 7; b4>c4 produce 26; c4>d1 producen 8,26; a4>d1 muestra 8,9; a5>b5 se debe a anticuerpos 11; b5>c5 causan 11; a5>d3 suele aparecer hacia el 11; a6>b6 se debe a 10; b6>c5 causan 10; a6>d2 cursa con 10; a7>c6 causa 14
+T Adhesión o agregación|Receptor|Fase afectada
+r Bernard-Soulier|GPIb-IX-V|Adhesión|5,19,21
+r Glanzmann|GPIIb/IIIa|Agregación|20,21
+r Von Willebrand|Ligando de GPIb|Adhesión|2,16
+
+@analisis_clinicos-16|Vía o proceso|Componente|Prueba o defecto|Consecuencia
+a1=Vía extrínseca; a2=Vía intrínseca; a3=Paso a fibrina; a4=Fibrinólisis; a5=Trombofilia; a6=Desmopresina
+b1=Factor VII; b2=Factor XII; b3=Factor VIII; b4=Factor IX; b5=Fibrinógeno; b6=Dímero D; b7=Factor V Leiden; b8=Anticoagulante lúpico
+c1=Tiempo de protrombina; c2=TTPA; c3=Hemofilia A; c4=Hemofilia B
+d1=INR; d2=Hemartrosis; d3=Abortos de repetición; d4=Trombosis descartada si es normal
+a1>b1 utiliza el 4,15; a1>c1 se explora con el 1; a2>b2 empieza por el 4; a2>b3 utiliza el 16; a2>b4 utiliza el 4,16; a2>c2 se explora con el 16; a3>b5 consume el 6; a4>b6 libera 11; a5>b7 puede deberse al 8; a5>b8 puede deberse al 10,36; a6>b3 eleva el 13; b1>c1 si falta alarga el 2; b3>c3 si falta causa 14; b4>c4 si falta causa 14; c1>d1 se expresa como 3; c3>d2 se manifiesta con 12; b8>d3 se estudia en 10; b6>d4 permite dar la 11
+T Factores con nombre propio|Nombre
+r II|Protrombina|5
+r IV|Calcio|5
+r VII|SPCA|5
+r X|Stuart|5
+r XII|Hageman|5
+
+@analisis_clinicos-17|Neoplasia|Alteración|Hallazgo|Significado
+a1=Policitemia vera; a2=Mielofibrosis primaria; a3=Leucemia mieloide crónica; a4=Leucemia promielocítica; a5=Leucemia linfoblástica aguda; a6=Leucemia eosinofílica crónica
+b1=JAK2 mutado; b2=Fibrosis medular; b3=Cromosoma Filadelfia; b4=Fusión PML::RARA
+c1=Eritropoyetina baja; c2=Masa eritrocitaria alta; c3=Reacción leucoeritroblástica; c4=Dacriocitos; c5=Leucopenia; c6=Coagulación intravascular
+d1=Síndrome mieloproliferativo; d2=Mal pronóstico; d3=Leucemia aguda; d4=Medulograma
+a1>b1 suele tener 10; a1>c1 cursa con 3,13; a1>c2 cursa con 3; a1>d1 es un 1; a2>b2 se caracteriza por 17; a2>c3 produce 4; a2>c4 produce 4,19; a2>d1 es un 1; a3>d1 es un 1; a3>b3 presenta el 9; a4>b4 presenta la 21; a4>c5 cursa con 5; a4>c6 puede causar 23; a5>b3 puede presentar el 7,9; b3>d2 en la linfoblástica indica 7; a6>d3 puede pasar a 8; d3>d4 se diagnostica con 6
+T Poliglobulias|Eritropoyetina|Masa eritrocitaria
+r Policitemia vera|Baja|Alta|3,13
+r Secundaria|Alta|-|14
+r Relativa|-|Normal|15
+
+@analisis_clinicos-18|Enfermedad|Célula o producto|Hallazgo|Consecuencia
+a1=Leucemia linfática crónica; a2=Tricoleucemia; a3=Mieloma múltiple; a4=Waldenström
+b1=Linfocito B pequeño; b2=Linfocito con prolongaciones; b3=Componente monoclonal; b4=Cadenas ligeras; b5=IgM monoclonal
+c1=Sombras de Gumprecht; c2=Cromatina en caparazón de tortuga; c3=Monocitopenia; c4=Pico en el proteinograma; c5=Proteinuria de Bence-Jones; c6=Hematíes en pilas de moneda
+d1=Hipercalcemia; d2=Insuficiencia renal; d3=Hiperviscosidad; d4=Anemia
+a1>b1 se caracteriza por el 3; a1>c1 muestra 1,2; b1>c2 tiene 3; a2>b2 se caracteriza por el 14; a2>c3 cursa con 4,15; a3>b3 produce un 6; b3>c4 aparece como 7,23; a3>b4 puede producir 26; b4>c5 en orina son la 8,26; a3>c6 muestra 7; a3>d1 cursa con 8,18; a3>d2 cursa con 7,18; a3>d4 cursa con 7,8; a4>b5 produce 29; b5>d3 puede causar 29; b5>c4 aparece como 23,29
+T Gammapatías|Plasmáticas en médula|Daño orgánico
+r Significado incierto|Menos del 10 %|No|27
+r Mieloma quiescente|Supera el límite|No|28
+r Mieloma múltiple|10 % o más|Sí|18,19

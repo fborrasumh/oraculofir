@@ -282,7 +282,7 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(dib
   } catch { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el temario. Recarga la página.</p>'; return; }
   if (!window.d3) { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el dibujo del mapa. Recarga la página.</p>'; return; }
   $('firma').textContent = M.firma;
-  $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca una asignatura y después un tema.`;
+  $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca una asignatura y después un tema.${(M.sin_temario || []).length ? ` Aún sin fichas: ${M.sin_temario.join(', ')}; sus preguntas sí están en la predicción y en los simulacros.` : ''}`;
   addEventListener('resize', leyenda);
   TOTY = M.anios.map((_, i) => M.asignaturas.reduce((s, a) => s + a.temas.reduce((u, t) => u + t.por_anio[i], 0), 0));
   const h = location.hash.slice(1);

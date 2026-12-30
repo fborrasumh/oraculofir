@@ -1,0 +1,107 @@
+@farmacia_clinica-01|Área|Elemento|Característica|Ejemplo o consecuencia
+a1=Evaluación económica; a2=Acuerdo de riesgo compartido; a3=Medicamento biológico; a4=Farmacia Hospitalaria; a5=Error de medicación
+b1=Coste-beneficio; b2=Coste-utilidad; b3=Coste-efectividad; b4=Minimización de costes; b5=Biosimilar; b6=Pago por resultado o volumen
+c1=Salud en unidades monetarias; c2=AVAC; c3=Unidades naturales; c4=Similar en calidad, eficacia y seguridad; c5=Resultados equivalentes; c6=Daño al paciente
+d1=Filgrastim y enoxaparina; d2=Notificación a farmacovigilancia; d3=Adquisición de medicamentos; d4=Utilidad de 0 a 1
+a1>b1 puede ser de 2; a1>b2 puede ser de 2; a1>b3 puede ser de 2; a1>b4 puede ser de 2; b1>c1 expresa la 1,14; b2>c2 mide en 13; b3>c3 mide en 12; b4>c5 exige 11; c2>d4 se calculan con una 16,17; a2>b6 se basa en 5,26; a3>b5 puede tener un 6,30; b5>c4 es 7; b5>d1 existe para 6; a4>d3 es responsable de la 8; a5>c6 puede causar 10; c6>d2 obliga a la 10,35
+T Medida de preferencias|Tipo|Rasgo
+r Juego estándar|Directo|Con riesgo|3,18
+r Equivalencia temporal|Directo|Sin riesgo|3,18
+r Cuestionario EQ-5D|Indirecto|Varias preguntas|3,19
+
+@farmacia_clinica-02|Fármaco|Interacción o parámetro|Riesgo o motivo|Qué hacer
+a1=Vancomicina; a2=Digoxina; a3=Azatioprina; a4=Voriconazol; a5=Posaconazol; a6=Ketoconazol; a7=Cobicistat; a8=Meropenem; a9=Tirzepatida
+b1=AUC/CMI; b2=Actividad de TPMT; b3=Inhibición de CYP3A4; b4=Tiempo sobre la CMI; b5=Eliminación renal
+c1=Nefrotoxicidad; c2=Mielosupresión; c3=Toxicidad hepática; c4=Toxicidad por ciclosporina; c5=Más venetoclax en sangre; c6=Vaciado gástrico lento
+d1=Objetivo 400-600 mg·h/L; d2=Preferir lorazepam; d3=Alargar la perfusión; d4=Suspender antes de cirugía; d5=Reducir la dosis
+a1>b1 se monitoriza con 4; b1>d1 tiene como 4; a1>c1 con valles altos causa 5; a2>b5 tiene sobre todo 2; b5>d5 si falla obliga a 2; a3>b2 exige medir la 8; b2>c2 si es baja favorece la 29; a4>c3 puede causar 7; a5>b3 causa 9; a6>b3 causa 9; a7>b3 causa 10,24; b3>c4 aumenta la 9; b3>c5 produce 9; c5>d5 obliga a 9; a7>d2 lleva a 10; a8>b4 depende del 16; b4>d3 mejora al 11,16; a9>c6 causa 14; c6>d4 es motivo para 14
+T Administración|Problema|Conducta
+r Cisplatino|Irritante|Catéter en aurícula derecha|13
+r Inmunoglobulina con sorbitol|Intolerancia a la fructosa|Evitarla|13
+r Sonda transpilórica|Evita el medio ácido|Vigilar la eficacia|12
+r Aminoglucósidos|Dosis única diaria|Nomograma de Hartford|3
+
+@farmacia_clinica-03|Situación|Microorganismo o causa|Tratamiento|Precaución
+a1=Infección por enterobacterias; a2=Diarrea por antibióticos; a3=Meningitis; a4=Embarazo a término; a5=Meningoencefalitis; a6=Contacto de tuberculosis; a7=Esplenectomía
+b1=Productoras de BLEE; b2=Clostridioides difficile; b3=Haemophilus influenzae b; b4=Streptococcus agalactiae; b5=Criptococo; b6=Bacterias encapsuladas
+c1=Carbapenémicos; c2=Vancomicina oral; c3=Cefotaxima; c4=Profilaxis intravenosa en el parto; c5=Anfotericina B; c6=Flucitosina; c7=Isoniazida; c8=Vacunación
+d1=Toxicidad renal; d2=Supresión medular; d3=Piridoxina; d4=No se absorbe
+a1>b1 puede deberse a 1; b1>c1 se tratan con 1; a2>b2 puede deberse a 2,16; b2>c2 se trata con 2; c2>d4 actúa en el colon porque 17; a3>b3 puede deberse a 4; b3>c3 se trata con 4; a4>b4 obliga a buscar 7,28; b4>c4 requiere 7; a5>b5 puede deberse al 9; b5>c5 se trata con 9; b5>c6 se trata también con 9; c5>d1 causa 10; c6>d2 causa 10; a6>c7 recibe 6; c7>d3 se acompaña de 29; a7>b6 expone a 11; b6>c8 se previenen con 11
+T Fármaco y uso|Indicación o efecto
+r Doxiciclina|Linfogranuloma venéreo|3
+r Clindamicina|Odontológica en alérgicos|5
+r Fluconazol|Prevención de criptococosis|9
+r Tenofovir disoproxilo|Riesgo de osteomalacia|8,26
+
+@farmacia_clinica-04|Enfermedad|Fármaco|Mecanismo o efecto|Precaución
+a1=Insuficiencia cardíaca reducida; a2=Congestión aguda; a3=Nefropatía diabética; a4=Cardiopatía isquémica; a5=Hipertensión pulmonar; a6=Dislipemia
+b1=Sacubitrilo-valsartán; b2=Empagliflozina; b3=Betabloqueante; b4=Diurético de asa; b5=IECA; b6=Dinitrato de isosorbida; b7=Antagonista de la endotelina; b8=Estatina
+c1=Inhibición de neprilisina; c2=Más bradicinina; c3=Glucosuria; c4=Menor consumo de oxígeno
+d1=Angioedema; d2=No retirar de golpe; d3=Hipotensión ortostática; d4=Evitar en el embarazo; d5=Rabdomiólisis con fibratos
+a1>b1 se trata con 1,3; a1>b2 se trata con 3; a1>b3 se trata con 3; a2>b4 se alivia con 4; a3>b5 se previene con 6; a4>b3 se trata con 7,26; a4>b6 se trata con 8,29; a5>b7 se trata con 9; a6>b8 se trata con 10,35; b1>c1 produce 17; c1>c2 da lugar a 18; c2>d1 causa 2; b2>c3 produce 22; b3>c4 produce 26; b3>d2 es un fármaco que 7; b6>d3 causa 8; b8>d4 es un fármaco a 10; b8>d5 puede causar 11
+T Combinaciones|Resultado
+r IECA con sacubitrilo-valsartán|Contraindicada|2,19
+r Fibrato con anticoagulante oral|Más anticoagulación|11
+r Fluconazol con atorvastatina|Más atorvastatina|11
+r Fosfodiesterasa 5 con endotelina|Útil si se antagonizan|9
+
+@farmacia_clinica-05|Situación|Fármaco|Diana|Control o antídoto
+a1=Fibrilación no valvular; a2=Prótesis mecánica; a3=INR mal controlado; a4=Trombocitopenia por heparina; a5=Riesgo de hemorragia cerebral
+b1=Dabigatrán; b2=Apixabán; b3=Acenocumarol; b4=Heparina no fraccionada; b5=Fondaparinux; b6=Warfarina
+c1=Trombina; c2=Factor Xa; c3=Vitamina K epóxido reductasa; c4=Antitrombina
+d1=INR; d2=TTPA; d3=Idarucizumab; d4=Protamina; d5=Vitamina K
+a1>b1 puede tratarse con 3; a1>b2 puede tratarse con 2; a2>b3 requiere fármacos como 4,14; a3>b2 lleva a cambiar a 2; a4>b5 se trata con 5; a4>b4 obliga a suspender la 5; a5>b1 favorece elegir 3; b1>c1 inhibe la 17; b2>c2 inhibe el 18; b3>c3 inhibe la 12; b6>c3 inhibe la 12; b4>c4 actúa a través de la 27; b6>d1 se ajusta con el 6; b4>d2 se ajusta con el 6; b1>d3 se revierte con 17; b4>d4 se revierte con 27; b3>d5 se revierte con 16
+T CHA2DS2-VASc|Puntos
+r Edad de 75 años o más|2|7
+r Ictus previo|2|7
+r Hipertensión|1|7
+r Diabetes|1|7
+r Paciente de 82 años del caso|5|1,8
+
+@farmacia_clinica-06|Problema|Tratamiento|Efecto|Precaución
+a1=Anemia renal; a2=Hiperpotasemia; a3=Hipercalcemia; a4=Hipofosfatemia ligada al X; a5=Osteoporosis; a6=Acidosis metabólica; a7=Diabetes con fallo renal; a8=Hiperplasia de próstata
+b1=Eritropoyetina; b2=Ciclosilicato de sodio y zirconio; b3=Ácido zoledrónico; b4=Fosfato y calcitriol; b5=Bifosfonatos; b6=Bicarbonato sódico; b7=Repaglinida; b8=Antagonista alfa-1
+c1=Hierro disponible; c2=Excreción de potasio; c3=Nefrocalcinosis; c4=Progresión renal más lenta; c5=Fractura atípica de fémur
+d1=Hipertensión; d2=Reevaluar a los 5 años; d3=Omitir si no se come
+a1>b1 se trata con 1; b1>c1 necesita 1; b1>d1 puede causar 1; a2>b2 se trata con 5; b2>c2 favorece la 5; a3>b3 se trata con 6; a4>b4 se trata con 7; b4>c3 puede causar 7; a5>b5 se trata con 10; b5>c5 pueden causar 10; c5>d2 es motivo para 10; a6>b6 se corrige con 3; b6>c4 consigue una 3; a7>b7 puede tratarse con 11; b7>d3 se debe 35; a8>b8 se trata con 13
+T Riesgo con fármacos|Consecuencia
+r AINE, ARA-II y diurético|Fallo renal agudo|4,15
+r Furosemida|Pérdida de calcio|6,25
+r Alopurinol en coreanos|Hipersensibilidad|12
+r Diálisis peritoneal|Hipoproteinemia|2,17
+r Suero salino abundante|Acidosis hiperclorémica|29
+
+@farmacia_clinica-07|Tumor o terapia|Diana o alteración|Fármaco|Toxicidad o manejo
+a1=Adenocarcinoma de pulmón; a2=Leucemia mieloide crónica; a3=Mama luminal; a4=Inmunoterapia; a5=CAR-T; a6=Anticuerpo biespecífico; a7=Ciclofosfamida
+b1=EGFR mutado; b2=Reordenamiento de ALK; b3=BCR::ABL1; b4=Receptores hormonales; b5=PD-1; b6=CD19; b7=Acroleína
+c1=Osimertinib; c2=Alectinib; c3=Imatinib; c4=Tamoxifeno; c5=Nivolumab; c6=Tisagenlecleucel; c7=N-acetilcisteína
+d1=Corticoides; d2=Liberación de citocinas; d3=Tocilizumab; d4=Neurotoxicidad
+a1>b1 puede tener 1; b1>c1 se trata con 1; a1>b2 puede tener 2; b2>c2 se trata con 2; a2>b3 se debe a 3; b3>c3 se inhibe con 3; a3>b4 expresa 4; b4>c4 se bloquean con 16; a4>b5 puede bloquear 19; b5>c5 se bloquea con 19; a4>d1 si es tóxica se trata con 5; a5>b6 puede dirigirse a 7; b6>c6 es la diana de 7; c6>d4 puede causar 7; a6>d2 puede causar 6; c6>d2 puede causar 7; d2>d3 se trata con 7; a7>b7 genera 8,27; b7>c7 se neutraliza con 8
+T Anticuerpo|Diana|Riesgo
+r Bevacizumab|-|Hipertensión|28,30
+r Rituximab|CD20|Reactiva hepatitis B|29
+r Ipilimumab|CTLA-4|Efectos inmunomediados|19,21
+
+@farmacia_clinica-08|Enfermedad|Condición|Fármaco|Mecanismo o aviso
+a1=Asma grave; a2=Fibrosis quística; a3=Psoriasis; a4=Artritis reumatoide; a5=Artritis psoriásica; a6=Enfermedad de Crohn; a7=Estreñimiento por opioides
+b1=Dermatitis atópica; b2=Variante F508del; b3=Tuberculosis activa; b4=Deseo de embarazo; b5=Temor a las agujas; b6=Nivel bajo de infliximab
+c1=Dupilumab; c2=Elexacaftor; c3=Certolizumab pegol; c4=Upadacitinib; c5=Metilnaltrexona; c6=Infliximab intensificado
+d1=IL-4 e IL-13; d2=Corrector de CFTR; d3=Sin región Fc; d4=Bloqueo opioide periférico; d5=Tratarla antes del biológico; d6=Inhibidor de JAK oral
+a1>b1 puede acompañarse de 2; b1>c1 orienta a 2; c1>d1 bloquea 16; a2>b2 suele deberse a la 17; b2>c2 se trata con 3,18; c2>d2 es un 3; a3>b3 puede coincidir con 9; b3>d5 obliga a 9; a4>b4 puede coincidir con 10; b4>c3 orienta a 10; c3>d3 es un anticuerpo 29; a5>b5 puede coincidir con 11; b5>c4 orienta a 11; c4>d6 es un 11,36; a6>b6 puede recaer con 8; b6>c6 lleva a 8,32; a7>c5 se trata con 5; c5>d4 actúa por 5
+T Uso prolongado o riesgo|Efecto
+r Corticoide inhalado|Candidiasis y pérdida ósea|1
+r Inhibidor de la bomba de protones|Fracturas|4,22
+r Fosfato de sodio en ancianos|No es de elección|6
+r Omeprazol con clopidogrel|Menor activación|23
+
+@farmacia_clinica-09|Enfermedad|Diana o problema|Fármaco|Precaución
+a1=Esclerosis múltiple; a2=Neuromielitis óptica; a3=Esclerosis lateral amiotrófica; a4=Agitación en el Alzheimer; a5=Piernas inquietas
+b1=Integrina alfa-4; b2=Anti-acuaporina 4; b3=Complemento; b4=Interleucina 6; b5=Liberación de glutamato; b6=Receptores dopaminérgicos
+c1=Natalizumab; c2=Eculizumab; c3=Satralizumab; c4=Riluzol; c5=Risperidona; c6=Pramipexol
+d1=Leucoencefalopatía multifocal; d2=Virus JC; d3=Control de transaminasas; d4=Hasta 6 semanas; d5=Trastornos de impulsos
+a1>c1 puede tratarse con 9; b1>c1 es la diana de 11; c1>d1 aumenta el riesgo de 6; d1>d2 se debe al 12; a2>b2 cursa con anticuerpos 5; a2>b3 se trata bloqueando el 4; a2>b4 se trata bloqueando la 4; b3>c2 se bloquea con 17; b4>c3 se bloquea con 18; a3>c4 se trata con 1; b5>c4 disminuye con 1; c4>d3 requiere 21; a4>c5 puede tratarse con 2; c5>d4 se usa 25; a5>c6 puede tratarse con 3; b6>c6 se estimulan con 3; c6>d5 puede causar 31
+T Riesgo con natalizumab|Influye
+r Anticuerpos contra virus JC|Sí|6
+r Más de 2 años de tratamiento|Sí|6
+r Inmunosupresor previo|Sí|6
+r Antidepresivo tricíclico|No|6

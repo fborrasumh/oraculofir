@@ -1,0 +1,178 @@
+@inmunologia-01|Célula o molécula|Receptor o señal|Qué reconoce o hace|Resultado
+a1=Monocitos; a2=Macrófagos residentes; a3=Neutrófilos; a4=Proteína C reactiva; a5=Imiquimod; a6=Eosinófilos
+b1=TLR4; b2=TLR5; b3=TLR7 y TLR8; b4=TNF e IL-1; b5=NADPH-oxidasa; b6=Receptores de manosa
+c1=LPS de gramnegativas; c2=Flagelina; c3=ARN monocatenario; c4=Superóxido; c5=Polisacáridos microbianos
+d1=Fagocitosis; d2=Inflamación; d3=Activación del complemento; d4=Daño a parásitos
+a1>a2 se diferencian a 6; a2>a3 atraen a 7; a2>b4 secretan 8; a5>b3 activa 3; a4>c5 se une a 12; a4>d3 causa 12; a6>d4 producen 11; a3>b5 usan 24
+b1>c1 reconoce 2; b2>c2 reconoce 17; b3>c3 reconocen 3,18; b4>d2 promueven 8,25; b5>c4 forma 24; b6>d1 median 4; a3>d1 realizan 11
+T Receptor tipo Toll|Reconoce|Situación
+r TLR4|LPS|Superficie|2,17
+r TLR5|Flagelina|Superficie|17
+r TLR3|ARN bicatenario|Endosoma|18
+r TLR7 y TLR8|ARN monocatenario|Endosoma|3,18
+r TLR9|ADN con CpG no metilado|Endosoma|18
+
+@inmunologia-02|Célula o situación|Receptor o gránulo|Molécula intermedia|Resultado
+a1=Célula NK; a2=Linfocito T CD8+; a3=Célula sin MHC de clase I; a4=Célula estresada; a5=Célula diana con IgG
+b1=NKG2D; b2=Receptores KIR; b3=CD16; b4=Perforina; b5=Granzima B; b6=FasL
+c1=MIC-A; c2=HLA de clase I; c3=Caspasas; c4=Citocromo c; c5=Bax y Bak; c6=Bcl-2
+d1=Lisis por NK; d2=Apoptosis; d3=ADCC
+a1>b1 activa con 3,14; a1>b2 se inhibe con 11,12; a1>b4 contiene 4; a2>b5 produce 5; a3>d1 es sensible a 1; a4>c1 expresa 3; a5>b3 se une a 19
+b1>c1 reconoce 3; b2>c2 reconocen 12; b3>d3 media 19; b4>b5 deja entrar a 16; b5>c3 activa 5,17; b6>d2 induce 18; c5>c4 liberan 21; c4>c3 activa 22; c3>d2 ejecutan 17,22; c6>d2 regula 6,20
+T Receptor de la NK|Ligando|Efecto
+r NKG2D|MIC-A y MIC-B|Activador|3,14
+r KIR inhibidores|HLA de clase I|Inhibidor|12
+r CD94/NKG2A|HLA-E|Inhibidor|13
+r CD16|IgG sobre la diana|Activador (ADCC)|19
+
+@inmunologia-03|Iniciador|Vía o regulador|Componente|Consecuencia
+a1=IgM e IgG con antígeno; a2=Azúcares microbianos; a3=Hidrólisis espontánea de C3; a4=Déficit de C1-INH; a5=Déficit de C6 a C9; a6=Déficit de C4
+b1=Vía clásica; b2=Vía de las lectinas; b3=Vía alternativa; b4=MBL
+c1=C4b2a; c2=C3bBb; c3=MASP1 y MASP2; c4=C3b; c5=C5a; c6=C5b-C9 (MAC)
+d1=Opsonización; d2=Inflamación; d3=Poros en la membrana; d4=Infección por Neisseria; d5=Angioedema hereditario
+a1>b1 activan 2,3; a2>b4 son reconocidos por 4,12; a3>b3 inicia 13; a4>d5 causa 10; a5>d4 predispone a 9; a6>c1 impide formar 6
+b4>c3 activa 4; b2>c3 usa 4; b1>c1 forma 14; b2>c1 forma 14; b3>c2 forma 14; c4>d1 produce 8,16; c5>d2 participa en 7; c6>d3 abre 18
+T Vía|Inicio|C3 convertasa
+r Clásica|Anticuerpo unido a antígeno|C4b2a|2,14
+r Lectinas|MBL sobre el patógeno|C4b2a|4,14
+r Alternativa|Hidrólisis de C3|C3bBb|13,14
+
+@inmunologia-04|Antígeno|Procesamiento|Molécula presentadora|Linfocito o efecto
+a1=Proteína citosólica; a2=Antígeno exógeno; a3=Lípidos; a4=Superantígeno
+b1=Proteasoma; b2=TAP; b3=Endosoma ácido; b4=Cadena invariante; b5=CLIP; b6=HLA-DM
+c1=MHC de clase I; c2=MHC de clase II; c3=CD1; c4=Beta-2 microglobulina; c5=Dominios alfa-1 y alfa-2
+d1=Linfocito T CD8+; d2=Linfocito T CD4+; d3=Células NKT; d4=Liberación masiva de citocinas
+a1>b1 se corta en 17; b1>b2 da péptidos a 17,18; b2>c1 aporta péptidos a 18,19; a2>b3 se procesa en 4; b3>c2 carga péptidos en 3; b4>b5 se degrada a 22; b6>b5 retira 23; b6>c2 ayuda a cargar 5,23
+c1>c4 contiene 1; c1>c5 aloja el péptido entre 2; c1>d1 presenta a 2,12; c2>d2 presenta a 16; a3>c3 se presentan en 25; c3>c4 se asocia a 25; c3>d3 presenta a 26; a4>c2 se une sin procesar a 8; a4>d4 provoca 27
+T Rasgo|MHC de clase I|MHC de clase II
+r Loci humanos|HLA-A, HLA-B y HLA-C|HLA-DP, HLA-DQ y HLA-DR|9,13
+r Origen del péptido|Citosol|Endosomas|3,17
+r Hendidura|Alfa-1 y alfa-2|Alfa-1 y beta-1|2,14
+r Linfocito|T CD8+|T CD4+|12,16
+
+@inmunologia-05|Célula|Molécula o señal|Lugar|Función
+a1=Célula dendrítica madura; a2=Dendrítica folicular; a3=Célula M; a4=Linfocito T virgen; a5=Linfocito B; a6=Linfocito activado
+b1=CCR7; b2=L-selectina; b3=CXCR5; b4=Ácido retinoico; b5=Inmunocomplejos
+c1=Paracórtex del ganglio; c2=Folículo; c3=Placas de Peyer; c4=Endotelio
+d1=Activación de linfocitos T; d2=Antígeno nativo para B; d3=Alojamiento intestinal; d4=Captación de antígeno en mucosas
+a1>c1 se sitúa en 3; a1>d1 produce 1,2; a1>b1 aumenta 18; a2>b5 fija 5; a2>c2 está en 22; a2>d2 mantiene 5; a3>d4 se encarga de 6; a4>b1 usa 9; a4>b2 usa 9; a5>b3 se guía por 11
+b1>c1 dirige a 10; b2>c4 facilita unirse a 8; b3>c2 dirige a 11; a6>b4 recibe 12; b4>c3 actúa en 12; b4>d3 induce 12; c1>d1 es el lugar de 1,3
+T Receptor|Ligando|Destino
+r CCR7|CCL19 y CCL21|Zona T del ganglio|10,29
+r CXCR5|CXCL13|Folículo|11,30
+r CCR9 e integrina α4β7|-|Intestino|32
+r Selectina L|Azúcares|Endotelio|8,25
+
+@inmunologia-06|Estructura o proceso|Componente o enzima|Qué reconoce o hace|Resultado
+a1=Timo; a2=TCR; a3=Recombinación somática; a4=Célula NKT; a5=Ausencia de CD3
+b1=Selección positiva; b2=Selección negativa; b3=CD3; b4=TdT; b5=RAG1 y RAG2; b6=Segmentos V, D y J
+c1=MHC propio; c2=Péptido en molécula presentadora; c3=Nucleótidos N; c4=Lípidos en CD1; c5=Señal de activación
+d1=Tolerancia a lo propio; d2=Restricción por el MHC; d3=Fallo de la respuesta T; d4=Diversidad de receptores
+a1>b1 realiza 2; a1>b2 realiza 2; b1>c1 elige T que reconocen 2; b1>d2 asegura 15; b2>d1 produce 3; a2>c2 reconoce 4; a2>b3 se acompaña de 18; b3>c5 transmite 5
+a3>b4 usa 9; a3>b5 usa 23; a3>b6 une 7,22; b4>c3 añade 9; b6>d4 generan 7; c3>d4 aumentan 9,24; a4>c4 reconoce 10; a5>d3 causa 11
+T Rasgo|TCR|BCR
+r Antígeno|Presentado|Forma nativa|4,26
+r Recombinación V(D)J|Sí|Sí|7,29
+r Hipermutación somática|No|Sí|8,28
+r Se secreta|No|Como anticuerpo|27
+
+@inmunologia-07|Célula|Molécula del linfocito T|Ligando o mediador|Efecto
+a1=Linfocito T virgen; a2=Linfocito T activado; a3=Linfocito T de memoria; a4=Célula presentadora; a5=Fármacos
+b1=TCR; b2=CD28; b3=CTLA-4; b4=PD-1; b5=CD40L; b6=Quiescencia
+c1=Péptido-MHC; c2=CD80 y CD86; c3=PD-L1 y PD-L2; c4=IL-2; c5=CD40
+d1=Segunda señal; d2=Freno del linfocito T; d3=Proliferación; d4=Respuesta más intensa
+a1>b1 reconoce con 9; a1>b2 recibe señal por 2; a4>c1 muestra 9; a4>c2 expresa 3,10; a2>c4 secreta 13; a2>b5 expresa 15; a3>b6 se mantiene en 6; a3>d4 da 6; a5>b3 bloquean 19; a5>b4 bloquean 19
+b1>c1 se une a 9; b2>c2 se une a 5,10; b2>d1 aporta 2; b3>c2 se une a 5,17; b3>d2 produce 4,5; b4>c3 se une a 18; b4>d2 produce 18; b5>c5 se une a 15; c4>d3 promueve 14
+T Fármaco|Diana|Efecto
+r Ipilimumab|CTLA-4|Quita un freno|4,19
+r Nivolumab y pembrolizumab|PD-1|Quitan un freno|18,19
+r Abatacept|CD80 y CD86|Impide la coestimulación|5,20
+r Ciclosporina y tacrolimus|Calcineurina|Reducen la IL-2|16
+
+@inmunologia-08|Inductor|Subpoblación|Citocina que secreta|Efecto
+a1=IL-12; a2=IL-4; a3=TGF-β con IL-6; a4=Células dendríticas mieloides; a5=FOXP3
+b1=Th1; b2=Th2; b3=Th17; b4=Treg
+c1=IFN-γ; c2=IL-5; c3=IL-17; c4=IL-10 y TGF-β; c5=IL-13
+d1=Activación de macrófagos; d2=Eosinófilos; d3=Reclutamiento de neutrófilos; d4=Efecto antiinflamatorio; d5=Bacterias intracelulares; d6=Alergia
+a4>a1 sintetizan 2; a1>b1 induce 1; a2>b2 induce 15; a3>b3 inducen 19; a5>b4 define a 23; b1>c1 secreta 3; b2>c2 secreta 16; b2>c5 secreta 16; b3>c3 secreta 4; b4>c4 secreta 7
+b1>d5 responde a 1; b1>d1 produce 13; b2>d6 se asocia a 10; b3>d3 produce 5; c2>d2 actúa sobre 16; c3>d3 favorece 4,5; c4>d4 tienen 7,8
+T Subpoblación|Factor de transcripción|Diana típica
+r Th1|T-bet|Bacterias intracelulares|1,11
+r Th2|GATA-3|Helmintos|15,17
+r Th17|RORγt|Bacterias extracelulares y hongos|19,21
+r Treg|FOXP3|-|7,23
+
+@inmunologia-09|Estímulo o lugar|Célula|Molécula o proceso|Resultado
+a1=Médula ósea; a2=Antígeno proteico; a3=Antígeno multivalente; a4=Centro germinal; a5=Linfocito T CD4+
+b1=Linfocito B virgen maduro; b2=Linfocito B activado; b3=Célula plasmática; b4=Dendrítica folicular
+c1=IgM e IgD de membrana; c2=Ig-alfa e Ig-beta; c3=Hipermutación somática; c4=Cambio de isotipo; c5=CD19; c6=Enzima AID
+d1=Maduración de la afinidad; d2=Anticuerpos de alta afinidad; d3=Selección positiva; d4=IgM de baja afinidad
+a1>b1 genera 4; a2>a5 necesita ayuda de 7,10; a3>b2 activa sin T al 8; a3>d4 da sobre todo 26; a5>b2 ayuda a 7; a4>c3 alberga 9; a4>c4 alberga 9
+b1>c1 expresa 3; b1>c2 señaliza por 2; b1>c5 expresa 1; b2>b3 se diferencia a 5,6; b3>d2 secreta 6; b4>d3 participa en 12; c6>c4 inicia 29; c6>c3 inicia 29; c3>d1 causa 11; d1>d2 permite obtener 6,10
+T Respuesta|Antígeno|Anticuerpo
+r T-dependiente|Proteínas|Alta afinidad y memoria|7,23,24
+r T-independiente|Polisacáridos|IgM de baja afinidad|8,25,26
+
+@inmunologia-10|Anticuerpo o vacuna|Componente|Función o proceso|Aplicación
+a1=Inmunoglobulina; a2=Anticuerpo quimérico; a3=Anticuerpo conjugado; a4=Vacuna de H. influenzae B; a5=Vacuna de DNA; a6=Vacuna con adyuvante
+b1=Región variable; b2=Región constante pesada; b3=Parte murina; b4=Fármaco citotóxico; b5=Polisacárido capsular; b6=Información genética; b7=Sales de aluminio
+c1=Unión al antígeno; c2=Isotipo; c3=Especificidad; c4=Cambio a IgE; c5=Activación inmune
+d1=Acción sobre células diana; d2=Más eficacia vacunal; d3=Alergia y helmintos
+a1>b1 contiene 14; a1>b2 contiene 1,13; b1>c1 realiza 14; b2>c2 determina 1; a2>b3 conserva 7,27; b3>c3 aporta 7; a3>b4 transporta 8,28; b4>d1 ejerce 8; a4>b5 contiene 11
+a5>b6 contiene 12; a6>b7 puede llevar 33; b7>c5 producen 10,33; c5>d2 consigue 10; c2>c4 puede modificarse con 2,3; c4>d3 se relaciona con 20
+T Isotipo|Rasgo|Dónde destaca
+r IgG|Atraviesa la placenta|Suero|17
+r IgM|Primera en la respuesta|Respuesta primaria|4,18
+r IgA|Dimérica en secreciones|Mucosas|19
+r IgE|Unida a mastocitos|Alergia y helmintos|20
+
+@inmunologia-11|Tipo|Mediador|Mecanismo|Ejemplo
+a1=Tipo I; a2=Tipo II; a3=Tipo III; a4=Tipo IV; a5=Persona atópica
+b1=IgE; b2=IgG o IgM; b3=Inmunocomplejos; b4=Th1 y T CD8+; b5=IL-4
+c1=Receptor FcεRI; c2=Desgranulación del mastocito; c3=Activación del complemento; c4=Basófilos
+d1=Anafilaxia; d2=Dermatitis por níquel; d3=Mantoux; d4=Enfermedad del suero; d5=Reacción transfusional; d6=Helmintosis
+a1>b1 está mediado por 1; a2>b2 está mediado por 11; a3>b3 se debe a 6; a4>b4 se debe a 7; a5>b5 produce más 4; b5>b1 induce 4; b1>c1 se une a 15; b1>d6 aumenta en 5
+c4>c1 expresan 2; c1>c2 dispara 3; c2>d1 puede causar 3,18; b3>c3 producen 12; a3>d4 causa 21; a2>d5 causa 19; a4>d2 causa 8; a4>d3 explica 9
+T Tipo|Mediador|Tiempo o rasgo
+r I|IgE y mastocitos|Minutos|1,10
+r II|IgG o IgM|Antígenos de células o matriz|11
+r III|Inmunocomplejos|Activan el complemento|6,12
+r IV|Linfocitos T|24-72 horas|7,13
+
+@inmunologia-12|Enfermedad|Alcance|Autoanticuerpo o mecanismo|Consecuencia
+a1=Lupus eritematoso sistémico; a2=Artritis reumatoide; a3=Síndrome de Sjögren; a4=Enfermedad de Graves; a5=Diabetes de tipo 1; a6=Miastenia grave; a7=Pénfigo vulgar
+b1=Autoinmune sistémica; b2=Autoinmune de un órgano
+c1=Anti-DNA; c2=Antipéptido citrulinado; c3=Anti-Ro y anti-La; c4=Anticuerpos contra el receptor de TSH; c5=Linfocitos T; c6=Contra el receptor de acetilcolina; c7=Contra desmogleínas
+d1=Complemento bajo; d2=Hipertiroidismo; d3=Pérdida de células beta
+a1>b1 es 4; a2>b1 es 4; a3>b1 es 4; a4>b2 es 13; a5>b2 es 6,16; a1>c1 presenta 2; a1>d1 cursa con 3; a2>c2 presenta 19; a3>c3 presenta 20; a4>c4 se debe a 5
+a5>c5 se debe a 16; a6>c6 tiene anticuerpos 15; a7>c7 tiene anticuerpos 8,17; c4>d2 producen 13; c5>d3 causan 16; c1>d1 suelen acompañar a 23
+T Enfermedad|HLA asociado
+r Espondilitis anquilosante|HLA-B27|26
+r Enfermedad celíaca|HLA-DQ2 y DQ8|26
+r Diabetes de tipo 1|HLA-DR3 y DR4|27
+r Artritis reumatoide|HLA-DR4|27
+
+@inmunologia-13|Situación|Agente|Diana o prueba|Consecuencia
+a1=Rechazo hiperagudo; a2=Rechazo agudo; a3=Rechazo crónico; a4=Trasplante de médula ósea; a5=Transfusiones y embarazos
+b1=Anticuerpos preformados; b2=Linfocitos T del receptor; b3=Linfocitos T maduros del injerto
+c1=Antígenos vasculares del injerto; c2=HLA del donante; c3=Prueba cruzada; c4=Antígenos del huésped
+d1=Trombosis de los vasos; d2=Fibrosis; d3=Injerto contra huésped; d4=Piel, hígado e intestino
+a1>b1 se debe a 2; a1>d1 produce 2; a2>b2 se debe a 11; a3>d2 produce 12; a4>b3 aporta 5,22; a4>d3 puede causar 4; a5>b1 pueden inducir 18
+b1>c1 atacan 2; b1>c3 se detectan con 3; b2>c2 reconocen 1,19; b3>c4 reaccionan contra 5; b3>d3 inician 5; d3>d4 daña 23; c3>c2 usa células con 3,17
+T Rechazo|Tiempo|Mecanismo
+r Hiperagudo|Minutos u horas|Anticuerpos preformados|2,10
+r Agudo|Días a meses|Linfocitos T y anticuerpos nuevos|11
+r Crónico|Meses a años|Fibrosis y vasos estrechos|12
+
+@inmunologia-14|Inmunodeficiencia|Defecto|Función perdida|Consecuencia
+a1=Granulomatosa crónica; a2=Síndrome de DiGeorge; a3=Déficit de ADA; a4=Agammaglobulinemia de Bruton; a5=Chédiak-Higashi; a6=Déficit de complemento; a7=Infección por VIH
+b1=NADPH-oxidasa; b2=Aplasia del timo; b3=BTK; b4=Metabolitos tóxicos; b5=Linfocitos T CD4+
+c1=Superóxido; c2=Linfocitos T; c3=Linfocitos B maduros; c4=Quimiotaxis
+d1=SCID; d2=Infección por Neisseria; d3=Infecciones oportunistas; d4=SIRI; d5=Poca capacidad microbicida
+a1>b1 tiene un defecto en 1; a1>d5 cursa con 2; a2>b2 se debe a 3; a2>c2 tiene un déficit de 4; a3>b4 acumula 19; a3>d1 causa 5; a4>b3 tiene mutada la 13; a4>c3 carece de 13; a5>c4 altera 6
+b1>c1 forma 1; b2>c2 impide madurar 3,4; b4>d1 llevan a 5,19; a6>d2 favorece 7,12; a7>b5 infecta 28; a7>d3 favorece 28; a7>d4 si se trata, puede dar 8
+T Déficit|Infección típica|Ejemplo
+r Anticuerpos|Bacterias encapsuladas|Bruton|9,13
+r Linfocitos T|Virus, hongos y Pneumocystis|DiGeorge|4,10
+r Fagocitos|Estafilococos y Aspergillus|Granulomatosa crónica|1,11
+r Complemento terminal|Neisseria|-|7,12

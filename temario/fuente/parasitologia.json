@@ -1,0 +1,1275 @@
+{
+ "asig": "parasitologia",
+ "temas": [
+  {
+   "id": "parasitologia-01",
+   "nombre": "Amebas, Giardia y otros protozoos intestinales",
+   "resumen": "Amebas de vida libre, amebas intestinales, Giardia y Dientamoeba. El FIR repite sobre todo Naegleria fowleri como causa de la meningoencefalitis amebiana primaria y los rasgos de Giardia.",
+   "hechos": [
+    {
+     "texto": "Naegleria fowleri es el agente causal de la meningoencefalitis amebiana primaria.",
+     "preguntas": [
+      "2009-037",
+      "2011-035",
+      "2013-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La meningoencefalitis por Naegleria afecta a personas sanas que se han bañado o buceado en agua dulce: es aguda, hemorrágica y necrosante, y en el tejido cerebral se ven trofozoítos.",
+     "preguntas": [
+      "2021-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Naegleria fowleri tiene una fase flagelada en su ciclo, por lo que el examen la da como protozoo flagelado.",
+     "preguntas": [
+      "2017-031"
+     ],
+     "nota": "Es una ameba ameboflagelada: el trofozoíto ameboide es la forma invasiva y la fase con flagelos es transitoria."
+    },
+    {
+     "texto": "Entamoeba histolytica (patógena) y Entamoeba dispar (no patógena) no se distinguen por la morfología al microscopio.",
+     "preguntas": [
+      "2019-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Encontrar en las heces trofozoítos de ameba con hematíes en el citoplasma indica parasitación por Entamoeba histolytica.",
+     "preguntas": [
+      "2026-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Giardia intestinalis (G. lamblia) se fija a la mucosa con un disco suctorio situado en la parte anterior de su cara ventral.",
+     "preguntas": [
+      "2016-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por Giardia va desde la colonización asintomática hasta la diarrea leve o un síndrome de malabsorción grave.",
+     "preguntas": [
+      "2021-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cápsula duodenal o Enterotest recoge contenido del duodeno y sirve para diagnosticar la giardiosis.",
+     "preguntas": [
+      "2011-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La giardiosis es muy prevalente en la población infantil y es una enfermedad de declaración obligatoria en España.",
+     "preguntas": [
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la diarrea por Dientamoeba fragilis sin otro patógeno, el tratamiento de elección preguntado es la paromomicina, 500 mg cada 8 horas por vía oral.",
+     "preguntas": [
+      "2024-040"
+     ],
+     "nota": "El metronidazol también se usa, pero en pauta de varios días, no en dosis única."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Amebas de vida libre",
+     "puntos": [
+      "Naegleria fowleri vive en aguas dulces templadas, entra por la mucosa nasal y llega al encéfalo a través de la lámina cribosa siguiendo el nervio olfatorio.",
+      "Acanthamoeba causa encefalitis amebiana granulomatosa, subaguda o crónica, sobre todo en inmunodeprimidos, y queratitis en usuarios de lentes de contacto.",
+      "Balamuthia mandrillaris también produce encefalitis granulomatosa.",
+      "Trampa FIR: «primaria» y aguda es Naegleria; «granulomatosa» y lenta es Acanthamoeba o Balamuthia."
+     ]
+    },
+    {
+     "titulo": "Entamoeba histolytica",
+     "puntos": [
+      "Se transmite por ingestión de quistes maduros de cuatro núcleos con agua, alimentos o por contacto fecal-oral, incluido el sexual.",
+      "El trofozoíto invade la mucosa del colon y produce úlceras y disentería; por vía portal puede causar un absceso hepático.",
+      "Para separarla de E. dispar se usan la detección de antígeno específico o la PCR.",
+      "La enfermedad invasiva se trata con metronidazol o tinidazol, seguidos de un amebicida luminal como la paromomicina."
+     ]
+    },
+    {
+     "titulo": "Giardia intestinalis",
+     "puntos": [
+      "El trofozoíto tiene forma de pera, dos núcleos y cuatro pares de flagelos; el quiste maduro, cuatro núcleos.",
+      "Coloniza el duodeno y el yeyuno, no el intestino grueso.",
+      "Las heces son malolientes y grasas, sin sangre, porque el parásito no invade la mucosa.",
+      "Se diagnostica por microscopía de heces seriadas, antígeno o PCR; los quistes resisten bien la cloración habitual."
+     ]
+    },
+    {
+     "titulo": "Otros protozoos intestinales",
+     "puntos": [
+      "Dientamoeba fragilis es un flagelado sin flagelos visibles, próximo a las tricomonas, que suele tener dos núcleos.",
+      "Entamoeba coli, Entamoeba hartmanni, Endolimax nana e Iodamoeba bütschlii son comensales: indican contacto fecal-oral, no enfermedad.",
+      "Balantioides (Balantidium) coli es el ciliado patógeno del ser humano y su reservorio habitual es el cerdo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ameba causa la meningoencefalitis amebiana primaria?",
+     "r": "Naegleria fowleri."
+    },
+    {
+     "p": "¿Qué antecedente sugiere infección por Naegleria?",
+     "r": "El baño o buceo en agua dulce."
+    },
+    {
+     "p": "¿Qué indica una ameba con hematíes fagocitados en heces?",
+     "r": "Entamoeba histolytica."
+    },
+    {
+     "p": "¿Con qué especie se confunde E. histolytica al microscopio?",
+     "r": "Con Entamoeba dispar, no patógena."
+    },
+    {
+     "p": "¿Qué parásito tiene un disco suctorio ventral?",
+     "r": "Giardia intestinalis."
+    },
+    {
+     "p": "¿Para qué sirve el Enterotest?",
+     "r": "Para diagnosticar la giardiosis con contenido duodenal."
+    },
+    {
+     "p": "¿Qué fármaco pregunta el FIR para Dientamoeba fragilis?",
+     "r": "La paromomicina oral."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-02",
+   "nombre": "Toxoplasma y coccidios intestinales",
+   "resumen": "Apicomplejos que se transmiten sobre todo por vía oral: Toxoplasma gondii, Cryptosporidium y Cystoisospora. Se preguntan la toxoplasmosis congénita, su serología y su tratamiento, y la tinción y el huésped de los coccidios intestinales.",
+   "hechos": [
+    {
+     "texto": "El gato transmite la toxoplasmosis a la especie humana: es el hospedador definitivo y elimina ooquistes con las heces.",
+     "preguntas": [
+      "2010-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tríada de coriorretinitis, calcificaciones cerebrales e hidrocefalia en un recién nacido sugiere toxoplasmosis congénita.",
+     "preguntas": [
+      "2016-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba del colorante (dye test) de Sabin-Feldman es el método serológico de referencia para la toxoplasmosis.",
+     "preguntas": [
+      "2015-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una gestante, unas IgG frente a Toxoplasma de alta avidez al inicio del embarazo indican infección pasada, anterior a la gestación, aunque la IgM siga siendo positiva.",
+     "preguntas": [
+      "2019-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxoplasmosis puede tratarse con trimetoprim-sulfametoxazol.",
+     "preguntas": [
+      "2013-027"
+     ],
+     "nota": "La pauta clásica de elección es pirimetamina con sulfadiazina y ácido folínico; el cotrimoxazol es una alternativa y se usa en profilaxis."
+    },
+    {
+     "texto": "Los ooquistes de Cystoisospora (Isospora) belli son ácido-alcohol resistentes y se ven con la tinción de Kinyoun.",
+     "preguntas": [
+      "2019-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cryptosporidium es el coccidio intestinal que puede transmitirse por vía sexual, porque sus ooquistes salen ya esporulados e infectantes con las heces.",
+     "preguntas": [
+      "2026-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los casos graves de criptosporidiosis se dan en pacientes inmunodeprimidos.",
+     "preguntas": [
+      "2026-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo de Toxoplasma gondii",
+     "puntos": [
+      "Los félidos son los únicos hospedadores definitivos: en su intestino ocurre la fase sexual y se forman los ooquistes.",
+      "Los ooquistes necesitan esporular en el ambiente, entre uno y cinco días, para ser infectantes.",
+      "Las personas y otros animales son hospedadores intermediarios, con taquizoítos en la fase aguda y bradizoítos en quistes tisulares en la crónica.",
+      "La infección humana llega por ooquistes (tierra, agua, verduras), por carne poco hecha con quistes o a través de la placenta."
+     ]
+    },
+    {
+     "titulo": "Clínica y embarazo",
+     "puntos": [
+      "En el inmunocompetente suele ser asintomática o cursar con adenopatías cervicales.",
+      "En el sida avanzado se reactiva como encefalitis con lesiones que captan contraste en anillo.",
+      "La transmisión al feto ocurre sobre todo si la primoinfección es durante la gestación: el riesgo de contagio crece con las semanas y la gravedad fetal disminuye.",
+      "La espiramicina se usa para reducir la transmisión al feto; si este ya está infectado, se recurre a pirimetamina con sulfadiazina a partir del segundo trimestre."
+     ]
+    },
+    {
+     "titulo": "Interpretación de la serología",
+     "puntos": [
+      "La IgG negativa indica ausencia de inmunidad y obliga a medidas preventivas en la gestante.",
+      "La IgM puede persistir meses o años, por lo que aislada no prueba una infección reciente.",
+      "La avidez alta descarta una infección adquirida en los últimos tres o cuatro meses; la avidez baja no demuestra por sí sola que sea reciente.",
+      "Trampa FIR: IgM positiva con avidez alta es infección pasada, no primoinfección."
+     ]
+    },
+    {
+     "titulo": "Coccidios intestinales",
+     "puntos": [
+      "Cryptosporidium se desarrolla en el borde de los enterocitos, intracelular pero extracitoplasmático; sus ooquistes miden unos 4-6 µm y resisten el cloro.",
+      "Cyclospora cayetanensis tiene ooquistes de unos 8-10 µm que han de madurar fuera del huésped, igual que los de Cystoisospora.",
+      "Los ooquistes de Cystoisospora belli son elípticos y grandes, de unos 20-30 µm.",
+      "Cystoisospora y Cyclospora responden al cotrimoxazol; frente a Cryptosporidium se emplea nitazoxanida y, en el sida, lo esencial es recuperar la inmunidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué animal es el hospedador definitivo de Toxoplasma?",
+     "r": "El gato y otros félidos."
+    },
+    {
+     "p": "¿Qué tríada define la toxoplasmosis congénita?",
+     "r": "Coriorretinitis, calcificaciones cerebrales e hidrocefalia."
+    },
+    {
+     "p": "¿Qué diagnostica la prueba de Sabin-Feldman?",
+     "r": "La toxoplasmosis."
+    },
+    {
+     "p": "¿Qué significa una IgG de alta avidez al inicio del embarazo?",
+     "r": "Infección pasada, anterior a la gestación."
+    },
+    {
+     "p": "¿Con qué tinción se ve Cystoisospora belli?",
+     "r": "Con la de Kinyoun."
+    },
+    {
+     "p": "¿Por qué Cryptosporidium puede ser una ITS?",
+     "r": "Porque sus ooquistes salen ya infectantes en las heces."
+    },
+    {
+     "p": "¿En quién es grave la criptosporidiosis?",
+     "r": "En los inmunodeprimidos."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-03",
+   "nombre": "Paludismo y babesiosis",
+   "resumen": "Protozoos que se multiplican dentro de los hematíes: Plasmodium y Babesia. Lo más preguntado es identificar la especie de Plasmodium por el frotis y la babesiosis por su imagen en cruz.",
+   "hechos": [
+    {
+     "texto": "La esquizogonia es la multiplicación asexual con división múltiple del núcleo, formación de un esquizonte y liberación de merozoítos.",
+     "preguntas": [
+      "2009-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la picadura, el desarrollo de Plasmodium en el ser humano comienza en las células hepáticas.",
+     "preguntas": [
+      "2010-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los gametocitos en forma de media luna o plátano son propios de Plasmodium falciparum.",
+     "preguntas": [
+      "2016-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plasmodium vivax agranda el hematíe y muestra gránulos de Schüffner, trofozoítos ameboides y esquizontes con 12-24 merozoítos.",
+     "preguntas": [
+      "2017-030",
+      "2025-039"
+     ],
+     "nota": "P. vivax es poco frecuente en África occidental; la respuesta se apoya en la morfología, no en el viaje a Mali."
+    },
+    {
+     "texto": "Los gametocitos de Plasmodium vivax son redondeados.",
+     "preguntas": [
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plasmodium knowlesi completa la esquizogonia eritrocitaria en 24 horas y produce fiebre cotidiana, es decir, diaria.",
+     "preguntas": [
+      "2026-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Babesia microti se distribuye sobre todo en Estados Unidos.",
+     "preguntas": [
+      "2023-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La babesiosis se transmite por garrapatas, es grave en esplenectomizados e inmunodeprimidos, y su imagen típica en el frotis son tétradas en cruz (cruz de Malta) dentro del hematíe.",
+     "preguntas": [
+      "2024-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo de Plasmodium",
+     "puntos": [
+      "La hembra de Anopheles inocula esporozoítos, que invaden los hepatocitos.",
+      "El esquizonte hepático libera merozoítos que pasan a los hematíes, donde siguen las fases de anillo, trofozoíto y esquizonte.",
+      "Parte de los merozoítos se transforma en gametocitos, que el mosquito ingiere; la fase sexual ocurre en el mosquito.",
+      "P. vivax y P. ovale dejan hipnozoítos en el hígado, causa de recaídas meses o años después."
+     ]
+    },
+    {
+     "titulo": "Cómo distinguir las especies en el frotis",
+     "puntos": [
+      "P. falciparum: hematíes de tamaño normal, anillos finos y a menudo múltiples, gametocitos semilunares.",
+      "P. vivax: hematíe agrandado, gránulos de Schüffner y esquizonte con 12-24 merozoítos.",
+      "P. ovale: hematíe algo agrandado, ovalado y a veces fimbriado, con gránulos de Schüffner y unos 6-12 merozoítos.",
+      "P. malariae: hematíe normal o pequeño, trofozoíto en banda y esquizonte en roseta con 6-12 merozoítos."
+     ]
+    },
+    {
+     "titulo": "Clínica y periodicidad",
+     "puntos": [
+      "La fiebre coincide con la rotura de los esquizontes eritrocitarios.",
+      "Ciclo de unas 48 horas (terciana) en P. falciparum, P. vivax y P. ovale; de 72 horas (cuartana) en P. malariae.",
+      "P. falciparum causa las formas más graves porque sus hematíes parasitados se adhieren al endotelio.",
+      "P. knowlesi es zoonótico, procede de macacos del sudeste asiático y puede ser grave por su ciclo tan corto."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "La gota gruesa es más sensible; la extensión fina permite identificar la especie y calcular la parasitemia.",
+      "El paludismo no complicado por P. falciparum se trata con combinaciones basadas en artemisinina y el grave, con artesunato intravenoso.",
+      "La primaquina elimina hipnozoítos y exige descartar antes un déficit de glucosa-6-fosfato deshidrogenasa."
+     ]
+    },
+    {
+     "titulo": "Babesiosis",
+     "puntos": [
+      "La transmiten garrapatas Ixodes, las mismas de la enfermedad de Lyme, por lo que caben coinfecciones.",
+      "En Estados Unidos predomina B. microti; en Europa los casos graves clásicos se atribuyen a B. divergens en esplenectomizados.",
+      "A diferencia de Plasmodium, Babesia no produce pigmento palúdico ni tiene fase hepática.",
+      "Las formas leves se tratan con atovacuona y azitromicina; la clindamicina con quinina es la alternativa clásica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomendó en octubre de 2023 y precalificó en diciembre de 2023 la vacuna R21/Matrix-M, la segunda contra el paludismo tras RTS,S/AS01, para niños de zonas endémicas.",
+     "fuente": "OMS 2023 · WHO prequalifies a second malaria vaccine",
+     "url": "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Dónde empieza el desarrollo de Plasmodium en el ser humano?",
+     "r": "En los hepatocitos."
+    },
+    {
+     "p": "¿Qué especie tiene gametocitos en media luna?",
+     "r": "Plasmodium falciparum."
+    },
+    {
+     "p": "¿Qué especie agranda el hematíe y tiene 12-24 merozoítos?",
+     "r": "Plasmodium vivax."
+    },
+    {
+     "p": "¿Qué especie da fiebre diaria por su ciclo de 24 horas?",
+     "r": "Plasmodium knowlesi."
+    },
+    {
+     "p": "¿Qué imagen es típica de la babesiosis?",
+     "r": "Las tétradas en cruz dentro del hematíe."
+    },
+    {
+     "p": "¿Dónde predomina Babesia microti?",
+     "r": "En Estados Unidos."
+    },
+    {
+     "p": "¿Qué es la esquizogonia?",
+     "r": "División múltiple del núcleo que da un esquizonte y merozoítos."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-04",
+   "nombre": "Leishmania y Trypanosoma",
+   "resumen": "Protozoos flagelados de sangre y tejidos transmitidos por insectos. Se preguntan el vector y la especie de Leishmania en España, la miltefosina, y el signo de Romaña, el diagnóstico y el tratamiento de la enfermedad de Chagas.",
+   "hechos": [
+    {
+     "texto": "Los flebotomos del género Phlebotomus son los vectores de la leishmaniosis.",
+     "preguntas": [
+      "2011-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Phlebotomus argentipes es una de las especies vectoras de Leishmania.",
+     "preguntas": [
+      "2017-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Leishmania infantum causa leishmaniosis visceral y cutánea autóctona en países europeos y latinoamericanos.",
+     "preguntas": [
+      "2026-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En España la leishmaniosis no está erradicada y tiene asociación conocida con la infección por VIH.",
+     "preguntas": [
+      "2014-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En España la leishmaniosis es una zoonosis, no una antroponosis, produce formas cutáneas además de viscerales y no la transmite Lutzomyia, que es el vector americano.",
+     "preguntas": [
+      "2014-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miltefosina es un fármaco leishmanicida que se administra por vía oral.",
+     "preguntas": [
+      "2016-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de Romaña de la enfermedad de Chagas es un edema bipalpebral y unilateral.",
+     "preguntas": [
+      "2015-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El benznidazol se emplea en el tratamiento de la enfermedad de Chagas.",
+     "preguntas": [
+      "2014-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase aguda de la enfermedad de Chagas, Trypanosoma cruzi puede verse en fresco en el examen microscópico directo de la sangre periférica.",
+     "preguntas": [
+      "2025-038"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leishmania: parásito y ciclo",
+     "puntos": [
+      "El promastigote, con flagelo libre, vive en el insecto; el amastigote, sin flagelo libre, vive dentro de los macrófagos.",
+      "Phlebotomus es el vector en el Viejo Mundo y Lutzomyia en América.",
+      "El perro es el principal reservorio doméstico de L. infantum; en España también se han descrito liebres.",
+      "L. donovani causa la forma visceral en el subcontinente indio y África oriental, donde predomina el ciclo antroponótico."
+     ]
+    },
+    {
+     "titulo": "Leishmaniosis: clínica y diagnóstico",
+     "puntos": [
+      "La forma cutánea empieza como pápula que se ulcera en el lugar de la picadura.",
+      "La forma visceral o kala-azar cursa con fiebre prolongada, esplenomegalia, pancitopenia e hipergammaglobulinemia.",
+      "El diagnóstico se basa en ver amastigotes en médula ósea o lesión, cultivo en medio NNN, serología y PCR.",
+      "En pacientes con VIH la serología puede fallar y son frecuentes las recaídas."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la leishmaniosis",
+     "puntos": [
+      "La anfotericina B liposomal es de elección en la forma visceral por L. infantum.",
+      "Los antimoniales pentavalentes se usan sobre todo en formas cutáneas, a menudo intralesionales.",
+      "La miltefosina es teratógena: hay que excluir el embarazo y usar anticoncepción eficaz.",
+      "Trampa FIR: anfotericina B, pentamidina y paromomicina son activas, pero no son orales para esta indicación."
+     ]
+    },
+    {
+     "titulo": "Trypanosoma cruzi y enfermedad de Chagas",
+     "puntos": [
+      "La transmiten triatominos (Triatoma, Rhodnius) por sus heces, no por la saliva.",
+      "También se contagia por vía transplacentaria, transfusión, trasplante y alimentos contaminados.",
+      "El signo de Romaña indica la entrada por la conjuntiva; el chagoma, la entrada por la piel.",
+      "La fase crónica puede dar cardiopatía y megavísceras, y se diagnostica por serología, porque la parasitemia es muy baja.",
+      "Se trata con benznidazol o nifurtimox."
+     ]
+    },
+    {
+     "titulo": "Tripanosomosis africana",
+     "puntos": [
+      "La transmite la mosca tse-tse, del género Glossina.",
+      "T. brucei gambiense causa la forma crónica de África occidental y central, y T. brucei rhodesiense, la aguda de África oriental y meridional.",
+      "La segunda fase implica invasión del sistema nervioso central, con alteración del sueño."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA emitió en febrero de 2026 opinión positiva sobre el acoziborol en dosis oral única para la tripanosomosis africana por T. brucei gambiense, en todas sus fases, destinado a países de fuera de la UE.",
+     "fuente": "EMA 2026 · New single-dose oral treatment for human African trypanosomiasis",
+     "url": "https://www.ema.europa.eu/en/news/new-single-dose-oral-treatment-human-african-trypanosomiasis-sleeping-sickness",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué insecto transmite Leishmania en España?",
+     "r": "El flebotomo (Phlebotomus)."
+    },
+    {
+     "p": "¿Qué especie causa la leishmaniosis autóctona europea?",
+     "r": "Leishmania infantum."
+    },
+    {
+     "p": "¿Qué leishmanicida se administra por vía oral?",
+     "r": "La miltefosina."
+    },
+    {
+     "p": "¿Qué es el signo de Romaña?",
+     "r": "Un edema bipalpebral unilateral en la enfermedad de Chagas."
+    },
+    {
+     "p": "¿Con qué se trata la enfermedad de Chagas?",
+     "r": "Con benznidazol."
+    },
+    {
+     "p": "¿Cómo se diagnostica el Chagas agudo?",
+     "r": "Viendo T. cruzi en sangre periférica en fresco."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-05",
+   "nombre": "Trematodos: Schistosoma, Fasciola y otras duelas",
+   "resumen": "Gusanos planos no segmentados cuyo primer hospedador intermediario es un caracol. El FIR pregunta dónde vive cada duela, la distribución de Schistosoma y el diagnóstico de la esquistosomosis.",
+   "hechos": [
+    {
+     "texto": "La cercaria es un estadio larvario de los trematodos.",
+     "preguntas": [
+      "2014-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paragonimus westermani es el trematodo parásito del pulmón.",
+     "preguntas": [
+      "2011-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clonorchis sinensis es un trematodo hepático: vive en las vías biliares.",
+     "preguntas": [
+      "2012-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Opisthorchis viverrini es un trematodo que altera los conductos biliares.",
+     "preguntas": [
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clonorchis sinensis no es cosmopolita: se limita a Asia oriental.",
+     "preguntas": [
+      "2020-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fasciola hepatica tiene ciegos intestinales ramificados que llegan hasta el extremo posterior del adulto.",
+     "preguntas": [
+      "2015-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre y dolor en el hipocondrio derecho tras comer verdura cruda en el Altiplano boliviano orientan a distomatosis hepática por Fasciola.",
+     "preguntas": [
+      "2022-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El caracol es el hospedador intermediario de Fasciolopsis buski.",
+     "preguntas": [
+      "2018-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Schistosoma intercalatum se encuentra en África; S. haematobium, en África y Oriente Medio; S. mansoni, en África, Sudamérica y Caribe; S. japonicum, en China, Filipinas e Indonesia.",
+     "preguntas": [
+      "2019-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por Schistosoma haematobium se diagnostica por microscopía, buscando los huevos en la orina.",
+     "preguntas": [
+      "2020-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Vogel y Minning es una prueba serológica para el diagnóstico de la esquistosomosis.",
+     "preguntas": [
+      "2009-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Katayama es la esquistosomosis aguda; buscar huevos en heces es poco sensible en esa fase porque aún no se eliminan o son escasos.",
+     "preguntas": [
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Katayama cursa con fiebre, erupción, hepatoesplenomegalia, broncoespasmo y eosinofilia, y se trata con prazicuantel y corticoides.",
+     "preguntas": [
+      "2022-036"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo general",
+     "puntos": [
+      "Los estadios se suceden así: huevo, miracidio, esporocisto, redia, cercaria y metacercaria; Schistosoma no tiene redia ni metacercaria.",
+      "El primer hospedador intermediario es siempre un molusco, casi siempre un caracol.",
+      "La forma infectante es la metacercaria ingerida, salvo en Schistosoma, cuya cercaria atraviesa la piel en agua dulce.",
+      "Casi todos son hermafroditas; Schistosoma tiene sexos separados."
+     ]
+    },
+    {
+     "titulo": "Qué duela hay en cada órgano",
+     "puntos": [
+      "Hígado y vías biliares: Fasciola hepatica, Clonorchis sinensis, Opisthorchis y Dicrocoelium dendriticum.",
+      "Pulmón: Paragonimus westermani.",
+      "Intestino: Fasciolopsis buski, Heterophyes heterophyes y Metagonimus yokogawai.",
+      "Venas: Schistosoma, en el plexo vesical (S. haematobium) o en las venas mesentéricas (S. mansoni y S. japonicum)."
+     ]
+    },
+    {
+     "titulo": "Cómo se adquiere cada una",
+     "puntos": [
+      "Fasciola: plantas acuáticas como el berro, o agua, con metacercarias.",
+      "Clonorchis y Opisthorchis: pescado de agua dulce crudo o poco hecho.",
+      "Paragonimus: crustáceos de agua dulce poco hechos, como los cangrejos de río.",
+      "Fasciolopsis buski: plantas acuáticas crudas; el cerdo es su reservorio, no el hospedador intermediario."
+     ]
+    },
+    {
+     "titulo": "Esquistosomosis",
+     "puntos": [
+      "S. haematobium tiene huevos con espolón terminal y causa hematuria; se asocia al carcinoma escamoso de vejiga.",
+      "S. mansoni tiene huevos con espolón lateral grande y S. japonicum, un espolón lateral rudimentario.",
+      "La lesión crónica se debe a los granulomas que se forman alrededor de los huevos, no a los adultos.",
+      "Trampa FIR: en la fase aguda se recurre a la serología y a la clínica, no a los huevos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y complicaciones",
+     "puntos": [
+      "El prazicuantel es el fármaco de elección en casi todas las trematodosis.",
+      "Fasciola hepatica es la excepción: se trata con triclabendazol.",
+      "Clonorchis sinensis y Opisthorchis viverrini se asocian al colangiocarcinoma."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA dio en diciembre de 2023 opinión positiva al arprazicuantel, formulación pediátrica para niños de 3 meses a 6 años con esquistosomosis por S. mansoni o S. haematobium, destinada a países de fuera de la UE.",
+     "fuente": "EMA 2023 · New treatment for young children with parasitic disease schistosomiasis",
+     "url": "https://www.ema.europa.eu/en/news/new-treatment-young-children-parasitic-disease-schistosomiasis",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué trematodo es pulmonar?",
+     "r": "Paragonimus westermani."
+    },
+    {
+     "p": "¿Qué trematodo tiene ciegos ramificados?",
+     "r": "Fasciola hepatica."
+    },
+    {
+     "p": "¿Dónde vive Clonorchis sinensis?",
+     "r": "En las vías biliares, y solo en Asia oriental."
+    },
+    {
+     "p": "¿Cuál es el hospedador intermediario de Fasciolopsis buski?",
+     "r": "El caracol."
+    },
+    {
+     "p": "¿Dónde se buscan los huevos de Schistosoma haematobium?",
+     "r": "En la orina, al microscopio."
+    },
+    {
+     "p": "¿Qué es el síndrome de Katayama?",
+     "r": "La esquistosomosis aguda."
+    },
+    {
+     "p": "¿En qué continente está Schistosoma intercalatum?",
+     "r": "En África."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-06",
+   "nombre": "Cestodos: tenias, quiste hidatídico y cisticercosis",
+   "resumen": "Gusanos planos segmentados que viven en el intestino o, en fase larvaria, en los tejidos. Caen las especies cuyo único hospedador definitivo es el ser humano, la cisticercosis y el aspecto de los huevos.",
+   "hechos": [
+    {
+     "texto": "El ser humano es el único hospedador definitivo de Taenia saginata y de Taenia solium.",
+     "preguntas": [
+      "2011-033",
+      "2013-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Echinococcus granulosus produce el quiste hidatídico o hidatidosis quística.",
+     "preguntas": [
+      "2010-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cestodos pseudofilídeos se fijan al intestino mediante botrios.",
+     "preguntas": [
+      "2010-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las crisis convulsivas de inicio reciente con una lesión cerebral quística que contiene un nódulo adherido a la pared sugieren neurocisticercosis, causada por la larva de Taenia solium.",
+     "preguntas": [
+      "2018-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las larvas (cisticercos) de Taenia solium pueden localizarse en el músculo.",
+     "preguntas": [
+      "2020-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los paquetes de huevos rodeados por una membrana transparente en las heces de un niño son propios de Dipylidium caninum.",
+     "preguntas": [
+      "2018-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento de la infección intestinal por Dipylidium caninum es el prazicuantel.",
+     "preguntas": [
+      "2018-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El huevo de Hymenolepis nana es ovalado, de unos 45 × 38 µm, contiene un embrión hexacanto y tiene filamentos polares entre sus dos membranas.",
+     "preguntas": [
+      "2023-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Morfología de los cestodos",
+     "puntos": [
+      "El cuerpo consta de escólex, cuello y estróbilo formado por proglotis; no tienen tubo digestivo y se nutren por el tegumento.",
+      "Los ciclofilídeos (Taenia, Hymenolepis, Echinococcus, Dipylidium) se fijan con cuatro ventosas; los pseudofilídeos, con dos botrios.",
+      "Taenia solium tiene un rostelo con ganchos; Taenia saginata es inerme, sin ganchos.",
+      "Los huevos de T. solium y T. saginata son indistinguibles al microscopio; las especies se separan por los proglotis, el escólex o la PCR."
+     ]
+    },
+    {
+     "titulo": "Teniosis frente a cisticercosis",
+     "puntos": [
+      "La teniosis se adquiere al comer carne poco hecha con cisticercos: de cerdo en T. solium y de vacuno en T. saginata.",
+      "La cisticercosis se adquiere al ingerir huevos de T. solium, por contaminación fecal o autoinfección.",
+      "T. saginata no causa cisticercosis humana.",
+      "Trampa FIR: comer cerdo con cisticercos da tenia intestinal, no neurocisticercosis directa."
+     ]
+    },
+    {
+     "titulo": "Equinococosis",
+     "puntos": [
+      "El perro y otros cánidos son los hospedadores definitivos; el ganado ovino es el intermediario típico y el ser humano, accidental.",
+      "E. granulosus forma quistes uniloculares, sobre todo en hígado y pulmón.",
+      "E. multilocularis causa la hidatidosis alveolar, infiltrante, con el zorro como hospedador definitivo.",
+      "La punción sin protección o la rotura del quiste pueden provocar anafilaxia y siembra; el fármaco de base es el albendazol."
+     ]
+    },
+    {
+     "titulo": "Otros cestodos",
+     "puntos": [
+      "Hymenolepis nana es el cestodo humano más frecuente, propio de niños, y no necesita hospedador intermediario; puede haber autoinfección interna.",
+      "El huevo de Hymenolepis diminuta es mayor y carece de filamentos polares.",
+      "Diphyllobothrium latum (Dibothriocephalus latus) se adquiere con pescado de agua dulce crudo y puede causar déficit de vitamina B12.",
+      "Dipylidium caninum se adquiere al ingerir pulgas de perro o gato infectadas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué tenias es el ser humano el único hospedador definitivo?",
+     "r": "De Taenia saginata y Taenia solium."
+    },
+    {
+     "p": "¿Qué causa Echinococcus granulosus?",
+     "r": "El quiste hidatídico."
+    },
+    {
+     "p": "¿Con qué se fijan los pseudofilídeos?",
+     "r": "Con botrios."
+    },
+    {
+     "p": "¿Qué parásito causa la neurocisticercosis?",
+     "r": "La larva de Taenia solium."
+    },
+    {
+     "p": "¿Qué sugieren los paquetes de huevos con membrana en heces?",
+     "r": "Dipylidium caninum, que se trata con prazicuantel."
+    },
+    {
+     "p": "¿Qué huevo tiene filamentos polares entre dos membranas?",
+     "r": "El de Hymenolepis nana."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-07",
+   "nombre": "Nematodos intestinales y tisulares",
+   "resumen": "Gusanos redondos del intestino, de los tejidos y de la sangre. Se preguntan los ciclos de Trichuris, Strongyloides y Trichinella, el método de Graham y los vectores y muestras de las filarias.",
+   "hechos": [
+    {
+     "texto": "Trichuris trichiura vive como adulto en el intestino grueso, sobre todo en el ciego.",
+     "preguntas": [
+      "2014-028",
+      "2023-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras ingerir huevos de Trichuris trichiura, las larvas nacen en el intestino delgado y pasan al ciego, donde maduran sin migrar por el pulmón.",
+     "preguntas": [
+      "2021-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Graham, o de la cinta adhesiva perianal, es el de elección para diagnosticar Enterobius vermicularis.",
+     "preguntas": [
+      "2012-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enterobius vermicularis tiene esófago oxiuriforme, con bulbo posterior, y tres labios alrededor de la boca.",
+     "preguntas": [
+      "2016-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Strongyloides se adquiere cuando la larva filariforme, de tercer estadio, atraviesa la piel.",
+     "preguntas": [
+      "2017-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las larvas de Toxocara canis pasan por el pulmón durante su ciclo biológico.",
+     "preguntas": [
+      "2013-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trichinella spiralis tiene un ciclo autoheteroxeno: el mismo animal es primero hospedador definitivo y después intermediario.",
+     "preguntas": [
+      "2015-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la triquinosis, el adulto se localiza en el intestino y la larva en los tejidos; el ser humano es un hospedador accidental.",
+     "preguntas": [
+      "2018-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trichinella papuae es una de las especies cuyas larvas no se encapsulan en el músculo.",
+     "preguntas": [
+      "2012-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Loa loa se transmite por la picadura de tábanos del género Chrysops y se caracteriza por eosinofilia notable y edema de Calabar.",
+     "preguntas": [
+      "2012-027",
+      "2026-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las microfilarias de Onchocerca volvulus se buscan en la piel.",
+     "preguntas": [
+      "2015-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anisakis puede causar reacciones alérgicas y se detecta por examen directo, PCR y serología; el fluconazol es un antifúngico y no sirve para tratarlo.",
+     "preguntas": [
+      "2019-023"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Geohelmintos y oxiuros",
+     "puntos": [
+      "Ascaris lumbricoides se adquiere al ingerir huevos embrionados; sus larvas migran por el pulmón y el adulto vive en el intestino delgado.",
+      "Ancylostoma duodenale y Necator americanus penetran por la piel, viven en el intestino delgado y causan anemia ferropénica, microcítica e hipocrómica.",
+      "La infección masiva por Trichuris puede producir prolapso rectal; sus huevos tienen forma de barril con dos tapones polares.",
+      "Enterobius vermicularis causa prurito anal nocturno porque la hembra pone los huevos en la zona perianal."
+     ]
+    },
+    {
+     "titulo": "Strongyloides stercoralis",
+     "puntos": [
+      "En las heces se encuentran larvas rabditiformes, no huevos.",
+      "La autoinfección permite que la infección dure décadas.",
+      "Los corticoides y la inmunodepresión pueden desencadenar hiperinfección y enfermedad diseminada.",
+      "El tratamiento de elección es la ivermectina."
+     ]
+    },
+    {
+     "titulo": "Triquinosis",
+     "puntos": [
+      "Se adquiere al comer carne de cerdo, jabalí o caballo cruda o poco hecha con larvas enquistadas.",
+      "Tras la fase intestinal aparecen fiebre, edema palpebral, mialgias y eosinofilia.",
+      "T. spiralis, T. nativa, T. britovi y T. nelsoni son encapsuladas; T. pseudospiralis, T. papuae y T. zimbabwensis no lo son.",
+      "Trampa FIR: es un nematodo, no un cestodo, y T. spiralis sí está encapsulada."
+     ]
+    },
+    {
+     "titulo": "Filarias",
+     "puntos": [
+      "Wuchereria bancrofti y Brugia causan filariosis linfática; sus microfilarias suelen aparecer en sangre por la noche.",
+      "Loa loa tiene microfilarias diurnas en sangre y el adulto puede verse cruzando la conjuntiva.",
+      "Onchocerca volvulus causa la ceguera de los ríos y la transmite la mosca negra, Simulium.",
+      "La ivermectina es la base del tratamiento de la oncocercosis; exige precaución si hay una carga alta de Loa loa por riesgo de encefalopatía."
+     ]
+    },
+    {
+     "titulo": "Larvas de animales que afectan a las personas",
+     "puntos": [
+      "Toxocara canis y T. cati causan larva migrans visceral y ocular; la larva no llega a adulta en el ser humano.",
+      "Anisakis se adquiere con pescado marino crudo o poco hecho; congelarlo o cocinarlo bien mata las larvas, aunque algunos alérgenos persisten.",
+      "La anisakiosis gástrica se resuelve extrayendo la larva por endoscopia.",
+      "Gnathostoma se adquiere sobre todo al comer pescado de agua dulce crudo y produce tumefacciones cutáneas migratorias."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde vive el adulto de Trichuris trichiura?",
+     "r": "En el ciego."
+    },
+    {
+     "p": "¿Qué método diagnostica Enterobius?",
+     "r": "El de Graham, con cinta adhesiva perianal."
+    },
+    {
+     "p": "¿Cómo entra Strongyloides en el organismo?",
+     "r": "La larva filariforme atraviesa la piel."
+    },
+    {
+     "p": "¿Qué tipo de ciclo tiene Trichinella spiralis?",
+     "r": "Autoheteroxeno."
+    },
+    {
+     "p": "¿Qué especie de Trichinella no se encapsula?",
+     "r": "Trichinella papuae, entre otras."
+    },
+    {
+     "p": "¿Qué filaria produce edema de Calabar y qué la transmite?",
+     "r": "Loa loa, transmitida por Chrysops."
+    },
+    {
+     "p": "¿Dónde se buscan las microfilarias de Onchocerca?",
+     "r": "En la piel."
+    }
+   ]
+  },
+  {
+   "id": "parasitologia-08",
+   "nombre": "Artrópodos: ectoparásitos y vectores",
+   "resumen": "Artrópodos que parasitan la piel o transmiten enfermedades. Se preguntan la sarna, las miasis y el vector de la fiebre amarilla.",
+   "hechos": [
+    {
+     "texto": "La sarna humana está causada por el ácaro Sarcoptes scabiei.",
+     "preguntas": [
+      "2011-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miasis es la parasitación por larvas de dípteros, es decir, de moscas.",
+     "preguntas": [
+      "2010-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dermatobia hominis es un agente causal de miasis cutánea.",
+     "preguntas": [
+      "2014-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Chrysomya es un ectoparásito del filo Arthropoda, clase Insecta y orden Diptera.",
+     "preguntas": [
+      "2024-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sarcoptes no es un insecto y Pediculus y Pulex son insectos, pero no dípteros.",
+     "preguntas": [
+      "2024-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aedes aegypti es el vector de la fiebre amarilla.",
+     "preguntas": [
+      "2016-030"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación básica",
+     "puntos": [
+      "Insectos: tres pares de patas en el adulto; incluyen dípteros (moscas y mosquitos), pulgas, piojos y chinches.",
+      "Arácnidos: cuatro pares de patas en el adulto; incluyen ácaros y garrapatas.",
+      "Los insectos son vectores biológicos cuando el patógeno se multiplica o se desarrolla en ellos, y mecánicos cuando solo lo transportan."
+     ]
+    },
+    {
+     "titulo": "Sarna",
+     "puntos": [
+      "La hembra excava surcos en la capa córnea y deposita allí los huevos.",
+      "El prurito es de predominio nocturno, con lesiones en espacios interdigitales, muñecas y genitales.",
+      "La sarna noruega o costrosa afecta a inmunodeprimidos, tiene una carga enorme de ácaros y es muy contagiosa.",
+      "Se trata con permetrina tópica al 5 % o ivermectina oral, y hay que tratar también a los convivientes."
+     ]
+    },
+    {
+     "titulo": "Miasis y tungiasis",
+     "puntos": [
+      "Dermatobia hominis, propia de América tropical, deposita sus huevos sobre mosquitos u otros insectos que los llevan a la piel.",
+      "Cordylobia anthropophaga es la causa típica de miasis forunculoide en África.",
+      "Chrysomya y Cochliomyia causan miasis de heridas.",
+      "Trampa FIR: Tunga penetrans es una pulga; causa tungiasis, no miasis."
+     ]
+    },
+    {
+     "titulo": "Vectores que conviene emparejar",
+     "puntos": [
+      "Aedes: fiebre amarilla, dengue, chikunguña y zika.",
+      "Anopheles: paludismo. Culex: virus del Nilo Occidental y filariosis linfática.",
+      "Phlebotomus: leishmaniosis. Simulium: oncocercosis. Glossina: tripanosomosis africana.",
+      "Xenopsylla cheopis: peste. Triatominos: enfermedad de Chagas.",
+      "Garrapatas: Ixodes para la enfermedad de Lyme e Hyalomma para la fiebre hemorrágica de Crimea-Congo."
+     ]
+    },
+    {
+     "titulo": "Piojos",
+     "puntos": [
+      "Pediculus humanus del cuerpo transmite el tifus epidémico, la fiebre de las trincheras y la fiebre recurrente epidémica.",
+      "El piojo de la cabeza y la ladilla (Pthirus pubis) no son vectores relevantes.",
+      "La pediculosis de la cabeza se trata con permetrina o dimeticona, y se repite el tratamiento a los 7-10 días."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué causa la sarna humana?",
+     "r": "El ácaro Sarcoptes scabiei."
+    },
+    {
+     "p": "¿Qué es una miasis?",
+     "r": "La parasitación por larvas de dípteros."
+    },
+    {
+     "p": "¿Qué especie causa miasis cutánea en América?",
+     "r": "Dermatobia hominis."
+    },
+    {
+     "p": "¿A qué orden pertenece Chrysomya?",
+     "r": "Al orden Diptera."
+    },
+    {
+     "p": "¿Qué mosquito transmite la fiebre amarilla?",
+     "r": "Aedes aegypti."
+    },
+    {
+     "p": "¿Qué enfermedad causa Tunga penetrans?",
+     "r": "La tungiasis, que no es una miasis."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-037": "parasitologia-01",
+  "2009-038": "parasitologia-05",
+  "2009-039": "parasitologia-03",
+  "2009-041": "parasitologia-02",
+  "2010-029": "parasitologia-08",
+  "2010-030": "parasitologia-06",
+  "2010-031": "parasitologia-02",
+  "2010-032": "parasitologia-06",
+  "2010-033": "parasitologia-03",
+  "2011-031": "parasitologia-08",
+  "2011-032": "parasitologia-05",
+  "2011-033": "parasitologia-06",
+  "2011-034": "parasitologia-04",
+  "2011-035": "parasitologia-01",
+  "2011-255": "parasitologia-01",
+  "2012-027": "parasitologia-07",
+  "2012-028": "parasitologia-07",
+  "2012-029": "parasitologia-05",
+  "2012-030": "parasitologia-07",
+  "2012-253": "parasitologia-07",
+  "2013-025": "parasitologia-01",
+  "2013-026": "parasitologia-07",
+  "2013-027": "parasitologia-02",
+  "2013-028": "parasitologia-06",
+  "2013-029": "parasitologia-07",
+  "2014-026": "parasitologia-04",
+  "2014-027": "parasitologia-04",
+  "2014-028": "parasitologia-07",
+  "2014-029": "parasitologia-05",
+  "2014-030": "parasitologia-08",
+  "2015-026": "parasitologia-07",
+  "2015-027": "parasitologia-07",
+  "2015-028": "parasitologia-02",
+  "2015-029": "parasitologia-04",
+  "2015-030": "parasitologia-05",
+  "2016-027": "parasitologia-04",
+  "2016-028": "parasitologia-02",
+  "2016-029": "parasitologia-07",
+  "2016-030": "parasitologia-08",
+  "2016-031": "parasitologia-01",
+  "2016-228": "parasitologia-03",
+  "2017-027": "parasitologia-07",
+  "2017-028": "parasitologia-04",
+  "2017-030": "parasitologia-03",
+  "2017-031": "parasitologia-01",
+  "2018-030": "parasitologia-06",
+  "2018-032": "parasitologia-06",
+  "2018-033": "parasitologia-07",
+  "2018-034": "parasitologia-05",
+  "2019-023": "parasitologia-07",
+  "2019-032": "parasitologia-02",
+  "2019-033": "parasitologia-05",
+  "2019-034": "parasitologia-02",
+  "2019-035": "parasitologia-01",
+  "2020-029": "parasitologia-05",
+  "2020-030": "parasitologia-06",
+  "2020-031": "parasitologia-05",
+  "2021-029": "parasitologia-01",
+  "2021-030": "parasitologia-07",
+  "2021-031": "parasitologia-01",
+  "2022-035": "parasitologia-05",
+  "2022-036": "parasitologia-05",
+  "2022-037": "parasitologia-01",
+  "2023-038": "parasitologia-03",
+  "2023-039": "parasitologia-07",
+  "2023-040": "parasitologia-06",
+  "2024-038": "parasitologia-08",
+  "2024-039": "parasitologia-03",
+  "2024-040": "parasitologia-01",
+  "2025-038": "parasitologia-04",
+  "2025-039": "parasitologia-03",
+  "2025-040": "parasitologia-05",
+  "2026-036": "parasitologia-03",
+  "2026-037": "parasitologia-04",
+  "2026-038": "parasitologia-01",
+  "2026-039": "parasitologia-02",
+  "2026-040": "parasitologia-07",
+  "2026-203": "parasitologia-02"
+ }
+}

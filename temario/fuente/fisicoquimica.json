@@ -1,0 +1,1949 @@
+{
+ "asig": "fisicoquimica",
+ "temas": [
+  {
+   "id": "fisicoquimica-01",
+   "nombre": "Primer principio: energía interna, calor, trabajo y entalpía",
+   "resumen": "Conservación de la energía en los sistemas termodinámicos: qué es la energía interna, cómo cambia con el calor y el trabajo y qué son las entalpías de formación. El FIR repite el proceso a volumen constante y la expansión de los gases ideales.",
+   "hechos": [
+    {
+     "texto": "La primera ley de la termodinámica es la ley de conservación de la energía.",
+     "preguntas": [
+      "2010-205",
+      "2023-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sistema puede intercambiar energía con su entorno en forma de calor y de trabajo y variar así su energía interna: ΔU = Q + W.",
+     "preguntas": [
+      "2023-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sistema cerrado y a volumen constante no hay trabajo de expansión, de modo que la variación de energía interna es el calor intercambiado a volumen constante: ΔU = Qv.",
+     "preguntas": [
+      "2009-137",
+      "2022-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía interna (U) de un sistema es la energía total que contiene.",
+     "preguntas": [
+      "2013-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor y el trabajo miden transferencias de energía y dependen de la trayectoria del proceso: no son funciones de estado.",
+     "preguntas": [
+      "2012-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la expansión isotérmica de un gas ideal la energía interna no varía con el volumen, porque solo depende de la temperatura.",
+     "preguntas": [
+      "2011-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trabajo de expansión de un gas contra una presión exterior constante se calcula con W = −Pext ΔV.",
+     "preguntas": [
+      "2015-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entalpía estándar de formación de un elemento en su forma más estable es cero.",
+     "preguntas": [
+      "2013-197",
+      "2009-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entalpía de formación del H2 (g) a 25 °C y 1 atm vale cero, por ser la forma estable del hidrógeno en esas condiciones.",
+     "preguntas": [
+      "2009-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistemas y variables",
+     "puntos": [
+      "Un sistema abierto intercambia materia y energía; uno cerrado, solo energía; uno aislado, ni materia ni energía.",
+      "Las variables extensivas (V, U, H, S, G) dependen de la cantidad de materia; las intensivas (T, P, densidad, concentración) no.",
+      "Una función de estado solo depende de los estados inicial y final. Lo son U, H, S, A y G; no lo son Q ni W.",
+      "En un proceso cíclico la variación de cualquier función de estado es cero, pero Q y W pueden no serlo."
+     ]
+    },
+    {
+     "titulo": "Calor, trabajo y convenio de signos",
+     "puntos": [
+      "Con el convenio de la IUPAC es positivo lo que entra en el sistema: Q > 0 si absorbe calor y W > 0 si el entorno realiza trabajo sobre él.",
+      "Al expandirse, el sistema realiza trabajo y W es negativo; en la compresión, W es positivo.",
+      "En la expansión isotérmica reversible de un gas ideal, W = −nRT ln(V2/V1).",
+      "En la expansión contra el vacío la presión exterior es cero y W = 0.",
+      "A volumen constante no hay trabajo de presión-volumen."
+     ]
+    },
+    {
+     "titulo": "Entalpía",
+     "puntos": [
+      "Se define como H = U + PV y es función de estado.",
+      "A presión constante, con solo trabajo de presión-volumen, ΔH = Qp.",
+      "ΔH < 0 indica un proceso exotérmico; ΔH > 0, endotérmico.",
+      "En reacciones con gases ideales a temperatura constante, ΔH = ΔU + Δn RT, donde Δn es la variación de moles de gas."
+     ]
+    },
+    {
+     "titulo": "Gas ideal",
+     "puntos": [
+      "Su energía interna y su entalpía dependen solo de la temperatura.",
+      "En un proceso isotérmico, ΔU = 0 y ΔH = 0, por lo que Q = −W.",
+      "En un proceso adiabático, Q = 0 y ΔU = W: al expandirse, el gas se enfría.",
+      "Las capacidades caloríficas molares cumplen Cp − Cv = R."
+     ]
+    },
+    {
+     "titulo": "Termoquímica",
+     "puntos": [
+      "La entalpía de reacción es la suma de las entalpías de formación de los productos menos la de los reactivos, cada una por su coeficiente.",
+      "Ley de Hess: la entalpía de una reacción no depende de las etapas en que se divida.",
+      "La entalpía de formación de un compuesto puede ser negativa o positiva; solo es cero por convenio en los elementos en su forma de referencia.",
+      "Trampa FIR: ΔU = Qv y ΔH = Qp. No las intercambies; «ΔU = 0» es propio de los procesos isotérmicos de un gas ideal, no de los isocóricos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ley expresa el primer principio?",
+     "r": "La de conservación de la energía."
+    },
+    {
+     "p": "¿A qué equivale ΔU a volumen constante en un sistema cerrado?",
+     "r": "Al calor a volumen constante, Qv."
+    },
+    {
+     "p": "¿Son funciones de estado el calor y el trabajo?",
+     "r": "No, dependen de la trayectoria."
+    },
+    {
+     "p": "¿Cuánto varía U en la expansión isotérmica de un gas ideal?",
+     "r": "Nada: ΔU = 0."
+    },
+    {
+     "p": "Trabajo de expansión contra presión constante",
+     "r": "W = −Pext ΔV."
+    },
+    {
+     "p": "Entalpía de formación del H2 (g) a 25 °C y 1 atm",
+     "r": "Cero, como la de cualquier elemento en su forma más estable."
+    },
+    {
+     "p": "¿Qué es la energía interna de un sistema?",
+     "r": "Su energía total."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-02",
+   "nombre": "Entropía, segundo y tercer principio y energía de Gibbs",
+   "resumen": "Criterios de espontaneidad y de equilibrio a partir de la entropía y de la energía de Gibbs, y límites que impone el tercer principio. El FIR pregunta sobre todo qué magnitud decide en cada tipo de sistema.",
+   "hechos": [
+    {
+     "texto": "El segundo principio, en la formulación de Clausius, dice que la energía del universo es constante y que su entropía aumenta hacia un máximo.",
+     "preguntas": [
+      "2010-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entropía del universo aumenta en todo proceso irreversible; en los procesos reversibles no cambia.",
+     "preguntas": [
+      "2016-181",
+      "2009-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un proceso reversible de un sistema aislado la variación de entropía es cero.",
+     "preguntas": [
+      "2009-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sistema aislado alcanza el equilibrio termodinámico cuando su entropía es máxima.",
+     "preguntas": [
+      "2017-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entropía es una función de estado: su variación solo depende de los estados inicial y final.",
+     "preguntas": [
+      "2014-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vaporización la entropía del sistema aumenta, porque el gas está más desordenado que el líquido.",
+     "preguntas": [
+      "2012-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A presión y temperatura constantes, un proceso es espontáneo si la energía de Gibbs disminuye (ΔG < 0).",
+     "preguntas": [
+      "2015-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sistema cerrado a temperatura y presión constantes, con solo trabajo de presión-volumen, la energía libre de Gibbs es la magnitud que indica si hay equilibrio.",
+     "preguntas": [
+      "2018-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la ecuación dG = VdP − SdT, la plantilla oficial de 2012 dio por válido que G disminuye al aumentar la presión a temperatura constante.",
+     "preguntas": [
+      "2012-136"
+     ],
+     "nota": "Respuesta oficial errónea: como V es positivo, G aumenta con la presión a T constante; lo que disminuye G es el aumento de temperatura a P constante, porque S es positiva."
+    },
+    {
+     "texto": "Según el tercer principio, es imposible enfriar una sustancia hasta el cero absoluto en un número finito de operaciones.",
+     "preguntas": [
+      "2013-234"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Entropía",
+     "puntos": [
+      "Se define a partir del calor reversible: dS = δQrev/T. Se mide en J/K y es extensiva.",
+      "En la interpretación de Boltzmann, S = k ln W, donde W es el número de microestados: a más desorden, más entropía.",
+      "Para una misma sustancia, S(gas) > S(líquido) > S(sólido): fusión, vaporización y sublimación la aumentan.",
+      "En un cambio de fase reversible, ΔS = ΔH/T.",
+      "En la expansión isotérmica de un gas ideal, ΔS = nR ln(V2/V1), positiva para el sistema."
+     ]
+    },
+    {
+     "titulo": "Segundo principio",
+     "puntos": [
+      "Ninguna máquina cíclica convierte en trabajo todo el calor tomado de un solo foco (Kelvin-Planck).",
+      "El calor no pasa espontáneamente de un cuerpo frío a otro caliente (Clausius).",
+      "ΔS del universo = ΔS del sistema + ΔS del entorno: positiva si es irreversible, cero si es reversible, nunca negativa.",
+      "La entropía de un sistema no aislado puede disminuir si la del entorno aumenta más; así cristaliza el agua por debajo de 0 °C."
+     ]
+    },
+    {
+     "titulo": "Energía de Gibbs",
+     "puntos": [
+      "G = H − TS; a temperatura constante, ΔG = ΔH − TΔS.",
+      "ΔG < 0, espontáneo; ΔG = 0, equilibrio; ΔG > 0, no espontáneo en ese sentido.",
+      "Un proceso exotérmico con aumento de entropía es espontáneo a cualquier temperatura; uno endotérmico con descenso de entropía no lo es a ninguna.",
+      "Si ΔH y ΔS son positivas, el proceso es espontáneo a temperaturas altas; si ambas son negativas, a temperaturas bajas.",
+      "A P constante G baja al subir T, con pendiente −S; a T constante sube al aumentar P, con pendiente V."
+     ]
+    },
+    {
+     "titulo": "Qué criterio usar",
+     "puntos": [
+      "Sistema aislado: entropía, que es máxima en el equilibrio.",
+      "T y P constantes: energía de Gibbs, que es mínima en el equilibrio.",
+      "T y V constantes: energía de Helmholtz (A = U − TS), que es mínima en el equilibrio.",
+      "Trampa FIR: la entropía del sistema, por sí sola, no indica la espontaneidad de cualquier proceso; hay que contar con la del entorno."
+     ]
+    },
+    {
+     "titulo": "Tercer principio",
+     "puntos": [
+      "La entropía de un cristal perfecto de una sustancia pura es cero en el cero absoluto.",
+      "Por eso existen entropías absolutas, a diferencia de U, H y G, de las que solo se miden variaciones.",
+      "El cero absoluto (0 K, −273,15 °C) es inalcanzable en un número finito de etapas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué le pasa a la entropía del universo en un proceso irreversible?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "Criterio de equilibrio en un sistema aislado",
+     "r": "Entropía máxima."
+    },
+    {
+     "p": "Criterio de espontaneidad a P y T constantes",
+     "r": "ΔG < 0."
+    },
+    {
+     "p": "¿Qué dice el tercer principio sobre el cero absoluto?",
+     "r": "Que no se puede alcanzar en un número finito de operaciones."
+    },
+    {
+     "p": "ΔS de un proceso reversible en un sistema aislado",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Cambia la entropía en la vaporización?",
+     "r": "Sí, aumenta."
+    },
+    {
+     "p": "¿Es la entropía función de estado?",
+     "r": "Sí, solo depende de los estados inicial y final."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-03",
+   "nombre": "Equilibrio químico y disoluciones amortiguadoras",
+   "resumen": "Qué modifica la constante de equilibrio y qué solo desplaza la posición del equilibrio, y cómo se calcula el pH de un tampón. El FIR insiste en el efecto de la temperatura en reacciones exotérmicas y endotérmicas.",
+   "hechos": [
+    {
+     "texto": "La constante de equilibrio de una reacción solo varía si se modifica la temperatura; no la cambian la presión, un gas inerte, un catalizador ni la concentración inicial.",
+     "preguntas": [
+      "2013-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción exotérmica la constante de equilibrio disminuye al aumentar la temperatura.",
+     "preguntas": [
+      "2020-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción exotérmica, como la oxidación de SO2 a SO3, bajar la temperatura a presión constante desplaza el equilibrio hacia los productos.",
+     "preguntas": [
+      "2009-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción endotérmica, aumentar la temperatura favorece la aparición de productos.",
+     "preguntas": [
+      "2012-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el equilibrio A(s) ⇌ B(s) + C(g), añadir un gas inerte a temperatura y presión constantes desplaza el equilibrio a la derecha, porque baja la presión parcial de C.",
+     "preguntas": [
+      "2013-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Henderson-Hasselbalch sirve para calcular el pH de una disolución amortiguadora o tampón.",
+     "preguntas": [
+      "2010-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para que un tampón tenga buena capacidad amortiguadora, el pKa del ácido debe estar a no más de ±1 unidad del pH deseado.",
+     "preguntas": [
+      "2021-129"
+     ],
+     "nota": "El máximo exacto de capacidad se da cuando pH = pKa; ±1 es el intervalo útil."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Constante de equilibrio",
+     "puntos": [
+      "Relaciona las actividades de productos y reactivos en el equilibrio; los sólidos y líquidos puros tienen actividad 1 y no aparecen en la expresión.",
+      "ΔG° = −RT ln K: si K > 1, ΔG° es negativa.",
+      "Si el cociente de reacción Q es menor que K, la reacción avanza hacia los productos; si es mayor, hacia los reactivos.",
+      "En gases, Kp = Kc (RT)^Δn, donde Δn es la variación de moles de gas."
+     ]
+    },
+    {
+     "titulo": "Efecto de la temperatura",
+     "puntos": [
+      "Ecuación de Van’t Hoff: ln(K2/K1) = −(ΔH°/R)(1/T2 − 1/T1).",
+      "Exotérmica (ΔH° < 0): al subir T, K baja. Endotérmica (ΔH° > 0): al subir T, K sube.",
+      "Truco: trata el calor como un producto en las exotérmicas y como un reactivo en las endotérmicas."
+     ]
+    },
+    {
+     "titulo": "Principio de Le Chatelier",
+     "puntos": [
+      "Un sistema en equilibrio responde a una perturbación en el sentido que la contrarresta.",
+      "Añadir un reactivo o retirar un producto desplaza hacia los productos sin cambiar K.",
+      "Aumentar la presión por compresión favorece el lado con menos moles de gas.",
+      "Un catalizador acelera por igual la reacción directa y la inversa: se llega antes al mismo equilibrio."
+     ]
+    },
+    {
+     "titulo": "Gas inerte",
+     "puntos": [
+      "A volumen constante, el gas inerte no cambia las presiones parciales (gases ideales) y no desplaza el equilibrio.",
+      "A presión constante, el volumen aumenta, las presiones parciales bajan y el equilibrio va hacia donde hay más moles de gas.",
+      "Trampa FIR: lee si la adición es a volumen o a presión constante; de eso depende la respuesta."
+     ]
+    },
+    {
+     "titulo": "Disoluciones amortiguadoras",
+     "puntos": [
+      "Contienen un ácido débil y su base conjugada (o una base débil y su ácido conjugado) en cantidades comparables.",
+      "pH = pKa + log([base]/[ácido]); si las concentraciones son iguales, pH = pKa.",
+      "El intervalo pKa ± 1 corresponde a cocientes base/ácido entre 0,1 y 10.",
+      "La capacidad amortiguadora crece con la concentración total del tampón.",
+      "Diluir moderadamente un tampón apenas cambia su pH, pero reduce su capacidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué variable modifica la constante de equilibrio?",
+     "r": "Solo la temperatura."
+    },
+    {
+     "p": "Reacción exotérmica: ¿qué hace K al subir T?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "Reacción endotérmica: ¿qué favorece subir T?",
+     "r": "La formación de productos."
+    },
+    {
+     "p": "¿Cambia un catalizador la constante de equilibrio?",
+     "r": "No, solo acelera la llegada al equilibrio."
+    },
+    {
+     "p": "¿Para qué se usa la ecuación de Henderson-Hasselbalch?",
+     "r": "Para calcular el pH de un tampón."
+    },
+    {
+     "p": "Intervalo útil de un tampón",
+     "r": "pKa ± 1."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-04",
+   "nombre": "Cambios de fase, diagramas de un componente y aire húmedo",
+   "resumen": "Regla de las fases, puntos triple y crítico, condiciones de equilibrio entre fases y conceptos de vapor y humedad. El diagrama de fases del agua es la figura que hay que dominar.",
+   "hechos": [
+    {
+     "texto": "Por la regla de las fases (F = C − P + 2), una disolución de etanol en agua en equilibrio con su vapor tiene dos grados de libertad: 2 − 2 + 2 = 2.",
+     "preguntas": [
+      "2009-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el punto triple de un componente hay tres fases en equilibrio.",
+     "preguntas": [
+      "2014-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto triple del agua (273,16 K y 611 Pa) es la única combinación de presión y temperatura en la que coexisten en equilibrio sus tres fases.",
+     "preguntas": [
+      "2015-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hielo solo sublima a presiones inferiores a la del punto triple, unas 0,006 atm.",
+     "preguntas": [
+      "2011-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diagrama de fases del agua, la curva sólido-líquido tiene pendiente negativa.",
+     "preguntas": [
+      "2012-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cambio de fase de un componente puro transcurre de forma reversible a presión y temperatura constantes.",
+     "preguntas": [
+      "2011-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sistema de un componente con varias fases en equilibrio, el potencial químico es igual en todas ellas.",
+     "preguntas": [
+      "2020-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al representar el potencial químico frente a la temperatura a presión constante, la recta de mayor pendiente, en valor absoluto, es la de la fase gaseosa.",
+     "preguntas": [
+      "2018-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un líquido hierve cuando su presión de vapor se iguala con la presión exterior.",
+     "preguntas": [
+      "2013-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la ecuación de Clausius-Clapeyron, al disminuir la presión exterior baja la temperatura de vaporización.",
+     "preguntas": [
+      "2021-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor latente de evaporación es el que se absorbe al pasar de líquido a vapor en el punto de ebullición, sin que suba la temperatura.",
+     "preguntas": [
+      "2011-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción de sequedad es la fracción en peso de vapor en una mezcla de vapor y agua líquida.",
+     "preguntas": [
+      "2011-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La humedad absoluta es la relación entre el peso de vapor de agua y el peso de aire seco de una masa de aire húmedo.",
+     "preguntas": [
+      "2018-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regla de las fases de Gibbs",
+     "puntos": [
+      "F = C − P + 2, donde F son los grados de libertad, C los componentes y P las fases en equilibrio.",
+      "Con un componente: una fase, F = 2; dos fases, F = 1; tres fases, F = 0.",
+      "El punto triple es invariante: no se puede cambiar ni P ni T sin perder una fase.",
+      "Con un solo componente no pueden coexistir cuatro fases en equilibrio."
+     ]
+    },
+    {
+     "titulo": "Diagrama de fases del agua",
+     "puntos": [
+      "El punto triple está a 273,16 K y 611 Pa; el punto crítico, a unos 647 K y 218 atm.",
+      "En el punto crítico el líquido y el vapor se hacen indistinguibles; por encima hay fluido supercrítico.",
+      "La pendiente negativa de la fusión se debe a que el hielo es menos denso que el agua líquida: al aumentar la presión, funde a menor temperatura.",
+      "La liofilización aprovecha la sublimación del hielo por debajo de la presión del punto triple.",
+      "Trampa FIR: en el punto triple las fases coexisten, pero se distinguen; las que se confunden en el punto crítico son líquido y vapor."
+     ]
+    },
+    {
+     "titulo": "Potencial químico y fases",
+     "puntos": [
+      "La sustancia pasa espontáneamente de la fase de mayor a la de menor potencial químico.",
+      "A presión constante, el potencial químico baja con la temperatura con pendiente igual a menos la entropía molar.",
+      "Como S(gas) > S(líquido) > S(sólido), la recta del gas es la más inclinada y la del sólido, la menos.",
+      "A cada temperatura, la fase estable es la de menor potencial químico."
+     ]
+    },
+    {
+     "titulo": "Ebullición y presión de vapor",
+     "puntos": [
+      "La presión de vapor de un líquido aumenta con la temperatura de forma aproximadamente exponencial.",
+      "Clausius-Clapeyron integrada: ln(P2/P1) = −(ΔHvap/R)(1/T2 − 1/T1).",
+      "El punto de ebullición normal es la temperatura a la que la presión de vapor vale 1 atm.",
+      "A menor presión hierve antes: es la base de la destilación a vacío de productos termolábiles.",
+      "Una autoclave hace lo contrario: con presión, el agua hierve por encima de 100 °C."
+     ]
+    },
+    {
+     "titulo": "Vapor y aire húmedo",
+     "puntos": [
+      "Calor sensible: cambia la temperatura. Calor latente: cambia la fase sin cambiar la temperatura.",
+      "Fracción de sequedad 1 es vapor saturado seco; valores menores indican vapor húmedo, con gotas de agua líquida.",
+      "La humedad relativa compara la presión de vapor existente con la de saturación a esa temperatura.",
+      "El diagrama psicrométrico representa las propiedades del aire húmedo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Regla de las fases de Gibbs",
+     "r": "F = C − P + 2."
+    },
+    {
+     "p": "¿Cuántos grados de libertad tiene el punto triple?",
+     "r": "Ninguno."
+    },
+    {
+     "p": "¿Cuándo hierve un líquido?",
+     "r": "Cuando su presión de vapor iguala la presión exterior."
+    },
+    {
+     "p": "¿A qué presión sublima el hielo?",
+     "r": "Por debajo de la del punto triple, unas 0,006 atm."
+    },
+    {
+     "p": "Condición de equilibrio entre fases",
+     "r": "Igual potencial químico en todas ellas."
+    },
+    {
+     "p": "¿Qué signo tiene la pendiente de la curva sólido-líquido del agua?",
+     "r": "Negativo."
+    },
+    {
+     "p": "Humedad absoluta",
+     "r": "Peso de vapor de agua entre peso de aire seco."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-05",
+   "nombre": "Disoluciones ideales, mezclas binarias y reparto",
+   "resumen": "Leyes de Raoult y de Henry, propiedades de mezcla de las disoluciones ideales, azeótropos, eutécticos y coeficiente de reparto. El FIR vuelve a menudo sobre Henry y el punto eutéctico.",
+   "hechos": [
+    {
+     "texto": "Ley de Raoult: la presión de vapor de un componente es el producto de su fracción molar en el líquido por su presión de vapor cuando está puro.",
+     "preguntas": [
+      "2010-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el equilibrio líquido-vapor de una disolución ideal, el vapor es más rico en el componente más volátil.",
+     "preguntas": [
+      "2011-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta oficial de 2014 caracteriza la disolución diluida ideal porque todos sus componentes cumplen la ley de Raoult.",
+     "preguntas": [
+      "2014-174"
+     ],
+     "nota": "Discutible: eso define la disolución ideal. En la diluida ideal, el disolvente cumple la ley de Raoult y el soluto, la de Henry."
+    },
+    {
+     "texto": "Al formar una disolución ideal a temperatura y presión constantes, el volumen de mezcla es siempre cero.",
+     "preguntas": [
+      "2020-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen molar parcial de un componente es la derivada del volumen respecto a sus moles, con temperatura, presión y moles de los demás componentes constantes.",
+     "preguntas": [
+      "2019-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La solubilidad de un gas en un líquido es inversamente proporcional a su constante de Henry.",
+     "preguntas": [
+      "2021-137",
+      "2022-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un azeótropo, como el de etanol-agua, los dos líquidos no pueden separarse por destilación una vez alcanzada la composición azeotrópica.",
+     "preguntas": [
+      "2015-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el punto eutéctico están en equilibrio la mezcla líquida de dos sustancias y ambas sustancias en estado sólido.",
+     "preguntas": [
+      "2009-143",
+      "2018-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por debajo de la temperatura eutéctica, una dispersión de dos compuestos A y B es una mezcla de A y B, ambos sólidos.",
+     "preguntas": [
+      "2016-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de reparto es el cociente entre las concentraciones del soluto en cada una de dos fases líquidas inmiscibles o parcialmente miscibles.",
+     "preguntas": [
+      "2019-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de partición de un fármaco es P = [fármaco] en octanol / [fármaco] en agua.",
+     "preguntas": [
+      "2023-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ley de Raoult y disolución ideal",
+     "puntos": [
+      "p(i) = x(i) · p°(i), donde x es la fracción molar en el líquido y p° la presión de vapor del componente puro.",
+      "La disolución es ideal si las interacciones entre moléculas distintas son iguales a las que hay entre moléculas iguales.",
+      "Al mezclar idealmente: ΔV = 0, ΔH = 0, ΔS > 0 y ΔG < 0.",
+      "Desviación positiva: la presión de vapor supera la de Raoult porque las interacciones entre componentes distintos son más débiles. Desviación negativa: lo contrario."
+     ]
+    },
+    {
+     "titulo": "Ley de Henry",
+     "puntos": [
+      "Forma habitual: p(gas) = KH · x(gas), de modo que x = p/KH: a mayor constante, menor solubilidad.",
+      "La solubilidad del gas es directamente proporcional a su presión parcial.",
+      "La constante depende del gas, del disolvente y de la temperatura.",
+      "Trampa FIR: si la ley se escribe como C = k · p, la constante es la inversa y la relación se invierte. El FIR usa la forma p = KH · x."
+     ]
+    },
+    {
+     "titulo": "Destilación y azeótropos",
+     "puntos": [
+      "La destilación fraccionada separa porque el vapor se enriquece en el componente más volátil.",
+      "El azeótropo hierve a temperatura constante y su vapor tiene la misma composición que el líquido.",
+      "El de etanol-agua a 1 atm contiene cerca del 96 % (v/v) de etanol y hierve a una temperatura menor que ambos componentes.",
+      "La composición azeotrópica cambia con la presión: no es un compuesto, sino una mezcla."
+     ]
+    },
+    {
+     "titulo": "Eutécticos",
+     "puntos": [
+      "La mezcla eutéctica funde a una temperatura inferior a la de cada componente puro.",
+      "A presión fija el punto eutéctico es invariante: temperatura y composición determinadas.",
+      "Al enfriar una mezcla no eutéctica, cristaliza primero el componente que está en exceso respecto a esa composición.",
+      "Las mezclas eutécticas fármaco-soporte pueden aumentar la velocidad de disolución por el pequeño tamaño de los cristales.",
+      "La lidocaína y la prilocaína forman una mezcla eutéctica que se usa en cremas anestésicas."
+     ]
+    },
+    {
+     "titulo": "Reparto entre dos fases",
+     "puntos": [
+      "A temperatura constante, el cociente de concentraciones de la misma especie en las dos fases es constante en disoluciones diluidas.",
+      "Se suele expresar como log P: valores positivos indican lipofilia; negativos, hidrofilia.",
+      "El coeficiente de distribución (log D) incluye las formas ionizadas y depende del pH; P se refiere a la forma no ionizada.",
+      "Varias extracciones con volúmenes pequeños extraen más que una sola con el mismo volumen total."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ley de Raoult",
+     "r": "Presión parcial = fracción molar × presión de vapor del componente puro."
+    },
+    {
+     "p": "¿Qué solubilidad tiene un gas con constante de Henry alta?",
+     "r": "Baja, son inversamente proporcionales."
+    },
+    {
+     "p": "Volumen de mezcla de una disolución ideal",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Se separa un azeótropo por destilación simple?",
+     "r": "No, líquido y vapor tienen la misma composición."
+    },
+    {
+     "p": "¿Qué coexiste en el punto eutéctico?",
+     "r": "La mezcla líquida y los dos componentes sólidos."
+    },
+    {
+     "p": "Coeficiente de partición octanol-agua",
+     "r": "Concentración en octanol dividida por concentración en agua."
+    },
+    {
+     "p": "¿Qué se mantiene constante al definir el volumen molar parcial?",
+     "r": "Temperatura, presión y moles de los demás componentes."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-06",
+   "nombre": "Propiedades coligativas y osmolaridad",
+   "resumen": "Descenso de la presión de vapor, ascenso ebulloscópico, descenso crioscópico y presión osmótica: dependen del número de partículas de soluto, no de su naturaleza. Es el tema más preguntado de la asignatura, con problemas de comparación de solutos.",
+   "hechos": [
+    {
+     "texto": "Las propiedades coligativas de un soluto no volátil se deben a que disminuye el potencial químico del disolvente al formarse la disolución.",
+     "preguntas": [
+      "2009-136",
+      "2024-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las propiedades coligativas dependen del número de moléculas de soluto, no de su naturaleza ni de su tamaño.",
+     "preguntas": [
+      "2013-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un soluto no volátil y sin carga hace descender la presión de vapor de la disolución ideal, sin que influya la naturaleza del soluto.",
+     "preguntas": [
+      "2022-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un soluto no volátil aumenta la temperatura de ebullición del disolvente.",
+     "preguntas": [
+      "2015-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento ebulloscópico depende de la naturaleza del disolvente y de la concentración de soluto.",
+     "preguntas": [
+      "2011-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El descenso del punto de congelación de una disolución ideal diluida depende de la concentración de moléculas de soluto.",
+     "preguntas": [
+      "2019-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante crioscópica depende de la temperatura de solidificación, la entalpía de fusión y la masa molecular del disolvente.",
+     "preguntas": [
+      "2012-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual concentración en masa, el soluto de menor masa molecular aporta más moles: la disolución congela a menor temperatura (el glicerol frente a glucosa, sacarosa o maltotriosa) y hierve a mayor temperatura.",
+     "preguntas": [
+      "2022-167",
+      "2025-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión osmótica de una disolución diluida de un no electrolito se calcula con la concentración y la temperatura: π = cRT.",
+     "preguntas": [
+      "2010-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión osmótica es la presión que hay que aplicar para interrumpir el paso de disolvente a través de la membrana.",
+     "preguntas": [
+      "2014-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor i de Van’t Hoff de un electrolito fuerte tiende al número de iones que da al disociarse.",
+     "preguntas": [
+      "2018-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual concentración, la presión osmótica del Na2SO4 es aproximadamente el triple que la de la glucosa.",
+     "preguntas": [
+      "2013-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una disolución con presión osmótica superior a la de la sangre, los glóbulos rojos se deshidratan.",
+     "preguntas": [
+      "2017-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un suero con 183 mmol/L de glucosa y 51 mmol/L de NaCl es isosmótico con el plasma: 183 + 2 × 51 = 285 mOsm/L.",
+     "preguntas": [
+      "2023-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las cuatro propiedades",
+     "puntos": [
+      "Descenso relativo de la presión de vapor: Δp/p° = fracción molar del soluto (ley de Raoult).",
+      "Ascenso ebulloscópico: ΔTb = Kb · m, donde m es la molalidad.",
+      "Descenso crioscópico: ΔTf = Kf · m. En el agua, Kf = 1,86 K·kg/mol y Kb = 0,51 K·kg/mol.",
+      "Presión osmótica: π = cRT, con c en molaridad y T en kelvin."
+     ]
+    },
+    {
+     "titulo": "Por qué ocurren",
+     "puntos": [
+      "El soluto reduce la fracción molar del disolvente, y su potencial químico baja: μ = μ° + RT ln x.",
+      "El líquido queda estabilizado frente al vapor y al sólido: hierve a más temperatura y congela a menos.",
+      "Se amplía así el intervalo de temperatura en que la disolución es líquida.",
+      "La descripción simple exige disoluciones diluidas y soluto no volátil que no forme parte del sólido que cristaliza."
+     ]
+    },
+    {
+     "titulo": "Electrolitos y factor de Van’t Hoff",
+     "puntos": [
+      "Se multiplica cada expresión por i: ΔTf = i · Kf · m; π = i · cRT.",
+      "Valores límite de i: glucosa y urea, 1; NaCl, 2; CaCl2 y Na2SO4, 3; AlCl3, 4.",
+      "Si hay disociación parcial, i = 1 + α(ν − 1), donde α es el grado de disociación y ν el número de iones.",
+      "En disoluciones reales, i es algo menor que el valor límite por las interacciones entre iones."
+     ]
+    },
+    {
+     "titulo": "Comparar solutos",
+     "puntos": [
+      "A igual molaridad, gana el que da más partículas.",
+      "A igual concentración en g/L, gana el de menor masa molecular: glicerol (92 g/mol) frente a glucosa (180), sacarosa (342) y maltotriosa (504).",
+      "Trampa FIR: «menor temperatura de congelación» es lo mismo que «mayor descenso crioscópico».",
+      "La presión osmótica es la mejor propiedad para medir masas molares de macromoléculas, porque da valores medibles a concentraciones muy bajas."
+     ]
+    },
+    {
+     "titulo": "Osmolaridad y tonicidad",
+     "puntos": [
+      "La osmolaridad del plasma es de unos 285-295 mOsm/kg.",
+      "Medio hipertónico: sale agua y el hematíe se deshidrata (crenación). Medio hipotónico: entra agua y puede estallar (hemólisis).",
+      "La osmolaridad cuenta todos los solutos; la tonicidad, solo los que no atraviesan la membrana.",
+      "Un suero glucosado puede ser isosmótico en el frasco y comportarse como hipotónico en el organismo, porque la glucosa se metaboliza.",
+      "NaCl al 0,9 % y glucosa al 5 % son las disoluciones isosmóticas de referencia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué dependen las propiedades coligativas?",
+     "r": "Del número de partículas de soluto."
+    },
+    {
+     "p": "Fórmula de la presión osmótica",
+     "r": "π = cRT, multiplicada por i si es un electrolito."
+    },
+    {
+     "p": "Factor de Van’t Hoff límite del Na2SO4",
+     "r": "3."
+    },
+    {
+     "p": "¿Qué efecto tiene un soluto no volátil en el punto de ebullición?",
+     "r": "Lo aumenta."
+    },
+    {
+     "p": "A igual g/L, ¿qué soluto baja más el punto de congelación?",
+     "r": "El de menor masa molecular."
+    },
+    {
+     "p": "¿Qué le ocurre a un hematíe en un medio hipertónico?",
+     "r": "Se deshidrata."
+    },
+    {
+     "p": "Causa termodinámica de las propiedades coligativas",
+     "r": "Baja el potencial químico del disolvente."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-07",
+   "nombre": "Electrolitos, actividad iónica y electroquímica",
+   "resumen": "Comportamiento de los iones en disolución: actividad, fuerza iónica, movilidad, efecto Donnan y pilas. El FIR pregunta definiciones precisas y la influencia de la carga del ion.",
+   "hechos": [
+    {
+     "texto": "El número de transporte de un ion es la fracción de la corriente que transporta.",
+     "preguntas": [
+      "2009-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Donnan es el que una partícula cargada que no atraviesa la membrana ejerce sobre la distribución de los iones a ambos lados de ella.",
+     "preguntas": [
+      "2010-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La movilidad iónica es la base de la electroforesis, técnica que sirve para purificar e identificar proteínas.",
+     "preguntas": [
+      "2011-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones redox espontáneas tienen lugar en las células galvánicas.",
+     "preguntas": [
+      "2013-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las disoluciones reales, la actividad es una magnitud adimensional.",
+     "preguntas": [
+      "2016-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la ley límite de Debye-Hückel, el logaritmo del coeficiente de actividad iónica media es función lineal de la raíz cuadrada de la fuerza iónica.",
+     "preguntas": [
+      "2019-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ley límite de Debye-Hückel, la pendiente es proporcional al producto de las cargas del catión y del anión.",
+     "preguntas": [
+      "2019-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al aumentar la fuerza iónica, el coeficiente de actividad se aparta más de 1 en los iones de mayor carga: más en Ca2+ que en Ag+.",
+     "preguntas": [
+      "2023-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Actividad y coeficiente de actividad",
+     "puntos": [
+      "La actividad es la concentración efectiva: a = γ · c/c°, con γ el coeficiente de actividad y c° la concentración estándar.",
+      "En una disolución ideal o muy diluida γ tiende a 1; la actividad de un sólido o líquido puro es 1.",
+      "Una actividad nunca es negativa ni tiene unidades.",
+      "No se puede medir el coeficiente de un ion aislado: se mide el iónico medio del electrolito."
+     ]
+    },
+    {
+     "titulo": "Fuerza iónica y Debye-Hückel",
+     "puntos": [
+      "Fuerza iónica: I = ½ Σ c(i) · z(i)². Un 1:1 como NaCl tiene I = c; un 1:2 como CaCl2, I = 3c.",
+      "Ley límite en agua a 25 °C: log γ± = −0,509 · |z+ · z−| · √I.",
+      "Para un solo ion, log γ = −0,509 · z² · √I: el efecto en un ion divalente es cuatro veces el de uno monovalente.",
+      "Solo es válida en disoluciones muy diluidas, de fuerza iónica del orden de 0,01 M o menor."
+     ]
+    },
+    {
+     "titulo": "Movilidad y conductividad",
+     "puntos": [
+      "La movilidad iónica es la velocidad del ion dividida por la intensidad del campo eléctrico; por eso no depende del campo aplicado.",
+      "H+ y OH− tienen movilidades excepcionalmente altas en agua, porque la carga se transmite de molécula en molécula (mecanismo de Grotthuss).",
+      "La suma de los números de transporte de todos los iones de una disolución es 1.",
+      "La conductividad molar de un electrolito aumenta al diluir y tiende a un valor límite."
+     ]
+    },
+    {
+     "titulo": "Membranas y fenómenos electrocinéticos",
+     "puntos": [
+      "En el equilibrio Donnan los iones difusibles se reparten de forma desigual para compensar la carga del ion que no difunde, como una proteína.",
+      "Consecuencia: aparece una diferencia de potencial y una presión osmótica añadida en el lado de la macromolécula.",
+      "Electroforesis: las partículas cargadas se mueven por un campo eléctrico. Electroósmosis: se mueve el líquido.",
+      "Potencial de sedimentación: lo crean las partículas cargadas al sedimentar. Potencial de flujo: lo crea el líquido al fluir."
+     ]
+    },
+    {
+     "titulo": "Pilas y electrodos",
+     "puntos": [
+      "Célula galvánica: reacción espontánea que genera corriente (E > 0, ΔG < 0). Célula electrolítica: consume corriente para forzar una reacción no espontánea.",
+      "ΔG = −nFE relaciona el potencial con la energía de Gibbs.",
+      "En ambos tipos la oxidación ocurre en el ánodo y la reducción en el cátodo.",
+      "El electrodo estándar de hidrógeno (H+ con actividad 1, H2 a 1 bar) vale 0 V por convenio.",
+      "La ecuación de Nernst da el potencial en condiciones no estándar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el número de transporte de un ion?",
+     "r": "La fracción de corriente que transporta."
+    },
+    {
+     "p": "¿Qué describe el efecto Donnan?",
+     "r": "El efecto de una partícula cargada no difusible sobre el reparto de iones a ambos lados de la membrana."
+    },
+    {
+     "p": "¿En qué célula la reacción redox es espontánea?",
+     "r": "En la galvánica."
+    },
+    {
+     "p": "¿Qué unidades tiene la actividad?",
+     "r": "Ninguna."
+    },
+    {
+     "p": "Debye-Hückel: ¿frente a qué es lineal log γ?",
+     "r": "Frente a la raíz cuadrada de la fuerza iónica."
+    },
+    {
+     "p": "¿Qué ion se aleja más de la idealidad, Ca2+ o Ag+?",
+     "r": "Ca2+, por su mayor carga."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-08",
+   "nombre": "Cinética química: órdenes de reacción y tiempo de semivida",
+   "resumen": "Ecuaciones de velocidad de orden cero, uno y dos, unidades de la constante y dependencia de la semivida con la concentración inicial. Es de lo más repetido, sobre todo el orden cero.",
+   "hechos": [
+    {
+     "texto": "En una reacción de orden cero, la velocidad es independiente de la concentración de reactivos.",
+     "preguntas": [
+      "2016-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En orden cero, la concentración de reactivo frente al tiempo da una recta cuya pendiente es proporcional a la constante de velocidad (−k).",
+     "preguntas": [
+      "2025-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En orden cero, la semivida es proporcional a la concentración inicial e inversamente proporcional a k: t1/2 = [A]0/(2k).",
+     "preguntas": [
+      "2022-168",
+      "2023-168",
+      "2024-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En orden uno, la semivida no depende de la concentración inicial de reactivo.",
+     "preguntas": [
+      "2010-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En orden uno, la semivida depende solo de la constante de velocidad: t1/2 = 0,693/k.",
+     "preguntas": [
+      "2018-179",
+      "2010-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En orden dos respecto a un reactivo A, la semivida es inversamente proporcional a la concentración inicial de A.",
+     "preguntas": [
+      "2026-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las unidades de la constante de velocidad dependen del orden de la reacción.",
+     "preguntas": [
+      "2020-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las reacciones consecutivas de primer orden, la constante cinética tiene unidades de tiempo−1.",
+     "preguntas": [
+      "2014-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molecularidad de una reacción elemental es el número de moléculas que se encuentran para reaccionar.",
+     "preguntas": [
+      "2014-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aproximación del estado estacionario supone que, tras el periodo de inducción, los intermedios de reacción se forman y desaparecen a la misma velocidad.",
+     "preguntas": [
+      "2018-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden cero",
+     "puntos": [
+      "Ecuación integrada: [A] = [A]0 − kt. Unidades de k: concentración/tiempo, por ejemplo mg/h.",
+      "La recta de [A] frente a t tiene pendiente −k, no −1/k.",
+      "Se consume la misma cantidad de reactivo por unidad de tiempo.",
+      "Aparece en suspensiones con exceso de fármaco sólido y en procesos enzimáticos saturados."
+     ]
+    },
+    {
+     "titulo": "Orden uno",
+     "puntos": [
+      "Ecuación integrada: ln [A] = ln [A]0 − kt. Unidades de k: tiempo−1.",
+      "Se consume la misma fracción de reactivo por unidad de tiempo.",
+      "t1/2 = ln 2/k = 0,693/k; el tiempo para perder el 10 % es t90 = 0,105/k.",
+      "Tras 1, 2, 3 y 4 semividas quedan el 50, 25, 12,5 y 6,25 % del reactivo."
+     ]
+    },
+    {
+     "titulo": "Orden dos y pseudoórdenes",
+     "puntos": [
+      "Con un solo reactivo: 1/[A] = 1/[A]0 + kt, y t1/2 = 1/(k[A]0).",
+      "Unidades de k: concentración−1 · tiempo−1.",
+      "Pseudoprimer orden: una reacción de orden dos se comporta como de orden uno si un reactivo está en gran exceso, como el agua en la hidrólisis de fármacos.",
+      "Regla general: las unidades de k son concentración^(1−n) · tiempo−1, siendo n el orden."
+     ]
+    },
+    {
+     "titulo": "Orden, molecularidad y mecanismo",
+     "puntos": [
+      "El orden es experimental: la suma de los exponentes de la ecuación de velocidad. Puede ser cero o fraccionario.",
+      "La molecularidad es teórica, siempre un entero positivo, y solo se aplica a etapas elementales.",
+      "La etapa más lenta del mecanismo determina la velocidad global.",
+      "Orden y molecularidad solo coinciden con seguridad en las reacciones elementales."
+     ]
+    },
+    {
+     "titulo": "Reacciones complejas",
+     "puntos": [
+      "Paralelas de primer orden: la constante de desaparición del reactivo es la suma de las constantes de cada vía.",
+      "Consecutivas A → B → C: el intermedio B pasa por un máximo.",
+      "Reversibles: en el equilibrio, K = k directa/k inversa.",
+      "Trampa FIR: la suma de constantes es de las reacciones paralelas, no de las consecutivas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Semivida de orden cero",
+     "r": "[A]0/(2k), proporcional a la concentración inicial."
+    },
+    {
+     "p": "Semivida de orden uno",
+     "r": "0,693/k, independiente de la concentración inicial."
+    },
+    {
+     "p": "Semivida de orden dos",
+     "r": "1/(k[A]0), inversamente proporcional a la concentración inicial."
+    },
+    {
+     "p": "¿De qué dependen las unidades de k?",
+     "r": "Del orden de la reacción."
+    },
+    {
+     "p": "¿Qué se representa frente al tiempo para tener una recta en orden cero?",
+     "r": "La concentración de reactivo."
+    },
+    {
+     "p": "Molecularidad",
+     "r": "Número de moléculas que se encuentran para reaccionar en una etapa elemental."
+    },
+    {
+     "p": "¿A qué especies se aplica el estado estacionario?",
+     "r": "A los intermedios de reacción."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-09",
+   "nombre": "Temperatura y medio en la velocidad de reacción: Arrhenius",
+   "resumen": "Ecuación de Arrhenius, energía de activación e influencia de la constante dieléctrica y de la fuerza iónica sobre la velocidad. El FIR pide interpretar la ecuación y su uso en estabilidad de medicamentos.",
+   "hechos": [
+    {
+     "texto": "La ecuación de Arrhenius, k = A · e^(−Ea/RT), relaciona la constante de velocidad con la temperatura.",
+     "preguntas": [
+      "2017-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En forma lineal, Arrhenius relaciona el logaritmo neperiano de la constante de velocidad con la inversa de la temperatura absoluta.",
+     "preguntas": [
+      "2019-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto mayor es la energía de activación, más depende de la temperatura la constante de velocidad.",
+     "preguntas": [
+      "2014-178",
+      "2015-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante cinética disminuye al aumentar la energía de activación.",
+     "preguntas": [
+      "2021-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción de orden uno, si al subir 10 grados se duplica la constante de velocidad, el tiempo de semirreacción se reduce a la mitad.",
+     "preguntas": [
+      "2011-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En desarrollo farmacéutico, Arrhenius permite estimar la velocidad de degradación de un fármaco a distintas temperaturas, a partir de la temperatura cinética media.",
+     "preguntas": [
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones entre iones de signo opuesto se aceleran en disolventes de baja constante dieléctrica.",
+     "preguntas": [
+      "2016-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un fármaco con carga que reacciona en disolución, el logaritmo de la constante de velocidad es lineal frente a la raíz cuadrada de la fuerza iónica.",
+     "preguntas": [
+      "2017-175"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuación de Arrhenius",
+     "puntos": [
+      "Forma lineal: ln k = ln A − (Ea/R)(1/T). La pendiente es −Ea/R y la ordenada en el origen, ln A.",
+      "Con dos temperaturas: ln(k2/k1) = −(Ea/R)(1/T2 − 1/T1).",
+      "T siempre en kelvin; R = 8,314 J/(mol·K).",
+      "Al subir la temperatura, k aumenta de forma exponencial, no proporcional."
+     ]
+    },
+    {
+     "titulo": "Significado de los parámetros",
+     "puntos": [
+      "Ea es la energía mínima necesaria para que el choque sea eficaz; en el modelo se toma como independiente de la temperatura.",
+      "A, factor preexponencial o de frecuencia, tiene las mismas unidades que k: no es adimensional.",
+      "A se relaciona con la frecuencia de choques con orientación adecuada; el término e^(−Ea/RT), con la fracción que supera Ea.",
+      "Un catalizador aumenta k porque ofrece un camino con menor Ea; no cambia ΔG ni la constante de equilibrio."
+     ]
+    },
+    {
+     "titulo": "Estabilidad de medicamentos",
+     "puntos": [
+      "Los estudios acelerados miden k a temperaturas altas y extrapolan a la de conservación.",
+      "Regla aproximada: muchas reacciones doblan o triplican su velocidad por cada 10 °C.",
+      "La temperatura cinética media es la temperatura única que produciría la misma degradación que las temperaturas variables sufridas; es mayor que la media aritmética.",
+      "La extrapolación falla si cambia el mecanismo o hay un cambio físico, como la fusión o la desnaturalización de una proteína."
+     ]
+    },
+    {
+     "titulo": "Constante dieléctrica",
+     "puntos": [
+      "Entre iones, ln k varía linealmente con 1/ε, con pendiente proporcional a −zA · zB.",
+      "Signo opuesto: bajar ε acelera la reacción. Mismo signo: bajar ε la frena.",
+      "Sustituir parte del agua (ε cercana a 80) por etanol o propilenglicol baja la constante dieléctrica.",
+      "Trampa FIR: lo que es lineal con 1/ε es el logaritmo de k, no k."
+     ]
+    },
+    {
+     "titulo": "Fuerza iónica: efecto salino primario",
+     "puntos": [
+      "Ecuación de Brønsted-Bjerrum en agua a 25 °C: log k = log k0 + 1,02 · zA · zB · √I.",
+      "Reactivos de igual signo: al aumentar la fuerza iónica, k aumenta.",
+      "Reactivos de signo opuesto: al aumentar la fuerza iónica, k disminuye.",
+      "Si uno de los reactivos no tiene carga, la fuerza iónica apenas influye."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ICH aprobó el 17 de noviembre de 2026 la guía Q1 de estudios de estabilidad, que sustituye a las guías Q1A-F y Q5C e incluye un anexo sobre modelización de la estabilidad; queda pendiente de que la implante cada autoridad reguladora.",
+     "fuente": "ICH 2026 · ICH Q1: Stability Testing of Drug Substances and Drug Products (paso 4)",
+     "url": "https://database.ich.org/sites/default/files/Q1_EWG_Step%204_ppt_2026_1126.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Forma lineal de Arrhenius",
+     "r": "ln k frente a 1/T, con pendiente −Ea/R."
+    },
+    {
+     "p": "¿Qué indica una energía de activación alta?",
+     "r": "Que k depende mucho de la temperatura."
+    },
+    {
+     "p": "Si k se duplica en orden uno, ¿qué hace la semivida?",
+     "r": "Se reduce a la mitad."
+    },
+    {
+     "p": "¿Qué reacciones acelera un disolvente de baja constante dieléctrica?",
+     "r": "Las de iones de signo opuesto."
+    },
+    {
+     "p": "¿Frente a qué es lineal log k al variar la fuerza iónica?",
+     "r": "Frente a la raíz cuadrada de la fuerza iónica."
+    },
+    {
+     "p": "Uso farmacéutico de Arrhenius",
+     "r": "Estimar la velocidad de degradación a distintas temperaturas."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-10",
+   "nombre": "Tensioactivos, micelas y fenómenos de superficie",
+   "resumen": "Tensión superficial, formación de micelas, temperatura de Krafft, estabilidad de los sistemas dispersos y adsorción. El FIR pregunta qué cambia al superar la concentración micelar crítica.",
+   "hechos": [
+    {
+     "texto": "Un tensioactivo es un soluto que disminuye la tensión superficial del disolvente.",
+     "preguntas": [
+      "2010-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un tensioactivo, la tensión superficial de la disolución baja al aumentar su concentración.",
+     "preguntas": [
+      "2019-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por encima de la concentración micelar crítica (CMC), la conductividad molar de un tensioactivo iónico se reduce al aumentar su concentración.",
+     "preguntas": [
+      "2011-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto de Krafft marca la transición entre la solubilidad de un tensioactivo iónico en forma de iones y en forma de micelas.",
+     "preguntas": [
+      "2016-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las moléculas anfifílicas forman micelas en agua por encima de la CMC y de la temperatura de Krafft.",
+     "preguntas": [
+      "2017-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La micelización es espontánea porque desciende la energía libre del sistema al formarse las micelas.",
+     "preguntas": [
+      "2017-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estabilización estérica de los sistemas dispersos es eficaz tanto en dispersiones acuosas como en no acuosas.",
+     "preguntas": [
+      "2013-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tensión superficial y tensioactivos",
+     "puntos": [
+      "La tensión superficial es el trabajo necesario para aumentar en una unidad el área de un líquido; se mide en N/m.",
+      "Los tensioactivos son anfifílicos: una parte polar y otra apolar. Se adsorben y se orientan en la interfase.",
+      "Según la cabeza polar son aniónicos (laurilsulfato sódico), catiónicos (cloruro de benzalconio), anfóteros (lecitina) o no iónicos (polisorbatos).",
+      "El HLB expresa el equilibrio hidrófilo-lipófilo: valores bajos (3-6) dan emulsiones de agua en aceite; altos (8-18), de aceite en agua."
+     ]
+    },
+    {
+     "titulo": "Qué cambia en la CMC",
+     "puntos": [
+      "Por debajo de la CMC predominan las moléculas sueltas; por encima, el tensioactivo añadido forma micelas.",
+      "La tensión superficial baja hasta la CMC y después queda casi constante.",
+      "La dispersión de luz y la solubilización de sustancias apolares aumentan a partir de la CMC.",
+      "La presión osmótica crece más despacio y la conductividad molar cae, porque la micela se mueve menos por unidad de carga y retiene contraiones."
+     ]
+    },
+    {
+     "titulo": "Termodinámica de la micelización",
+     "puntos": [
+      "ΔG < 0. A temperatura ambiente la contribución principal es la entropía: se libera agua ordenada en torno a las cadenas apolares (efecto hidrófobo).",
+      "La CMC baja al alargar la cadena hidrocarbonada.",
+      "En los tensioactivos iónicos, añadir electrolitos baja la CMC, porque apantalla la repulsión entre cabezas.",
+      "Los no iónicos tienen CMC mucho menores que los iónicos con la misma cadena."
+     ]
+    },
+    {
+     "titulo": "Temperaturas características",
+     "puntos": [
+      "Temperatura de Krafft: propia de los tensioactivos iónicos. Por debajo, la solubilidad no llega a la CMC y no hay micelas.",
+      "Punto de enturbiamiento: propio de los no iónicos con cadenas de óxido de etileno. Por encima, se deshidratan y se separan.",
+      "Trampa FIR: a concentraciones superiores a la CMC, no inferiores, aparecen los cristales líquidos."
+     ]
+    },
+    {
+     "titulo": "Estabilidad de dispersiones y adsorción",
+     "puntos": [
+      "Estabilización electrostática: repulsión entre dobles capas. Es sensible a los electrolitos y funciona sobre todo en agua.",
+      "Estabilización estérica: polímeros adsorbidos o anclados que impiden el acercamiento. Resiste mejor los electrolitos.",
+      "La teoría DLVO suma la atracción de Van der Waals y la repulsión eléctrica.",
+      "La isoterma de Langmuir supone una monocapa sobre sitios equivalentes y sin interacción entre moléculas, modelo propio de la adsorción química."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace un tensioactivo con la tensión superficial?",
+     "r": "La disminuye."
+    },
+    {
+     "p": "¿Qué propiedad baja en un tensioactivo iónico por encima de la CMC?",
+     "r": "La conductividad molar."
+    },
+    {
+     "p": "¿Qué marca el punto de Krafft?",
+     "r": "El paso de solubilizarse como iones a hacerlo como micelas."
+    },
+    {
+     "p": "¿Por qué es espontánea la micelización?",
+     "r": "Porque baja la energía libre del sistema."
+    },
+    {
+     "p": "¿En qué medios funciona la estabilización estérica?",
+     "r": "En acuosos y no acuosos."
+    },
+    {
+     "p": "Condiciones para formar micelas",
+     "r": "Superar la CMC y la temperatura de Krafft."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-11",
+   "nombre": "Viscosidad, difusión, sedimentación y disolución",
+   "resumen": "Fenómenos de transporte en líquidos: qué frena o acelera el movimiento de moléculas y partículas. El FIR pide relaciones de proporcionalidad de las ecuaciones de Stokes, Stokes-Einstein y Fick.",
+   "hechos": [
+    {
+     "texto": "Según la ecuación de Stokes, la velocidad de sedimentación es directamente proporcional a la diferencia de densidades entre las partículas y el fluido.",
+     "preguntas": [
+      "2009-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La viscosidad de los líquidos depende de la fortaleza de sus fuerzas intermoleculares.",
+     "preguntas": [
+      "2017-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un fluido newtoniano la viscosidad es constante y no depende del gradiente de velocidad.",
+     "preguntas": [
+      "2026-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La viscosidad intrínseca de un polímero se obtiene extrapolando a dilución infinita la viscosidad reducida frente a la concentración.",
+     "preguntas": [
+      "2016-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de difusión depende de la temperatura, la presión y la composición de la disolución.",
+     "preguntas": [
+      "2017-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de difusión de una molécula en un líquido es inversamente proporcional a su radio hidrodinámico.",
+     "preguntas": [
+      "2021-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia cuadrática promedio que recorre una molécula en un líquido es inversamente proporcional a su radio hidrodinámico.",
+     "preguntas": [
+      "2023-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la difusión uniforme y estacionaria, el gradiente de concentración permanece constante con el tiempo.",
+     "preguntas": [
+      "2026-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad de disolución de un sólido disminuye al aumentar la viscosidad del medio.",
+     "preguntas": [
+      "2026-044"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sedimentación: ecuación de Stokes",
+     "puntos": [
+      "v = d² · (ρs − ρl) · g/(18 η), donde d es el diámetro, ρ las densidades y η la viscosidad.",
+      "La velocidad crece con el cuadrado del diámetro: a mitad de tamaño, cuatro veces más lenta.",
+      "Es inversamente proporcional a la viscosidad: por eso se añaden viscosizantes a las suspensiones.",
+      "Si la partícula es menos densa que el medio, el signo se invierte y asciende (cremado de emulsiones)."
+     ]
+    },
+    {
+     "titulo": "Viscosidad",
+     "puntos": [
+      "Ley de Newton: el esfuerzo de cizalla es proporcional al gradiente de velocidad, y la constante es la viscosidad η, en Pa·s.",
+      "La viscosidad de los líquidos disminuye al subir la temperatura; la de los gases aumenta.",
+      "No newtonianos: pseudoplásticos (la viscosidad baja al agitar), dilatantes (sube) y plásticos (fluyen a partir de un esfuerzo umbral).",
+      "Ley de Poiseuille, flujo laminar: el caudal es proporcional a la cuarta potencia del radio e inverso a la viscosidad y a la longitud."
+     ]
+    },
+    {
+     "titulo": "Viscosidad de polímeros",
+     "puntos": [
+      "Relativa: viscosidad de la disolución entre la del disolvente. Específica: relativa menos 1.",
+      "Reducida: específica dividida por la concentración. Intrínseca: límite de la reducida cuando c tiende a 0.",
+      "La intrínseca tiene unidades de volumen/masa, como dL/g; no es adimensional.",
+      "Mark-Houwink: [η] = K · M^a. La viscosidad intrínseca aumenta con la masa molecular."
+     ]
+    },
+    {
+     "titulo": "Difusión",
+     "puntos": [
+      "Primera ley de Fick: J = −D · dc/dx. El flujo va de mayor a menor concentración.",
+      "Stokes-Einstein: D = kT/(6πηr). Aumenta con la temperatura y baja con la viscosidad y el radio.",
+      "Desplazamiento cuadrático medio: 2Dt en una dimensión y 6Dt en tres.",
+      "Estado estacionario: flujo y gradiente constantes en el tiempo, y concentración lineal con la posición si D es constante."
+     ]
+    },
+    {
+     "titulo": "Velocidad de disolución",
+     "puntos": [
+      "Noyes-Whitney con Nernst-Brunner: dm/dt = D · S · (Cs − C)/h.",
+      "Aumenta con la superficie: micronizar acelera la disolución.",
+      "Aumenta con la agitación, porque reduce el espesor h de la capa de difusión.",
+      "Una viscosidad mayor reduce D y frena la disolución.",
+      "Trampa FIR: las imperfecciones cristalinas y las formas amorfas o metaestables aceleran la disolución, no la frenan."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué potencia del diámetro crece la velocidad de Stokes?",
+     "r": "Con el cuadrado."
+    },
+    {
+     "p": "¿De qué dependen las viscosidades de los líquidos?",
+     "r": "De la fuerza de las interacciones intermoleculares."
+    },
+    {
+     "p": "Fluido newtoniano",
+     "r": "Viscosidad constante, independiente del gradiente de velocidad."
+    },
+    {
+     "p": "¿Cómo se obtiene la viscosidad intrínseca?",
+     "r": "Extrapolando la viscosidad reducida a concentración cero."
+    },
+    {
+     "p": "Relación entre D y el radio hidrodinámico",
+     "r": "Inversamente proporcional."
+    },
+    {
+     "p": "¿Qué se mantiene constante en la difusión estacionaria?",
+     "r": "El gradiente de concentración."
+    },
+    {
+     "p": "¿Qué hace un medio más viscoso con la velocidad de disolución?",
+     "r": "La disminuye."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-12",
+   "nombre": "Radiación electromagnética y transiciones moleculares",
+   "resumen": "Parámetros de las ondas, regiones del espectro, emisión de luz y niveles de vibración. Son pocas preguntas, pero de definición directa.",
+   "hechos": [
+    {
+     "texto": "La frecuencia de una radiación electromagnética no cambia con el medio de propagación.",
+     "preguntas": [
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad, la longitud de onda y el número de onda de una radiación sí dependen del medio que atraviesa.",
+     "preguntas": [
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación infrarroja tiene una longitud de onda mayor que la visible.",
+     "preguntas": [
+      "2010-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforescencia es la emisión de un fotón cuando un electrón se desexcita entre dos estados con distinto número cuántico de espín.",
+     "preguntas": [
+      "2009-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la energía vibracional E = (ν + ½) · (h/2π) · √(k/m), con m la masa reducida, la letra ν es el número cuántico vibracional.",
+     "preguntas": [
+      "2026-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el oscilador armónico, k representa la constante de fuerza del enlace.",
+     "preguntas": [
+      "2026-158"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Magnitudes de una onda",
+     "puntos": [
+      "c = λ · ν en el vacío: longitud de onda y frecuencia son inversamente proporcionales.",
+      "Energía del fotón: E = h · ν = h · c/λ. A menor longitud de onda, más energía.",
+      "El número de onda es la inversa de la longitud de onda; en infrarrojo se da en cm−1.",
+      "Al entrar en un medio de índice de refracción n, la velocidad y la longitud de onda se dividen por n; la frecuencia, fijada por la fuente, no cambia."
+     ]
+    },
+    {
+     "titulo": "Orden del espectro",
+     "puntos": [
+      "De menor a mayor longitud de onda: rayos gamma, rayos X, ultravioleta, visible, infrarrojo, microondas y ondas de radio.",
+      "El visible va aproximadamente de 400 a 750 nm, del violeta al rojo.",
+      "El infrarrojo queda entre el visible y las microondas.",
+      "Trampa FIR: mayor longitud de onda significa menor frecuencia y menor energía."
+     ]
+    },
+    {
+     "titulo": "Qué transición provoca cada región",
+     "puntos": [
+      "Ultravioleta y visible: transiciones de electrones de valencia.",
+      "Infrarrojo: vibraciones moleculares. Para absorber, la vibración debe cambiar el momento dipolar.",
+      "Microondas: rotaciones moleculares.",
+      "Radiofrecuencia: transiciones de espín nuclear en un campo magnético (resonancia magnética nuclear)."
+     ]
+    },
+    {
+     "titulo": "Luminiscencia",
+     "puntos": [
+      "Fluorescencia: emisión sin cambio de espín (singlete a singlete), en unos nanosegundos.",
+      "Fosforescencia: emisión con cambio de espín (triplete a singlete); es una transición prohibida y por eso más lenta, de milisegundos a segundos o más.",
+      "El paso de singlete a triplete sin emitir luz se llama cruce entre sistemas.",
+      "La luz emitida suele tener mayor longitud de onda que la absorbida (desplazamiento de Stokes)."
+     ]
+    },
+    {
+     "titulo": "Vibración molecular",
+     "puntos": [
+      "El número cuántico vibracional toma los valores 0, 1, 2…",
+      "La energía del nivel más bajo no es cero: es la energía del punto cero, la mitad de h por la frecuencia de vibración.",
+      "La frecuencia aumenta con la constante de fuerza y disminuye con la masa reducida: un enlace triple vibra a mayor número de onda que uno doble o sencillo.",
+      "Regla de selección del oscilador armónico: el número cuántico cambia en ±1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué parámetro de una onda no cambia con el medio?",
+     "r": "La frecuencia."
+    },
+    {
+     "p": "Fosforescencia",
+     "r": "Emisión entre estados de distinto espín."
+    },
+    {
+     "p": "Infrarrojo frente a visible",
+     "r": "Mayor longitud de onda y menor energía."
+    },
+    {
+     "p": "¿Qué es ν en (ν + ½) de la energía vibracional?",
+     "r": "El número cuántico vibracional."
+    },
+    {
+     "p": "¿Qué cambia al pasar la luz del aire al agua?",
+     "r": "La velocidad y la longitud de onda, no la frecuencia."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-087": "fisicoquimica-11",
+  "2009-136": "fisicoquimica-06",
+  "2009-137": "fisicoquimica-01",
+  "2009-138": "fisicoquimica-04",
+  "2009-139": "fisicoquimica-01",
+  "2009-140": "fisicoquimica-03",
+  "2009-141": "fisicoquimica-07",
+  "2009-142": "fisicoquimica-02",
+  "2009-143": "fisicoquimica-05",
+  "2009-224": "fisicoquimica-12",
+  "2010-181": "fisicoquimica-03",
+  "2010-202": "fisicoquimica-08",
+  "2010-203": "fisicoquimica-05",
+  "2010-204": "fisicoquimica-01",
+  "2010-205": "fisicoquimica-01",
+  "2010-206": "fisicoquimica-06",
+  "2010-207": "fisicoquimica-07",
+  "2010-208": "fisicoquimica-10",
+  "2010-209": "fisicoquimica-02",
+  "2010-222": "fisicoquimica-12",
+  "2010-224": "fisicoquimica-07",
+  "2011-048": "fisicoquimica-10",
+  "2011-056": "fisicoquimica-04",
+  "2011-057": "fisicoquimica-04",
+  "2011-202": "fisicoquimica-07",
+  "2011-203": "fisicoquimica-04",
+  "2011-204": "fisicoquimica-09",
+  "2011-205": "fisicoquimica-01",
+  "2011-206": "fisicoquimica-06",
+  "2011-207": "fisicoquimica-05",
+  "2011-251": "fisicoquimica-04",
+  "2012-136": "fisicoquimica-02",
+  "2012-137": "fisicoquimica-01",
+  "2012-138": "fisicoquimica-08",
+  "2012-139": "fisicoquimica-07",
+  "2012-140": "fisicoquimica-03",
+  "2012-141": "fisicoquimica-10",
+  "2012-142": "fisicoquimica-06",
+  "2012-143": "fisicoquimica-02",
+  "2012-171": "fisicoquimica-04",
+  "2013-043": "fisicoquimica-10",
+  "2013-160": "fisicoquimica-07",
+  "2013-175": "fisicoquimica-04",
+  "2013-177": "fisicoquimica-03",
+  "2013-178": "fisicoquimica-06",
+  "2013-179": "fisicoquimica-01",
+  "2013-180": "fisicoquimica-03",
+  "2013-195": "fisicoquimica-06",
+  "2013-197": "fisicoquimica-01",
+  "2013-234": "fisicoquimica-02",
+  "2014-115": "fisicoquimica-08",
+  "2014-173": "fisicoquimica-08",
+  "2014-174": "fisicoquimica-05",
+  "2014-175": "fisicoquimica-04",
+  "2014-176": "fisicoquimica-02",
+  "2014-177": "fisicoquimica-06",
+  "2014-178": "fisicoquimica-09",
+  "2014-179": "fisicoquimica-08",
+  "2015-173": "fisicoquimica-09",
+  "2015-174": "fisicoquimica-05",
+  "2015-175": "fisicoquimica-06",
+  "2015-176": "fisicoquimica-04",
+  "2015-177": "fisicoquimica-02",
+  "2015-178": "fisicoquimica-01",
+  "2016-124": "fisicoquimica-10",
+  "2016-125": "fisicoquimica-05",
+  "2016-180": "fisicoquimica-11",
+  "2016-181": "fisicoquimica-02",
+  "2016-182": "fisicoquimica-05",
+  "2016-183": "fisicoquimica-08",
+  "2016-184": "fisicoquimica-09",
+  "2016-185": "fisicoquimica-07",
+  "2017-173": "fisicoquimica-11",
+  "2017-174": "fisicoquimica-02",
+  "2017-175": "fisicoquimica-09",
+  "2017-176": "fisicoquimica-06",
+  "2017-177": "fisicoquimica-11",
+  "2017-178": "fisicoquimica-10",
+  "2017-195": "fisicoquimica-11",
+  "2017-197": "fisicoquimica-09",
+  "2018-041": "fisicoquimica-04",
+  "2018-179": "fisicoquimica-08",
+  "2018-180": "fisicoquimica-05",
+  "2018-181": "fisicoquimica-06",
+  "2018-182": "fisicoquimica-04",
+  "2018-183": "fisicoquimica-02",
+  "2018-184": "fisicoquimica-08",
+  "2019-182": "fisicoquimica-05",
+  "2019-183": "fisicoquimica-09",
+  "2019-184": "fisicoquimica-10",
+  "2019-185": "fisicoquimica-05",
+  "2019-186": "fisicoquimica-07",
+  "2019-187": "fisicoquimica-06",
+  "2020-143": "fisicoquimica-04",
+  "2020-144": "fisicoquimica-05",
+  "2020-145": "fisicoquimica-03",
+  "2020-146": "fisicoquimica-08",
+  "2021-129": "fisicoquimica-03",
+  "2021-134": "fisicoquimica-11",
+  "2021-135": "fisicoquimica-09",
+  "2021-136": "fisicoquimica-04",
+  "2021-137": "fisicoquimica-05",
+  "2022-159": "fisicoquimica-12",
+  "2022-166": "fisicoquimica-06",
+  "2022-167": "fisicoquimica-06",
+  "2022-168": "fisicoquimica-08",
+  "2022-169": "fisicoquimica-01",
+  "2022-170": "fisicoquimica-05",
+  "2023-008": "fisicoquimica-05",
+  "2023-041": "fisicoquimica-09",
+  "2023-152": "fisicoquimica-07",
+  "2023-167": "fisicoquimica-01",
+  "2023-168": "fisicoquimica-08",
+  "2023-169": "fisicoquimica-11",
+  "2023-203": "fisicoquimica-06",
+  "2024-167": "fisicoquimica-08",
+  "2024-169": "fisicoquimica-06",
+  "2025-167": "fisicoquimica-06",
+  "2025-168": "fisicoquimica-08",
+  "2025-169": "fisicoquimica-05",
+  "2026-044": "fisicoquimica-11",
+  "2026-158": "fisicoquimica-12",
+  "2026-161": "fisicoquimica-08",
+  "2026-162": "fisicoquimica-11",
+  "2026-163": "fisicoquimica-11"
+ }
+}

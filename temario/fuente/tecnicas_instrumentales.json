@@ -1,0 +1,3523 @@
+{
+ "asig": "tecnicas_instrumentales",
+ "temas": [
+  {
+   "id": "tecnicas_instrumentales-01",
+   "nombre": "Errores de medida y validación del método analítico",
+   "resumen": "Abarca los tipos de error, el material volumétrico y los parámetros de validación: exactitud, precisión, robustez y límites. El FIR repite que la precisión se mide con el coeficiente de variación y la robustez, con pequeños cambios deliberados.",
+   "hechos": [
+    {
+     "texto": "El error aleatorio es impredecible y lo causan factores incontrolables del procedimiento de medida; afecta a la precisión.",
+     "preguntas": [
+      "2013-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los errores determinados o sistemáticos tienen un valor definido y una causa asignable, y producen un sesgo en los resultados de una serie de medidas.",
+     "preguntas": [
+      "2014-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error de paralaje es un error al leer el volumen de un líquido por no situar la vista a la altura del menisco.",
+     "preguntas": [
+      "2013-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los matraces volumétricos de clase A tienen menor tolerancia que los de clase B, es decir, son más exactos.",
+     "preguntas": [
+      "2013-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Validar un método analítico es demostrar que es aceptable para el uso que se propone.",
+     "preguntas": [
+      "2013-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La precisión de un método se evalúa con el coeficiente de variación (desviación estándar relativa) de una serie de réplicas.",
+     "preguntas": [
+      "2018-165",
+      "2025-154",
+      "2026-148",
+      "2026-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exactitud es la concordancia entre el valor medido y el valor real.",
+     "preguntas": [
+      "2023-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La robustez es la capacidad del método de no verse afectado por pequeños cambios deliberados de las condiciones de operación.",
+     "preguntas": [
+      "2017-157",
+      "2021-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite de detección es la concentración de analito que da una señal instrumental distinguible de la señal del blanco o de fondo.",
+     "preguntas": [
+      "2011-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite de cuantificación corresponde a la señal del blanco más 10 veces la desviación estándar del blanco.",
+     "preguntas": [
+      "2023-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite de detección se usa como parámetro para evaluar la sensibilidad de un método, entendida como su capacidad de detectar cantidades pequeñas.",
+     "preguntas": [
+      "2026-151"
+     ],
+     "nota": "En sentido estricto la sensibilidad es la pendiente de la recta de calibrado, y así la define el propio FIR en 2019 y 2022."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de error",
+     "puntos": [
+      "Sistemático o determinado: instrumental, del método o personal. Desplaza todos los resultados en el mismo sentido y se puede corregir.",
+      "Aleatorio o indeterminado: dispersa los datos de forma más o menos simétrica alrededor de la media y no se puede eliminar, solo reducir.",
+      "Bruto: ocasional y grande; produce valores atípicos.",
+      "Trampa FIR: una calibración incorrecta es un error sistemático, no aleatorio."
+     ]
+    },
+    {
+     "titulo": "Exactitud y precisión",
+     "puntos": [
+      "La exactitud se expresa con el error absoluto (valor medido menos valor verdadero) o el error relativo.",
+      "La precisión se expresa con la desviación estándar, la varianza o el coeficiente de variación.",
+      "CV (%) = 100 · s / media, donde s es la desviación estándar.",
+      "Un método puede ser muy preciso y poco exacto si tiene un sesgo constante.",
+      "Niveles de precisión: repetibilidad (mismas condiciones), precisión intermedia (mismo laboratorio, otro día, analista o equipo) y reproducibilidad (entre laboratorios)."
+     ]
+    },
+    {
+     "titulo": "Límites y selectividad",
+     "puntos": [
+      "Límite de detección: señal del blanco más 3 veces la desviación estándar del blanco. Límite de cuantificación: con 10 veces.",
+      "Con la relación señal/ruido, se aceptan 3 a 1 para detectar y 10 a 1 para cuantificar.",
+      "El intervalo lineal va desde el límite de cuantificación hasta el límite de linealidad.",
+      "La especificidad o selectividad es la capacidad de medir el analito en presencia de otros componentes."
+     ]
+    },
+    {
+     "titulo": "Material volumétrico",
+     "puntos": [
+      "La clase A tiene la menor tolerancia y se usa en análisis cuantitativo.",
+      "Se afora con la parte inferior del menisco tangente a la marca y los ojos a la misma altura.",
+      "Matraces aforados y pipetas aforadas son más exactos que probetas y vasos."
+     ]
+    },
+    {
+     "titulo": "Qué parámetro mide qué",
+     "puntos": [
+      "Precisión: coeficiente de variación.",
+      "Exactitud: error relativo o porcentaje de recuperación.",
+      "Sensibilidad: pendiente de la recta de calibrado.",
+      "Robustez: respuesta a cambios pequeños de pH, temperatura, flujo o composición de la fase móvil.",
+      "Trampa FIR: el error relativo informa de la exactitud, no de la precisión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH Q2(R2) sobre validación de procedimientos analíticos entró en vigor en la UE el 14 de junio de 2024, junto con la Q14 sobre desarrollo de procedimientos.",
+     "fuente": "EMA 2024 · ICH Q2(R2) Validation of analytical procedures",
+     "url": "https://www.ema.europa.eu/en/ich-q2r2-validation-analytical-procedures-scientific-guideline",
+     "anio": 2024
+    },
+    {
+     "texto": "La guía ICH M10, sobre validación de métodos bioanalíticos y análisis de muestras de estudio, se aplica en la UE desde el 21 de enero de 2023 y sustituyó a la guía previa de la EMA.",
+     "fuente": "EMA 2023 · ICH M10 on bioanalytical method validation",
+     "url": "https://www.ema.europa.eu/en/ich-m10-bioanalytical-method-validation",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Con qué parámetro se evalúa la precisión?",
+     "r": "Con el coeficiente de variación."
+    },
+    {
+     "p": "¿Qué es la exactitud?",
+     "r": "La concordancia entre el valor medido y el real."
+    },
+    {
+     "p": "¿Qué característica mide la resistencia a pequeños cambios deliberados?",
+     "r": "La robustez."
+    },
+    {
+     "p": "¿Qué error produce sesgo?",
+     "r": "El sistemático o determinado."
+    },
+    {
+     "p": "¿Cuántas desviaciones estándar del blanco se suman para el límite de cuantificación?",
+     "r": "10."
+    },
+    {
+     "p": "¿A qué medida afecta el error de paralaje?",
+     "r": "A la lectura del volumen de un líquido."
+    },
+    {
+     "p": "¿Qué matraz tiene menor tolerancia, el de clase A o el de clase B?",
+     "r": "El de clase A."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-02",
+   "nombre": "Calibración, señal/ruido y preparación de la muestra",
+   "resumen": "Abarca la curva de calibrado, la adición estándar, el patrón interno, la sensibilidad y la relación señal/ruido. El FIR pregunta cuándo se usa cada método de calibración y qué significa la pendiente de la recta.",
+   "hechos": [
+    {
+     "texto": "Las curvas de calibrado se construyen preparando patrones de concentración conocida de analito y midiendo la respuesta del procedimiento analítico a esos patrones.",
+     "preguntas": [
+      "2014-164",
+      "2026-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En espectrofotometría, la curva de calibrado relaciona la absorbancia con la concentración de patrones del fármaco y permite calcular la concentración de muestras desconocidas.",
+     "preguntas": [
+      "2026-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad de calibración es el cambio de la señal por cambio unitario de la concentración de analito: la pendiente de la recta de calibrado.",
+     "preguntas": [
+      "2012-046",
+      "2019-167",
+      "2022-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la recta S = 0,037 + 1,25 · [analito], el valor 1,25 es la pendiente, es decir, la sensibilidad de calibrado; 0,037 es la ordenada en el origen.",
+     "preguntas": [
+      "2026-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método del patrón interno compensa las fluctuaciones del instrumento y minimiza los errores instrumentales de la medida.",
+     "preguntas": [
+      "2009-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de adición estándar se recomienda en muestras complejas en las que es probable un efecto matriz importante, para minimizarlo.",
+     "preguntas": [
+      "2015-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el método de las adiciones estándar, la concentración de la muestra se obtiene de la abscisa en el origen: el punto en que la recta extrapolada corta el eje de concentraciones.",
+     "preguntas": [
+      "2026-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La calidad de un espectro se define por la relación entre la señal que contiene información (S) y el ruido (R).",
+     "preguntas": [
+      "2015-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aumentan la relación señal/ruido el promediado de señales, el filtrado digital con transformada de Fourier y el uso de amplificadores adecuados; los dispositivos de alta impedancia no sirven para ello.",
+     "preguntas": [
+      "2026-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los silicatos y otros materiales refractarios se disgregan por fusión con un fundente como el carbonato de sodio (Na2CO3).",
+     "preguntas": [
+      "2019-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Calibrado externo",
+     "puntos": [
+      "La señal de los patrones se ajusta por mínimos cuadrados a una recta: señal = ordenada en el origen + pendiente · concentración.",
+      "El blanco contiene todo menos el analito y corrige la señal de fondo.",
+      "La muestra debe caer dentro del intervalo lineal; no se debe extrapolar.",
+      "Supone que la matriz de la muestra no altera la respuesta respecto a los patrones."
+     ]
+    },
+    {
+     "titulo": "Adición estándar",
+     "puntos": [
+      "Se añaden cantidades crecientes y conocidas de analito a alícuotas iguales de la propia muestra.",
+      "Todas las medidas comparten la misma matriz, por lo que el efecto matriz es igual en todas.",
+      "La recta corta el eje de concentraciones en un valor negativo, cuyo valor absoluto es la concentración de analito en la disolución medida.",
+      "Trampa FIR: la adición estándar corrige la matriz; el patrón interno, las fluctuaciones instrumentales y las pérdidas de muestra."
+     ]
+    },
+    {
+     "titulo": "Patrón interno",
+     "puntos": [
+      "Es una sustancia distinta del analito que se añade en cantidad fija a muestras, patrones y blanco.",
+      "Se representa el cociente entre la señal del analito y la del patrón interno frente a la concentración de analito.",
+      "Debe parecerse al analito, no estar en la muestra y dar una señal separada.",
+      "Es muy útil en cromatografía de gases, donde el volumen inyectado es pequeño y variable."
+     ]
+    },
+    {
+     "titulo": "Sensibilidad",
+     "puntos": [
+      "Sensibilidad de calibración: pendiente de la recta. No tiene en cuenta la precisión.",
+      "Sensibilidad analítica: pendiente dividida por la desviación estándar de la señal a esa concentración.",
+      "Una pendiente mayor permite distinguir concentraciones más próximas."
+     ]
+    },
+    {
+     "titulo": "Señal y ruido",
+     "puntos": [
+      "La relación señal/ruido equivale a la media de la señal dividida por su desviación estándar.",
+      "Al promediar n barridos, la relación señal/ruido crece con la raíz cuadrada de n: con 16 barridos se multiplica por 4.",
+      "Tipos de ruido: térmico o de Johnson, de disparo, de parpadeo y ambiental.",
+      "Métodos de hardware: apantallamiento y toma de tierra, amplificadores diferenciales, filtros analógicos y modulación."
+     ]
+    },
+    {
+     "titulo": "Disolución de la muestra",
+     "puntos": [
+      "La digestión ácida usa HNO3, HCl o HClO4; el HF disuelve silicatos, pero es peligroso y ataca el vidrio.",
+      "La fusión con carbonato de sodio convierte los silicatos en formas solubles.",
+      "Los fundentes se usan solo cuando los ácidos fallan, porque añaden sales e impurezas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué representa la pendiente de la recta de calibrado?",
+     "r": "La sensibilidad del método."
+    },
+    {
+     "p": "¿Qué calibración corrige el efecto matriz?",
+     "r": "La adición estándar."
+    },
+    {
+     "p": "¿Qué método corrige las fluctuaciones instrumentales?",
+     "r": "El patrón interno."
+    },
+    {
+     "p": "¿De dónde sale la concentración en la adición estándar?",
+     "r": "De la abscisa en el origen."
+    },
+    {
+     "p": "¿Qué fundente disgrega los silicatos?",
+     "r": "El carbonato de sodio."
+    },
+    {
+     "p": "¿Qué define la calidad de un espectro?",
+     "r": "La relación señal/ruido."
+    },
+    {
+     "p": "¿Con qué se construye una curva de calibrado?",
+     "r": "Con patrones de concentración conocida."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-03",
+   "nombre": "Gravimetría, análisis térmico, Kjeldahl y Karl Fischer",
+   "resumen": "Abarca los métodos basados en pesada, los reactivos precipitantes, la calorimetría diferencial y dos valoraciones clásicas: nitrógeno por Kjeldahl y agua por Karl Fischer. El FIR pregunta emparejamientos método-analito y reactivo-metal.",
+   "hechos": [
+    {
+     "texto": "La gravimetría cuantifica la masa del analito a partir de su pesada, o de la de un producto de reacción estequiométrico o un derivado suyo.",
+     "preguntas": [
+      "2010-194",
+      "2011-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El crisol de Gooch es un medio de filtración que se usa en análisis gravimétrico.",
+     "preguntas": [
+      "2016-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El níquel (Ni2+) se determina por gravimetría precipitándolo con dimetilglioxima en medio ligeramente alcalino.",
+     "preguntas": [
+      "2017-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 8-hidroxiquinolina es un reactivo orgánico que precipita cationes metálicos en gravimetría.",
+     "preguntas": [
+      "2020-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La calorimetría diferencial de barrido (DSC) cuantifica los procesos que sufre una muestra al calentarla e indica si son endotérmicos o exotérmicos.",
+     "preguntas": [
+      "2016-126"
+     ],
+     "nota": "El enunciado la llama análisis térmico diferencial, pero son técnicas distintas: el DTA mide diferencia de temperatura y la DSC, flujo de calor."
+    },
+    {
+     "texto": "El método de Kjeldahl determina por volumetría el nitrógeno orgánico, como el de péptidos y proteínas.",
+     "preguntas": [
+      "2009-220",
+      "2018-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valoración de Karl Fischer determina el contenido en agua de una muestra.",
+     "preguntas": [
+      "2010-184",
+      "2020-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los valoradores automáticos de Karl Fischer pueden usar un método culombimétrico para medir el agua residual en muestras de distinta naturaleza.",
+     "preguntas": [
+      "2020-133"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gravimetría",
+     "puntos": [
+      "De precipitación: el analito se convierte en un sólido poco soluble que se filtra, lava, seca o calcina y pesa.",
+      "De volatilización: se mide la masa que se pierde o la del gas recogido, por ejemplo el agua o el CO2.",
+      "Factor gravimétrico: masa molar del analito dividida por la del compuesto pesado, con sus coeficientes estequiométricos.",
+      "Es un método absoluto, exacto y preciso, pero lento y difícil de automatizar.",
+      "Trampa FIR: es falso que sea rápida y fácil de automatizar."
+     ]
+    },
+    {
+     "titulo": "Calidad del precipitado",
+     "puntos": [
+      "Conviene una sobresaturación baja: disoluciones diluidas, en caliente, con adición lenta y agitación.",
+      "La digestión del precipitado en caliente aumenta el tamaño del cristal y lo purifica.",
+      "Coprecipitación: arrastre de impurezas por adsorción, inclusión, oclusión o atrapamiento mecánico.",
+      "La precipitación homogénea genera el reactivo en la propia disolución, por ejemplo OH- a partir de urea."
+     ]
+    },
+    {
+     "titulo": "Reactivos precipitantes orgánicos",
+     "puntos": [
+      "Dimetilglioxima: forma con Ni2+ un quelato rojo insoluble.",
+      "8-hidroxiquinolina (oxina): poco selectiva; precipita muchos cationes, como Mg2+ y Al3+, y se modula con el pH.",
+      "Tetrafenilborato de sodio: precipita K+ y NH4+.",
+      "Cupferrón: precipita, entre otros, Fe3+ en medio ácido."
+     ]
+    },
+    {
+     "titulo": "Métodos térmicos",
+     "puntos": [
+      "Termogravimetría (TGA): masa frente a temperatura. Detecta deshidratación y descomposición.",
+      "DTA: diferencia de temperatura entre muestra y referencia.",
+      "DSC: flujo de calor necesario para igualar muestra y referencia. Mide fusión, transición vítrea, polimorfismo y pureza.",
+      "La fusión es endotérmica; la cristalización, exotérmica."
+     ]
+    },
+    {
+     "titulo": "Método de Kjeldahl",
+     "puntos": [
+      "Digestión con H2SO4 concentrado y catalizador: el nitrógeno orgánico pasa a NH4+.",
+      "Se alcaliniza con NaOH y se destila el NH3, que se recoge en un ácido.",
+      "Se valora el amoniaco recogido o el exceso de ácido.",
+      "La proteína se calcula multiplicando el nitrógeno por 6,25, que supone un 16 % de nitrógeno."
+     ]
+    },
+    {
+     "titulo": "Valoración de Karl Fischer",
+     "puntos": [
+      "El yodo oxida al dióxido de azufre en presencia de una base y un alcohol, y consume agua: 1 mol de I2 por 1 mol de H2O.",
+      "Volumétrica: el yodo se añade con bureta. Culombimétrica: se genera en el ánodo y sirve para cantidades muy pequeñas de agua.",
+      "El punto final se detecta por vía electrométrica, al aparecer exceso de yodo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué determina el método de Kjeldahl?",
+     "r": "El nitrógeno orgánico."
+    },
+    {
+     "p": "¿Qué determina la valoración de Karl Fischer?",
+     "r": "El contenido en agua."
+    },
+    {
+     "p": "¿Qué reactivo precipita el níquel?",
+     "r": "La dimetilglioxima."
+    },
+    {
+     "p": "¿Para qué sirve un crisol de Gooch?",
+     "r": "Para filtrar en análisis gravimétrico."
+    },
+    {
+     "p": "¿Qué indica la DSC sobre un proceso térmico?",
+     "r": "Si es endotérmico o exotérmico, y lo cuantifica."
+    },
+    {
+     "p": "¿En qué se basa la gravimetría?",
+     "r": "En la pesada del analito o de un producto estequiométrico."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-04",
+   "nombre": "Volumetrías ácido-base y de precipitación",
+   "resumen": "Abarca los patrones primarios, los indicadores ácido-base, las gráficas de Gran y las argentometrías de Mohr, Volhard y Fajans. Lo más preguntado es el método de Volhard y qué indicador usa cada argentometría.",
+   "hechos": [
+    {
+     "texto": "El carbonato de sodio es un patrón primario para valorar ácidos; el hidróxido sódico y el potásico no lo son.",
+     "preguntas": [
+      "2009-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la valoración de una base fuerte con un ácido fuerte a 25 ºC, el pH en el punto de equivalencia es 7, porque lo determina la disociación del agua.",
+     "preguntas": [
+      "2014-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rojo de metilo es un indicador ácido-base con intervalo de viraje aproximado entre pH 4 y 6.",
+     "preguntas": [
+      "2017-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las gráficas de Gran localizan el punto final de una valoración a partir de medidas de pH o de potencial.",
+     "preguntas": [
+      "2016-168",
+      "2019-164",
+      "2025-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Mohr valora cloruro o bromuro con plata y usa como indicador el ion cromato, por ejemplo cromato de sodio.",
+     "preguntas": [
+      "2018-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el método de Volhard por retroceso se añade al cloruro un exceso conocido de nitrato de plata, y la Ag+ que no reacciona se valora con tiocianato.",
+     "preguntas": [
+      "2016-176",
+      "2017-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto final de Volhard se detecta por la aparición de un complejo rojo de tiocianato y Fe3+.",
+     "preguntas": [
+      "2018-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Fajans es una valoración de precipitación con un indicador de adsorción.",
+     "preguntas": [
+      "2020-132",
+      "2025-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrones y reactivos",
+     "puntos": [
+      "Un patrón primario debe ser puro, estable, no higroscópico, de masa molar alta y de reacción estequiométrica.",
+      "Para ácidos: carbonato de sodio o tris. Para bases: biftalato de potasio.",
+      "El NaOH absorbe agua y CO2 del aire, así que hay que estandarizarlo.",
+      "Punto de equivalencia: el teórico. Punto final: el que se observa. Su diferencia es el error de valoración."
+     ]
+    },
+    {
+     "titulo": "Curvas ácido-base",
+     "puntos": [
+      "Fuerte con fuerte: pH 7 en la equivalencia a 25 ºC.",
+      "Ácido débil con base fuerte: pH mayor de 7 en la equivalencia. Base débil con ácido fuerte: pH menor de 7.",
+      "En la semiequivalencia de un ácido débil, pH = pKa.",
+      "En la valoración de base fuerte con ácido fuerte, antes de la equivalencia manda el exceso de OH- y después, el de H+."
+     ]
+    },
+    {
+     "titulo": "Indicadores ácido-base",
+     "puntos": [
+      "Naranja de metilo: 3,1-4,4. Rojo de metilo: 4,2-6,3. Azul de bromotimol: 6,0-7,6. Fenolftaleína: 8,3-10,0.",
+      "El indicador vira aproximadamente en pH = pKa ± 1.",
+      "Se elige uno cuyo intervalo caiga dentro del salto de la curva."
+     ]
+    },
+    {
+     "titulo": "Gráficas de Gran",
+     "puntos": [
+      "Transforman los datos anteriores al punto de equivalencia en una recta.",
+      "La recta extrapolada corta el eje de volumen en el volumen de equivalencia.",
+      "Evitan medir cerca de la equivalencia, donde el electrodo es menos estable.",
+      "Trampa FIR: Gran sirve para el punto final, no para constantes, solubilidades ni exactitud."
+     ]
+    },
+    {
+     "titulo": "Argentometrías",
+     "puntos": [
+      "Mohr: precipita Ag2CrO4 rojo. Necesita pH neutro o algo alcalino, de 7 a 10 aproximadamente.",
+      "Volhard: necesita medio ácido, para que el Fe3+ no precipite como hidróxido. Sirve también para valorar plata directamente.",
+      "Fajans: la fluoresceína o la diclorofluoresceína, aniónicas, se adsorben sobre el precipitado cuando hay exceso de Ag+ y cambian de color.",
+      "En Volhard con cloruro hay que filtrar el AgCl o cubrirlo con nitrobenceno, porque es más soluble que el AgSCN.",
+      "Trampa FIR: en Volhard el indicador es Fe3+, no Fe2+, y lo que se valora con tiocianato es la plata."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué indicador usa el método de Mohr?",
+     "r": "El cromato."
+    },
+    {
+     "p": "¿Qué indicador usa el método de Volhard?",
+     "r": "El Fe3+, que forma un complejo rojo con el tiocianato."
+    },
+    {
+     "p": "¿Qué tipo de indicador usa el método de Fajans?",
+     "r": "Un indicador de adsorción."
+    },
+    {
+     "p": "¿Qué se valora con tiocianato en Volhard por retroceso?",
+     "r": "El exceso de Ag+."
+    },
+    {
+     "p": "¿Para qué sirven las gráficas de Gran?",
+     "r": "Para localizar el punto final de una valoración."
+    },
+    {
+     "p": "¿Qué patrón primario valora ácidos?",
+     "r": "El carbonato de sodio."
+    },
+    {
+     "p": "¿Qué pH hay en la equivalencia de fuerte con fuerte a 25 ºC?",
+     "r": "7."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-05",
+   "nombre": "Volumetrías de formación de complejos",
+   "resumen": "Abarca las valoraciones con EDTA, los indicadores metalocrómicos, las constantes condicionales y la dureza del agua. El FIR pregunta el papel del pH, qué indicador se usa y cómo funciona la valoración por desplazamiento.",
+   "hechos": [
+    {
+     "texto": "El EDTA es un ligando hexadentado: tiene seis posiciones de unión al metal.",
+     "preguntas": [
+      "2020-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las valoraciones con EDTA se hacen a pH básico para que predomine la especie Y4-, que es la que reacciona con el ion metálico y forma el complejo.",
+     "preguntas": [
+      "2025-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En medio alcalino se añade un agente complejante auxiliar que impide que el metal precipite como hidróxido.",
+     "preguntas": [
+      "2014-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las constantes de formación condicionales se usan en las volumetrías de formación de complejos.",
+     "preguntas": [
+      "2022-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante condicional K'' (pH y complejante auxiliar) es menor que K' (solo pH), porque el complejante auxiliar compite por el metal.",
+     "preguntas": [
+      "2021-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por complexometría se pueden determinar todos los metales menos litio, sodio y potasio.",
+     "preguntas": [
+      "2015-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dureza del agua se determina por valoración complexométrica con EDTA y negro de eriocromo T como indicador.",
+     "preguntas": [
+      "2016-178",
+      "2019-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El negro de eriocromo T es un indicador de las valoraciones de formación de complejos, adecuado para valorar Mg2+ con EDTA a pH 10.",
+     "preguntas": [
+      "2017-162",
+      "2018-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La murexida y el naranja de xilenol son también indicadores metalocrómicos de las volumetrías de formación de complejos.",
+     "preguntas": [
+      "2017-233",
+      "2024-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valoración por desplazamiento es una modalidad de las volumetrías de formación de complejos.",
+     "preguntas": [
+      "2023-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la valoración de Hg2+ por desplazamiento se añade un exceso del complejo Mg-EDTA: el mercurio, de complejo más estable (log K 21,7 frente a 8,79), libera Mg2+, que se valora con EDTA.",
+     "preguntas": [
+      "2024-155"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "EDTA",
+     "puntos": [
+      "Sus seis átomos dadores son cuatro oxígenos de grupos carboxilato y dos nitrógenos.",
+      "Forma complejos 1:1 con los cationes, sea cual sea su carga, lo que simplifica los cálculos.",
+      "La forma totalmente protonada es H6Y2+; la totalmente desprotonada, Y4-.",
+      "En el punto de equivalencia, el metal libre procede solo de la disociación del complejo.",
+      "Trampa FIR: los complejos metal-EDTA son menos estables a pH bajo, porque los H+ compiten por el EDTA."
+     ]
+    },
+    {
+     "titulo": "Constantes condicionales",
+     "puntos": [
+      "Constante absoluta: KF = [MY] / ([M] · [Y4-]).",
+      "K' = alfa(Y4-) · KF, donde alfa es la fracción de EDTA como Y4-. Depende del pH.",
+      "K'' = alfa(M) · alfa(Y4-) · KF, que incluye también el complejante auxiliar.",
+      "Como las fracciones son menores que 1, KF es mayor que K' y K' es mayor que K''."
+     ]
+    },
+    {
+     "titulo": "Complejantes auxiliares y selectividad",
+     "puntos": [
+      "El amoniaco, el tartrato o el citrato mantienen el metal en disolución a pH alto.",
+      "Los agentes enmascarantes, como el cianuro para Zn2+, Cd2+ o Ni2+, impiden que un metal reaccione con el EDTA.",
+      "El pH da selectividad: Fe3+ se valora en medio ácido, mientras que Ca2+ y Mg2+ necesitan medio básico."
+     ]
+    },
+    {
+     "titulo": "Indicadores metalocrómicos",
+     "puntos": [
+      "Son ligandos coloreados que forman con el metal un complejo de otro color, menos estable que el de EDTA.",
+      "Negro de eriocromo T: libre es azul a pH 10 y unido al metal, rojo vino.",
+      "La murexida se usa para Ca2+ en medio muy básico, y también para Ni2+ y Cu2+.",
+      "Otros: calmagita, naranja de xilenol (en medio ácido) y azul de metiltimol."
+     ]
+    },
+    {
+     "titulo": "Modalidades de valoración",
+     "puntos": [
+      "Directa: el metal se valora con EDTA.",
+      "Por retroceso: exceso de EDTA, que se valora con otro metal. Sirve si el metal reacciona despacio, precipita o bloquea el indicador.",
+      "Por desplazamiento: exceso de Mg-EDTA; se valora el Mg2+ liberado. Sirve si no hay buen indicador para el metal.",
+      "Indirecta: para aniones como el sulfato, que se precipita con Ba2+."
+     ]
+    },
+    {
+     "titulo": "Dureza del agua",
+     "puntos": [
+      "Es la suma de Ca2+ y Mg2+, y se expresa en mg/L de CaCO3.",
+      "A pH 10, con tampón amoniacal, se valoran juntos Ca2+ y Mg2+.",
+      "A pH 12 o más, el Mg2+ precipita como hidróxido y se valora solo el Ca2+."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de ligando es el EDTA?",
+     "r": "Hexadentado."
+    },
+    {
+     "p": "¿Qué especie del EDTA reacciona con el metal?",
+     "r": "La Y4-, que predomina a pH básico."
+    },
+    {
+     "p": "¿Qué indicador se usa para la dureza del agua?",
+     "r": "El negro de eriocromo T."
+    },
+    {
+     "p": "¿Para qué sirve el complejante auxiliar?",
+     "r": "Para evitar que el metal precipite como hidróxido."
+    },
+    {
+     "p": "¿Qué metales no se determinan por complexometría?",
+     "r": "Litio, sodio y potasio."
+    },
+    {
+     "p": "¿Qué se valora al final en la valoración por desplazamiento?",
+     "r": "El Mg2+ liberado."
+    },
+    {
+     "p": "¿Cuál es menor, K' o K''?",
+     "r": "K''."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-06",
+   "nombre": "Volumetrías de óxido-reducción",
+   "resumen": "Abarca las valoraciones con permanganato, dicromato, cerio y yodo, sus patrones, indicadores y tratamientos previos. El núcleo de las preguntas es el sistema yodo-tiosulfato-almidón.",
+   "hechos": [
+    {
+     "texto": "El tiosulfato de sodio (Na2S2O3) es un reactivo de las volumetrías redox.",
+     "preguntas": [
+      "2009-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las yodometrías, el yodo que se forma al reaccionar el analito con yoduro potásico se valora con tiosulfato de sodio.",
+     "preguntas": [
+      "2016-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El almidón es el indicador específico de las valoraciones redox en las que interviene el yodo.",
+     "preguntas": [
+      "2014-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al valorar yodo con tiosulfato, el almidón se añade justo antes del punto de equivalencia, no al inicio.",
+     "preguntas": [
+      "2016-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina C se valora por retroceso: el yodato con yoduro genera triyoduro en exceso, y el que no reacciona se valora con tiosulfato de sodio.",
+     "preguntas": [
+      "2020-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En yodimetría con triyoduro como valorante, este reactivo se estandariza con tiosulfato de sodio anhidro.",
+     "preguntas": [
+      "2023-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxalato de sodio es el patrón primario para estandarizar el permanganato de potasio.",
+     "preguntas": [
+      "2022-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento previo con oxidantes o reductores transforma el analito en un estado de oxidación adecuado para valorarlo.",
+     "preguntas": [
+      "2015-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reductor de Jones está formado por zinc amalgamado.",
+     "preguntas": [
+      "2022-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial normal del indicador redox debe ser aproximadamente igual al potencial del punto de equivalencia de la valoración.",
+     "preguntas": [
+      "2021-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ferroína es el indicador apropiado en las valoraciones con Ce4+.",
+     "preguntas": [
+      "2025-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial normal de la pareja Fe3+/Fe2+ es el potencial medido cuando se ha añadido la mitad del volumen de equivalencia.",
+     "preguntas": [
+      "2018-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al valorar Fe(II) con dicromato, el punto final se detecta con una pila formada por un electrodo indicador de platino y uno de referencia.",
+     "preguntas": [
+      "2022-155"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Yodimetría y yodometría",
+     "puntos": [
+      "Yodimetría (directa): el I2 o I3- valora un reductor, como la vitamina C, el sulfito o el H2S.",
+      "Yodometría (indirecta): el analito oxidante libera I2 a partir de un exceso de yoduro, y el I2 se valora con tiosulfato.",
+      "Reacción clave: I2 + 2 S2O3 2- da 2 I- + S4O6 2- (tetrationato).",
+      "El almidón forma con el yodo un complejo azul oscuro.",
+      "Trampa FIR: si el almidón se añade con mucho yodo presente, el complejo se disocia mal y el punto final se retrasa."
+     ]
+    },
+    {
+     "titulo": "Permanganato",
+     "puntos": [
+      "En medio ácido, MnO4- se reduce a Mn2+ y capta 5 electrones. Es autoindicador: el exceso tiñe de rosa.",
+      "No es patrón primario. Se estandariza con oxalato de sodio, en medio sulfúrico y en caliente.",
+      "Con agua oxigenada en medio ácido, 2 mol de permanganato reaccionan con 5 mol de H2O2."
+     ]
+    },
+    {
+     "titulo": "Dicromato y cerio",
+     "puntos": [
+      "El dicromato de potasio es patrón primario y estable. Se reduce a Cr3+ y capta 6 electrones por ion.",
+      "El Ce4+ se reduce a Ce3+ con 1 electrón, es un oxidante fuerte y se usa en medio ácido.",
+      "La ferroína, complejo de Fe(II) con fenantrolina, pasa de rojo a azul pálido al oxidarse."
+     ]
+    },
+    {
+     "titulo": "Pretratamiento del analito",
+     "puntos": [
+      "Reductores: zinc amalgamado (Jones) y plata con HCl (Walden).",
+      "Oxidantes: bismutato de sodio, peroxodisulfato y peróxido de hidrógeno.",
+      "El exceso de reactivo previo debe poder eliminarse antes de valorar."
+     ]
+    },
+    {
+     "titulo": "Curva y punto final",
+     "puntos": [
+      "En la semiequivalencia, las concentraciones de las dos formas del analito son iguales y el potencial es el normal de la pareja del analito.",
+      "Si las dos semirreacciones intercambian los mismos electrones, el potencial de equivalencia es la media de los dos potenciales normales.",
+      "A volumen doble del de equivalencia, el potencial es el normal de la pareja del valorante.",
+      "El platino es inerte: solo conduce los electrones, y por eso sirve de electrodo indicador."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué indicador detecta el yodo?",
+     "r": "El almidón."
+    },
+    {
+     "p": "¿Cuándo se añade el almidón al valorar yodo con tiosulfato?",
+     "r": "Justo antes del punto de equivalencia."
+    },
+    {
+     "p": "¿Con qué se estandariza el permanganato?",
+     "r": "Con oxalato de sodio."
+    },
+    {
+     "p": "¿Qué contiene el reductor de Jones?",
+     "r": "Zinc amalgamado."
+    },
+    {
+     "p": "¿Qué indicador se usa con Ce4+?",
+     "r": "La ferroína."
+    },
+    {
+     "p": "¿A qué volumen se lee el potencial normal del Fe3+/Fe2+?",
+     "r": "A la mitad del volumen de equivalencia."
+    },
+    {
+     "p": "¿Con qué se valora el yodo en una yodometría?",
+     "r": "Con tiosulfato de sodio."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-07",
+   "nombre": "Técnicas electroanalíticas: potenciometría, culombimetría y polarografía",
+   "resumen": "Abarca los electrodos de vidrio y selectivos de iones, sus errores, y las técnicas en que pasa corriente. El FIR insiste en el error alcalino, el tipo de membrana y la dependencia con el logaritmo de la actividad.",
+   "hechos": [
+    {
+     "texto": "El electrodo de fluoruro de lantano (LaF3), para determinar fluoruros, tiene una membrana sólida cristalina.",
+     "preguntas": [
+      "2010-188",
+      "2023-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo selectivo a protones, usado para medir el pH, tiene una membrana de vidrio.",
+     "preguntas": [
+      "2019-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de vidrio responde a la actividad de los hidrogeniones, no a su concentración, y necesita calibrarse con tampones patrón.",
+     "preguntas": [
+      "2016-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los iones calcio en suero se determinan con electrodos selectivos de membrana líquida.",
+     "preguntas": [
+      "2011-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de membrana de un electrodo selectivo es directamente proporcional al logaritmo de la actividad del ion.",
+     "preguntas": [
+      "2018-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de superficie es el que varía con el logaritmo de la actividad del analito; los de asimetría y de unión líquida, no.",
+     "preguntas": [
+      "2021-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error alcalino del electrodo de vidrio se debe a que la membrana responde a otros cationes, como el Na+, además del ion hidrógeno.",
+     "preguntas": [
+      "2014-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por el error alcalino, a pH mayor de 12 el pH medido es siempre menor que el real.",
+     "preguntas": [
+      "2020-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos electrodos de vidrio se elige el de menor coeficiente de selectividad potenciométrico frente al interferente: con Na+, el de 10-3 da menos error que el de 10-1.",
+     "preguntas": [
+      "2025-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de hidrógeno es un electrodo de gas en el que el platino es inerte y actúa como conductor eléctrico.",
+     "preguntas": [
+      "2011-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La culombimetría permite cuantificar los moles de analito mediante la ley de Faraday de la electrolisis.",
+     "preguntas": [
+      "2024-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la electrolisis a potencial controlado se usan tres electrodos, y la corriente pasa entre el de trabajo y el auxiliar.",
+     "preguntas": [
+      "2016-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Jaroslav Heyrovský desarrolló la polarografía.",
+     "preguntas": [
+      "2016-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Potenciometría",
+     "puntos": [
+      "Mide una diferencia de potencial entre un electrodo indicador y uno de referencia, con corriente prácticamente nula.",
+      "Referencias habituales: plata/cloruro de plata y calomelanos (Hg/Hg2Cl2).",
+      "La ecuación de Nernst da una pendiente de unos 59 mV dividido por la carga del ion, a 25 ºC. Un catión monovalente cambia 59 mV por década.",
+      "El potencial normal del electrodo de hidrógeno es, por convenio, 0 V."
+     ]
+    },
+    {
+     "titulo": "Tipos de membrana selectiva",
+     "puntos": [
+      "Vidrio: H+ y, según la composición, Na+.",
+      "Sólida cristalina: LaF3 dopado con europio para F-; sales de plata para haluros y sulfuro.",
+      "Líquida: con intercambiador iónico (Ca2+) o con ionóforo neutro (K+ con valinomicina).",
+      "Sensores de gases: una membrana permeable separa la muestra de un electrodo de pH, como en los de CO2 o NH3."
+     ]
+    },
+    {
+     "titulo": "Errores del electrodo de vidrio",
+     "puntos": [
+      "Error alcalino: a pH muy alto lee de menos, porque Na+ se cuenta como H+.",
+      "Error ácido: a pH muy bajo, menor de 0,5, tiende a leer de más.",
+      "También influyen la deshidratación de la membrana, la temperatura y la exactitud de los tampones.",
+      "Trampa FIR: el error alcalino lo causan cationes, no aniones ni OH-."
+     ]
+    },
+    {
+     "titulo": "Coeficiente de selectividad",
+     "puntos": [
+      "Compara la respuesta del electrodo al ion interferente con la respuesta al analito.",
+      "Cuanto menor es, más selectivo es el electrodo.",
+      "Un coeficiente de 10-3 significa que el interferente cuenta mil veces menos que el analito a igual actividad y carga."
+     ]
+    },
+    {
+     "titulo": "Culombimetría y electrogravimetría",
+     "puntos": [
+      "Ley de Faraday: moles = Q / (n · F), con F = 96.485 C/mol de electrones.",
+      "A corriente constante, Q = I · t. A potencial controlado, Q es la integral de la corriente.",
+      "No necesita patrones del analito, pero exige una eficiencia de corriente del 100 %.",
+      "El tercer electrodo evita que pase corriente por el de referencia y altere su potencial."
+     ]
+    },
+    {
+     "titulo": "Voltamperometría y polarografía",
+     "puntos": [
+      "Mide la corriente en función del potencial aplicado.",
+      "La polarografía usa un electrodo de gotas de mercurio. Heyrovský recibió por ella el Nobel de Química de 1959.",
+      "La corriente límite es proporcional a la concentración; el potencial de semionda identifica la especie.",
+      "Amperometría: corriente a potencial fijo. Conductimetría: conductividad de la disolución."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué membrana tiene el electrodo de fluoruro?",
+     "r": "Sólida cristalina, de LaF3."
+    },
+    {
+     "p": "¿Cómo es el pH medido cuando hay error alcalino?",
+     "r": "Menor que el real."
+    },
+    {
+     "p": "¿Qué electrodo se usa para el calcio en suero?",
+     "r": "El selectivo de membrana líquida."
+    },
+    {
+     "p": "¿Qué técnica se basa en la ley de Faraday?",
+     "r": "La culombimetría."
+    },
+    {
+     "p": "¿Entre qué electrodos pasa la corriente a potencial controlado?",
+     "r": "Entre el de trabajo y el auxiliar."
+    },
+    {
+     "p": "¿Quién desarrolló la polarografía?",
+     "r": "Jaroslav Heyrovský."
+    },
+    {
+     "p": "¿A qué responde el electrodo de vidrio, actividad o concentración?",
+     "r": "A la actividad de los H+."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-08",
+   "nombre": "Componentes de los instrumentos ópticos",
+   "resumen": "Abarca las fuentes, los monocromadores, los detectores y la radiación parásita de los espectrofotómetros. El FIR pregunta sobre todo cómo funciona el fotomultiplicador y qué mejora la resolución de una red de difracción.",
+   "hechos": [
+    {
+     "texto": "El monocromador selecciona la longitud de onda utilizada en el equipo.",
+     "preguntas": [
+      "2010-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El poder de resolución de un monocromador de red de difracción aumenta al incrementar el número de líneas talladas por milímetro.",
+     "preguntas": [
+      "2019-177",
+      "2025-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tubo fotomultiplicador tiene un cátodo fotosensible, que emite electrones, y una serie de dínodos que los multiplican en cascada.",
+     "preguntas": [
+      "2013-172",
+      "2009-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el fotomultiplicador, cada dínodo está a un potencial menos negativo que el anterior, lo que acelera los electrones hacia el siguiente.",
+     "preguntas": [
+      "2009-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectrofotómetro UV-visible multicanal usa como detector una serie de diodos (diode array).",
+     "preguntas": [
+      "2009-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los termopares son detectores de radiación infrarroja basados en la temperatura.",
+     "preguntas": [
+      "2016-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación parásita es la que procede de reflexiones y dispersiones y llega al detector sin haber pasado por la muestra.",
+     "preguntas": [
+      "2026-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación parásita hace que la transmitancia medida sea mayor que la real y causa un error negativo en la absorbancia.",
+     "preguntas": [
+      "2019-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el espectrofotómetro de absorción molecular UV-visible de haz doble, la radiación se reparte entre la cubeta de referencia y la de la muestra.",
+     "preguntas": [
+      "2025-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuentes de radiación",
+     "puntos": [
+      "Ultravioleta: lámpara de deuterio. Visible: lámpara de wolframio o halógena. Ambas zonas: arco de xenón.",
+      "Infrarrojo: Globar (carburo de silicio) y emisor de Nernst.",
+      "Absorción atómica: lámpara de cátodo hueco, que es una fuente de líneas."
+     ]
+    },
+    {
+     "titulo": "Selectores de longitud de onda",
+     "puntos": [
+      "Filtros de absorción y de interferencia: sencillos, para longitudes de onda fijas.",
+      "Monocromador: rendija de entrada, colimador, elemento dispersante, elemento de enfoque y rendija de salida.",
+      "El elemento dispersante puede ser una red de difracción o un prisma.",
+      "Resolución de la red: R = n · N, donde n es el orden de difracción y N, el número de líneas iluminadas.",
+      "Trampa FIR: abrir las rendijas da más señal, pero empeora la resolución."
+     ]
+    },
+    {
+     "titulo": "Detectores de fotones",
+     "puntos": [
+      "Fototubo: cátodo fotoemisor y ánodo, sin multiplicación interna.",
+      "Fotomultiplicador: muy sensible en UV-visible y de respuesta rápida. Se daña con luz intensa.",
+      "Su ruido principal es la corriente oscura, de origen térmico; se reduce enfriando el tubo.",
+      "Fotodiodo de silicio: unión pn polarizada inversamente. En serie, registra todo el espectro a la vez.",
+      "Los dispositivos de carga acoplada (CCD) son detectores multicanal bidimensionales."
+     ]
+    },
+    {
+     "titulo": "Detectores térmicos",
+     "puntos": [
+      "Miden el calor que produce la radiación infrarroja, cuyos fotones tienen poca energía para arrancar electrones.",
+      "Tipos: termopar, bolómetro y piroeléctrico.",
+      "El termopar genera un voltaje que depende de la diferencia de temperatura entre dos uniones de metales distintos."
+     ]
+    },
+    {
+     "titulo": "Haz sencillo y haz doble",
+     "puntos": [
+      "Haz sencillo: se mide primero el blanco y luego la muestra; exige una fuente estable.",
+      "Haz doble: compara muestra y referencia casi a la vez, y corrige las variaciones de la fuente y del detector.",
+      "En absorción, fuente, muestra y detector están alineados. En fluorescencia, el detector se coloca a 90 grados."
+     ]
+    },
+    {
+     "titulo": "Radiación parásita",
+     "puntos": [
+      "Procede de reflexiones y dispersiones en rendijas, redes, lentes y paredes.",
+      "Su efecto es mayor a absorbancias altas, cuando llega poca luz de la muestra.",
+      "Causa una desviación negativa de la ley de Beer."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Para qué sirve el monocromador?",
+     "r": "Para seleccionar la longitud de onda."
+    },
+    {
+     "p": "¿Cómo aumenta la resolución de una red de difracción?",
+     "r": "Con más líneas por milímetro."
+    },
+    {
+     "p": "¿Qué emite electrones en un fotomultiplicador?",
+     "r": "El cátodo fotosensible."
+    },
+    {
+     "p": "¿Qué detector usa un equipo UV-visible multicanal?",
+     "r": "Una serie de diodos."
+    },
+    {
+     "p": "¿Qué radiación detecta un termopar?",
+     "r": "La infrarroja."
+    },
+    {
+     "p": "¿Qué error causa la radiación parásita?",
+     "r": "Transmitancia mayor y absorbancia menor que las reales."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-09",
+   "nombre": "Absorción molecular ultravioleta-visible y ley de Beer",
+   "resumen": "Abarca la absorbancia, la ley de Beer y sus desviaciones, los cromóforos y las valoraciones fotométricas. El FIR pregunta definiciones, unidades y los efectos batocrómico e hipercrómico.",
+   "hechos": [
+    {
+     "texto": "La absorbancia es el logaritmo negativo de la transmitancia (A = -log T), no su inversa, y es adimensional.",
+     "preguntas": [
+      "2010-186",
+      "2020-139",
+      "2009-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorbancia es directamente proporcional al paso óptico y a la concentración, y la absortividad depende de la longitud de onda.",
+     "preguntas": [
+      "2020-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente ε es la absortividad molar y se expresa en L · mol-1 · cm-1.",
+     "preguntas": [
+      "2016-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorbancia total de una disolución a una longitud de onda es la suma de las absorbancias de sus componentes.",
+     "preguntas": [
+      "2023-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorción molecular en el UV-visible estudia cambios de energía electrónica de las moléculas, acompañados de transiciones vibracionales y rotacionales.",
+     "preguntas": [
+      "2011-197",
+      "2017-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espectroscopia de absorción mide la luz absorbida en función de la longitud de onda; el espectro de emisión representa la potencia relativa emitida frente a la longitud de onda o la frecuencia.",
+     "preguntas": [
+      "2012-045",
+      "2011-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con radiación no monocromática, la ley de Beer se desvía de la linealidad porque la absortividad molar es distinta para cada longitud de onda.",
+     "preguntas": [
+      "2014-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conjugar cromóforos, como al pasar de C=C a C=C-C=C, produce un desplazamiento batocrómico y un efecto hipercrómico.",
+     "preguntas": [
+      "2018-178",
+      "2021-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desplazamiento del máximo a longitudes de onda menores, como el que se observó en un compuesto al pasar de etanol a agua, es un efecto hipsocrómico.",
+     "preguntas": [
+      "2024-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre las transiciones con banda en el visible, las de campo ligando (d-d) tienen las absortividades molares más pequeñas.",
+     "preguntas": [
+      "2023-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si en una valoración fotométrica solo absorbe el valorante, la absorbancia es constante hasta el punto de equivalencia y crece después.",
+     "preguntas": [
+      "2022-162",
+      "2024-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la valoración fotométrica de Cu2+ con EDTA, medida a la longitud de onda del complejo Cu-EDTA, la especie absorbente es el producto de la reacción.",
+     "preguntas": [
+      "2025-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ley de Lambert-Beer",
+     "puntos": [
+      "A = ε · b · c, con b en cm y c en mol/L.",
+      "T = P/P0. Si A = 1, pasa el 10 % de la luz; si A = 2, el 1 %.",
+      "La proporcionalidad lineal es con la absorbancia, no con la transmitancia.",
+      "Trampa FIR: la absorbancia no tiene unidades; la absortividad molar, sí."
+     ]
+    },
+    {
+     "titulo": "Desviaciones de la ley de Beer",
+     "puntos": [
+      "Reales: aparecen a concentraciones altas, por encima de 0,01 M, por interacciones entre moléculas y cambios del índice de refracción.",
+      "Químicas: el analito se asocia, se disocia o reacciona; por ejemplo, un indicador ácido-base.",
+      "Instrumentales: radiación policromática, radiación parásita y cubetas desiguales.",
+      "Conviene medir en el máximo de absorción, donde la absortividad cambia poco con la longitud de onda."
+     ]
+    },
+    {
+     "titulo": "Transiciones electrónicas",
+     "puntos": [
+      "Sigma a sigma*: ultravioleta de vacío. n a sigma*: por debajo de unos 250 nm.",
+      "pi a pi*: absortividad alta, de 1.000 a más de 10.000. n a pi*: baja, de 10 a 100.",
+      "Las transiciones d-d de iones metálicos son débiles; las de transferencia de carga, muy intensas."
+     ]
+    },
+    {
+     "titulo": "Desplazamientos y efectos",
+     "puntos": [
+      "Batocrómico: hacia longitudes de onda mayores (rojo). Hipsocrómico: hacia menores (azul).",
+      "Hipercrómico: aumenta la intensidad. Hipocrómico: disminuye.",
+      "Al subir la polaridad del disolvente, las bandas n a pi* suelen desplazarse al azul y las pi a pi*, al rojo.",
+      "Un auxocromo (-OH, -NH2) modifica la absorción del cromóforo al que se une."
+     ]
+    },
+    {
+     "titulo": "Punto isosbéstico y mezclas",
+     "puntos": [
+      "En el punto isosbéstico, dos especies en equilibrio tienen la misma absortividad molar.",
+      "Allí la absorbancia depende solo de la concentración total, aunque cambie la proporción entre ambas.",
+      "Una mezcla de dos absorbentes se resuelve midiendo a dos longitudes de onda, porque las absorbancias se suman."
+     ]
+    },
+    {
+     "titulo": "Valoraciones fotométricas",
+     "puntos": [
+      "Se representa la absorbancia corregida por dilución frente al volumen de valorante; el punto final es el corte de dos rectas.",
+      "Solo absorbe el valorante: plana y luego sube.",
+      "Solo absorbe el producto: sube y luego queda plana.",
+      "Solo absorbe el analito: baja y luego queda plana."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación hay entre absorbancia y transmitancia?",
+     "r": "A = -log T."
+    },
+    {
+     "p": "¿Qué unidades tiene la absorbancia?",
+     "r": "Ninguna; es adimensional."
+    },
+    {
+     "p": "¿Qué unidades tiene la absortividad molar?",
+     "r": "L · mol-1 · cm-1."
+    },
+    {
+     "p": "¿Qué efecto produce la conjugación de cromóforos?",
+     "r": "Batocrómico e hipercrómico."
+    },
+    {
+     "p": "¿Cómo se llama el desplazamiento a menor longitud de onda?",
+     "r": "Hipsocrómico."
+    },
+    {
+     "p": "¿Cuándo sube la absorbancia si solo absorbe el valorante?",
+     "r": "Después del punto de equivalencia."
+    },
+    {
+     "p": "¿Qué transiciones visibles tienen menor absortividad?",
+     "r": "Las de campo ligando."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-10",
+   "nombre": "Fluorescencia y fosforescencia molecular",
+   "resumen": "Abarca los procesos de desactivación del estado excitado y los factores que cambian la intensidad de fluorescencia. Lo más preguntado es el efecto de la temperatura, el oxígeno, la viscosidad y los disolventes halogenados.",
+   "hechos": [
+    {
+     "texto": "En la fluorescencia, las moléculas llegan al estado excitado con la energía de fotones UV o visibles.",
+     "preguntas": [
+      "2021-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluorescencia es una transición radiante en la que se emite un fotón sin cambio de multiplicidad.",
+     "preguntas": [
+      "2023-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro de fluorescencia representa la intensidad emitida en función de la longitud de onda, con la longitud de onda de excitación fija.",
+     "preguntas": [
+      "2012-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rendimiento cuántico de fluorescencia es el número de fotones emitidos dividido por el de fotones absorbidos.",
+     "preguntas": [
+      "2016-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforescencia pierde energía por vía radiante; la conversión interna, la externa y el cruce entre sistemas son procesos no radiantes.",
+     "preguntas": [
+      "2018-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el cruce entre sistemas se invierte el espín del electrón excitado y cambia la multiplicidad de la molécula.",
+     "preguntas": [
+      "2020-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluorescencia disminuye al subir la temperatura y en presencia de oxígeno disuelto.",
+     "preguntas": [
+      "2019-172",
+      "2017-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluorescencia aumenta al bajar la temperatura, al eliminar el oxígeno disuelto y con disolventes viscosos.",
+     "preguntas": [
+      "2021-140",
+      "2020-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los disolventes halogenados, como el diclorometano, reducen la fluorescencia porque aumentan la probabilidad de cruce entre sistemas.",
+     "preguntas": [
+      "2022-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una estructura aromática y rígida da más fluorescencia: el fluoreno es más fluorescente que el bifenilo.",
+     "preguntas": [
+      "2024-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagrama de Jablonski",
+     "puntos": [
+      "La absorción lleva de S0 a un estado singlete excitado, S1 o S2.",
+      "Relajación vibracional: pérdida rápida de energía dentro de un estado electrónico.",
+      "Conversión interna: paso entre estados de igual multiplicidad sin emitir luz.",
+      "Cruce entre sistemas: paso de S1 a T1 (triplete), con inversión del espín.",
+      "Conversión externa: cesión de energía al disolvente o a otros solutos, por colisión."
+     ]
+    },
+    {
+     "titulo": "Fluorescencia y fosforescencia",
+     "puntos": [
+      "Fluorescencia: de S1 a S0, entre estados singlete; dura de 10-9 a 10-6 s.",
+      "Fosforescencia: de T1 a S0; dura de milisegundos a segundos y requiere cambio de espín.",
+      "La fosforescencia aparece a longitudes de onda mayores que la fluorescencia, porque T1 tiene menos energía que S1.",
+      "Desplazamiento de Stokes: la emisión ocurre a longitud de onda mayor que la excitación.",
+      "Trampa FIR: la fluorescencia no cambia la multiplicidad; la fosforescencia, sí."
+     ]
+    },
+    {
+     "titulo": "Factores del medio",
+     "puntos": [
+      "Temperatura alta y viscosidad baja: más colisiones, más conversión externa y menos fluorescencia.",
+      "El oxígeno disuelto es paramagnético y desactiva el estado excitado; se elimina burbujeando nitrógeno.",
+      "Átomos pesados (Br, I o disolventes halogenados): favorecen el paso a triplete.",
+      "El pH cambia la fluorescencia de los compuestos con grupos ácidos o básicos, como la anilina."
+     ]
+    },
+    {
+     "titulo": "Estructura química",
+     "puntos": [
+      "Fluorecen sobre todo los compuestos aromáticos y los muy conjugados.",
+      "La rigidez reduce la desactivación no radiante: el puente CH2 del fluoreno bloquea el giro entre sus dos anillos.",
+      "Los grupos dadores de electrones, como -NH2 y -OH, suelen aumentarla; -COOH y -NO2 suelen reducirla.",
+      "La unión a un metal, que da rigidez, puede volver fluorescente a un ligando como la 8-hidroxiquinolina."
+     ]
+    },
+    {
+     "titulo": "Medida cuantitativa",
+     "puntos": [
+      "A concentraciones bajas, la intensidad es proporcional a la concentración y a la potencia de la fuente.",
+      "A concentraciones altas hay autoabsorción y autoapagado, y se pierde la linealidad.",
+      "El detector se coloca a 90 grados del haz de excitación.",
+      "Suele ser entre 10 y 1.000 veces más sensible que la absorción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cambia la multiplicidad en la fluorescencia?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué efecto tiene el oxígeno disuelto?",
+     "r": "Reduce la fluorescencia."
+    },
+    {
+     "p": "¿Qué efecto tiene subir la temperatura?",
+     "r": "Reduce la fluorescencia."
+    },
+    {
+     "p": "¿Qué es el rendimiento cuántico?",
+     "r": "Fotones emitidos divididos por fotones absorbidos."
+    },
+    {
+     "p": "¿En qué proceso no radiante se invierte el espín?",
+     "r": "En el cruce entre sistemas."
+    },
+    {
+     "p": "¿Por qué el diclorometano reduce la fluorescencia?",
+     "r": "Porque favorece el cruce entre sistemas."
+    },
+    {
+     "p": "¿Qué es más fluorescente, el bifenilo o el fluoreno?",
+     "r": "El fluoreno, por su rigidez."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-11",
+   "nombre": "Espectroscopia infrarroja y Raman",
+   "resumen": "Abarca las vibraciones moleculares, las bandas características, los equipos de transformada de Fourier y la dispersión Raman. El FIR pregunta qué mide el infrarrojo, qué moléculas no absorben y cómo influye la constante de fuerza.",
+   "hechos": [
+    {
+     "texto": "La absorción en el infrarrojo provoca cambios vibracionales y rotacionales: estudia los modos de tensión y de flexión de los enlaces de una molécula.",
+     "preguntas": [
+      "2010-187",
+      "2011-196",
+      "2024-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de onda de la vibración de un grupo diatómico aumenta al aumentar la constante de fuerza del enlace.",
+     "preguntas": [
+      "2023-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro infrarrojo distingue C-C de C=C porque las constantes de fuerza de los dos enlaces son diferentes; las masas reducidas son iguales.",
+     "preguntas": [
+      "2019-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro infrarrojo es la huella dactilar de una sustancia, por lo que es muy útil en análisis cualitativo; así se identifican fármacos como la tolbutamida.",
+     "preguntas": [
+      "2017-171",
+      "2024-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una banda intensa cerca de 1.700 cm-1, como en la procaína, indica un grupo carbonilo.",
+     "preguntas": [
+      "2014-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sólidos se pueden analizar en el infrarrojo en discos de KBr comprimido.",
+     "preguntas": [
+      "2010-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectrómetro infrarrojo de transformada de Fourier incluye un interferómetro.",
+     "preguntas": [
+      "2011-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los espectrómetros infrarrojos dispersivos usan redes de difracción por reflexión; los de transformada de Fourier, el interferómetro de Michelson.",
+     "preguntas": [
+      "2018-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloro molecular (Cl2) no absorbe en el infrarrojo, por ser una molécula diatómica homonuclear sin momento dipolar.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": "La razón exacta es que su vibración no cambia el momento dipolar. El CO2 tampoco tiene dipolo permanente y sí absorbe."
+    },
+    {
+     "texto": "De los gases del aire, el CO2 interfiere en la determinación de contaminantes por infrarrojo; O2, N2 y Ar no absorben.",
+     "preguntas": [
+      "2025-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espectroscopia Raman se basa en que una pequeña parte de la radiación dispersada tiene una frecuencia distinta de la original.",
+     "preguntas": [
+      "2017-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento",
+     "puntos": [
+      "Infrarrojo medio: de 4.000 a 400 cm-1, aproximadamente. El cercano va de unos 12.800 a 4.000 cm-1.",
+      "Para absorber, la vibración debe cambiar el momento dipolar de la molécula.",
+      "Vibraciones de tensión: cambia la longitud del enlace. De flexión: cambia el ángulo; necesitan menos energía.",
+      "Una molécula de N átomos tiene 3N − 6 modos normales de vibración, o 3N − 5 si es lineal."
+     ]
+    },
+    {
+     "titulo": "Posición de las bandas",
+     "puntos": [
+      "Ley de Hooke: el número de onda es proporcional a la raíz cuadrada de k/μ, con k la constante de fuerza y μ la masa reducida.",
+      "Mayor k, mayor número de onda: el triple enlace vibra más alto que el doble y este, más que el sencillo.",
+      "Mayor masa reducida, menor número de onda.",
+      "Los sobretonos aparecen a frecuencias mayores que la banda fundamental, cerca de sus múltiplos."
+     ]
+    },
+    {
+     "titulo": "Bandas características",
+     "puntos": [
+      "O-H y N-H: 3.200-3.600 cm-1. C-H: 2.850-3.300 cm-1.",
+      "Triples enlaces C≡N y C≡C: 2.100-2.260 cm-1.",
+      "C=O: 1.650-1.800 cm-1, intensa. C=C: cerca de 1.650 cm-1.",
+      "Zona de la huella dactilar: por debajo de unos 1.500 cm-1, con vibraciones del esqueleto."
+     ]
+    },
+    {
+     "titulo": "Instrumentos",
+     "puntos": [
+      "Ventajas de la transformada de Fourier: mide todas las frecuencias a la vez, deja pasar más luz y mejora la señal/ruido.",
+      "El interferómetro de Michelson tiene un divisor de haz, un espejo fijo y uno móvil; produce un interferograma.",
+      "Fuentes: Globar o Nernst. Detectores: piroeléctricos o térmicos.",
+      "Trampa FIR: el equipo de transformada de Fourier no lleva monocromador."
+     ]
+    },
+    {
+     "titulo": "Preparación de la muestra",
+     "puntos": [
+      "Sólidos: pastilla de KBr, suspensión en aceite mineral (nujol) o reflectancia total atenuada.",
+      "Líquidos: película entre ventanas de NaCl o KBr, que no toleran el agua.",
+      "El vidrio y el cuarzo no sirven en el infrarrojo medio porque absorben."
+     ]
+    },
+    {
+     "titulo": "Raman",
+     "puntos": [
+      "Dispersión Rayleigh: elástica, a la misma frecuencia. Raman: inelástica, a otra frecuencia.",
+      "Líneas Stokes: menos energía que la incidente. Anti-Stokes: más energía y menos intensas.",
+      "Exige un cambio en la polarizabilidad, así que complementa al infrarrojo: O2, N2 y Cl2 sí dan señal.",
+      "El agua dispersa poco en Raman, lo que facilita medir disoluciones acuosas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué cambios produce la radiación infrarroja?",
+     "r": "Vibracionales y rotacionales."
+    },
+    {
+     "p": "¿Qué grupo da una banda intensa cerca de 1.700 cm-1?",
+     "r": "El carbonilo."
+    },
+    {
+     "p": "¿Qué componente distingue al infrarrojo de transformada de Fourier?",
+     "r": "El interferómetro."
+    },
+    {
+     "p": "¿Con qué sal se preparan los discos para sólidos?",
+     "r": "Con KBr."
+    },
+    {
+     "p": "¿Absorbe el Cl2 en el infrarrojo?",
+     "r": "No."
+    },
+    {
+     "p": "¿En qué se basa la espectroscopia Raman?",
+     "r": "En la dispersión inelástica, a otra frecuencia."
+    },
+    {
+     "p": "¿Qué gas del aire interfiere en el infrarrojo?",
+     "r": "El CO2."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-12",
+   "nombre": "Resonancia magnética nuclear",
+   "resumen": "Abarca los núcleos activos, el desplazamiento químico, el acoplamiento de espín y la referencia TMS. Son pocas preguntas y muy conceptuales.",
+   "hechos": [
+    {
+     "texto": "La resonancia magnética nuclear es un método basado en la absorción de radiación; la fluorescencia, la fosforescencia y la Raman no lo son.",
+     "preguntas": [
+      "2026-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son activos en resonancia magnética nuclear 1H, 13C y 15N; no lo son 12C ni 16O, porque su espín nuclear es cero.",
+     "preguntas": [
+      "2013-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tetrametilsilano (TMS) se usa como referencia porque el silicio es más electropositivo que el carbono, lo que apantalla mucho sus protones y aleja su señal de casi todas las demás.",
+     "preguntas": [
+      "2009-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desdoblamiento de la señal causado por protones vecinos no equivalentes se llama acoplamiento espín-espín.",
+     "preguntas": [
+      "2009-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el espectro de protón del 1,2-dimetoxibenceno se esperan dos señales: la de los metoxilos, que son equivalentes, y la de los protones aromáticos.",
+     "preguntas": [
+      "2011-213"
+     ],
+     "nota": "Discutible: en rigor hay tres tipos de protones (OCH3, H3/H6 y H4/H5). Son dos señales solo si las aromáticas se solapan."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento",
+     "puntos": [
+      "Los núcleos con espín distinto de cero se orientan en un campo magnético y absorben radiofrecuencia.",
+      "La frecuencia de resonancia es proporcional al campo aplicado y a la razón giromagnética del núcleo.",
+      "Tienen espín 1/2 el 1H, 13C, 15N, 19F y 31P. El 2H y el 14N tienen espín 1.",
+      "Los núcleos con número par de protones y de neutrones, como 12C, 16O y 18O, son inactivos."
+     ]
+    },
+    {
+     "titulo": "Desplazamiento químico",
+     "puntos": [
+      "Se expresa en ppm respecto al TMS, al que se asigna 0 ppm, y no depende del campo del equipo.",
+      "Los electrones apantallan al núcleo; un átomo electronegativo cercano lo desapantalla y aumenta el desplazamiento.",
+      "Valores aproximados en 1H: alquilos 0,9-1,5; OCH3 3,3-4; aromáticos 6,5-8; aldehídos 9-10; ácidos carboxílicos 10-13 ppm."
+     ]
+    },
+    {
+     "titulo": "Acoplamiento espín-espín",
+     "puntos": [
+      "Regla n + 1: n protones vecinos equivalentes desdoblan la señal en n + 1 picos.",
+      "Las intensidades siguen el triángulo de Pascal: 1:2:1 en el triplete y 1:3:3:1 en el cuarteto.",
+      "La constante de acoplamiento J se mide en Hz y no depende del campo.",
+      "Trampa FIR: el desplazamiento químico da la posición; el acoplamiento da el desdoblamiento."
+     ]
+    },
+    {
+     "titulo": "Qué se lee en un espectro de protón",
+     "puntos": [
+      "Número de señales: tipos de protones no equivalentes.",
+      "Área: número relativo de protones de cada tipo.",
+      "Posición: entorno electrónico. Multiplicidad: protones vecinos."
+     ]
+    },
+    {
+     "titulo": "TMS y disolventes",
+     "puntos": [
+      "El TMS da una sola señal intensa, con 12 protones equivalentes, y es inerte y volátil.",
+      "Se usan disolventes deuterados, como CDCl3, D2O o DMSO-d6, para no añadir señales de protón.",
+      "El carbono 13 supone solo el 1,1 % del carbono natural, por lo que su señal es mucho más débil que la del protón."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué compuesto es la referencia en RMN de protón?",
+     "r": "El tetrametilsilano (TMS)."
+    },
+    {
+     "p": "¿Por qué el TMS resuena apartado de los demás?",
+     "r": "Porque el silicio, electropositivo, apantalla sus protones."
+    },
+    {
+     "p": "¿Cómo se llama el desdoblamiento por protones vecinos?",
+     "r": "Acoplamiento espín-espín."
+    },
+    {
+     "p": "¿Es activo el 12C en RMN?",
+     "r": "No; su espín nuclear es cero."
+    },
+    {
+     "p": "¿Se basa la RMN en absorción o en emisión?",
+     "r": "En la absorción de radiación."
+    },
+    {
+     "p": "¿Cuántas señales da el 1,2-dimetoxibenceno según el FIR?",
+     "r": "Dos."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-13",
+   "nombre": "Dispersión de luz, recuento de partículas e inmunoanálisis",
+   "resumen": "Abarca turbidimetría, nefelometría, citometría de flujo, contador Coulter y sensibilidad de los inmunoanálisis. El FIR repite que turbidimetría y nefelometría se basan en la dispersión de la radiación.",
+   "hechos": [
+    {
+     "texto": "La turbidimetría y la nefelometría se basan en la dispersión de la radiación.",
+     "preguntas": [
+      "2012-051",
+      "2026-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefelometría mide la radiación que dispersan las partículas en suspensión, no la absorbida, emitida ni refractada.",
+     "preguntas": [
+      "2023-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La citometría de flujo cuenta células a partir de la dispersión de la radiación que producen al pasar por el haz.",
+     "preguntas": [
+      "2013-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contador de partículas Coulter utiliza como electrolito cloruro de sodio al 0,9 % en agua.",
+     "preguntas": [
+      "2012-089",
+      "2014-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre ELISA, IRMA, RIA, inmunonefelometría y electroquimioluminiscencia, la técnica de inmunoanálisis más sensible es la electroquimioluminiscencia.",
+     "preguntas": [
+      "2012-226"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Turbidimetría y nefelometría",
+     "puntos": [
+      "Turbidimetría: mide la luz transmitida, que disminuye por la dispersión, con el detector alineado con la fuente (180 grados).",
+      "Nefelometría: mide la luz dispersada con el detector en ángulo, a menudo a 90 grados.",
+      "La nefelometría conviene para suspensiones diluidas; la turbidimetría, para las más concentradas.",
+      "Se usan para proteínas plasmáticas, crecimiento bacteriano y turbidez del agua.",
+      "Trampa FIR: aunque la turbidimetría se mide en un espectrofotómetro, no se basa en la absorción."
+     ]
+    },
+    {
+     "titulo": "Citometría de flujo",
+     "puntos": [
+      "Las células pasan de una en una por un láser gracias al enfoque hidrodinámico.",
+      "Dispersión frontal: informa del tamaño. Dispersión lateral: informa de la granularidad o complejidad interna.",
+      "La fluorescencia de anticuerpos marcados identifica antígenos, por ejemplo los grupos CD.",
+      "Se usa para recuento de linfocitos CD4 e inmunofenotipo de leucemias."
+     ]
+    },
+    {
+     "titulo": "Contador Coulter",
+     "puntos": [
+      "Las partículas suspendidas en un electrolito atraviesan un orificio con un electrodo a cada lado.",
+      "Cada partícula desplaza su volumen de electrolito y causa un pulso de resistencia.",
+      "La altura del pulso es proporcional al volumen de la partícula; el número de pulsos, al recuento.",
+      "Trampa FIR: Coulter mide resistencia eléctrica; la citometría de flujo, dispersión de luz."
+     ]
+    },
+    {
+     "titulo": "Inmunoanálisis",
+     "puntos": [
+      "RIA: antígeno marcado con un isótopo, formato competitivo. IRMA: anticuerpo marcado, formato no competitivo.",
+      "ELISA: el marcador es una enzima que da un producto coloreado.",
+      "Electroquimioluminiscencia: un complejo de rutenio emite luz al excitarse en la superficie de un electrodo.",
+      "En el formato competitivo, más analito da menos señal; en el tipo sándwich, más analito da más señal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué se basan turbidimetría y nefelometría?",
+     "r": "En la dispersión de la radiación."
+    },
+    {
+     "p": "¿Qué electrolito usa el contador Coulter?",
+     "r": "Cloruro de sodio al 0,9 % en agua."
+    },
+    {
+     "p": "¿En qué proceso se basa el recuento por citometría de flujo?",
+     "r": "En la dispersión de la radiación."
+    },
+    {
+     "p": "¿Qué inmunoanálisis es el más sensible según el FIR?",
+     "r": "La electroquimioluminiscencia."
+    },
+    {
+     "p": "¿Qué mide el contador Coulter al pasar una partícula?",
+     "r": "Un cambio de resistencia eléctrica."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-14",
+   "nombre": "Espectrometría de absorción atómica",
+   "resumen": "Abarca la lámpara de cátodo hueco, los atomizadores, las interferencias y el ensanchamiento de líneas. El FIR pregunta qué atomización usa cada elemento: vapor frío para mercurio, hidruros para arsénico y plomo.",
+   "hechos": [
+    {
+     "texto": "El espectrómetro de absorción atómica consta, por este orden, de fuente de radiación, sistema de atomización, monocromador y detector.",
+     "preguntas": [
+      "2011-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lámpara de cátodo hueco es la fuente de radiación de la absorción atómica.",
+     "preguntas": [
+      "2010-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la absorción atómica de llama, la función de la llama es generar los átomos.",
+     "preguntas": [
+      "2009-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El horno de grafito es un atomizador de los equipos de absorción atómica, útil para micromuestras.",
+     "preguntas": [
+      "2010-180",
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atomización electrotérmica es más sensible que la de llama y permite introducir muestras sólidas.",
+     "preguntas": [
+      "2016-175",
+      "2011-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La generación de hidruros se usa para analizar elementos como arsénico y plomo.",
+     "preguntas": [
+      "2009-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atomización en vapor frío se aplica únicamente al mercurio.",
+     "preguntas": [
+      "2013-171",
+      "2015-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la ley de Boltzmann, al aumentar la temperatura del atomizador disminuye exponencialmente la población de átomos en estado fundamental.",
+     "preguntas": [
+      "2018-172"
+     ],
+     "nota": "El cambio relativo es muy pequeño: a la temperatura de la llama, casi todos los átomos siguen en estado fundamental. Lo que varía mucho es la población excitada."
+    },
+    {
+     "texto": "Al aumentar la temperatura del atomizador sube la sensibilidad, porque aumenta la eficacia de la atomización.",
+     "preguntas": [
+      "2023-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensanchamiento Doppler de las líneas atómicas se debe a la agitación térmica de los átomos.",
+     "preguntas": [
+      "2017-166",
+      "2026-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de temperatura ensancha las líneas atómicas por efecto Doppler y por presión.",
+     "preguntas": [
+      "2022-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las interferencias químicas en llama se reducen añadiendo agentes quelantes, que protegen al analito y favorecen su atomización.",
+     "preguntas": [
+      "2020-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las interferencias espectrales de la matriz se corrigen en absorción atómica con métodos de corrección de fondo.",
+     "preguntas": [
+      "2025-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorción atómica es adecuada para cuantificar metales pesados en agua de mar.",
+     "preguntas": [
+      "2026-150"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento e instrumento",
+     "puntos": [
+      "Los átomos libres en estado fundamental absorben la radiación de su propia línea de resonancia.",
+      "La lámpara de cátodo hueco tiene el cátodo fabricado con el elemento que se va a medir y se llena con neón o argón.",
+      "La lámpara emite líneas más estrechas que las de absorción, lo que permite que se cumpla la ley de Beer.",
+      "Modular la fuente permite restar la emisión de la llama."
+     ]
+    },
+    {
+     "titulo": "Atomizadores",
+     "puntos": [
+      "Llama: aire-acetileno, unos 2.300 ºC; óxido nitroso-acetileno, unos 2.900 ºC. Es reproducible, pero gasta mucha muestra.",
+      "Horno de grafito: secado, calcinación y atomización. Usa microlitros y mejora los límites de detección.",
+      "El horno es menos reproducible, más lento y con más señal de fondo que la llama.",
+      "Trampa FIR: la ventaja del horno es la sensibilidad; la de la llama, la reproducibilidad."
+     ]
+    },
+    {
+     "titulo": "Técnicas de vapor",
+     "puntos": [
+      "Hidruros volátiles con borohidruro de sodio (NaBH4): As, Sb, Se, Bi, Sn, Ge, Te y Pb.",
+      "Vapor frío: el Hg2+ se reduce a Hg0 con SnCl2 y se mide sin calentar.",
+      "El mercurio es el único metal con presión de vapor apreciable a temperatura ambiente."
+     ]
+    },
+    {
+     "titulo": "Interferencias",
+     "puntos": [
+      "Químicas: formación de compuestos poco volátiles, como el fosfato con el calcio. Se evitan con más temperatura, agentes liberadores (lantano, estroncio) o protectores (EDTA).",
+      "De ionización: se evitan con un supresor fácil de ionizar, como cesio o potasio.",
+      "Espectrales: absorción de fondo y dispersión de la matriz.",
+      "La corrección de fondo se hace con lámpara de deuterio, efecto Zeeman o Smith-Hieftje."
+     ]
+    },
+    {
+     "titulo": "Anchura de las líneas",
+     "puntos": [
+      "Natural o por incertidumbre: muy pequeña, por la vida limitada del estado excitado.",
+      "Doppler: por el movimiento de los átomos respecto al detector. Crece con la temperatura.",
+      "Por presión o colisiones con otros átomos o iones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fuente usa la absorción atómica?",
+     "r": "La lámpara de cátodo hueco."
+    },
+    {
+     "p": "¿Qué elemento se mide con vapor frío?",
+     "r": "El mercurio."
+    },
+    {
+     "p": "¿Para qué elementos sirve la generación de hidruros?",
+     "r": "Para arsénico y plomo, entre otros."
+    },
+    {
+     "p": "¿Qué ventaja tiene el horno de grafito sobre la llama?",
+     "r": "Más sensibilidad y menos muestra."
+    },
+    {
+     "p": "¿Qué causa el ensanchamiento Doppler?",
+     "r": "La agitación térmica de los átomos."
+    },
+    {
+     "p": "¿Cómo se reducen las interferencias químicas en la llama?",
+     "r": "Con agentes quelantes, entre otros medios."
+    },
+    {
+     "p": "¿Para qué sirve la llama?",
+     "r": "Para generar los átomos."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-15",
+   "nombre": "Emisión atómica: plasma ICP y fotometría de llama",
+   "resumen": "Abarca la antorcha de plasma, sus ventajas frente a la llama, el análisis multielemental y el acoplamiento ICP-MS. El FIR pregunta qué lleva y qué no lleva un equipo de ICP.",
+   "hechos": [
+    {
+     "texto": "El plasma acoplado por inducción (ICP) es una técnica de emisión atómica.",
+     "preguntas": [
+      "2010-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ICP la atomización es más completa y hay menos interferencias químicas que en otras espectroscopias atómicas.",
+     "preguntas": [
+      "2009-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emisión en plasma es la técnica más adecuada para el análisis multielemental.",
+     "preguntas": [
+      "2023-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emisión con plasma es aplicable en intervalos de concentración que abarcan varios órdenes de magnitud, a diferencia de la llama.",
+     "preguntas": [
+      "2017-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los equipos de ICP no tienen fuente de radiación electromagnética externa, como la lámpara de cátodo hueco de la absorción atómica: el plasma excita los átomos.",
+     "preguntas": [
+      "2018-234",
+      "2019-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La antorcha de ICP está formada por tres tubos concéntricos por los que fluyen corrientes de argón.",
+     "preguntas": [
+      "2022-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muestra entra en la antorcha como aerosol, por el tubo de cuarzo concéntrico central, arrastrada por el flujo de argón.",
+     "preguntas": [
+      "2023-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La buena resolución de las líneas espectrales en ICP se debe a los selectores de doble red de difracción de los equipos.",
+     "preguntas": [
+      "2024-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las mismas condiciones de ICP se pueden analizar a la vez elementos alcalinotérreos y de transición.",
+     "preguntas": [
+      "2025-157"
+     ],
+     "nota": "Discutible: los alcalinos también se miden por ICP, aunque con peor sensibilidad porque se ionizan mucho."
+    },
+    {
+     "texto": "La técnica acoplada de elección para cuantificar elementos metálicos es ICP-MS.",
+     "preguntas": [
+      "2021-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fotometría de llama es la técnica recomendada para analizar sodio y potasio en sangre.",
+     "preguntas": [
+      "2010-190"
+     ],
+     "nota": "En la práctica clínica actual, sodio y potasio se miden sobre todo con electrodos selectivos de iones."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento de la emisión atómica",
+     "puntos": [
+      "Los átomos excitados vuelven al estado fundamental y emiten líneas características.",
+      "La longitud de onda identifica el elemento; la intensidad da su concentración.",
+      "La emisión depende mucho de la temperatura, porque depende de la población excitada.",
+      "Trampa FIR: emisión no necesita lámpara; absorción, sí."
+     ]
+    },
+    {
+     "titulo": "Plasma ICP",
+     "puntos": [
+      "Es argón ionizado, mantenido por una bobina de radiofrecuencia, a unos 6.000-10.000 K.",
+      "El flujo exterior y tangencial de argón refrigera el tubo de cuarzo; el central lleva la muestra.",
+      "El medio inerte evita la formación de óxidos, y la gran cantidad de electrones reduce la interferencia de ionización.",
+      "Permite determinar elementos refractarios y no metales como cloro, bromo, yodo o azufre."
+     ]
+    },
+    {
+     "titulo": "Límites del ICP",
+     "puntos": [
+      "Produce espectros con muchas líneas, así que necesita alta resolución para evitar interferencias espectrales.",
+      "Los equipos y el argón son caros.",
+      "Otras fuentes de emisión son el arco y la chispa, útiles para sólidos y metales."
+     ]
+    },
+    {
+     "titulo": "ICP-MS",
+     "puntos": [
+      "El plasma actúa como fuente de iones y el espectrómetro de masas los separa por su m/z.",
+      "Alcanza límites de detección muy bajos, del orden de ng/L, y distingue isótopos.",
+      "Tiene interferencias isobáricas y poliatómicas, como 40Ar16O+ sobre 56Fe+.",
+      "Es una técnica de referencia para impurezas elementales en medicamentos."
+     ]
+    },
+    {
+     "titulo": "Fotometría de llama",
+     "puntos": [
+      "Es una emisión atómica con llama a baja temperatura.",
+      "Sirve para elementos fáciles de excitar: sodio, potasio, litio y calcio.",
+      "El sodio emite en amarillo, a 589 nm; el potasio, en violeta, a 766 nm.",
+      "El litio se ha usado como patrón interno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Es el ICP una técnica de absorción o de emisión?",
+     "r": "De emisión atómica."
+    },
+    {
+     "p": "¿Qué componente no lleva un equipo de ICP?",
+     "r": "La lámpara de cátodo hueco."
+    },
+    {
+     "p": "¿Cuántos tubos concéntricos tiene la antorcha?",
+     "r": "Tres, con argón."
+    },
+    {
+     "p": "¿Por qué tubo entra la muestra?",
+     "r": "Por el central, como aerosol."
+    },
+    {
+     "p": "¿Qué técnica acoplada cuantifica metales?",
+     "r": "ICP-MS."
+    },
+    {
+     "p": "¿Qué técnica clásica mide sodio y potasio en sangre?",
+     "r": "La fotometría de llama."
+    },
+    {
+     "p": "¿Qué técnica conviene para el análisis multielemental?",
+     "r": "La emisión atómica en plasma."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-16",
+   "nombre": "Espectrometría de masas",
+   "resumen": "Abarca los sistemas de ionización, los analizadores y la lectura del espectro de masas. El FIR repite cuatro ideas: pico base, relación m/z, MALDI con láser y matriz, e ionización química con iones reactivos.",
+   "hechos": [
+    {
+     "texto": "El espectro de masas representa la abundancia relativa de los iones frente a su relación masa/carga (m/z).",
+     "preguntas": [
+      "2019-180",
+      "2022-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pico base es el más intenso del espectro de masas, y se le asigna un valor arbitrario de 100.",
+     "preguntas": [
+      "2009-222",
+      "2012-048",
+      "2014-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pico del ion molecular se obtiene en espectrometría de masas.",
+     "preguntas": [
+      "2009-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El analizador de masas separa los iones según su relación masa/carga.",
+     "preguntas": [
+      "2013-170",
+      "2017-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el analizador de tiempo de vuelo llegan antes al detector los iones más ligeros, con m/z más bajo.",
+     "preguntas": [
+      "2014-159",
+      "2021-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resonancia iónica de ciclotrón con transformada de Fourier es el fundamento de un analizador de masas.",
+     "preguntas": [
+      "2015-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ionización por desorción, la muestra pasa directamente de sólido o líquido a ion gaseoso.",
+     "preguntas": [
+      "2009-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "MALDI utiliza un láser pulsante y una matriz que absorbe esa radiación para obtener los iones.",
+     "preguntas": [
+      "2018-174",
+      "2019-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ionización química obtiene los iones del analito mediante iones gaseosos reactivos.",
+     "preguntas": [
+      "2022-158",
+      "2023-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ionización química, un compuesto de masa 226 da el pico molecular a m/z 227, porque recibe un protón: [M+H]+.",
+     "preguntas": [
+      "2024-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ionización por electronebulización (ESI) se utiliza en espectrometría de masas.",
+     "preguntas": [
+      "2013-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los oligosacáridos se secuencian mediante espectrometría de masas.",
+     "preguntas": [
+      "2014-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espectrometría de masas se acopla a HPLC, cromatografía de gases e ICP, pero no a la espectrometría de absorción infrarroja.",
+     "preguntas": [
+      "2020-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Partes del espectrómetro",
+     "puntos": [
+      "Sistema de entrada, fuente de iones, analizador de masas, detector y sistema de vacío.",
+      "El vacío evita que los iones choquen con moléculas de gas.",
+      "El detector habitual es el multiplicador de electrones.",
+      "Trampa FIR: la fuente produce los iones, el analizador los separa y el detector los cuenta."
+     ]
+    },
+    {
+     "titulo": "Fuentes en fase gaseosa",
+     "puntos": [
+      "Impacto electrónico: electrones de 70 eV; es dura, fragmenta mucho y da el ion M+·.",
+      "Ionización química: un gas reactivo, como metano o amoniaco, forma iones que ceden un protón. Es blanda.",
+      "Ionización por campo: un campo eléctrico muy intenso arranca electrones; fragmenta poco.",
+      "La muestra debe ser volátil y estable al calor."
+     ]
+    },
+    {
+     "titulo": "Fuentes de desorción",
+     "puntos": [
+      "MALDI: láser sobre muestra y matriz cristalizadas juntas; da sobre todo iones con una carga. Útil en proteínas e identificación de bacterias.",
+      "ESI: un aerosol de gotas cargadas se evapora; da iones con varias cargas y se acopla bien a HPLC.",
+      "Bombardeo con átomos rápidos (FAB): átomos de argón o xenón sobre la muestra en glicerol.",
+      "Permiten analizar moléculas grandes, no volátiles o termolábiles."
+     ]
+    },
+    {
+     "titulo": "Analizadores",
+     "puntos": [
+      "Cuadrupolo: cuatro barras con voltajes continuo y de radiofrecuencia; robusto y rápido.",
+      "Trampa de iones: retiene iones y permite varias etapas de fragmentación.",
+      "Tiempo de vuelo: a igual energía cinética, la velocidad es mayor cuanto menor es m/z. Tarda microsegundos.",
+      "Sector magnético, orbitrap y ciclotrón iónico (FT-ICR): los dos últimos tienen una resolución muy alta."
+     ]
+    },
+    {
+     "titulo": "Interpretación del espectro",
+     "puntos": [
+      "Ion molecular: da la masa molecular; no siempre es el pico base ni siempre se ve.",
+      "Picos isotópicos: el cloro da M y M+2 en proporción 3:1; el bromo, 1:1.",
+      "Regla del nitrógeno: una masa molecular impar indica un número impar de átomos de nitrógeno.",
+      "Trampa FIR: pico base no es sinónimo de ion molecular."
+     ]
+    },
+    {
+     "titulo": "Masas en tándem y acoplamientos",
+     "puntos": [
+      "En masas en tándem se selecciona un ion precursor, se fragmenta y se analizan los iones producto.",
+      "El triple cuadrupolo es la herramienta habitual para cuantificar fármacos en plasma.",
+      "Con cromatografía de gases se usa el impacto electrónico; con HPLC, la electronebulización."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se representa en un espectro de masas?",
+     "r": "Abundancia relativa frente a m/z."
+    },
+    {
+     "p": "¿Qué es el pico base?",
+     "r": "El más intenso, con valor 100."
+    },
+    {
+     "p": "¿Qué ionización usa láser y matriz?",
+     "r": "MALDI."
+    },
+    {
+     "p": "¿Qué ionización usa iones gaseosos reactivos?",
+     "r": "La ionización química."
+    },
+    {
+     "p": "¿Qué iones llegan antes en un tiempo de vuelo?",
+     "r": "Los más ligeros."
+    },
+    {
+     "p": "¿Qué parte separa los iones por m/z?",
+     "r": "El analizador de masas."
+    },
+    {
+     "p": "¿A qué m/z sale un compuesto de masa 226 en ionización química?",
+     "r": "A 227."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-17",
+   "nombre": "Teoría cromatográfica y ecuación de Van Deemter",
+   "resumen": "Abarca la eficacia, los platos teóricos, la ecuación de Van Deemter, la selectividad y la resolución. El FIR pregunta cómo se mejora la eficacia y de qué depende cada término de la ecuación.",
+   "hechos": [
+    {
+     "texto": "El número de platos teóricos es la medida de la eficacia de una columna cromatográfica.",
+     "preguntas": [
+      "2010-189",
+      "2016-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Van Deemter relaciona la altura de plato teórico con la velocidad de la fase móvil y describe la eficacia de la columna.",
+     "preguntas": [
+      "2009-221",
+      "2017-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto menor es la altura equivalente de plato teórico, mayor es la eficacia y mejor la resolución, porque los picos son más estrechos.",
+     "preguntas": [
+      "2019-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término A de Van Deemter (caminos múltiples o difusión de Eddy) aumenta con el tamaño de partícula de la fase estacionaria.",
+     "preguntas": [
+      "2014-172",
+      "2022-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término A depende del diámetro de partícula y de la homogeneidad del empaquetamiento, no de la velocidad de la fase móvil.",
+     "preguntas": [
+      "2019-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia aumenta al disminuir el tamaño de partícula, porque este parámetro afecta al término A.",
+     "preguntas": [
+      "2024-166"
+     ],
+     "nota": "También influye en la transferencia de masa en la fase móvil (parte del término C)."
+    },
+    {
+     "texto": "El término Cs, de transferencia de masa en la fase estacionaria, disminuye si aumenta el coeficiente de difusión del soluto en esa fase, y con él baja la altura de plato.",
+     "preguntas": [
+      "2020-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disminuir el espesor de la capa de fase estacionaria líquida aumenta la eficacia.",
+     "preguntas": [
+      "2018-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos picos con factor de selectividad igual a 1 eluyen a la vez, y una resolución menor de 1,5 indica que la separación no es completa.",
+     "preguntas": [
+      "2025-159"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Parámetros de retención",
+     "puntos": [
+      "Tiempo muerto (tM): el que tarda en salir una molécula de fase móvil no retenida.",
+      "Tiempo de retención (tR): el que tarda el soluto. Tiempo ajustado: tR − tM.",
+      "Factor de retención: k = (tR − tM) / tM. Conviene que esté entre 1 y 10.",
+      "Factor de selectividad: alfa = kB / kA, con B el más retenido; nunca es menor que 1."
+     ]
+    },
+    {
+     "titulo": "Eficacia",
+     "puntos": [
+      "Número de platos: N = 16 · (tR/W)^2, con W la anchura en la base; o N = 5,54 · (tR/W1/2)^2, con la anchura a media altura.",
+      "Altura de plato: H = L/N, con L la longitud de la columna.",
+      "H también es la varianza dividida por la longitud: H = σ^2/L.",
+      "Al duplicar la longitud se duplica N, pero la resolución solo crece 1,4 veces (raíz de 2)."
+     ]
+    },
+    {
+     "titulo": "Ecuación de Van Deemter",
+     "puntos": [
+      "H = A + B/u + C · u, donde u es la velocidad lineal de la fase móvil.",
+      "A: caminos múltiples. Es nulo en las columnas capilares abiertas.",
+      "B: difusión longitudinal. Pesa a velocidades bajas y sobre todo en cromatografía de gases.",
+      "C: resistencia a la transferencia de masa. Pesa a velocidades altas.",
+      "La curva tiene un mínimo, que es la velocidad óptima."
+     ]
+    },
+    {
+     "titulo": "Cómo mejorar la eficacia",
+     "puntos": [
+      "Partículas más pequeñas y uniformes, aunque aumentan la presión necesaria.",
+      "Capa de fase estacionaria más fina y columnas más estrechas.",
+      "Mayor difusión del soluto en las fases reduce el término C.",
+      "Trampa FIR: aumentar el diámetro de partícula, el de columna o la viscosidad empeora la eficacia."
+     ]
+    },
+    {
+     "titulo": "Resolución",
+     "puntos": [
+      "Rs = 2 · (tRB − tRA) / (WA + WB). Con Rs de 1,5 o más, la separación es prácticamente completa.",
+      "Depende de tres factores: eficacia (raíz de N), selectividad y retención.",
+      "Con alfa igual a 1 no hay separación posible, por muchos platos que tenga la columna."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué parámetro mide la eficacia?",
+     "r": "El número de platos teóricos."
+    },
+    {
+     "p": "¿Qué describe la ecuación de Van Deemter?",
+     "r": "La altura de plato según la velocidad de la fase móvil."
+    },
+    {
+     "p": "¿Qué factor modifica el término A?",
+     "r": "El tamaño de partícula y el empaquetamiento."
+    },
+    {
+     "p": "¿Cómo influye el tamaño de partícula en la eficacia?",
+     "r": "A menor tamaño, mayor eficacia."
+    },
+    {
+     "p": "¿Qué altura de plato interesa?",
+     "r": "La menor posible."
+    },
+    {
+     "p": "¿Desde qué resolución se considera completa la separación?",
+     "r": "Desde 1,5."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-18",
+   "nombre": "HPLC: reparto en fase normal e inversa y detectores",
+   "resumen": "Abarca la cromatografía líquida de alta resolución de reparto, la elución en gradiente, el inyector y los detectores. El FIR pregunta cómo cambia la retención con la polaridad y qué detector es compatible con cada método.",
+   "hechos": [
+    {
+     "texto": "En la elución en gradiente varía la composición de la fase móvil, y con ella su poder de elución, a lo largo de la cromatografía.",
+     "preguntas": [
+      "2010-191",
+      "2011-194",
+      "2017-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reparto en fase inversa usa una fase estacionaria no polar, como la sílice con C18, y una fase móvil relativamente polar.",
+     "preguntas": [
+      "2012-049",
+      "2021-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el reparto en fase normal, la fase estacionaria es polar y la fase móvil, relativamente no polar.",
+     "preguntas": [
+      "2016-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase normal, al aumentar la polaridad de la fase móvil disminuyen los tiempos de elución.",
+     "preguntas": [
+      "2025-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase inversa con C18, pasar de metanol:agua 70:30 a 50:50 aumenta el tiempo de retención de los solutos, porque la fase móvil es más polar.",
+     "preguntas": [
+      "2024-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rellenos típicos de HPLC tienen partículas de 3 a 10 micrómetros.",
+     "preguntas": [
+      "2014-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inyector de bucle o válvula de seis vías mejora la reproducibilidad de la separación, porque inyecta siempre el mismo volumen.",
+     "preguntas": [
+      "2023-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de índice de refracción se considera universal en HPLC.",
+     "preguntas": [
+      "2021-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de índice de refracción es incompatible con la elución en gradiente.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de luz dispersada tras evaporación (ELSD) es adecuado para HPLC.",
+     "preguntas": [
+      "2010-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector fluorimétrico mide una propiedad característica del soluto; el refractométrico y el conductimétrico miden una propiedad global de la fase móvil.",
+     "preguntas": [
+      "2024-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector amperométrico mide intensidad de corriente eléctrica.",
+     "preguntas": [
+      "2014-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de masas permite identificar compuestos incluso en mezclas complejas, ventaja frente al detector UV-visible.",
+     "preguntas": [
+      "2026-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fase normal y fase inversa",
+     "puntos": [
+      "Normal: fase estacionaria polar (sílice, ciano, amino, diol) y fase móvil poco polar (hexano). Eluye antes lo menos polar.",
+      "Inversa: fase estacionaria apolar (C18, C8, fenilo) y fase móvil polar (agua con metanol o acetonitrilo). Eluye antes lo más polar.",
+      "En fase inversa, más disolvente orgánico acorta la retención; más agua la alarga.",
+      "Trampa FIR: en fase normal, aumentar la polaridad acorta; en fase inversa, alarga."
+     ]
+    },
+    {
+     "titulo": "Elución isocrática y en gradiente",
+     "puntos": [
+      "Isocrática: composición constante.",
+      "Gradiente: se cambia la composición de forma continua o por pasos. Acorta el análisis y afina los últimos picos.",
+      "El gradiente resuelve mezclas de solutos con retención muy distinta; equivale a la rampa de temperatura en gases.",
+      "Tras cada gradiente hay que reequilibrar la columna."
+     ]
+    },
+    {
+     "titulo": "Equipo",
+     "puntos": [
+      "Depósitos con desgasificador, bomba, inyector, precolumna, columna y detector.",
+      "La UHPLC usa partículas menores de 2 micrómetros y presiones más altas.",
+      "La sílice con C18 se usa normalmente entre pH 2 y 8.",
+      "El bucle de volumen fijo se llena en la posición de carga y se vacía en la columna al girar la válvula."
+     ]
+    },
+    {
+     "titulo": "Detectores de propiedad global",
+     "puntos": [
+      "Índice de refracción: responde a casi todo, pero es poco sensible y depende de la temperatura.",
+      "Conductividad: es el propio de la cromatografía iónica.",
+      "No admiten bien el gradiente, porque la señal de fondo cambia con la fase móvil."
+     ]
+    },
+    {
+     "titulo": "Detectores de propiedad del soluto",
+     "puntos": [
+      "UV-visible: el más usado; el de serie de diodos registra el espectro completo.",
+      "Fluorescencia: muy sensible y selectivo; a veces exige derivatizar.",
+      "Electroquímico: para especies que se oxidan o reducen, como las catecolaminas.",
+      "ELSD: evapora la fase móvil y mide la luz que dispersan las partículas de soluto. Admite gradiente y sirve para solutos sin cromóforo.",
+      "Masas: aporta identidad, selectividad y sensibilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué varía en la elución en gradiente?",
+     "r": "La composición de la fase móvil."
+    },
+    {
+     "p": "¿Cómo es la fase estacionaria en fase inversa?",
+     "r": "No polar, como C18."
+    },
+    {
+     "p": "¿Qué ocurre en fase inversa si se añade agua a la fase móvil?",
+     "r": "Aumenta la retención."
+    },
+    {
+     "p": "¿Qué detector es incompatible con el gradiente?",
+     "r": "El de índice de refracción."
+    },
+    {
+     "p": "¿Qué detector de HPLC se considera universal?",
+     "r": "El de índice de refracción."
+    },
+    {
+     "p": "¿Qué mejora la válvula de seis vías?",
+     "r": "La reproducibilidad."
+    },
+    {
+     "p": "¿Qué tamaño tienen las partículas de HPLC?",
+     "r": "De 3 a 10 micrómetros."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-19",
+   "nombre": "Exclusión, intercambio iónico, afinidad y electroforesis capilar",
+   "resumen": "Abarca las modalidades de cromatografía líquida distintas del reparto y la electroforesis capilar. El FIR pregunta el orden de elución en exclusión, la columna supresora y el flujo electroosmótico.",
+   "hechos": [
+    {
+     "texto": "En cromatografía de exclusión eluyen primero las moléculas de diámetro mayor que los poros del relleno; las pequeñas entran en ellos y salen más tarde.",
+     "preguntas": [
+      "2009-056",
+      "2016-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase estacionaria de la cromatografía de exclusión está formada por partículas sólidas con un tamaño de poro controlado.",
+     "preguntas": [
+      "2015-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la cromatografía de exclusión no hay interacción química entre el soluto y la fase estacionaria.",
+     "preguntas": [
+      "2020-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fases de poliestireno-divinilbenceno no ionizables son apropiadas para la cromatografía de exclusión por tamaño.",
+     "preguntas": [
+      "2025-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo ácido carboxílico es un intercambiador catiónico débil en las resinas de intercambio iónico.",
+     "preguntas": [
+      "2014-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En cromatografía iónica se pueden usar como fase estacionaria columnas poliméricas con grupos ácido sulfónico.",
+     "preguntas": [
+      "2019-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La columna supresora se utiliza en cromatografía iónica y se coloca entre la columna separadora y el detector.",
+     "preguntas": [
+      "2016-179",
+      "2018-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatografía de afinidad separa por interacciones muy específicas entre macromoléculas biológicas.",
+     "preguntas": [
+      "2015-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatografía electrocinética micelar requiere una fase pseudoestacionaria hidrocarbonada, formada por micelas.",
+     "preguntas": [
+      "2010-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En electroforesis capilar, el flujo electroosmótico tiene un perfil prácticamente plano y uniforme.",
+     "preguntas": [
+      "2014-162"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Exclusión por tamaño",
+     "puntos": [
+      "Filtración en gel: fase móvil acuosa y geles hidrófilos, para proteínas. Permeación en gel: disolvente orgánico, para polímeros.",
+      "Todo soluto eluye entre el volumen intersticial (excluido) y ese volumen más el de los poros (permeación total).",
+      "Con patrones se estima la masa molar: el logaritmo de la masa es lineal con el volumen de elución.",
+      "Trampa FIR: aquí lo grande sale antes; es lo contrario de un tamiz o de un gel de electroforesis."
+     ]
+    },
+    {
+     "titulo": "Intercambio iónico",
+     "puntos": [
+      "Catiónico fuerte: ácido sulfónico (-SO3H). Catiónico débil: ácido carboxílico (-COOH).",
+      "Aniónico fuerte: amonio cuaternario. Aniónico débil: aminas primarias o secundarias.",
+      "Los iones de mayor carga y menor radio hidratado se retienen más.",
+      "Se eluye cambiando la fuerza iónica o el pH."
+     ]
+    },
+    {
+     "titulo": "Cromatografía iónica con supresor",
+     "puntos": [
+      "El detector habitual es el de conductividad.",
+      "El supresor convierte el eluyente en una especie poco ionizada: por ejemplo, bicarbonato en ácido carbónico.",
+      "Así baja la conductividad de fondo y destaca la señal del analito.",
+      "Se aplica a aniones como cloruro, nitrato o sulfato y a cationes."
+     ]
+    },
+    {
+     "titulo": "Afinidad",
+     "puntos": [
+      "Un ligando unido al soporte retiene de forma reversible la molécula de interés.",
+      "Ejemplos: proteína A para inmunoglobulinas G, níquel quelado para proteínas con cola de histidinas y lectinas para glucoproteínas.",
+      "Se eluye cambiando el pH o la fuerza iónica, o con un competidor."
+     ]
+    },
+    {
+     "titulo": "Electroforesis capilar",
+     "puntos": [
+      "Separa por carga y tamaño dentro de un capilar de sílice fundida, con voltajes de 10 a 30 kV.",
+      "El flujo electroosmótico nace de los silanoles ionizados de la pared y arrastra todo, normalmente hacia el cátodo.",
+      "El perfil plano ensancha menos las bandas que el perfil parabólico del flujo a presión de HPLC.",
+      "Orden habitual de salida: cationes, neutros y aniones."
+     ]
+    },
+    {
+     "titulo": "Modalidades de electroforesis capilar",
+     "puntos": [
+      "De zona: por la relación carga/tamaño. En gel: por tamaño.",
+      "Isoelectroenfoque: por punto isoeléctrico. Isotacoforesis: entre un electrolito líder y uno terminal.",
+      "Electrocinética micelar: añade un tensioactivo, como el dodecilsulfato de sodio, y separa también moléculas neutras."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué moléculas eluyen primero en exclusión?",
+     "r": "Las mayores que los poros."
+    },
+    {
+     "p": "¿Qué tipo de intercambiador es el grupo carboxílico?",
+     "r": "Catiónico débil."
+    },
+    {
+     "p": "¿Dónde va la columna supresora?",
+     "r": "Entre la columna separadora y el detector."
+    },
+    {
+     "p": "¿Qué cromatografía usa interacciones biológicas específicas?",
+     "r": "La de afinidad."
+    },
+    {
+     "p": "¿Cómo es el perfil del flujo electroosmótico?",
+     "r": "Prácticamente plano."
+    },
+    {
+     "p": "¿Qué electroforesis usa micelas?",
+     "r": "La cromatografía electrocinética micelar."
+    },
+    {
+     "p": "¿En qué cromatografía no hay interacción química con la fase estacionaria?",
+     "r": "En la de exclusión."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas_instrumentales-20",
+   "nombre": "Cromatografía de gases",
+   "resumen": "Abarca los gases portadores, las columnas, la programación de temperatura, los detectores y la identificación con el índice de Kovats. El FIR pregunta qué detector es propio de gases y cuándo se usa el gradiente de temperatura.",
+   "hechos": [
+    {
+     "texto": "El nitrógeno se emplea como fase móvil en cromatografía de gases.",
+     "preguntas": [
+      "2018-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de ionización de llama es propio de la cromatografía de gases.",
+     "preguntas": [
+      "2010-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de captura de electrones se utiliza en cromatografía de gases.",
+     "preguntas": [
+      "2017-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gradiente o rampa de temperatura es lo adecuado para separar analitos volátiles con puntos de ebullición muy diferentes.",
+     "preguntas": [
+      "2020-136",
+      "2022-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura óptima de la columna depende del punto de ebullición de los analitos y del grado de separación requerido.",
+     "preguntas": [
+      "2025-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las columnas de relleno tienen mayor capacidad de carga de muestra que las capilares.",
+     "preguntas": [
+      "2019-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de retención de Kovats se usa en cromatografía de gases para identificar solutos a partir de los cromatogramas.",
+     "preguntas": [
+      "2024-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la microextracción en fase sólida, el analito se retiene en una fibra y se desorbe térmicamente en el cromatógrafo de gases.",
+     "preguntas": [
+      "2015-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento y fase móvil",
+     "puntos": [
+      "Los solutos deben ser volátiles y estables al calor; si no lo son, se derivatizan, por ejemplo por sililación.",
+      "El gas portador es inerte y no interacciona con el soluto: solo lo transporta.",
+      "Se usan helio, nitrógeno e hidrógeno.",
+      "La retención depende de la volatilidad del soluto y de su afinidad por la fase estacionaria."
+     ]
+    },
+    {
+     "titulo": "Columnas",
+     "puntos": [
+      "Capilares abiertas: de 0,1 a 0,5 mm de diámetro interno y de 10 a 100 m de largo; muy eficaces.",
+      "Tipos: de pared recubierta (WCOT), de soporte recubierto (SCOT) y de sílice fundida.",
+      "De relleno: más cortas y anchas, admiten más muestra, pero son menos eficaces.",
+      "Trampa FIR: más capacidad de carga, relleno; más eficacia, capilar."
+     ]
+    },
+    {
+     "titulo": "Temperatura",
+     "puntos": [
+      "Isoterma: temperatura constante; sirve si los puntos de ebullición son parecidos.",
+      "Rampa: acorta la salida de los menos volátiles y estrecha sus picos.",
+      "El inyector suele estar unos 50 ºC por encima del punto de ebullición del soluto menos volátil.",
+      "En gases no se usa el gradiente de composición: el gas portador apenas influye en la selectividad."
+     ]
+    },
+    {
+     "titulo": "Detectores",
+     "puntos": [
+      "Ionización de llama (FID): responde a compuestos orgánicos con C-H; es sensible, de amplio intervalo lineal y destructivo.",
+      "Conductividad térmica (TCD): universal, no destructivo y poco sensible.",
+      "Captura de electrones (ECD): muy sensible a halógenos, nitrilos y nitrocompuestos; se usa en plaguicidas clorados.",
+      "Termoiónico, selectivo de nitrógeno y fósforo; fotométrico de llama, de azufre y fósforo.",
+      "Masas: identifica los picos."
+     ]
+    },
+    {
+     "titulo": "Introducción de la muestra",
+     "puntos": [
+      "Inyección con división de flujo (split) para muestras concentradas y sin división (splitless) para trazas.",
+      "Espacio de cabeza: se inyecta el vapor en equilibrio con la muestra; se usa para disolventes residuales y alcohol en sangre.",
+      "Microextracción en fase sólida: una fibra recubierta capta los analitos sin usar disolvente."
+     ]
+    },
+    {
+     "titulo": "Identificación",
+     "puntos": [
+      "El índice de Kovats de un alcano lineal es 100 veces su número de carbonos: 600 para el hexano.",
+      "El de otro soluto se interpola en escala logarítmica entre los dos alcanos que lo rodean.",
+      "Depende poco de las condiciones de trabajo, a diferencia del tiempo de retención."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué gas se usa como fase móvil en gases?",
+     "r": "Nitrógeno, además de helio o hidrógeno."
+    },
+    {
+     "p": "¿Qué detectores son propios de la cromatografía de gases?",
+     "r": "Ionización de llama y captura de electrones, entre otros."
+    },
+    {
+     "p": "¿Cuándo se usa una rampa de temperatura?",
+     "r": "Con analitos de puntos de ebullición muy diferentes."
+    },
+    {
+     "p": "¿Qué columna admite más muestra?",
+     "r": "La de relleno."
+    },
+    {
+     "p": "¿Para qué sirve el índice de Kovats?",
+     "r": "Para identificar solutos."
+    },
+    {
+     "p": "¿Cómo se desorbe el analito en la microextracción en fase sólida?",
+     "r": "Con calor."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-050": "tecnicas_instrumentales-16",
+  "2009-051": "tecnicas_instrumentales-07",
+  "2009-052": "tecnicas_instrumentales-16",
+  "2009-053": "tecnicas_instrumentales-14",
+  "2009-054": "tecnicas_instrumentales-02",
+  "2009-055": "tecnicas_instrumentales-08",
+  "2009-056": "tecnicas_instrumentales-19",
+  "2009-057": "tecnicas_instrumentales-15",
+  "2009-144": "tecnicas_instrumentales-12",
+  "2009-218": "tecnicas_instrumentales-14",
+  "2009-219": "tecnicas_instrumentales-12",
+  "2009-220": "tecnicas_instrumentales-03",
+  "2009-221": "tecnicas_instrumentales-17",
+  "2009-222": "tecnicas_instrumentales-16",
+  "2009-223": "tecnicas_instrumentales-09",
+  "2009-225": "tecnicas_instrumentales-06",
+  "2009-253": "tecnicas_instrumentales-08",
+  "2009-254": "tecnicas_instrumentales-04",
+  "2010-179": "tecnicas_instrumentales-15",
+  "2010-180": "tecnicas_instrumentales-14",
+  "2010-182": "tecnicas_instrumentales-20",
+  "2010-183": "tecnicas_instrumentales-14",
+  "2010-184": "tecnicas_instrumentales-03",
+  "2010-185": "tecnicas_instrumentales-08",
+  "2010-186": "tecnicas_instrumentales-09",
+  "2010-187": "tecnicas_instrumentales-11",
+  "2010-188": "tecnicas_instrumentales-07",
+  "2010-189": "tecnicas_instrumentales-17",
+  "2010-190": "tecnicas_instrumentales-15",
+  "2010-191": "tecnicas_instrumentales-18",
+  "2010-192": "tecnicas_instrumentales-19",
+  "2010-193": "tecnicas_instrumentales-18",
+  "2010-194": "tecnicas_instrumentales-03",
+  "2010-260": "tecnicas_instrumentales-11",
+  "2011-192": "tecnicas_instrumentales-17",
+  "2011-193": "tecnicas_instrumentales-07",
+  "2011-194": "tecnicas_instrumentales-18",
+  "2011-195": "tecnicas_instrumentales-01",
+  "2011-196": "tecnicas_instrumentales-11",
+  "2011-197": "tecnicas_instrumentales-09",
+  "2011-198": "tecnicas_instrumentales-09",
+  "2011-199": "tecnicas_instrumentales-03",
+  "2011-200": "tecnicas_instrumentales-14",
+  "2011-201": "tecnicas_instrumentales-11",
+  "2011-213": "tecnicas_instrumentales-12",
+  "2011-256": "tecnicas_instrumentales-07",
+  "2011-257": "tecnicas_instrumentales-14",
+  "2012-045": "tecnicas_instrumentales-09",
+  "2012-046": "tecnicas_instrumentales-02",
+  "2012-047": "tecnicas_instrumentales-10",
+  "2012-048": "tecnicas_instrumentales-16",
+  "2012-049": "tecnicas_instrumentales-18",
+  "2012-050": "tecnicas_instrumentales-06",
+  "2012-051": "tecnicas_instrumentales-13",
+  "2012-089": "tecnicas_instrumentales-13",
+  "2012-226": "tecnicas_instrumentales-13",
+  "2012-227": "tecnicas_instrumentales-15",
+  "2013-154": "tecnicas_instrumentales-01",
+  "2013-162": "tecnicas_instrumentales-01",
+  "2013-163": "tecnicas_instrumentales-01",
+  "2013-165": "tecnicas_instrumentales-09",
+  "2013-166": "tecnicas_instrumentales-01",
+  "2013-167": "tecnicas_instrumentales-18",
+  "2013-169": "tecnicas_instrumentales-13",
+  "2013-170": "tecnicas_instrumentales-16",
+  "2013-171": "tecnicas_instrumentales-14",
+  "2013-172": "tecnicas_instrumentales-08",
+  "2013-173": "tecnicas_instrumentales-07",
+  "2013-174": "tecnicas_instrumentales-16",
+  "2013-231": "tecnicas_instrumentales-12",
+  "2014-002": "tecnicas_instrumentales-11",
+  "2014-045": "tecnicas_instrumentales-13",
+  "2014-139": "tecnicas_instrumentales-16",
+  "2014-157": "tecnicas_instrumentales-16",
+  "2014-158": "tecnicas_instrumentales-19",
+  "2014-159": "tecnicas_instrumentales-16",
+  "2014-160": "tecnicas_instrumentales-06",
+  "2014-161": "tecnicas_instrumentales-07",
+  "2014-162": "tecnicas_instrumentales-19",
+  "2014-163": "tecnicas_instrumentales-18",
+  "2014-164": "tecnicas_instrumentales-02",
+  "2014-165": "tecnicas_instrumentales-01",
+  "2014-166": "tecnicas_instrumentales-18",
+  "2014-167": "tecnicas_instrumentales-09",
+  "2014-169": "tecnicas_instrumentales-04",
+  "2014-170": "tecnicas_instrumentales-05",
+  "2014-171": "tecnicas_instrumentales-06",
+  "2014-172": "tecnicas_instrumentales-17",
+  "2014-232": "tecnicas_instrumentales-17",
+  "2015-164": "tecnicas_instrumentales-20",
+  "2015-165": "tecnicas_instrumentales-16",
+  "2015-166": "tecnicas_instrumentales-19",
+  "2015-167": "tecnicas_instrumentales-19",
+  "2015-168": "tecnicas_instrumentales-14",
+  "2015-169": "tecnicas_instrumentales-06",
+  "2015-170": "tecnicas_instrumentales-02",
+  "2015-171": "tecnicas_instrumentales-09",
+  "2015-172": "tecnicas_instrumentales-02",
+  "2015-179": "tecnicas_instrumentales-05",
+  "2015-231": "tecnicas_instrumentales-05",
+  "2016-126": "tecnicas_instrumentales-03",
+  "2016-163": "tecnicas_instrumentales-19",
+  "2016-164": "tecnicas_instrumentales-09",
+  "2016-165": "tecnicas_instrumentales-07",
+  "2016-166": "tecnicas_instrumentales-06",
+  "2016-167": "tecnicas_instrumentales-08",
+  "2016-168": "tecnicas_instrumentales-04",
+  "2016-169": "tecnicas_instrumentales-03",
+  "2016-170": "tecnicas_instrumentales-07",
+  "2016-171": "tecnicas_instrumentales-06",
+  "2016-172": "tecnicas_instrumentales-17",
+  "2016-173": "tecnicas_instrumentales-07",
+  "2016-174": "tecnicas_instrumentales-18",
+  "2016-175": "tecnicas_instrumentales-14",
+  "2016-176": "tecnicas_instrumentales-04",
+  "2016-177": "tecnicas_instrumentales-10",
+  "2016-178": "tecnicas_instrumentales-05",
+  "2016-179": "tecnicas_instrumentales-19",
+  "2017-157": "tecnicas_instrumentales-01",
+  "2017-158": "tecnicas_instrumentales-04",
+  "2017-159": "tecnicas_instrumentales-03",
+  "2017-161": "tecnicas_instrumentales-04",
+  "2017-162": "tecnicas_instrumentales-05",
+  "2017-164": "tecnicas_instrumentales-11",
+  "2017-165": "tecnicas_instrumentales-18",
+  "2017-166": "tecnicas_instrumentales-14",
+  "2017-167": "tecnicas_instrumentales-15",
+  "2017-168": "tecnicas_instrumentales-16",
+  "2017-169": "tecnicas_instrumentales-09",
+  "2017-170": "tecnicas_instrumentales-17",
+  "2017-171": "tecnicas_instrumentales-11",
+  "2017-172": "tecnicas_instrumentales-20",
+  "2017-233": "tecnicas_instrumentales-05",
+  "2017-234": "tecnicas_instrumentales-10",
+  "2018-163": "tecnicas_instrumentales-06",
+  "2018-164": "tecnicas_instrumentales-04",
+  "2018-165": "tecnicas_instrumentales-01",
+  "2018-166": "tecnicas_instrumentales-04",
+  "2018-167": "tecnicas_instrumentales-05",
+  "2018-169": "tecnicas_instrumentales-03",
+  "2018-170": "tecnicas_instrumentales-07",
+  "2018-171": "tecnicas_instrumentales-10",
+  "2018-172": "tecnicas_instrumentales-14",
+  "2018-173": "tecnicas_instrumentales-20",
+  "2018-174": "tecnicas_instrumentales-16",
+  "2018-175": "tecnicas_instrumentales-11",
+  "2018-176": "tecnicas_instrumentales-19",
+  "2018-177": "tecnicas_instrumentales-17",
+  "2018-178": "tecnicas_instrumentales-09",
+  "2018-234": "tecnicas_instrumentales-15",
+  "2019-164": "tecnicas_instrumentales-04",
+  "2019-165": "tecnicas_instrumentales-02",
+  "2019-166": "tecnicas_instrumentales-05",
+  "2019-167": "tecnicas_instrumentales-02",
+  "2019-171": "tecnicas_instrumentales-08",
+  "2019-172": "tecnicas_instrumentales-10",
+  "2019-173": "tecnicas_instrumentales-11",
+  "2019-174": "tecnicas_instrumentales-17",
+  "2019-175": "tecnicas_instrumentales-17",
+  "2019-176": "tecnicas_instrumentales-16",
+  "2019-177": "tecnicas_instrumentales-08",
+  "2019-178": "tecnicas_instrumentales-07",
+  "2019-179": "tecnicas_instrumentales-20",
+  "2019-180": "tecnicas_instrumentales-16",
+  "2019-181": "tecnicas_instrumentales-15",
+  "2019-235": "tecnicas_instrumentales-19",
+  "2020-129": "tecnicas_instrumentales-05",
+  "2020-130": "tecnicas_instrumentales-06",
+  "2020-131": "tecnicas_instrumentales-03",
+  "2020-132": "tecnicas_instrumentales-04",
+  "2020-133": "tecnicas_instrumentales-03",
+  "2020-134": "tecnicas_instrumentales-17",
+  "2020-135": "tecnicas_instrumentales-10",
+  "2020-136": "tecnicas_instrumentales-20",
+  "2020-137": "tecnicas_instrumentales-07",
+  "2020-138": "tecnicas_instrumentales-14",
+  "2020-139": "tecnicas_instrumentales-09",
+  "2020-140": "tecnicas_instrumentales-10",
+  "2020-141": "tecnicas_instrumentales-19",
+  "2020-142": "tecnicas_instrumentales-16",
+  "2021-130": "tecnicas_instrumentales-01",
+  "2021-131": "tecnicas_instrumentales-06",
+  "2021-132": "tecnicas_instrumentales-05",
+  "2021-138": "tecnicas_instrumentales-18",
+  "2021-139": "tecnicas_instrumentales-09",
+  "2021-140": "tecnicas_instrumentales-10",
+  "2021-141": "tecnicas_instrumentales-15",
+  "2021-142": "tecnicas_instrumentales-18",
+  "2021-143": "tecnicas_instrumentales-07",
+  "2021-144": "tecnicas_instrumentales-16",
+  "2021-145": "tecnicas_instrumentales-14",
+  "2021-146": "tecnicas_instrumentales-10",
+  "2022-150": "tecnicas_instrumentales-05",
+  "2022-151": "tecnicas_instrumentales-06",
+  "2022-152": "tecnicas_instrumentales-06",
+  "2022-154": "tecnicas_instrumentales-02",
+  "2022-155": "tecnicas_instrumentales-06",
+  "2022-156": "tecnicas_instrumentales-10",
+  "2022-157": "tecnicas_instrumentales-17",
+  "2022-158": "tecnicas_instrumentales-16",
+  "2022-160": "tecnicas_instrumentales-15",
+  "2022-161": "tecnicas_instrumentales-14",
+  "2022-162": "tecnicas_instrumentales-09",
+  "2022-163": "tecnicas_instrumentales-11",
+  "2022-164": "tecnicas_instrumentales-20",
+  "2022-165": "tecnicas_instrumentales-18",
+  "2022-209": "tecnicas_instrumentales-16",
+  "2023-153": "tecnicas_instrumentales-05",
+  "2023-154": "tecnicas_instrumentales-06",
+  "2023-155": "tecnicas_instrumentales-01",
+  "2023-156": "tecnicas_instrumentales-09",
+  "2023-157": "tecnicas_instrumentales-14",
+  "2023-158": "tecnicas_instrumentales-13",
+  "2023-159": "tecnicas_instrumentales-15",
+  "2023-160": "tecnicas_instrumentales-10",
+  "2023-161": "tecnicas_instrumentales-16",
+  "2023-162": "tecnicas_instrumentales-07",
+  "2023-163": "tecnicas_instrumentales-15",
+  "2023-164": "tecnicas_instrumentales-11",
+  "2023-165": "tecnicas_instrumentales-18",
+  "2023-166": "tecnicas_instrumentales-09",
+  "2023-210": "tecnicas_instrumentales-01",
+  "2024-151": "tecnicas_instrumentales-07",
+  "2024-152": "tecnicas_instrumentales-05",
+  "2024-155": "tecnicas_instrumentales-05",
+  "2024-156": "tecnicas_instrumentales-11",
+  "2024-157": "tecnicas_instrumentales-09",
+  "2024-158": "tecnicas_instrumentales-18",
+  "2024-159": "tecnicas_instrumentales-09",
+  "2024-160": "tecnicas_instrumentales-11",
+  "2024-161": "tecnicas_instrumentales-10",
+  "2024-162": "tecnicas_instrumentales-15",
+  "2024-163": "tecnicas_instrumentales-20",
+  "2024-164": "tecnicas_instrumentales-16",
+  "2024-165": "tecnicas_instrumentales-18",
+  "2024-166": "tecnicas_instrumentales-17",
+  "2025-151": "tecnicas_instrumentales-06",
+  "2025-152": "tecnicas_instrumentales-04",
+  "2025-153": "tecnicas_instrumentales-04",
+  "2025-154": "tecnicas_instrumentales-01",
+  "2025-155": "tecnicas_instrumentales-05",
+  "2025-156": "tecnicas_instrumentales-08",
+  "2025-157": "tecnicas_instrumentales-15",
+  "2025-158": "tecnicas_instrumentales-19",
+  "2025-159": "tecnicas_instrumentales-17",
+  "2025-160": "tecnicas_instrumentales-11",
+  "2025-161": "tecnicas_instrumentales-09",
+  "2025-162": "tecnicas_instrumentales-07",
+  "2025-163": "tecnicas_instrumentales-14",
+  "2025-164": "tecnicas_instrumentales-08",
+  "2025-165": "tecnicas_instrumentales-20",
+  "2025-166": "tecnicas_instrumentales-18",
+  "2026-148": "tecnicas_instrumentales-01",
+  "2026-149": "tecnicas_instrumentales-18",
+  "2026-150": "tecnicas_instrumentales-14",
+  "2026-151": "tecnicas_instrumentales-01",
+  "2026-152": "tecnicas_instrumentales-13",
+  "2026-153": "tecnicas_instrumentales-12",
+  "2026-154": "tecnicas_instrumentales-01",
+  "2026-155": "tecnicas_instrumentales-02",
+  "2026-156": "tecnicas_instrumentales-02",
+  "2026-157": "tecnicas_instrumentales-02",
+  "2026-159": "tecnicas_instrumentales-08",
+  "2026-160": "tecnicas_instrumentales-14",
+  "2026-202": "tecnicas_instrumentales-02"
+ }
+}

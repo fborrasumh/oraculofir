@@ -1,0 +1,245 @@
+@microbiologia-01|Estructura o proceso|Componente|Función o efecto|Aplicación
+a1=Bacteria gramnegativa; a2=Bacteria grampositiva; a3=Endospora; a4=Peptidoglicano; a5=Exotoxina; a6=Bacteriófago; a7=Plásmido; a8=Citoplasma bacteriano
+b1=Membrana externa; b2=Ácidos teicoicos; b3=Ácido dipicolínico; b4=Exosporio; b5=Transpeptidación; b6=Conjugación; b7=Poli-beta-hidroxibutirato
+c1=Lipopolisacárido; c2=Conversión fágica; c3=Resistencia al calor; c4=Reserva de carbono; c5=Toxoide
+d1=Choque séptico; d2=Vacunas; d3=Betalactámicos
+a1>b1 posee 2,12; b1>c1 contiene 2; c1>d1 causa 3; a2>b2 tiene 11; a3>b3 contiene 5; a3>b4 puede tener por fuera 6; b3>c3 contribuye a la 24; a4>b5 se entrecruza por 4; b5>d3 es la diana de los 17; a5>c5 inactivada es un 8; c5>d2 se usa en 8; a6>c2 produce 9; a7>b6 se transfiere por 10; a8>b7 puede acumular 7; b7>c4 sirve de 7
+T Transferencia de genes|Cómo ocurre
+r Transformación|Captación de ADN libre|26
+r Transducción|Mediante un bacteriófago|27
+r Conjugación|Contacto entre células|10,28
+
+@microbiologia-02|Concepto|Definición o medio|Mecanismo|Ejemplo
+a1=Cultivo axénico; a2=Auxótrofo; a3=Colonia; a4=Sideróforo; a5=Difusión facilitada; a6=Agar MacConkey; a7=Tioglicolato sódico; a8=Serotipia; a9=Biorremediación
+b1=Un solo microorganismo; b2=Factor de crecimiento; b3=Una sola célula; b4=Proteínas transportadoras; b5=Medio selectivo y diferencial; b6=Agente reductor
+c1=Quelación del hierro; c2=Entrada sin gasto de energía; c3=Anticuerpos frente a antígenos; c4=Contaminantes ambientales
+d1=Bacilos gramnegativos; d2=Anaerobios
+a1>b1 contiene 1; a2>b2 necesita un 2; a3>b3 deriva de 3; a4>c1 actúa por 7; a5>b4 usa 5,17; b4>c2 permiten la 5; a6>b5 es un 9; b5>d1 separa 9; a7>b6 es un 10; b6>d2 favorece a los 10; a8>c3 emplea 11; a9>c4 elimina 12; a6>d1 es selectivo para 9
+T Transporte|Transportador|Energía
+r Difusión simple|No|No|16
+r Difusión facilitada|Sí|No|5,17
+r Transporte activo|-|Sí|18
+
+@microbiologia-03|Método o producto|Fundamento|Se aplica a|Dato clave
+a1=Autoclave; a2=Óxido de etileno; a3=Antiséptico; a4=Ensayo de endotoxinas; a5=Activación de monocitos; a6=Agua de consumo; a7=Vacuna DTP; a8=Vacuna de fiebre amarilla
+b1=Calor húmedo; b2=Gas alquilante; b3=Valor Z; b4=Lisado de Limulus; b5=Ensayo in vitro; b6=Virus atenuados; b7=Toxoides y tosferina
+c1=Objetos sensibles al calor; c2=Tejidos vivos; c3=Pirógenos; c4=Clostridium perfringens
+d1=121 ºC, 15 minutos; d2=10 ºC; d3=Preparados parenterales; d4=0 UFC en 100 ml
+a1>b1 mata por 12; b1>d1 tiene de referencia 13; b1>b3 se caracteriza por el 1; b3>d2 se toma igual a 1; a2>b2 es un 15; a2>c1 esteriliza 2; a3>c2 se aplica sobre 3; a4>b4 usa 21; a4>c3 detecta 4; a5>b5 es un 5; a5>c3 detecta 5; c3>d3 se buscan en 5; a6>c4 se controla con 6; c4>d4 debe dar 24; a8>b6 contiene 8; a7>b7 contiene 7
+T Vacuna|Tipo o contenido
+r DTP|Difteria, tétanos y tosferina|7
+r Fiebre amarilla|Virus atenuados|8,25
+r Hepatitis B|Proteína recombinante|26
+r Rabia|Inactivada|26
+
+@microbiologia-04|Método, fármaco o bacteria|Diana o fundamento|Resistencia|Resultado o inhibidor
+a1=Epsilon test; a2=Kirby-Bauer; a3=Dilución en caldo; a4=Quinolonas; a5=Cefalosporinas; a6=Serratia; a7=Enterobacterias
+b1=Gradiente en tira; b2=Difusión con discos; b3=ADN girasa; b4=Topoisomerasa IV
+c1=Mutación de gyrA; c2=Betalactamasas; c3=AmpC de clase C; c4=VIM de clase B
+d1=CMI; d2=CMB; d3=Resultado cualitativo; d4=EDTA
+a1>b1 usa un 1; b1>d1 permite leer la 3; a2>b2 se basa en 2; b2>d3 da un 3; a3>d2 permite obtener la 4; a3>d1 mide la 3; a4>b3 inhiben la 5; a4>b4 inhiben la 18; b3>c1 se altera por 6; a5>c2 se inactivan por 8; a7>c2 resisten por 7; a6>c3 produce 9; c2>c3 incluyen 21; c2>c4 incluyen 20; c4>d4 se inhibe con 10
+T Clase de Ambler|Ejemplos|Rasgo
+r A|TEM, CTX-M, KPC|Clavulánico inhibe muchas|19
+r B|VIM, IMP, NDM|Dependen de zinc|10,20
+r C|AmpC|Resisten el clavulánico|9,21
+r D|OXA-48|Oxacilinasas|22
+
+@microbiologia-05|Especie|Prueba o rasgo|Toxina o factor|Enfermedad
+a1=Género Staphylococcus; a2=Staphylococcus aureus; a3=S. epidermidis; a4=S. saprophyticus
+b1=Catalasa positiva; b2=Coagulasa positiva; b3=Coagulasa negativa; b4=Resistencia a novobiocina; b5=Beta-hemólisis
+c1=Proteína A; c2=TSST-1; c3=Panton-Valentine; c4=Biopelícula; c5=Fc de las IgG
+d1=Síndrome del choque tóxico; d2=Cuadros cutáneos graves; d3=Infección urinaria; d4=Orzuelos; d5=Infección de catéteres
+a1>b1 tiene 1,2; a2>b2 tiene 3,4; a2>b5 produce 4; a3>b3 es 3,14; a4>b3 es 10; a4>b4 tiene 10,24; a2>c1 tiene en su pared 5; c1>c5 se une a la 5,6; a2>c2 produce 7; c2>d1 causa el 7; a2>c3 puede producir 8; c3>d2 se asocia a 8; a3>c4 forma 23; c4>d5 favorece la 23; a4>d3 causa 9; a2>d4 causa 11
+T Toxina de S. aureus|Efecto
+r TSST-1|Superantígeno|7,18
+r Panton-Valentine|Destruye leucocitos|8,19
+r Enterotoxinas|Vómitos|16
+r Exfoliatinas|Piel escaldada|17
+
+@microbiologia-06|Estreptococo|Identificación|Factor o situación|Enfermedad o medida
+a1=Streptococcus pyogenes; a2=Streptococcus agalactiae; a3=Listeria monocytogenes; a4=Microbiota faríngea
+b1=Beta-hemólisis; b2=Sensible a bacitracina; b3=CAMP positivo; b4=Colonias alfa y no hemolíticas; b5=Detección de antígenos
+c1=Toxina eritrogénica; c2=Gestante portadora; c3=Proteína M; c4=Beta-lisina de S. aureus
+d1=Faringitis; d2=Escarlatina; d3=Glomerulonefritis; d4=Penicilina intraparto; d5=Infección neonatal
+a1>b1 produce 2; a1>b2 es 3; a1>b5 se identifica por 3; a1>c1 puede producir 5; a1>c3 tiene 16; c1>d2 causa 5,6; a1>d1 causa 1; a1>d3 puede causar 7; a2>b3 es 9; a3>b3 es 9; b3>c4 potencia la 8; a2>c2 se busca en la 10; c2>d4 recibe 11; d4>d5 previene la 11; a4>b4 da 4
+T Rasgo|S. pyogenes|S. agalactiae
+r Grupo de Lancefield|A|B|14
+r Hemólisis|Beta|Beta|2,13
+r Bacitracina|Sensible|Resistente|3,24
+r CAMP|-|Positivo|9
+
+@microbiologia-07|Bacteria|Rasgo|Mecanismo|Consecuencia
+a1=Streptococcus pneumoniae; a2=E. casseliflavus; a3=E. gallinarum; a4=Fenotipo VanA; a5=Fenotipo VanB
+b1=Alfa-hemólisis; b2=Sensible a optoquina; b3=Soluble en bilis; b4=Diplococo grampositivo; b5=Colina en la pared
+c1=Exceso de ácido láctico; c2=Autolisina; c3=Cambios en las PBP; c4=Cápsula; c5=Fenotipo VanC
+d1=Neumonía y meningitis; d2=Resiste vancomicina y teicoplanina; d3=Resiste vancomicina, no teicoplanina; d4=Mal crecimiento con glucosa; d5=Resistencia a betalactámicos
+a1>b1 produce 1; a1>b2 es 1; a1>b3 es 1; a1>b4 es un 2,10; a1>b5 tiene 4; b5>c2 activa la 4,16; a1>c1 acumula 5; c1>d4 provoca 5; a1>c4 posee 14; a1>d1 causa 7; c3>d5 causan 18; a1>c3 resiste por 18; a2>c5 presenta 8,24; a3>c5 presenta 8,24; c5>d3 es el que 9; a4>d2 es el que 9; a5>d3 es el que 9
+T Fenotipo|Vancomicina|Teicoplanina
+r VanA|Resistente|Resistente|9
+r VanB|Resistente|Sensible|9
+r VanC|Resistencia de bajo nivel|Sensible|8,9
+
+@microbiologia-08|Bacteria|Tinción o cultivo|Situación o toxina|Enfermedad o tratamiento
+a1=Listeria monocytogenes; a2=Nocardia; a3=Actinomyces israelii; a4=C. diphtheriae; a5=Bacillus cereus
+b1=Beta-hemólisis; b2=Catalasa y CAMP positivas; b3=Bacilos ramificados; b4=Ácido-alcohol resistencia parcial; b5=Colonias en muela; b6=Gránulos metacromáticos
+c1=Neonatos; c2=Embarazadas y ancianos; c3=Toxina emética; c4=Resistencia a ceftriaxona; c5=Infección pulmonar o cerebral
+d1=Meningitis; d2=Sulfamidas; d3=Actinomicosis cervicofacial; d4=Vómitos; d5=Ampicilina
+a1>b1 produce 5; a1>b2 tiene 6; a1>c1 afecta a 2,3; a1>c2 afecta a 3; c1>d1 pueden sufrir 2,4; a1>c4 tiene 6; c4>d5 obliga a usar 6,16; a2>b3 se ve como 7; a2>b4 muestra 8; a2>c5 causa 9; c5>d2 se trata con 9; a3>b5 forma 10; a3>d3 causa 10; a4>b6 presenta 11; a5>c3 produce 21; c3>d4 causa 12
+T Trampa|Nocardia|Actinomyces
+r Oxígeno|Aerobia|Anaerobio o microaerófilo|17,18
+r Ácido-alcohol resistencia|Parcial|No|8,18
+r Tratamiento|Sulfamidas|Penicilina|9,19
+
+@microbiologia-09|Especie|Factor o vía|Toxina o efecto|Enfermedad o medida
+a1=Clostridioides difficile; a2=Clostridium perfringens; a3=Clostridium tetani; a4=Clostridium botulinum
+b1=Uso de antibióticos; b2=Toxinas A y B; b3=Cordón umbilical contaminado; b4=Conservas; b5=Lecitinasa
+c1=Colitis seudomembranosa; c2=Parálisis espástica; c3=Neurotoxina; c4=Opistótonos; c5=Parálisis flácida; c6=Infección recurrente
+d1=Microbiota fecal; d2=Gangrena gaseosa; d3=Enteritis necrótica; d4=Tétanos neonatal; d5=Botulismo; d6=Vancomicina oral
+a1>b1 se relaciona con 1; a1>b2 produce 3; b2>c1 causan 3; a1>c6 puede causar 5; c6>d1 responde a 5; a1>d6 puede tratarse con 4; a2>b5 produce 20; b5>d2 causa la 6,20; a2>d3 causa 7; a3>c2 provoca 9; a3>c4 provoca 10; a3>b3 entra por 11; b3>d4 origina el 11; a4>c3 produce una 12; c3>c5 provoca 24; a4>b4 contamina 25; a4>d5 causa 12
+T Toxina|Bloquea la liberación de|Parálisis
+r Tetánica|Glicina y GABA|Espástica|9,23
+r Botulínica|Acetilcolina|Flácida|12,24
+
+@microbiologia-10|Especie|Cultivo o rasgo|Hallazgo|Cuadro o tratamiento
+a1=Neisseria gonorrhoeae; a2=Neisseria meningitidis; a3=Neisseria subflava
+b1=Medio de Thayer-Martin; b2=Agar sangre; b3=Exclusivamente humano; b4=Transmisión por gotas; b5=Cápsula polisacárida; b6=Orofaringe
+c1=Diplococos en exudado uretral; c2=Diplococos en el LCR; c3=Hemorragia suprarrenal
+d1=Uretritis; d2=Síndrome de Fitz-Hugh-Curtis; d3=Meningitis; d4=Waterhouse-Friderichsen; d5=Cefotaxima; d6=Ceftriaxona
+a1>b1 se aísla en 1; a1>b3 es un patógeno 3; a1>c1 se ve como 2; c1>d1 orientan a 2,12; a1>d2 se asocia al 4; a1>d6 se trata con 15; a2>b2 crece en 7; a2>b4 tiene 7; a2>b5 posee 9; a2>c2 se ve como 5; c2>d3 sugieren 5; a2>c3 puede causar 17; c3>d4 define el 17; a2>d4 se asocia al 6; a2>d5 es sensible a 7; a3>b6 es comensal de la 23
+T Rasgo|Gonococo|Meningococo
+r Azúcares que oxida|Glucosa|Glucosa y maltosa|8
+r Cápsula|No|Sí|9
+r Agar sangre|Más exigente|Crece|7,10
+
+@microbiologia-11|Bacteria|Cultivo|Rasgo o factor|Enfermedad o prevención
+a1=Haemophilus influenzae; a2=Kingella kingae; a3=Bordetella pertussis; a4=Eikenella corrodens; a5=Cardiobacterium hominis
+b1=Agar chocolate; b2=Bordet-Gengou; b3=Factores V y X; b4=Grupo HACEK
+c1=Cápsula; c2=Betalactamasas; c3=Toxina pertussis; c4=Citotoxina traqueal; c5=Mordedura humana
+d1=Vacuna frente al tipo b; d2=Artritis séptica en niños; d3=Tosferina; d4=Endocarditis; d5=Resistencia a penicilinas
+a1>b1 crece en 1,3; a1>b3 necesita 2; b1>b3 libera los 11; a1>c1 posee 4; c1>d1 es la base de la 6,13; a1>c2 puede producir 5; c2>d5 causan 5; a2>b4 pertenece al 7; a4>b4 pertenece al 7; a5>b4 pertenece al 7; b4>d4 causa 17; a2>d2 causa 8; a3>b2 se cultiva en 9; a3>c3 produce 10; a3>c4 produce 10; a3>d3 causa 9; a4>c5 se transmite por 20
+T Crecimiento de H. influenzae|Resultado
+r Agar chocolate|Crece|1,3
+r Agar sangre|No crece|3
+r Agar MacConkey|No crece|3
+
+@microbiologia-12|Enterobacteria|Rasgo o toxina|Prueba o muestra|Enfermedad o interpretación
+a1=E. coli enterohemorrágico; a2=E. coli enterotoxigénico; a3=Escherichia coli; a4=Shigella sonnei; a5=Salmonella; a6=Citrobacter; a7=Salmonella Typhi; a8=Enterobacterias
+b1=Serotipo O157:H7; b2=Toxinas LT y ST; b3=No fermenta lactosa; b4=Fermenta lactosa; b5=Países desarrollados
+c1=Colonias incoloras en MacConkey; c2=Nitritos en orina; c3=Acetoína; c4=Tres especies en orina; c5=Voges-Proskauer
+d1=Síndrome hemolítico urémico; d2=Infección urinaria; d3=Fiebre tifoidea; d4=Contaminación; d5=Diarrea del viajero
+a1>b1 incluye el 1; b1>d1 causa 1; a2>b2 produce 2; b2>d5 causan 2,19; a3>d2 es la primera causa de 11; a4>b5 predomina en 3; a4>b3 es de las que 7; a5>b3 es de las que 7; b3>c1 da 6; a6>b4 es de las que 7; a7>d3 causa 5; a8>c2 producen 12; c2>d2 indican 12; c3>c5 se detecta con 10; a8>c3 pueden formar 10; c4>d4 sugieren 14
+T Agar Kligler|Superficie|Fondo
+r Fermenta glucosa y lactosa|Ácida|Ácido|9
+r Fermenta solo glucosa|Alcalina|Ácido|27
+
+@microbiologia-13|Bacteria|Cultivo o condición|Rasgo o fuente|Enfermedad o prueba
+a1=Vibrio cholerae; a2=Vibrio parahaemolyticus; a3=Campylobacter jejuni; a4=Helicobacter pylori
+b1=Agar TCBS; b2=Atmósfera microaerófila; b3=Fenómeno de Kanagawa; b4=Ureasa; b5=Bacilo gramnegativo curvo
+c1=Heces en agua de arroz; c2=Eritrocitos humanos; c3=Carne de ave; c4=Marisco crudo; c5=Macrólidos
+d1=Cólera; d2=Diarrea; d3=Prueba del aliento; d4=Úlcera péptica; d5=Rehidratación
+a1>b1 se cultiva en 2,3; a2>b1 crece en 2,11; a1>c1 causa 1; c1>d1 caracterizan el 1; d1>d5 se trata con 15; a2>b3 puede dar el 4; b3>c2 hemoliza 4; a2>c4 se adquiere con 11; a3>b2 necesita 5; a3>b5 es un 6; a3>c3 se adquiere con 7; c3>d2 poco hecha causa 7; a3>c5 es sensible a 6; a4>b4 produce 8; b4>d3 se detecta con la 8; a4>d4 se asocia a 23
+T Colonias en TCBS|Color|Motivo
+r Vibrio cholerae|Amarillas|Fermenta la sacarosa|10
+r Vibrio parahaemolyticus|Verdes|-|11
+
+@microbiologia-14|Bacteria|Rasgo|Resistencia o reservorio|Cuadro o fármaco
+a1=Pseudomonas aeruginosa; a2=Acinetobacter baumannii; a3=S. maltophilia; a4=Burkholderia cepacia
+b1=Oxidasa positiva; b2=Oxidasa negativa; b3=Pigmento verde; b4=Flagelos polares; b5=Aerobia; b6=Crecimiento a 42 ºC
+c1=Bomba MexA-MexB-OprM; c2=Pérdida de OprD; c3=Lentes de contacto; c4=Oxacilinasas
+d1=Queratitis; d2=Ceftazidima; d3=Sulbactam-durlobactam; d4=Imipenem; d5=Cotrimoxazol; d6=Linezolid
+a1>b5 es 1; a1>b4 se mueve por 2; a1>b1 es 2; a1>b6 tolera el 2; a1>b3 produce 3; a1>c1 posee 4; a1>c2 resiste por 20; c2>d4 hace resistente a 20; a1>c3 se asocia a 7; c3>d1 predisponen a 7; a1>d2 se trata con 5; a1>d6 no responde a 6; a2>b2 es 8; a2>c4 resiste por 21; a2>d3 es sensible a 9; a3>d5 se trata con 23; a4>b1 es 24
+T Fármaco|Actividad frente a P. aeruginosa
+r Ceftazidima|Sí|5,17
+r Amikacina|Sí|6,18
+r Linezolid|No|6
+r Ertapenem|No|19
+
+@microbiologia-15|Agente y fuente|Transmisión o rasgo|Forma clínica|Diagnóstico o tratamiento
+a1=Legionella pneumophila; a2=Serogrupo 1; a3=Torres de refrigeración; a4=Duchas
+b1=Aerosoles de agua; b2=Bacteria intracelular; b3=L-cisteína y hierro; b4=Mayoría de casos comunitarios
+c1=Enfermedad de los legionarios; c2=Fiebre de Pontiac; c3=Infección asintomática; c4=Neumonía grave
+d1=Agar BCYE; d2=Antígeno en orina; d3=Levofloxacino o azitromicina; d4=Curación espontánea
+a3>b1 generan 14; a4>b1 generan 14; a1>b1 se transmite por 1; a1>b2 es una 12; a1>b3 necesita 11; b3>d1 los aporta el 11; a1>d1 se aísla en 2; a2>b4 causa la 4; a2>d2 se detecta por 3; a1>c1 causa 8; a1>c2 causa 8; a1>c3 puede dar 8; c1>c4 es una 18; c2>d4 evoluciona a la 6; c1>d3 se trata con 9
+T Rasgo|Legionarios|Pontiac
+r Neumonía|Sí|No|18,19
+r Incubación|2 a 10 días|1 a 2 días|18,19
+r Gravedad|Alta|Leve|6,18
+
+@microbiologia-16|Bacteria|Vector o reservorio|Rasgo o cultivo|Enfermedad
+a1=Yersinia pestis; a2=Francisella tularensis; a3=Coxiella burnetii; a4=Rickettsia conorii; a5=Borrelia burgdorferi; a6=Bartonella henselae; a7=Pasteurella multocida; a8=S. moniliformis; a9=Leptospira
+b1=Pulga Xenopsylla; b2=Garrapata Rhipicephalus; b3=Garrapata Ixodes ricinus; b4=Gatos y sus pulgas; b5=Mordedura de rata; b6=Mordedura de animales; b7=Orina de roedores
+c1=Tinción bipolar; c2=Medios con cisteína; c3=Inhalación; c4=Hemocultivo negativo
+d1=Peste; d2=Tularemia; d3=Fiebre Q; d4=Fiebre botonosa; d5=Enfermedad de Lyme; d6=Endocarditis
+a1>b1 se transmite por 4; a1>c1 muestra 5; b1>d1 transmite la 4,30; a2>c2 necesita 6; a2>d2 causa 7,20; a3>c3 se adquiere por 9; c3>d3 es la vía de la 9; d3>d6 puede causar 10; a4>b2 se transmite por 13; b2>d4 transmite la 13; a5>b3 se transmite por 14; b3>d5 transmite la 14,28; a6>b4 se asocia a 11; a6>c4 suele dar 12; a7>b6 se transmite por 1; a8>b5 se transmite por 2; a9>b7 se adquiere por 33
+T Bartonella|Vector|Enfermedad
+r B. bacilliformis|Mosca de la arena|Carrión|11,31
+r B. quintana|Piojo|Fiebre de las trincheras|11,29
+r B. henselae|Pulgas del gato|-|11
+
+@microbiologia-17|Micobacteria|Rasgo|Prueba o cultivo|Enfermedad o resistencia
+a1=Género Mycobacterium; a2=M. tuberculosis; a3=M. leprae; a4=M. ulcerans; a5=Complejo M. avium; a6=M. bovis
+b1=Ácidos micólicos; b2=Crecimiento lento; b3=Niacina positiva; b4=Bacilo de Hansen
+c1=Tinción de Ziehl-Neelsen; c2=Tres muestras matinales; c3=Sin cultivo en medios; c4=Isoniacida y rifampicina; c5=Pirazinamida
+d1=Úlcera de Buruli; d2=Síndrome de Lady Windermere; d3=Lepra; d4=Tuberculosis multirresistente; d5=Tuberculosis pulmonar
+a1>b1 tiene en su pared 1; a1>c1 se ve con la 2; a2>b2 tiene 3; a2>b3 es 4; a2>c2 se busca en 5; c2>d5 diagnostican la 5; a2>d5 causa 5; a2>d4 puede causar 6; c4>d4 fallan en la 6; a3>b4 es el 8; b4>d3 causa la 8; a3>c3 es una especie 7; a4>d1 causa 9; a5>d2 causa 10; a6>c5 resiste la 20
+T Micobacteria no tuberculosa|Pigmento o velocidad
+r M. kansasii|Fotocromógena|23,26
+r M. scrofulaceum|Escotocromógena|23
+r Complejo M. avium|No cromógena|24
+r M. chelonae|Crecimiento rápido|24,26
+
+@microbiologia-18|Agente|Estructura o ciclo|Diagnóstico o cultivo|Enfermedad o fármaco
+a1=Mycoplasma pneumoniae; a2=Chlamydia trachomatis; a3=C. psittaci; a4=Treponema pallidum; a5=Gardnerella y anaerobios
+b1=Sin pared celular; b2=Intracelular estricta; b3=Endoflagelos; b4=Paso de la placenta; b5=Menos lactobacilos
+c1=Medios con esteroles; c2=Cultivo celular; c3=Detección de anticuerpos; c4=Células clave
+d1=Resistencia a penicilina; d2=Linfogranuloma venéreo; d3=Psitacosis; d4=Sífilis congénita; d5=Penicilina; d6=Vaginosis bacteriana
+a1>b1 es una bacteria 1; b1>d1 implica 2,14; a1>c1 se cultiva en 3; a2>b2 es 4; a3>b2 es 4; b2>c2 necesita 4; a2>d2 causa 6; a3>d3 causa 5; a4>b3 se mueve con 7; a4>b4 es capaz del 9; b4>d4 origina la 9; a4>c3 se diagnostica por 8; a4>d5 se trata con 10,25; a5>b5 aumentan cuando hay 26; b5>d6 favorecen la 26; c4>d6 indican 12
+T Prueba de sífilis|Ejemplos|Utilidad
+r No treponémica|RPR y VDRL|Seguir el tratamiento|22
+r Treponémica|TPHA y FTA-ABS|Específica, queda positiva|23
+
+@microbiologia-19|Virus|Estructura|Receptor o transmisión|Enfermedad o medida
+a1=SARS-CoV-2; a2=SARS-CoV; a3=Virus de la gripe; a4=Virus del sarampión; a5=Virus de la parotiditis; a6=Parvovirus B19; a7=Virus respiratorio sincitial; a8=Virus de la rubéola
+b1=ARN con envoltura; b2=ARN segmentado; b3=Nucleocápside helicoidal; b4=ADN monocatenario
+c1=Receptor ACE2; c2=Secreciones respiratorias; c3=Vía transplacentaria; c4=Recombinación en el tipo A
+d1=Bronquiolitis; d2=Panencefalitis esclerosante; d3=Eritema infeccioso; d4=Evitar el contacto en la gestación; d5=SARS
+a1>b1 es un virus de 1; a1>c1 se une al 2; a2>c1 se une al 15; a2>c2 se transmite por 4; a2>d5 causa el 3; a3>b2 tiene 6; a3>c4 cambia por 7; a5>b3 tiene 9; a4>d2 puede causar 10; a6>b4 tiene 26; a6>d3 causa 11; a7>d1 causa 8; a8>c3 pasa al feto por 13; a8>d4 obliga a 12
+T Virus|Familia|Genoma
+r Gripe|Ortomixovirus|ARN negativo|18
+r Parotiditis|Paramixovirus|ARN monocatenario|9
+r SARS-CoV-2|Coronavirus|ARN positivo|1,14
+
+@microbiologia-20|Virus|Rasgo o transmisión|Mecanismo o marcador|Enfermedad o medida
+a1=Hepatitis A; a2=Hepatitis B; a3=Hepatitis C; a4=Epstein-Barr; a5=VIH; a6=Virus de la rabia; a7=Crimea-Congo; a8=Poliomavirus JC; a9=Adenovirus 40 y 41
+b1=Vía fecal-oral; b2=Herpesvirus; b3=ARN de cadena simple; b4=Garrapatas; b5=Mordedura
+c1=Transcriptasa inversa; c2=Anti-HBs aislado; c3=Carga viral; c4=Células musculares
+d1=Vacunación; d2=Linfoma de Burkitt; d3=Vacuna e inmunoglobulina; d4=Fiebre hemorrágica; d5=Leucoencefalopatía multifocal; d6=Diarrea en lactantes
+a1>b1 se transmite por 1; a2>c1 usa una 2; c2>d1 indica 3; a2>d1 se previene con 3; a3>c3 se controla con la 4; a4>b2 es un 6; a4>d2 se asocia al 5; a5>b3 tiene 7; a6>b5 entra por 10; b5>d3 de riesgo exige 11; a6>c4 se replica antes en 10; a7>b4 se transmite por 13; a7>d4 causa 12; a8>d5 causa 9; a9>d6 causan 8
+T Marcador de hepatitis B|Significado
+r HBsAg|Infección actual|18
+r Anti-HBs aislado|Vacunación|3,19
+r Anti-HBc IgM|Infección aguda|20
+r HBeAg|Replicación alta|20
+
+@microbiologia-21|Hongo|Rasgo o muestra|Técnica|Resultado o fármaco
+a1=Candida krusei; a2=Candida auris; a3=Cryptococcus neoformans; a4=Malassezia furfur; a5=Pneumocystis jirovecii; a6=Hongos filamentosos; a7=Levaduras; a8=Candidiasis invasiva
+b1=Cápsula; b2=Lavado broncoalveolar; b3=Líquido cefalorraquídeo; b4=Necesidad de lípidos; b5=Asimilación de azúcares
+c1=Tinta china; c2=Inmunofluorescencia directa; c3=Medio con aceite de oliva; c4=Blanco de calcoflúor; c5=Auxonograma; c6=Beta-D-glucano
+d1=Resistencia a fluconazol; d2=Resistencia a tres familias; d3=Cotrimoxazol
+a1>d1 tiene 1,11; a2>d2 suele tener 2; a3>b1 posee 3; b1>c1 se ve con 3; a3>b3 se busca en el 3; a4>b4 tiene 6; b4>c3 obliga a usar 6; a5>b2 se busca en 7; b2>c2 se estudia con 7; a5>c6 eleva el 4; a5>d3 se trata con 24; a6>c4 se ven con 8; a7>b5 se identifican por 9; b5>c5 se mide en el 9; a8>c6 eleva el 4
+T Micosis|Beta-D-glucano
+r Candidiasis invasiva|Útil|4
+r Aspergilosis invasiva|Útil|4
+r Neumonía por Pneumocystis|Útil|4
+r Criptococosis|No útil|5
+r Mucormicosis|No útil|5
+
+@microbiologia-22|Hongo|Rasgo|Localización|Tratamiento o resistencia
+a1=Dermatofitos; a2=Aspergillus fumigatus; a3=Aspergillus terreus; a4=Mucorales; a5=Hongos dimórficos; a6=Fusarium; a7=Trichophyton rubrum
+b1=Afinidad por la queratina; b2=Riesgo del paciente; b3=Hifas anchas; b4=Moho y levadura
+c1=Tiña; c2=Onicomicosis; c3=Queratitis y fungemia; c4=Forma rino-órbito-cerebral; c5=Micosis endémicas; c6=Aspergilosis invasiva
+d1=Voriconazol; d2=Resistencia a anfotericina B; d3=Cirugía y anfotericina B
+a7>a1 es uno de los 4; a1>b1 tienen 2; a1>c1 causan 1,12; a1>c2 causan 3; a2>b2 se valora según el 6; a2>c6 puede causar 16; c6>d1 se trata con 7,18; a3>d2 tiene 5; a4>b3 tienen 19; a4>c4 causan la 8; c4>d3 se trata con 21; a5>b4 crecen como 23; a5>c5 causan 9; a6>c2 puede causar 10; a6>c3 puede causar 10
+T Hifas|Tabiques|Ramificación
+r Aspergillus|Sí|Ángulo agudo, 45º|15
+r Mucorales|Casi sin tabiques|Ángulo recto|19

@@ -1,0 +1,2856 @@
+{
+ "asig": "tecnologia_farmaceutica",
+ "temas": [
+  {
+   "id": "tecnologia_farmaceutica-01",
+   "nombre": "Preformulación, disolución y estabilidad de los medicamentos",
+   "resumen": "Reúne los factores que gobiernan la velocidad de disolución y la estabilidad de un fármaco antes de darle forma farmacéutica. El FIR insiste en la ecuación de Noyes-Whitney, la micronización, las ciclodextrinas y las rutas de degradación.",
+   "hechos": [
+    {
+     "texto": "La ecuación de Noyes-Whitney predice la velocidad de disolución de un principio activo.",
+     "preguntas": [
+      "2010-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducir el tamaño de partícula (micronizar) aumenta la superficie específica y, según Noyes-Whitney, la velocidad de disolución; por eso se microniza el fármaco de una cápsula dura.",
+     "preguntas": [
+      "2012-078",
+      "2018-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad de disolución aparente es la de sustancias puras, o en preparaciones en polvo o granulados, medida en un equipo de flujo continuo.",
+     "preguntas": [
+      "2025-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El solvato de griseofulvina con cloroformo se disuelve más deprisa que la forma no solvatada del fármaco.",
+     "preguntas": [
+      "2014-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ciclodextrinas son oligosacáridos cíclicos, formados por unidades de glucosa, que originan complejos de inclusión.",
+     "preguntas": [
+      "2014-038",
+      "2017-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ciclodextrinas sirven para hidrosolubilizar fármacos poco solubles en agua y para proteger de la hidrólisis a grupos funcionales sensibles.",
+     "preguntas": [
+      "2013-036",
+      "2014-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una degradación de primer orden, la semivida es independiente de la concentración del fármaco.",
+     "preguntas": [
+      "2013-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fármacos se degradan sobre todo por hidrólisis y solvólisis, por fotólisis y por oxidación, que catalizan las trazas de metales; la reducción no es una vía fundamental de degradación.",
+     "preguntas": [
+      "2016-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sacarosa disminuye la estabilidad de la penicilina en disoluciones parenterales de pH neutro o alcalino.",
+     "preguntas": [
+      "2010-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acondicionamiento es el conjunto de operaciones, incluidos el envasado y el etiquetado, que convierten un producto a granel en producto terminado.",
+     "preguntas": [
+      "2017-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto terminado es el medicamento que ha pasado por todas las fases de preparación, incluido su acondicionamiento en el envase final.",
+     "preguntas": [
+      "2017-228"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Velocidad de disolución",
+     "puntos": [
+      "Noyes-Whitney: dC/dt es proporcional al coeficiente de difusión, a la superficie de contacto y a la diferencia Cs − C, e inversamente proporcional al espesor de la capa de difusión.",
+      "Cs es la solubilidad de saturación y C la concentración en el medio; si C es mucho menor que Cs hay condiciones sumidero (sink).",
+      "Micronizar interesa sobre todo en fármacos poco solubles y bien absorbidos, en los que la disolución limita la absorción.",
+      "Trampa FIR: la micronización aumenta la velocidad de disolución, no la solubilidad. La solubilidad solo crece de forma apreciable con partículas nanométricas."
+     ]
+    },
+    {
+     "titulo": "Velocidad intrínseca y velocidad aparente",
+     "puntos": [
+      "La velocidad intrínseca se mide con la sustancia pura compactada en un disco, con superficie de disolución constante.",
+      "La velocidad aparente se mide en sólidos pulverulentos o granulados, cuya superficie cambia durante el ensayo.",
+      "La célula de flujo continuo renueva el medio y ayuda a mantener las condiciones sumidero con fármacos poco solubles."
+     ]
+    },
+    {
+     "titulo": "Estado sólido del fármaco",
+     "puntos": [
+      "Polimorfos: mismo compuesto con distinta red cristalina. El metaestable es más soluble y se transforma en el estable.",
+      "La forma amorfa se disuelve más rápido que la cristalina, pero es menos estable.",
+      "Los solvatos incorporan disolvente a la red; si es agua se llaman hidratos.",
+      "En general los hidratos se disuelven en agua más despacio que el anhidro, mientras que los solvatos orgánicos suelen hacerlo más deprisa."
+     ]
+    },
+    {
+     "titulo": "Ciclodextrinas",
+     "puntos": [
+      "Las naturales son α, β y γ, con 6, 7 y 8 unidades de glucosa.",
+      "Tienen forma de cono truncado: el exterior es hidrófilo y la cavidad, hidrófoba, aloja la molécula de fármaco.",
+      "La β-ciclodextrina natural es poco soluble y nefrotóxica por vía parenteral; en inyectables se usan derivados como la hidroxipropil-β y la sulfobutiléter-β."
+     ]
+    },
+    {
+     "titulo": "Cinética de degradación",
+     "puntos": [
+      "Orden cero: la velocidad no depende de la concentración. Es típico de las suspensiones, donde lo disuelto se repone desde el sólido.",
+      "Orden uno: t1/2 = 0,693/k. El tiempo hasta el 90 % del valor inicial es t90 = 0,105/k.",
+      "La ecuación de Arrhenius relaciona la constante k con la temperatura y fundamenta los estudios acelerados.",
+      "A mayor constante de degradación, menor semivida: son inversamente proporcionales."
+     ]
+    },
+    {
+     "titulo": "Del granel al producto terminado",
+     "puntos": [
+      "Producto intermedio: material parcialmente elaborado que aún necesita otras etapas de fabricación.",
+      "Producto a granel: ha completado todas las etapas de elaboración salvo el acondicionamiento final.",
+      "El acondicionamiento primario está en contacto directo con el medicamento; el secundario es el embalaje exterior."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH Q1 de estabilidad se ha refundido en un solo documento, que sustituye a Q1A-Q1F y Q5C; la EMA fija su aplicación para el 10 de junio de 2027.",
+     "fuente": "EMA 2026 · ICH Q1, estudios de estabilidad de principios activos y medicamentos (paso 5)",
+     "url": "https://www.ema.europa.eu/en/ich-q1-guideline-stability-testing-drug-substances-drug-products",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué ecuación predice la velocidad de disolución?",
+     "r": "La de Noyes-Whitney."
+    },
+    {
+     "p": "¿Qué consigue la micronización del fármaco?",
+     "r": "Más superficie específica y, por tanto, disolución más rápida."
+    },
+    {
+     "p": "¿Qué son químicamente las ciclodextrinas?",
+     "r": "Oligosacáridos cíclicos de glucosa."
+    },
+    {
+     "p": "¿De qué depende la semivida en una cinética de primer orden?",
+     "r": "Solo de la constante de velocidad; no de la concentración."
+    },
+    {
+     "p": "¿Qué solvato de griseofulvina se disuelve más rápido que el fármaco sin solvatar?",
+     "r": "El formado con cloroformo."
+    },
+    {
+     "p": "¿Qué reacción no es una vía fundamental de degradación de fármacos?",
+     "r": "La reducción."
+    },
+    {
+     "p": "¿Cómo se llama el paso de producto a granel a producto terminado?",
+     "r": "Acondicionamiento."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-02",
+   "nombre": "Excipientes generales, conservantes y formas líquidas orales",
+   "resumen": "Estudia antioxidantes, quelantes, colorantes, edulcorantes y correctores del sabor, junto con los jarabes. Es un tema de preguntas repetidas casi literalmente: anís para el amargo, ésteres del ascórbico como bloqueantes y jarabe con un mínimo del 45 % de sacarosa.",
+   "hechos": [
+    {
+     "texto": "El sabor a anís puede enmascarar el sabor amargo de una solución oral.",
+     "preguntas": [
+      "2009-075",
+      "2011-037",
+      "2013-045",
+      "2015-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El butilhidroxianisol (BHA) es un antioxidante frecuente en formulaciones líquidas orales.",
+     "preguntas": [
+      "2009-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ésteres del ácido ascórbico, como el palmitato de ascorbilo, se emplean como antioxidantes bloqueantes.",
+     "preguntas": [
+      "2011-040",
+      "2015-038"
+     ],
+     "nota": "Clasificación clásica de los manuales: los ésteres cortan la reacción en cadena; el ácido ascórbico libre figura como reductor."
+    },
+    {
+     "texto": "El bisulfito sódico en una solución acuosa inyectable indica que el fármaco es susceptible de oxidarse.",
+     "preguntas": [
+      "2011-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido etilendiaminotetraacético (EDTA) es el agente quelante de los inyectables: secuestra los metales que catalizan la oxidación.",
+     "preguntas": [
+      "2015-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspartamo se incluye en los medicamentos como edulcorante.",
+     "preguntas": [
+      "2011-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Óxidos de hierro, dióxido de titanio y ferrocianuros férricos se usan como colorantes; el maltol no lo es, sino un aromatizante y potenciador del sabor.",
+     "preguntas": [
+      "2016-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clorhexidina, que es catiónica, es químicamente incompatible con los jabones, que son aniónicos.",
+     "preguntas": [
+      "2017-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agua para preparar jarabes medicamentosos debe ser agua purificada o destilada.",
+     "preguntas": [
+      "2015-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la Real Farmacopea Española, un jarabe que contiene sacarosa la lleva a una concentración no inferior al 45 % m/m.",
+     "preguntas": [
+      "2020-034"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antioxidantes según su mecanismo",
+     "puntos": [
+      "Reductores: se oxidan antes que el fármaco. Son hidrosolubles como el bisulfito, el metabisulfito y el ácido ascórbico.",
+      "Bloqueantes: frenan la reacción en cadena de radicales libres. Son liposolubles como BHA, BHT, galato de propilo, tocoferoles y ésteres del ascórbico.",
+      "Sinérgicos: refuerzan a los anteriores; los ácidos cítrico y tartárico son ejemplos clásicos.",
+      "Quelantes: el edetato disódico retira hierro y cobre del medio.",
+      "Trampa FIR: ácido ascórbico libre, reductor; sus ésteres, bloqueantes."
+     ]
+    },
+    {
+     "titulo": "Correctores del sabor",
+     "puntos": [
+      "El amargo se corrige con anís, chocolate, menta o frutas intensas, siempre junto a un edulcorante.",
+      "Los sabores a frutas cítricas van bien con lo ácido.",
+      "Además del aroma, se puede enmascarar el sabor recubriendo el fármaco, complejándolo o usando una sal menos soluble."
+     ]
+    },
+    {
+     "titulo": "Edulcorantes",
+     "puntos": [
+      "La sacarosa aporta dulzor, viscosidad y conservación si está muy concentrada; no conviene en diabéticos y favorece la caries.",
+      "El sorbitol y otros polioles pueden dar diarrea osmótica en cantidad alta.",
+      "El aspartamo es una fuente de fenilalanina, por lo que hay que advertirlo a los pacientes con fenilcetonuria.",
+      "La sacarina y el ciclamato son edulcorantes intensos sin aporte calórico relevante."
+     ]
+    },
+    {
+     "titulo": "Conservantes y sus incompatibilidades",
+     "puntos": [
+      "Los parabenos (metilo y propilo) son más activos frente a hongos y pierden eficacia si los solubilizan los tensioactivos no iónicos.",
+      "Los ácidos benzoico y sórbico solo actúan bien a pH ácido, porque la forma activa es la no ionizada.",
+      "El cloruro de benzalconio y la clorhexidina son catiónicos: precipitan o se inactivan con jabones y otros aniónicos."
+     ]
+    },
+    {
+     "titulo": "Jarabes y otras formas orales",
+     "puntos": [
+      "Jarabe: preparación acuosa de sabor dulce y consistencia viscosa.",
+      "Una sacarosa muy concentrada deja poca agua libre y dificulta el crecimiento microbiano; al diluir el jarabe se pierde esa protección.",
+      "Si la sacarosa está demasiado cerca de la saturación puede cristalizar en frío; el sorbitol o la glicerina lo evitan.",
+      "Los elixires son soluciones hidroalcohólicas edulcoradas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Comisión Europea mantiene el dióxido de titanio (E171) como colorante de medicamentos: el informe de la EMA concluyó que no hay una alternativa única que lo sustituya. En alimentos sigue prohibido en la UE.",
+     "fuente": "EMA 2024 · Informe final sobre el impacto de retirar el dióxido de titanio de los medicamentos",
+     "url": "https://www.ema.europa.eu/system/files/documents/report/final-feedback-impact-removal-tio2-en.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué sabor enmascara el amargo en una solución oral?",
+     "r": "El anís."
+    },
+    {
+     "p": "¿Cómo se clasifican los ésteres del ácido ascórbico?",
+     "r": "Como antioxidantes bloqueantes."
+    },
+    {
+     "p": "¿Qué sugiere el bisulfito sódico en un inyectable?",
+     "r": "Que el fármaco se oxida con facilidad."
+    },
+    {
+     "p": "¿Qué función tiene el EDTA en un inyectable?",
+     "r": "Quelante de metales."
+    },
+    {
+     "p": "¿Es el maltol un colorante?",
+     "r": "No, es un aromatizante y potenciador del sabor."
+    },
+    {
+     "p": "¿Cuánta sacarosa lleva como mínimo un jarabe según la RFE?",
+     "r": "El 45 % m/m."
+    },
+    {
+     "p": "¿Con qué es incompatible la clorhexidina?",
+     "r": "Con los jabones, por ser aniónicos."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-03",
+   "nombre": "Pulverización y análisis granulométrico",
+   "resumen": "Trata de cómo se reduce el tamaño de partícula, qué molino conviene y cómo se miden el tamaño y la superficie específica. El FIR pregunta por los diámetros equivalentes, los límites de cada técnica y los equipos de separación.",
+   "hechos": [
+    {
+     "texto": "Para reducir un sólido fibroso hasta unas 100 micras, el equipo más apropiado es el molino de cuchillas, que trabaja por corte.",
+     "preguntas": [
+      "2009-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos de reducción por fricción son los que consiguen los menores intervalos de tamaño de partícula.",
+     "preguntas": [
+      "2016-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pulverización por roce o fricción da partículas de forma casi esférica.",
+     "preguntas": [
+      "2023-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de las técnicas de determinación del tamaño asumen que la partícula es aproximadamente esférica.",
+     "preguntas": [
+      "2010-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contador Coulter proporciona el diámetro equivalente de volumen de las partículas irregulares.",
+     "preguntas": [
+      "2010-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diámetro de Stokes es el de una esfera de igual densidad que la partícula que sedimenta a la misma velocidad que ella.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diámetros de Feret y de Martin dependen de la orientación y la forma de las partículas.",
+     "preguntas": [
+      "2012-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pipeta de Andreasen sirve para determinar la distribución de tamaños de un polvo mediante sedimentación.",
+     "preguntas": [
+      "2016-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tamización no es adecuada para un polvo micronizado de menos de 5 µm; sí lo son la microscopia electrónica, la difracción láser, la correlación fotónica y el Coulter.",
+     "preguntas": [
+      "2009-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La superficie específica de un polvo se determina de forma directa por adsorción de gases o por permeabilidad de gases.",
+     "preguntas": [
+      "2018-040",
+      "2019-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El elutriador multietapa separa las partículas de un sólido en fracciones granulométricas mediante una corriente de fluido.",
+     "preguntas": [
+      "2025-047"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismos de reducción de tamaño",
+     "puntos": [
+      "Corte: molino de cuchillas, para materiales fibrosos y blandos, como las drogas vegetales.",
+      "Impacto: molino de martillos, versátil para sólidos cristalinos.",
+      "Compresión: molino de rodillos, para materiales blandos o friables.",
+      "Fricción: el micronizador (molino de chorro de aire) logra tamaños de pocas micras por choque y roce entre partículas.",
+      "Impacto más fricción: molino de bolas, que trabaja cerrado y admite productos estériles o tóxicos."
+     ]
+    },
+    {
+     "titulo": "Diámetros equivalentes",
+     "puntos": [
+      "De volumen: esfera con el mismo volumen que la partícula. Es el del Coulter.",
+      "De superficie: esfera con la misma área superficial.",
+      "De Stokes: esfera con igual densidad y velocidad de sedimentación.",
+      "De área proyectada: círculo con la misma área que la proyección vista al microscopio.",
+      "Feret: distancia entre dos tangentes paralelas a los bordes. Martin: cuerda que divide la proyección en dos áreas iguales."
+     ]
+    },
+    {
+     "titulo": "Técnicas de medida",
+     "puntos": [
+      "Microscopia: única que ve forma y agregados, pero lenta y con pocas partículas.",
+      "Tamización: rápida y barata para polvos gruesos; los finos y cohesivos no pasan bien la malla.",
+      "Sedimentación (Andreasen): aplica la ley de Stokes y exige régimen laminar.",
+      "Coulter: cuenta partículas por el cambio de resistencia eléctrica al atravesar un orificio dentro de un electrolito.",
+      "Difracción láser: a menor tamaño, mayor ángulo de difracción. La correlación fotónica mide partículas submicrométricas."
+     ]
+    },
+    {
+     "titulo": "Superficie específica",
+     "puntos": [
+      "Adsorción de gases: se calcula con la ecuación BET a partir del gas, normalmente nitrógeno, que forma la monocapa.",
+      "Permeabilidad: mide la resistencia del lecho al paso de un gas y aplica la ecuación de Kozeny-Carman.",
+      "Trampa FIR: tamización, microscopia o sedimentación solo estiman la superficie de manera indirecta, a partir del tamaño."
+     ]
+    },
+    {
+     "titulo": "Separación por tamaños",
+     "puntos": [
+      "Elutriación: el fluido asciende y arrastra las partículas cuya velocidad de sedimentación es menor que la del fluido.",
+      "En un elutriador multietapa las cámaras tienen diámetro creciente, la velocidad del fluido cae y se recogen fracciones cada vez más finas.",
+      "En la sedimentación el fluido está quieto; en la elutriación se mueve en contra de la gravedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué molino elegirías para un sólido fibroso?",
+     "r": "El de cuchillas."
+    },
+    {
+     "p": "¿Qué diámetro mide el contador Coulter?",
+     "r": "El equivalente de volumen."
+    },
+    {
+     "p": "¿Qué técnica no sirve por debajo de 5 µm?",
+     "r": "La tamización."
+    },
+    {
+     "p": "¿Qué dos técnicas miden directamente la superficie específica?",
+     "r": "Adsorción y permeabilidad de gases."
+    },
+    {
+     "p": "¿Para qué se usa la pipeta de Andreasen?",
+     "r": "Para la distribución de tamaños por sedimentación."
+    },
+    {
+     "p": "¿Qué forma dan los métodos de fricción?",
+     "r": "Casi esférica."
+    },
+    {
+     "p": "¿De qué dependen los diámetros de Feret y Martin?",
+     "r": "De la orientación y la forma de la partícula."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-04",
+   "nombre": "Flujo y mezclado de sólidos pulverulentos",
+   "resumen": "Explica cómo se valora la fluidez de un polvo y cómo se mezclan los sólidos sin que se segreguen. Las preguntas típicas son los valores del ángulo de reposo, los índices de Carr y Hausner y los mecanismos de mezclado.",
+   "hechos": [
+    {
+     "texto": "Los métodos angulares valoran el flujo de un polvo determinando el ángulo de reposo.",
+     "preguntas": [
+      "2011-052",
+      "2015-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo es óptimo con ángulos de reposo pequeños: menores de 30 grados, y cercanos o inferiores a 25 en los mejores polvos.",
+     "preguntas": [
+      "2009-084",
+      "2015-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto menor es la compresibilidad (índice de Carr), mejores son las propiedades de flujo del polvo.",
+     "preguntas": [
+      "2012-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de Hausner es la relación entre las densidades apelmazada y aparente, e indica la fluidez de un material pulverulento.",
+     "preguntas": [
+      "2021-037",
+      "2023-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reología de un polvo se caracteriza con la célula de cizalla, el ángulo de reposo, la compresibilidad o el flujo a través de un orificio; la reometría de esfuerzo controlado no es adecuada.",
+     "preguntas": [
+      "2013-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el mezclado por convección se transfieren grupos relativamente grandes de partículas de una parte del lecho a otra.",
+     "preguntas": [
+      "2011-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mezcladores rotatorios se utilizan cuando el polvo fluye libremente.",
+     "preguntas": [
+      "2012-083",
+      "2014-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para mezclar un semisólido se elige un mezclador planetario.",
+     "preguntas": [
+      "2009-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una mezcla ordenada la segregación aparece al saturarse los lugares de unión de la superficie del portador.",
+     "preguntas": [
+      "2021-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el empaquetamiento cúbico, el más abierto, las esferas se apilan directamente unas sobre otras, alineadas en ángulo recto.",
+     "preguntas": [
+      "2025-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Índices de fluidez",
+     "puntos": [
+      "Índice de Carr = (densidad apelmazada − densidad aparente) / densidad apelmazada × 100.",
+      "Índice de Hausner = densidad apelmazada / densidad aparente. Su mínimo teórico es 1.",
+      "Escala de farmacopea: flujo excelente con Carr de 1 a 10 y Hausner de 1,00 a 1,11; muy malo con Carr de 32 a 37 y Hausner de 1,46 a 1,59.",
+      "Trampa FIR: ángulo, Carr y Hausner altos significan siempre peor flujo."
+     ]
+    },
+    {
+     "titulo": "Ángulo de reposo",
+     "puntos": [
+      "Es el que forma la superficie del cono de polvo con la horizontal: tangente = altura / radio de la base.",
+      "Escala de farmacopea: 25-30 grados, excelente; 31-35, bueno; 36-40, aceptable; por encima de 45, pobre.",
+      "Aumenta con la cohesión, la humedad, la finura y la irregularidad de las partículas."
+     ]
+    },
+    {
+     "titulo": "Cómo mejorar el flujo",
+     "puntos": [
+      "Granular el polvo aumenta el tamaño y acerca la forma a la esfera.",
+      "Añadir un deslizante, como la sílice coloidal, reduce el roce entre partículas.",
+      "Secar el material si la humedad crea puentes líquidos.",
+      "Usar tolvas con vibración o alimentación forzada."
+     ]
+    },
+    {
+     "titulo": "Mecanismos de mezclado",
+     "puntos": [
+      "Convección: movimiento de grandes grupos. Predomina en mezcladores con palas o cintas.",
+      "Difusión: movimiento de partículas individuales al azar. Es típico de los mezcladores de volteo.",
+      "Cizalla: deslizamiento de unos planos sobre otros, que rompe aglomerados.",
+      "Los mezcladores de volteo (en V, doble cono, Túrbula) necesitan polvos de flujo libre; los cohesivos piden equipos convectivos de alta cizalla."
+     ]
+    },
+    {
+     "titulo": "Tipos de mezcla y segregación",
+     "puntos": [
+      "Mezcla aleatoria: componentes poco cohesivos distribuidos al azar. Se segrega por diferencias de tamaño, densidad o forma.",
+      "Mezcla ordenada: partículas finas de fármaco adheridas a un portador grueso.",
+      "Si hay más fármaco que sitios de unión, el exceso queda libre y se separa; otro componente con más afinidad por el portador también puede desplazarlo.",
+      "La percolación es el paso de las partículas finas entre las gruesas hacia el fondo."
+     ]
+    },
+    {
+     "titulo": "Empaquetamiento de esferas",
+     "puntos": [
+      "Cúbico: cada esfera toca a 6 vecinas y la porosidad teórica es de cerca del 48 %.",
+      "Romboédrico: es el más compacto, con 12 contactos y una porosidad de cerca del 26 %.",
+      "Con partículas de varios tamaños, las finas ocupan los huecos y la porosidad baja."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ángulo de reposo indica flujo óptimo?",
+     "r": "Menos de 30 grados."
+    },
+    {
+     "p": "¿Qué densidades relaciona el índice de Hausner?",
+     "r": "La apelmazada entre la aparente."
+    },
+    {
+     "p": "¿Un índice de Carr alto indica buen o mal flujo?",
+     "r": "Mal flujo."
+    },
+    {
+     "p": "¿Qué mecanismo mueve grandes grupos de partículas?",
+     "r": "La convección."
+    },
+    {
+     "p": "¿Para qué polvos son los mezcladores rotatorios?",
+     "r": "Para los que fluyen libremente."
+    },
+    {
+     "p": "¿Qué equipo mezcla semisólidos?",
+     "r": "El mezclador planetario."
+    },
+    {
+     "p": "¿Por qué se segrega una mezcla ordenada?",
+     "r": "Porque se saturan los sitios de unión del portador."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-05",
+   "nombre": "Granulación y extrusión-esferonización",
+   "resumen": "Describe cómo se convierte un polvo en gránulos o pellets y para qué se hace. El FIR pregunta los estados del líquido en la granulación húmeda y las etapas de la extrusión-esferonización.",
+   "hechos": [
+    {
+     "texto": "Se granula para mejorar el deslizamiento del polvo y lograr que los comprimidos tengan una variación de peso aceptable.",
+     "preguntas": [
+      "2016-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los mecanismos de unión de partículas en gránulos y pellets están las fuerzas interfaciales y la presión capilar de las películas líquidas móviles.",
+     "preguntas": [
+      "2009-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la granulación por vía húmeda los estados de saturación son pendular, funicular y capilar; no existe un estado «nuclear».",
+     "preguntas": [
+      "2020-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extrusión-esferonización se utiliza en la industria para obtener minigránulos (pellets).",
+     "preguntas": [
+      "2013-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre las fases principales de la extrusión-esferonización están el mezclado en seco, el amasado húmedo, el secado y la tamización.",
+     "preguntas": [
+      "2011-054",
+      "2015-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El micronizado no forma parte de los pasos principales de la extrusión-esferonización.",
+     "preguntas": [
+      "2011-054"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por qué granular",
+     "puntos": [
+      "Mejora el flujo y, con él, la uniformidad de masa.",
+      "Evita la segregación, porque cada gránulo contiene todos los componentes.",
+      "Mejora la compresibilidad de la mezcla.",
+      "Reduce el polvo ambiental, algo importante con fármacos muy activos.",
+      "Trampa FIR: granular aumenta la densidad aparente del polvo, no la disminuye."
+     ]
+    },
+    {
+     "titulo": "Granulación por vía húmeda",
+     "puntos": [
+      "Etapas: mezclado, humectación con la solución aglutinante, granulado, secado, tamización y mezclado final con el lubrificante.",
+      "Fases de crecimiento: nucleación, transición y crecimiento en bola. La nucleación es una etapa, no un estado de saturación.",
+      "Se hace en amasadoras de alta cizalla o en lecho fluido, donde se mezcla, se granula y se seca en un mismo equipo.",
+      "No conviene a fármacos que se hidrolizan o que no toleran el calor del secado."
+     ]
+    },
+    {
+     "titulo": "Estados de saturación del líquido",
+     "puntos": [
+      "Pendular: poco líquido; forma puentes en los puntos de contacto y queda aire entre partículas.",
+      "Funicular: estado intermedio, con líquido continuo y bolsas de aire.",
+      "Capilar: todos los huecos están llenos y los meniscos de la superficie sujetan el gránulo.",
+      "Gota o suspensión: exceso de líquido; las partículas quedan dentro de la gota y se pierde el gránulo."
+     ]
+    },
+    {
+     "titulo": "Granulación por vía seca",
+     "puntos": [
+      "Se usa con fármacos sensibles al agua o al calor.",
+      "El polvo se compacta en lingotes (doble compresión) o entre rodillos (compactación) y después se tritura y tamiza.",
+      "Las uniones se deben a fuerzas moleculares y electrostáticas, sin puentes líquidos."
+     ]
+    },
+    {
+     "titulo": "Extrusión-esferonización",
+     "puntos": [
+      "Secuencia: mezclado en seco, amasado húmedo, extrusión, esferonización, secado y tamización.",
+      "La extrusión da cilindros plásticos; el plato giratorio del esferonizador los corta y redondea.",
+      "La celulosa microcristalina es el excipiente de referencia, porque da la plasticidad necesaria.",
+      "Los pellets fluyen bien, se recubren de manera uniforme y se dosifican en cápsulas para liberación modificada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Para qué se granula un polvo antes de comprimir?",
+     "r": "Para que fluya mejor y el peso sea uniforme."
+    },
+    {
+     "p": "¿Cuáles son los estados de saturación en vía húmeda?",
+     "r": "Pendular, funicular y capilar."
+    },
+    {
+     "p": "¿Qué se obtiene por extrusión-esferonización?",
+     "r": "Minigránulos o pellets."
+    },
+    {
+     "p": "¿Qué paso no pertenece a la extrusión-esferonización?",
+     "r": "El micronizado."
+    },
+    {
+     "p": "¿Qué etapas siguen al amasado, la extrusión y la esferonización?",
+     "r": "Secado y tamización."
+    },
+    {
+     "p": "¿Qué fuerza aportan las películas líquidas móviles?",
+     "r": "Fuerza interfacial y presión capilar."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-06",
+   "nombre": "Desecación, atomización y liofilización",
+   "resumen": "Abarca el paso de vapor desde un sólido húmedo al aire, los secaderos y la liofilización. Lo más preguntado es la secuencia congelación-sublimación, la temperatura eutéctica y el lecho fluido.",
+   "hechos": [
+    {
+     "texto": "La desecación es un proceso de transferencia de vapor desde la superficie de un sólido húmedo.",
+     "preguntas": [
+      "2013-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la presión de vapor de agua en el sólido es mayor que en el aire, pasa vapor del sólido al aire hasta que ambas presiones se igualan.",
+     "preguntas": [
+      "2022-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las temperaturas húmeda y seca del aire coinciden cuando la humedad relativa es del 100 %.",
+     "preguntas": [
+      "2011-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los secaderos de lecho fluido están recomendados para sustancias termolábiles.",
+     "preguntas": [
+      "2015-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atomización mediante disco centrífugo seca el producto y da partículas esféricas y porosas.",
+     "preguntas": [
+      "2026-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Liofilizar es desecar una muestra congelando primero el agua que contiene y sublimando después el hielo a presión reducida.",
+     "preguntas": [
+      "2013-030",
+      "2018-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la liofilización hay que congelar por debajo de la temperatura de eutexia del producto.",
+     "preguntas": [
+      "2013-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una congelación lenta produce un número pequeño de núcleos de cristalización.",
+     "preguntas": [
+      "2018-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el liofilizador, el condensador debe estar a una temperatura inferior a la de la cámara.",
+     "preguntas": [
+      "2026-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ventajas de la liofilización: baja temperatura, producto poroso que se redisuelve con facilidad, volumen conservado y poca oxidación. En cambio, la disolución no se concentra antes del secado.",
+     "preguntas": [
+      "2011-053"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fundamento de la desecación",
+     "puntos": [
+      "La fuerza impulsora es la diferencia entre la presión de vapor en la superficie del sólido y la del aire.",
+      "Humedad de equilibrio: la que retiene el sólido cuando esas presiones se igualan; no se puede eliminar con ese aire.",
+      "Con aire saturado el agua no se evapora del termómetro húmedo y los dos termómetros marcan lo mismo."
+     ]
+    },
+    {
+     "titulo": "Curva de desecación",
+     "puntos": [
+      "Período anticrítico: la superficie está cubierta de agua y la velocidad de secado es constante.",
+      "Humedad crítica: punto en que el agua deja de cubrir toda la superficie.",
+      "Período postcrítico: la velocidad decrece, porque el agua tiene que llegar desde el interior."
+     ]
+    },
+    {
+     "titulo": "Equipos",
+     "puntos": [
+      "Lecho fluido: el aire caliente mantiene las partículas en suspensión. El secado es rápido y homogéneo, y el contacto con el calor es breve.",
+      "Horno o estufa de vacío: baja la temperatura de ebullición y evita la oxidación.",
+      "Atomización: pulveriza el líquido en una corriente de aire caliente con tobera o disco centrífugo; el secado casi instantáneo permite tratar termolábiles.",
+      "Secadero rotativo: cilindro inclinado en continuo, para sólidos que fluyen."
+     ]
+    },
+    {
+     "titulo": "Etapas de la liofilización",
+     "puntos": [
+      "Congelación: por debajo de la temperatura eutéctica o, si el soluto es amorfo, de la transición vítrea.",
+      "Desecación primaria: sublimación del hielo a presión reducida, por debajo del punto triple del agua.",
+      "Desecación secundaria: desorción del agua ligada, subiendo la temperatura y manteniendo el vacío.",
+      "El vapor se deposita como hielo en el condensador, la parte más fría del sistema."
+     ]
+    },
+    {
+     "titulo": "Velocidad de congelación",
+     "puntos": [
+      "Lenta: pocos núcleos, cristales grandes y poros grandes; la sublimación es más fácil.",
+      "Rápida: muchos núcleos, cristales pequeños y poros pequeños; el vapor sale peor, pero hay más superficie para la desorción.",
+      "Trampa FIR: la presión de la cámara debe ser menor, no mayor, que la presión de vapor del hielo."
+     ]
+    },
+    {
+     "titulo": "Formulación de liofilizados",
+     "puntos": [
+      "Agentes de carga: el manitol da cuerpo a la torta.",
+      "Crioprotectores y lioprotectores: la sacarosa y la trehalosa protegen a las proteínas.",
+      "Se reconstituyen justo antes de usar y se guardan protegidos de la humedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se transfiere en la desecación de un sólido?",
+     "r": "Vapor desde la superficie del sólido húmedo."
+    },
+    {
+     "p": "¿Cuándo coinciden las temperaturas húmeda y seca del aire?",
+     "r": "Con humedad relativa del 100 %."
+    },
+    {
+     "p": "¿Qué dos cambios de estado definen la liofilización?",
+     "r": "Congelación y sublimación."
+    },
+    {
+     "p": "¿Por debajo de qué temperatura se congela en liofilización?",
+     "r": "De la temperatura de eutexia."
+    },
+    {
+     "p": "¿Qué produce una congelación lenta?",
+     "r": "Pocos núcleos de cristalización."
+    },
+    {
+     "p": "¿Qué secadero conviene a un sólido termolábil?",
+     "r": "El de lecho fluido."
+    },
+    {
+     "p": "¿Qué parte del liofilizador está más fría, la cámara o el condensador?",
+     "r": "El condensador."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-07",
+   "nombre": "Compresión: fundamentos, máquinas y ensayos de comprimidos",
+   "resumen": "Explica qué ocurre cuando un polvo se comprime, los defectos que aparecen y los ensayos mecánicos de la farmacopea. El FIR repite la ecuación de Heckel, la friabilidad y las causas del capping.",
+   "hechos": [
+    {
+     "texto": "Durante la compresión desciende la porosidad del lecho de polvo.",
+     "preguntas": [
+      "2012-084",
+      "2014-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Heckel analiza el comportamiento de los sólidos durante la compresión e informa de su plasticidad y compresibilidad.",
+     "preguntas": [
+      "2018-038",
+      "2022-038",
+      "2025-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual presión moderada, el material con mayor plasticidad (P = 100 %) da los comprimidos con más resistencia a la fractura.",
+     "preguntas": [
+      "2013-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La máquina de comprimir excéntrica se caracteriza por tener móvil la tolva de alimentación.",
+     "preguntas": [
+      "2009-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La friabilidad mide la pérdida de masa de los comprimidos por abrasión; es el ensayo que permite comparar la resistencia a la abrasión de varias formulaciones.",
+     "preguntas": [
+      "2010-047",
+      "2014-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo de friabilidad es satisfactorio si la pérdida de peso no supera el 1 %.",
+     "preguntas": [
+      "2019-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una velocidad de compresión demasiado rápida puede causar laminación o capping.",
+     "preguntas": [
+      "2012-087"
+     ],
+     "nota": "Pregunta discutible: los manuales también citan como causa la presión excesiva, que figuraba entre las opciones."
+    },
+    {
+     "texto": "Los gránulos demasiado secos son otra causa de laminación o capping.",
+     "preguntas": [
+      "2019-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resistencia a la fractura figura en la Farmacopea Española como uno de los ensayos posibles para comprobar la resistencia mecánica, pero no es obligatoria.",
+     "preguntas": [
+      "2022-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de la compresión",
+     "puntos": [
+      "Reordenación: las partículas se deslizan y llenan los huecos.",
+      "Deformación elástica: reversible, se recupera al cesar la presión.",
+      "Deformación plástica: irreversible, crea nuevas superficies de contacto y enlaces.",
+      "Fragmentación: los materiales frágiles se rompen y generan superficies limpias que se unen.",
+      "En la eyección, la recuperación elástica puede romper el comprimido."
+     ]
+    },
+    {
+     "titulo": "Ecuación de Heckel",
+     "puntos": [
+      "ln[1/(1 − D)] = K × P + A, donde D es la densidad relativa y P la presión aplicada.",
+      "La inversa de la pendiente K es la presión media de fluencia.",
+      "Una presión de fluencia baja indica un material plástico, que se deforma con poca fuerza.",
+      "Trampa FIR: Heckel no trata de sedimentación, de tamaño de partícula ni de estabilidad."
+     ]
+    },
+    {
+     "titulo": "Máquinas de comprimir",
+     "puntos": [
+      "Excéntrica: una sola estación, tolva móvil y presión ejercida solo por el punzón superior.",
+      "Rotatoria: muchas estaciones, tolva fija y presión simultánea de los dos punzones; es la de gran producción.",
+      "La cámara de compresión se llena por volumen, de modo que el peso depende de la fluidez del polvo."
+     ]
+    },
+    {
+     "titulo": "Defectos de los comprimidos",
+     "puntos": [
+      "Capping: se desprende la parte superior o inferior. Laminación: se separa en capas.",
+      "Causas: aire atrapado, compresión muy rápida, granulado muy seco, exceso de finos o falta de aglutinante.",
+      "Pegado a los punzones: humedad excesiva o poco lubrificante o antiadherente.",
+      "Moteado: reparto desigual del color."
+     ]
+    },
+    {
+     "titulo": "Ensayos de farmacopea",
+     "puntos": [
+      "Friabilidad: 100 vueltas a 25 rpm; se pesa antes y después, sin polvo.",
+      "Resistencia a la fractura: fuerza, en newtons, necesaria para romper el comprimido por su diámetro.",
+      "Disgregación: 15 minutos como máximo para los comprimidos no recubiertos.",
+      "Uniformidad de masa o de contenido, según la dosis de fármaco, y ensayo de disolución."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué le pasa a la porosidad al comprimir?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "¿Qué describe la ecuación de Heckel?",
+     "r": "La plasticidad y compresibilidad de un sólido al comprimirlo."
+    },
+    {
+     "p": "¿Qué máquina tiene la tolva móvil?",
+     "r": "La excéntrica."
+    },
+    {
+     "p": "¿Cuál es el límite de friabilidad?",
+     "r": "Una pérdida del 1 % como máximo."
+    },
+    {
+     "p": "¿Qué ensayo valora la resistencia a la abrasión?",
+     "r": "La friabilidad."
+    },
+    {
+     "p": "¿Qué humedad del gránulo favorece el capping?",
+     "r": "La demasiado baja: gránulos muy secos."
+    },
+    {
+     "p": "¿Es obligatorio el ensayo de resistencia a la fractura?",
+     "r": "No, según la Farmacopea Española."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-08",
+   "nombre": "Comprimidos: excipientes, tipos y recubrimiento",
+   "resumen": "Repasa la función de cada excipiente del comprimido, las clases de comprimidos y las cubiertas peliculares. El FIR suele pedir que se asocie un excipiente con su función, sobre todo plastificantes y disgregantes.",
+   "hechos": [
+    {
+     "texto": "Los diluyentes dan un tamaño razonable al comprimido cuando la dosis de principio activo es baja.",
+     "preguntas": [
+      "2014-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aglutinantes actúan como adhesivos entre las partículas de los materiales pulverulentos.",
+     "preguntas": [
+      "2012-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estearato de magnesio es un lubrificante que se añade en pequeña cantidad antes de comprimir.",
+     "preguntas": [
+      "2010-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El almidón y sus derivados son disgregantes que actúan aumentando de volumen al contacto con los fluidos acuosos.",
+     "preguntas": [
+      "2010-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El almidón y los derivados de la celulosa pueden ser a la vez diluyentes, disgregantes, adsorbentes y aglutinantes.",
+     "preguntas": [
+      "2010-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los almidones usados como diluyentes son insolubles en agua y deben emplearse secos.",
+     "preguntas": [
+      "2013-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los comprimidos para chupar no llevan disgregantes, porque deben disolverse lentamente.",
+     "preguntas": [
+      "2012-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los comprimidos efervescentes pueden prepararse por compresión directa o con granulación previa.",
+     "preguntas": [
+      "2012-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los comprimidos masticables el fármaco se disuelve en el estómago o en el intestino.",
+     "preguntas": [
+      "2012-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El polietilenglicol y la glicerina actúan como plastificantes de las cubiertas peliculares.",
+     "preguntas": [
+      "2009-091",
+      "2013-039",
+      "2015-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ensayo de disolución de las formas sólidas orales de liberación retardada, la etapa ácida dura dos horas.",
+     "preguntas": [
+      "2021-100"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Excipientes por función",
+     "puntos": [
+      "Diluyentes: lactosa, celulosa microcristalina, fosfatos de calcio, manitol, almidón.",
+      "Aglutinantes: povidona, hipromelosa, gelatina, engrudo de almidón.",
+      "Disgregantes: almidón, y los superdisgregantes croscarmelosa, crospovidona y glicolato sódico de almidón.",
+      "Lubrificantes: estearatos, ácido esteárico, estearilfumarato sódico.",
+      "Deslizantes: sílice coloidal anhidra. Antiadherentes: talco."
+     ]
+    },
+    {
+     "titulo": "Lubrificantes: riesgos",
+     "puntos": [
+      "El estearato de magnesio es hidrófobo; en exceso, o con un mezclado largo, forma una película.",
+      "Esa película retrasa la disgregación y la disolución y ablanda el comprimido.",
+      "Por eso se añade al final y se mezcla poco tiempo."
+     ]
+    },
+    {
+     "titulo": "Mecanismos de disgregación",
+     "puntos": [
+      "Hinchamiento: almidón y derivados.",
+      "Capilaridad: la celulosa y otros polímeros hidrófilos arrastran agua al interior.",
+      "Producción de gas: bicarbonato con un ácido orgánico.",
+      "Trampa FIR: en el efervescente, el bicarbonato reacciona con el ácido de la propia fórmula, no con el del estómago."
+     ]
+    },
+    {
+     "titulo": "Tipos de comprimidos",
+     "puntos": [
+      "Efervescentes: se disuelven en agua antes de tomarlos y se envasan protegidos de la humedad.",
+      "Sublinguales y bucales: el fármaco se absorbe por la mucosa oral y evita el primer paso hepático.",
+      "Masticables: suelen llevar manitol, no necesitan disgregante y convienen en niños.",
+      "Para chupar: acción local, disolución lenta y bastante aglutinante.",
+      "Bucodispersables: se dispersan en la boca en menos de 3 minutos."
+     ]
+    },
+    {
+     "titulo": "Recubrimiento pelicular",
+     "puntos": [
+      "Componentes: polímero, plastificante, colorante u opacificante, antiadherente y disolvente.",
+      "El plastificante da flexibilidad y evita que la película se agriete: PEG, glicerina, triacetina, citrato de trietilo.",
+      "Polímeros gastrosolubles: hipromelosa, Eudragit E. Gastrorresistentes: Eudragit L y S, ftalato de acetato de celulosa.",
+      "El dióxido de titanio es opacificante, no plastificante."
+     ]
+    },
+    {
+     "titulo": "Liberación modificada en la farmacopea",
+     "puntos": [
+      "Prolongada: cesión más lenta que la convencional.",
+      "Retardada: la cesión se retrasa; incluye las formas gastrorresistentes.",
+      "Pulsátil: cesión secuencial.",
+      "En el ensayo de las retardadas, la etapa ácida (dos horas) va seguida de otra a pH intestinal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué excipiente da tamaño a un comprimido de dosis baja?",
+     "r": "El diluyente."
+    },
+    {
+     "p": "¿Cómo disgrega el almidón?",
+     "r": "Hinchándose al contacto con el agua."
+    },
+    {
+     "p": "¿Qué función tiene el estearato de magnesio?",
+     "r": "Lubrificante."
+    },
+    {
+     "p": "¿Qué excipiente no llevan los comprimidos para chupar?",
+     "r": "Disgregante."
+    },
+    {
+     "p": "¿Qué función tiene el PEG en una cubierta pelicular?",
+     "r": "Plastificante."
+    },
+    {
+     "p": "¿Cuánto dura la etapa ácida del ensayo de liberación retardada?",
+     "r": "Dos horas."
+    },
+    {
+     "p": "¿Cómo se preparan los comprimidos efervescentes?",
+     "r": "Por compresión directa o con granulación previa."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-09",
+   "nombre": "Cápsulas duras, blandas y gastrorresistentes",
+   "resumen": "Compara las cápsulas duras y blandas, su cubierta, su llenado y sus ventajas frente a los comprimidos. La pregunta estrella es el método de Scherer para fabricar cápsulas blandas.",
+   "hechos": [
+    {
+     "texto": "Las cápsulas gelatinosas blandas se fabrican industrialmente por el método de Scherer o de matrices rotatorias.",
+     "preguntas": [
+      "2020-032",
+      "2022-041",
+      "2025-043",
+      "2026-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cubierta de las cápsulas blandas contiene más plastificante que la de las duras.",
+     "preguntas": [
+      "2012-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glicerina actúa como plastificante de la gelatina en las cápsulas duras.",
+     "preguntas": [
+      "2014-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gelatina de las cápsulas duras incorpora laurilsulfato sódico en una proporción menor del 0,15 % p/p.",
+     "preguntas": [
+      "2012-086"
+     ],
+     "nota": "El enunciado original está mal redactado; el dato que evalúa es el límite de laurilsulfato sódico."
+    },
+    {
+     "texto": "Los nomogramas para elegir el tamaño de cápsula se basan en el volumen que ocupa la mezcla de excipiente y fármaco.",
+     "preguntas": [
+      "2012-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El buen flujo del polvo es el factor que más contribuye al llenado uniforme de las cápsulas duras.",
+     "preguntas": [
+      "2012-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cápsulas se disgregan con rapidez en el estómago.",
+     "preguntas": [
+      "2019-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cápsulas no se pueden fraccionar, su uniformidad de peso es difícil con mezclas pulverulentas y exigen controlar temperatura y humedad al conservarlas.",
+     "preguntas": [
+      "2019-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A escala industrial, las cápsulas no son más baratas de producir que los comprimidos: su coste es mayor.",
+     "preguntas": [
+      "2021-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son ventajas de las cápsulas su fácil identificación, una biodisponibilidad en general superior a la de los comprimidos y la posibilidad de elaborarlas en la farmacia.",
+     "preguntas": [
+      "2021-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cápsulas gastrorresistentes se indican con fármacos inactivados por el jugo gástrico, eméticos o gastrolesivos, no para evitar alergias a colorantes.",
+     "preguntas": [
+      "2016-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cápsulas duras",
+     "puntos": [
+      "Constan de cuerpo y tapa. La cubierta lleva gelatina, agua, colorantes y, a veces, opacificante.",
+      "Se fabrican vacías por inmersión de moldes en la disolución de gelatina.",
+      "El contenido de agua de la cubierta ronda el 13-16 %: por debajo se vuelve quebradiza y por encima se ablanda.",
+      "La alternativa vegetal es la hipromelosa, con menos agua y sin entrecruzamiento."
+     ]
+    },
+    {
+     "titulo": "Tamaños y llenado",
+     "puntos": [
+      "Los números van del 000, el mayor (unos 1,4 mL), al 5, el menor (unos 0,13 mL).",
+      "Se llenan con polvos, gránulos, pellets, comprimidos pequeños o semisólidos.",
+      "En formulación magistral se completa el volumen con diluyente hasta enrasar el tamaño elegido.",
+      "El polvo se dosifica por volumen: si no fluye bien, varía el peso."
+     ]
+    },
+    {
+     "titulo": "Cápsulas blandas",
+     "puntos": [
+      "Cubierta de una pieza, más gruesa y elástica por la glicerina o el sorbitol.",
+      "Contienen líquidos o pastas, casi siempre no acuosos, porque el agua disolvería la gelatina.",
+      "En el método de Scherer dos láminas de gelatina pasan entre matrices rotatorias, que forman, llenan y sueldan la cápsula a la vez.",
+      "Son útiles para fármacos liposolubles, muy potentes o sensibles al oxígeno."
+     ]
+    },
+    {
+     "titulo": "Métodos con los que se confunde Scherer",
+     "puntos": [
+      "Inmersión de moldes: fabrica cubiertas de cápsulas duras.",
+      "Goteo: da cápsulas blandas esféricas, sin costura.",
+      "Heckel: ecuación de la compresión. Higuchi: modelo de cesión. Hausner: índice de fluidez."
+     ]
+    },
+    {
+     "titulo": "Gastrorresistencia",
+     "puntos": [
+      "Se logra recubriendo la cápsula o su contenido con un polímero que solo se disuelve al subir el pH.",
+      "Protege al fármaco del ácido, a la mucosa gástrica del fármaco, o lleva la cesión al intestino.",
+      "No deben abrirse ni masticarse si el recubrimiento está en la cubierta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se llama el método de matrices rotatorias?",
+     "r": "Método de Scherer."
+    },
+    {
+     "p": "¿Qué cápsulas llevan más plastificante?",
+     "r": "Las blandas."
+    },
+    {
+     "p": "¿En qué se basan los nomogramas de tamaño de cápsula?",
+     "r": "En el volumen de la mezcla de fármaco y excipiente."
+    },
+    {
+     "p": "¿Qué factor favorece más un llenado uniforme?",
+     "r": "El buen flujo del polvo."
+    },
+    {
+     "p": "¿Cómo es la disgregación de una cápsula en el estómago?",
+     "r": "Rápida."
+    },
+    {
+     "p": "¿Qué cuesta más a escala industrial, cápsulas o comprimidos?",
+     "r": "Las cápsulas."
+    },
+    {
+     "p": "¿Cuándo se usa una cápsula gastrorresistente?",
+     "r": "Con fármacos eméticos, gastrolesivos o inestables en jugo gástrico."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-10",
+   "nombre": "Filtración y agua para uso farmacéutico",
+   "resumen": "Trata los tipos de filtro y de filtración y la obtención del agua de calidad farmacéutica. Se repiten los filtros de vidrio de 10-40 µm, el punto de burbuja y los métodos admitidos para el agua para inyectables.",
+   "hechos": [
+    {
+     "texto": "Los filtros de vidrio poroso de 10-40 µm se emplean de modo especial en filtración analítica.",
+     "preguntas": [
+      "2009-077",
+      "2011-036",
+      "2013-044",
+      "2015-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad de flujo de una filtración es inversamente proporcional a la cantidad de torta depositada.",
+     "preguntas": [
+      "2012-081",
+      "2015-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos filtros, el de poro más pequeño es el que tiene el punto de burbuja a mayor presión.",
+     "preguntas": [
+      "2010-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las membranas de acetato de celulosa son compatibles con las soluciones acuosas.",
+     "preguntas": [
+      "2010-051",
+      "2014-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clarificación es la filtración que se aplica a los jarabes solución para dejarlos sin partículas en suspensión.",
+     "preguntas": [
+      "2011-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microfiltración separa partículas pequeñas, de entre 0,1 y 10 µm.",
+     "preguntas": [
+      "2016-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La filtración clarificante de las suspensiones oftálmicas pretende eliminar las partículas mayores de 90 µm.",
+     "preguntas": [
+      "2020-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los filtros de profundidad tienen poros heterogéneos, retienen por cribado y adsorción, guardan líquido en su espesor y presentan una alta capacidad de retención.",
+     "preguntas": [
+      "2020-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La normativa europea admite obtener el agua para preparaciones inyectables por destilación o por un proceso equivalente, como la ósmosis inversa (retroósmosis) con electrodesionización.",
+     "preguntas": [
+      "2020-033",
+      "2023-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Teoría de la filtración",
+     "puntos": [
+      "El caudal aumenta con la superficie del filtro y la diferencia de presión.",
+      "Disminuye con la viscosidad del líquido y el espesor de la torta y del filtro (ley de Darcy).",
+      "Por eso el caudal cae a medida que se acumula sólido, si la presión es constante.",
+      "Los coadyuvantes de filtración, como la tierra de diatomeas, dan una torta más porosa."
+     ]
+    },
+    {
+     "titulo": "Filtros de profundidad y de membrana",
+     "puntos": [
+      "Profundidad: red gruesa de fibras o gránulos. Retiene en su interior y sirve como prefiltro.",
+      "Membrana (superficie): poro uniforme y definido, retiene por cribado y se colmata pronto.",
+      "Trampa FIR: la gran capacidad de retención es del filtro de profundidad; la precisión del corte es de la membrana."
+     ]
+    },
+    {
+     "titulo": "Punto de burbuja",
+     "puntos": [
+      "Es la presión necesaria para expulsar el líquido del poro más grande de un filtro mojado.",
+      "P = 4γ·cosθ/d: la presión es inversamente proporcional al diámetro del poro.",
+      "Es un ensayo no destructivo que comprueba la integridad del filtro esterilizante."
+     ]
+    },
+    {
+     "titulo": "Escala de filtraciones",
+     "puntos": [
+      "Clarificación: elimina partículas visibles o gruesas.",
+      "Microfiltración: del orden de 0,1 a 10 µm; con poro de 0,22 µm es esterilizante frente a bacterias.",
+      "Ultrafiltración: retiene macromoléculas y puede retirar endotoxinas.",
+      "Ósmosis inversa: retiene iones y moléculas pequeñas aplicando una presión mayor que la osmótica.",
+      "La filtración esterilizante de 0,22 µm no garantiza la eliminación de virus."
+     ]
+    },
+    {
+     "titulo": "Agua farmacéutica",
+     "puntos": [
+      "Agua purificada: para medicamentos que no tienen que ser estériles ni apirógenos.",
+      "Agua para preparaciones inyectables: se controla además la endotoxina, con un límite por debajo de 0,25 UI/mL.",
+      "Agua esterilizada para inyectables: la anterior, envasada y esterilizada por calor.",
+      "La farmacopea admite desde 2017 métodos distintos de la destilación para el agua para inyectables."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Para qué se usan los filtros de vidrio de 10-40 µm?",
+     "r": "Para filtración analítica."
+    },
+    {
+     "p": "¿Un punto de burbuja alto indica poro grande o pequeño?",
+     "r": "Poro pequeño."
+    },
+    {
+     "p": "¿Qué ocurre con el flujo al aumentar la torta?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "¿Con qué líquidos es compatible el acetato de celulosa?",
+     "r": "Con soluciones acuosas."
+    },
+    {
+     "p": "¿Qué intervalo separa la microfiltración?",
+     "r": "De 0,1 a 10 µm."
+    },
+    {
+     "p": "¿Cómo puede obtenerse el agua para inyectables?",
+     "r": "Por destilación o por ósmosis inversa con electrodesionización."
+    },
+    {
+     "p": "¿Qué tamaño se elimina al clarificar suspensiones oftálmicas?",
+     "r": "El superior a 90 µm."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-11",
+   "nombre": "Preparaciones parenterales, esterilización y pirógenos",
+   "resumen": "Agrupa los requisitos de los inyectables, los métodos de esterilización, la despirogenación y la liberación paramétrica. Hay que saberse las condiciones de temperatura y tiempo y cuándo se admite un conservante.",
+   "hechos": [
+    {
+     "texto": "Son inyectables de gran volumen los que contienen más de 100 mL en el envase.",
+     "preguntas": [
+      "2009-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor húmedo es el método de esterilización de elección siempre que el envase y el producto lo permitan.",
+     "preguntas": [
+      "2019-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor seco es el método de elección para productos estables al calor pero sensibles a la humedad.",
+     "preguntas": [
+      "2014-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución parenteral puede esterilizarse por filtración con un tamaño de poro de 0,22 µm.",
+     "preguntas": [
+      "2026-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para eliminar pirógenos por calor seco en un mínimo de 30 minutos hay que alcanzar 250 ºC.",
+     "preguntas": [
+      "2017-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor seco despirogena el material de acondicionamiento primario; otra condición mínima aceptada es de 180 ºC durante 3 horas.",
+     "preguntas": [
+      "2024-044"
+     ],
+     "nota": "Clave ligada a la pregunta: a menos temperatura, más tiempo. La pareja más citada sigue siendo 250 ºC y 30 minutos."
+    },
+    {
+     "texto": "La liberación paramétrica da por apto un lote según los datos recogidos durante la fabricación, conforme a las normas de correcta fabricación y con una esterilización terminal validada.",
+     "preguntas": [
+      "2010-044",
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La farmacopea autoriza conservantes en los inyectables multidosis, salvo que la preparación tenga actividad antimicrobiana suficiente.",
+     "preguntas": [
+      "2019-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una suspensión inyectable puede mostrar sedimento si se redispersa fácil y totalmente por agitación.",
+     "preguntas": [
+      "2021-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osmolalidad de un inyectable se determina por el descenso del punto de congelación.",
+     "preguntas": [
+      "2025-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los interferones se pierden por adsorción a los plásticos.",
+     "preguntas": [
+      "2010-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Requisitos de los inyectables",
+     "puntos": [
+      "Esterilidad, ausencia de pirógenos o endotoxinas y control de partículas.",
+      "Isotonía: el cloruro sódico al 0,9 % es isotónico; no hace falta superarlo.",
+      "El pH se ajusta en lo posible al fisiológico, sin comprometer la estabilidad.",
+      "Las emulsiones intravenosas son de fase externa acuosa, con glóbulos muy pequeños.",
+      "No se permiten conservantes por vía intratecal, epidural ni en otras que dan acceso al líquido cefalorraquídeo."
+     ]
+    },
+    {
+     "titulo": "Métodos de esterilización",
+     "puntos": [
+      "Calor húmedo: referencia, 121 ºC durante 15 minutos en autoclave. Mata por coagulación de proteínas.",
+      "Calor seco: referencia, 160 ºC durante al menos 2 horas. Mata por oxidación.",
+      "Radiación ionizante: dosis de referencia, 25 kGy.",
+      "Filtración por 0,22 µm: para termolábiles; no es una esterilización terminal y exige trabajo aséptico.",
+      "El nivel de garantía de esterilidad exigido es de 10 elevado a −6 o mejor."
+     ]
+    },
+    {
+     "titulo": "Pirógenos y endotoxinas",
+     "puntos": [
+      "La endotoxina es el lipopolisacárido de la pared de las bacterias gramnegativas; su lípido A causa la fiebre.",
+      "Resiste el autoclave habitual y atraviesa el filtro de 0,22 µm.",
+      "Trampa FIR: que un producto sea estéril no significa que sea apirógeno; son dos ensayos distintos.",
+      "La prueba de endotoxinas usa lisado de amebocitos de Limulus; la de activación de monocitos detecta también otros pirógenos."
+     ]
+    },
+    {
+     "titulo": "Liberación paramétrica",
+     "puntos": [
+      "Sustituye al ensayo de esterilidad del producto terminado, no al resto de controles del proceso.",
+      "Se basa en registros de temperatura, presión y tiempo del ciclo validado.",
+      "Solo cabe con esterilización terminal; se excluyen los productos filtrados y llenados en asepsia."
+     ]
+    },
+    {
+     "titulo": "Interacción con plásticos",
+     "puntos": [
+      "Adsorción: el fármaco se queda en la superficie. Ocurre con interferones e insulina.",
+      "Absorción: el fármaco penetra en el plástico y queda dentro; el PVC retiene así la nitroglicerina y el diazepam. Permeación: una sustancia atraviesa la pared.",
+      "Cesión: el plastificante, como el ftalato del PVC, pasa al líquido si hay tensioactivos o aceites."
+     ]
+    },
+    {
+     "titulo": "Osmolalidad",
+     "puntos": [
+      "Un osmol por kilogramo de agua baja el punto de congelación 1,86 ºC.",
+      "El plasma ronda los 290 mOsm/kg y congela a −0,52 ºC.",
+      "El osmómetro crioscópico es el instrumento habitual."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Farmacopea Europea ha eliminado el ensayo de pirógenos en conejos: desde el 1 de julio de 2025 rige el capítulo 5.1.13 (Pirogenicidad), que orienta a elegir entre endotoxinas y activación de monocitos.",
+     "fuente": "EDQM 2025 · Preguntas frecuentes sobre pirogenicidad",
+     "url": "https://faq.edqm.eu/x/KQCIC",
+     "anio": 2025
+    },
+    {
+     "texto": "El anexo 1 revisado de las normas de correcta fabricación, sobre medicamentos estériles, se aplica desde el 25 de agosto de 2023; el punto 8.123, de liofilizadores, desde el 25 de agosto de 2024.",
+     "fuente": "Comisión Europea · EudraLex, volumen 4",
+     "url": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿A partir de qué volumen es de gran volumen un inyectable?",
+     "r": "Más de 100 mL."
+    },
+    {
+     "p": "¿Qué método de esterilización es el de elección general?",
+     "r": "El calor húmedo."
+    },
+    {
+     "p": "¿Cómo esterilizas un producto termoestable sensible a la humedad?",
+     "r": "Con calor seco."
+    },
+    {
+     "p": "¿Qué temperatura elimina pirógenos en 30 minutos de calor seco?",
+     "r": "250 ºC."
+    },
+    {
+     "p": "¿Qué exige la liberación paramétrica de un estéril?",
+     "r": "Datos de fabricación y esterilización terminal validada."
+    },
+    {
+     "p": "¿Cómo se mide la osmolalidad?",
+     "r": "Por el descenso del punto de congelación."
+    },
+    {
+     "p": "¿Se admiten conservantes en inyectables?",
+     "r": "Sí, en multidosis sin actividad antimicrobiana propia suficiente."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-12",
+   "nombre": "Microencapsulación, vectorización y medicamentos biotecnológicos",
+   "resumen": "Reúne los sistemas que protegen o dirigen el fármaco (microcápsulas, nanopartículas, liposomas) y la formulación de proteínas. El FIR repite la coacervación del sulfametoxazol y pregunta por la vectorización activa.",
+   "hechos": [
+    {
+     "texto": "El sulfametoxazol se microencapsula por coacervación compleja con gelatina y goma arábiga.",
+     "preguntas": [
+      "2009-076",
+      "2011-044",
+      "2015-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dextrano es un coloide natural utilizado para microencapsular.",
+     "preguntas": [
+      "2010-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atomización como método de microencapsulación permite encapsular principios activos termolábiles.",
+     "preguntas": [
+      "2019-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las nanopartículas administradas por vía oral permiten buscar dianas linfáticas.",
+     "preguntas": [
+      "2010-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vectorización activa dirige la liberación del fármaco a un lugar determinado mediante su unión a ligandos específicos.",
+     "preguntas": [
+      "2023-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El componente fundamental y mayoritario de los liposomas es la fosfatidilcolina.",
+     "preguntas": [
+      "2026-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un sistema oral de liberación modificada, de las semividas propuestas la más adecuada es la de 6 a 8 horas; no convienen ni las de minutos ni las muy largas.",
+     "preguntas": [
+      "2025-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estabilidad de los fármacos proteicos depende mucho del pH.",
+     "preguntas": [
+      "2014-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lisina y la arginina se usan con frecuencia como exaltadores de la solubilidad en medicamentos biotecnológicos.",
+     "preguntas": [
+      "2014-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un medicamento biotecnológico puede llevar tampones, agentes osmóticos, conservantes, antioxidantes y exaltadores de solubilidad, pero no agentes adsorbentes ni agregantes.",
+     "preguntas": [
+      "2014-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatografía de intercambio iónico reduce las endotoxinas aprovechando la carga negativa de estas.",
+     "preguntas": [
+      "2014-031"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Microencapsulación",
+     "puntos": [
+      "Microcápsula: reservorio con núcleo y cubierta. Microesfera: matriz con el fármaco disperso.",
+      "Sirve para enmascarar sabores, proteger el fármaco, separar incompatibles y prolongar la cesión.",
+      "Métodos: coacervación, atomización, polimerización interfacial, evaporación del disolvente y extrusión con gelificación."
+     ]
+    },
+    {
+     "titulo": "Coacervación",
+     "puntos": [
+      "Simple: un solo coloide, que se separa al añadir una sal, un no disolvente o cambiar la temperatura.",
+      "Compleja: dos coloides de carga opuesta. La gelatina es positiva por debajo de su punto isoeléctrico y la goma arábiga, negativa.",
+      "La cubierta se endurece después por enfriamiento y con un reticulante."
+     ]
+    },
+    {
+     "titulo": "Atomización",
+     "puntos": [
+      "Se pulveriza en aire caliente una disolución, emulsión o suspensión con fármaco y polímero.",
+      "El producto termolábil resiste porque el contacto es breve y la evaporación lo enfría.",
+      "Admite mezclas hidroalcohólicas; su punto débil a pequeña escala es el rendimiento."
+     ]
+    },
+    {
+     "titulo": "Vectorización",
+     "puntos": [
+      "Primera generación: sistemas de aplicación local. Segunda: vectores pasivos en sangre, como los liposomas. Tercera: vectores activos con ligando.",
+      "Pasiva: depende del tamaño y la superficie; los vectores convencionales acaban en los macrófagos de hígado y bazo.",
+      "La pegilación recubre el vector y alarga su permanencia en la sangre; por sí sola no es vectorización activa.",
+      "Activa: anticuerpos, folato, transferrina o azúcares que reconocen un receptor."
+     ]
+    },
+    {
+     "titulo": "Liposomas",
+     "puntos": [
+      "Vesículas de una o varias bicapas de fosfolípidos con un interior acuoso.",
+      "Los fármacos hidrófilos van en el interior acuoso y los lipófilos en la bicapa.",
+      "El colesterol da rigidez y reduce la fuga del contenido, pero no es el componente mayoritario.",
+      "La doxorrubicina y la anfotericina B se comercializan en liposomas."
+     ]
+    },
+    {
+     "titulo": "Formulación de proteínas",
+     "puntos": [
+      "Degradación física: agregación, desnaturalización y adsorción. Química: desamidación, oxidación e hidrólisis.",
+      "Trampa FIR: en el punto isoeléctrico la solubilidad es mínima y hay más riesgo de agregación.",
+      "Los polisorbatos evitan la adsorción y la agregación en las interfases.",
+      "Se conservan refrigeradas o liofilizadas y no se deben agitar con fuerza."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué coloides se microencapsula el sulfametoxazol?",
+     "r": "Con gelatina y goma arábiga."
+    },
+    {
+     "p": "¿En qué se basa la vectorización activa?",
+     "r": "En la unión a ligandos específicos."
+    },
+    {
+     "p": "¿Cuál es el componente mayoritario de los liposomas?",
+     "r": "La fosfatidilcolina."
+    },
+    {
+     "p": "¿Qué aminoácidos aumentan la solubilidad de las proteínas?",
+     "r": "Lisina y arginina."
+    },
+    {
+     "p": "¿Qué carga tienen las endotoxinas?",
+     "r": "Negativa."
+    },
+    {
+     "p": "¿Qué semivida es adecuada para una liberación modificada oral?",
+     "r": "De 6 a 8 horas."
+    },
+    {
+     "p": "¿Permite la atomización encapsular termolábiles?",
+     "r": "Sí."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-13",
+   "nombre": "Reología y suspensiones",
+   "resumen": "Estudia cómo fluyen los sistemas dispersos y qué los estabiliza. Lo más preguntado: identificar el tipo de flujo, el papel del potencial zeta y las diferencias entre sistemas floculados y defloculados.",
+   "hechos": [
+    {
+     "texto": "En el flujo newtoniano, la velocidad de cizalla frente a la fuerza de cizalla da una recta sin valor de ruptura.",
+     "preguntas": [
+      "2009-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las dispersiones acuosas de polímeros suelen presentar flujo pseudoplástico.",
+     "preguntas": [
+      "2010-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un preparado dilatante aumenta su viscosidad cuando crece la velocidad o la fuerza de agitación en los tanques de mezcla.",
+     "preguntas": [
+      "2024-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las suspensiones y emulsiones de uso farmacéutico deben tener un comportamiento plástico o pseudoplástico y tixotrópico.",
+     "preguntas": [
+      "2019-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial Z condiciona la estabilidad de los sistemas dispersos, como suspensiones y emulsiones.",
+     "preguntas": [
+      "2019-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La floculación controlada consiste en añadir electrolitos para modificar el potencial Z y, con él, el grado de floculación, lo que mejora la estabilidad.",
+     "preguntas": [
+      "2018-036",
+      "2022-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sistema floculado se caracteriza por un volumen de sedimento alto.",
+     "preguntas": [
+      "2018-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El caking es la formación de aglomerados de partículas sólidas difíciles de redispersar en una suspensión.",
+     "preguntas": [
+      "2018-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estabilización estérica es eficaz tanto en dispersiones acuosas como en no acuosas.",
+     "preguntas": [
+      "2015-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de flujo",
+     "puntos": [
+      "Newtoniano: viscosidad constante a cualquier velocidad de cizalla. Agua, glicerina y aceites.",
+      "Plástico: no fluye hasta superar el valor de ruptura. El modelo ideal es el de Bingham.",
+      "Pseudoplástico: la viscosidad baja al aumentar la cizalla y no hay valor de ruptura.",
+      "Dilatante: la viscosidad sube al aumentar la cizalla; aparece en suspensiones muy concentradas y puede bloquear un mezclador."
+     ]
+    },
+    {
+     "titulo": "Dependencia del tiempo",
+     "puntos": [
+      "Tixotropía: la estructura se rompe al agitar y se recupera con el tiempo en reposo; el reograma muestra un bucle de histéresis.",
+      "Reopexia o tixotropía negativa: la consistencia aumenta con la agitación mantenida.",
+      "La tixotropía interesa porque el preparado sedimenta poco en reposo y fluye al agitar el frasco."
+     ]
+    },
+    {
+     "titulo": "Sedimentación",
+     "puntos": [
+      "Ley de Stokes: v = d²(ρ1 − ρ2)g / 18η.",
+      "Se frena reduciendo el tamaño, igualando las densidades y aumentando la viscosidad.",
+      "El tamaño influye más que lo demás, porque va al cuadrado."
+     ]
+    },
+    {
+     "titulo": "Floculado frente a defloculado",
+     "puntos": [
+      "Floculado: sedimenta rápido, sedimento voluminoso y poroso, sobrenadante claro y redispersión fácil.",
+      "Defloculado: sedimenta despacio, sedimento compacto, sobrenadante turbio y riesgo de caking.",
+      "Trampa FIR: el potencial zeta alto corresponde al sistema defloculado, no al floculado."
+     ]
+    },
+    {
+     "titulo": "Potencial zeta y teoría DLVO",
+     "puntos": [
+      "Es el potencial en el plano de deslizamiento de la doble capa eléctrica que rodea la partícula.",
+      "La energía de interacción suma la repulsión electrostática y la atracción de van der Waals.",
+      "Los flóculos se forman en el mínimo secundario; el mínimo primario da agregación irreversible.",
+      "Valores absolutos altos, por encima de unos 30 mV, se asocian a buena estabilidad electrostática."
+     ]
+    },
+    {
+     "titulo": "Estabilización estérica",
+     "puntos": [
+      "Un polímero adsorbido impide que las partículas se acerquen.",
+      "Es poco sensible a los electrolitos, a diferencia de la estabilización electrostática.",
+      "La floculación que pueda aparecer suele ser reversible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué reograma da un fluido newtoniano?",
+     "r": "Una recta sin valor de ruptura."
+    },
+    {
+     "p": "¿Qué flujo tienen las dispersiones acuosas de polímeros?",
+     "r": "Pseudoplástico."
+    },
+    {
+     "p": "¿Qué le pasa a un sistema dilatante al agitarlo más?",
+     "r": "Aumenta su viscosidad."
+    },
+    {
+     "p": "¿Qué se añade en la floculación controlada?",
+     "r": "Electrolitos que modifican el potencial Z."
+    },
+    {
+     "p": "¿Cómo es el volumen de sedimento de un sistema floculado?",
+     "r": "Alto."
+    },
+    {
+     "p": "¿Qué es el caking?",
+     "r": "Un sedimento compacto difícil de redispersar."
+    },
+    {
+     "p": "¿En qué medios funciona la estabilización estérica?",
+     "r": "En acuosos y no acuosos."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-14",
+   "nombre": "Tensioactivos, emulsiones y microemulsiones",
+   "resumen": "Clasifica los tensioactivos y describe las emulsiones, su inestabilidad y las microemulsiones. El FIR pide distinguir fenómenos reversibles e irreversibles y emulsión de microemulsión.",
+   "hechos": [
+    {
+     "texto": "El laurilsulfato sódico es un tensioactivo aniónico.",
+     "preguntas": [
+      "2010-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los Tween (polisorbatos) son tensioactivos no iónicos.",
+     "preguntas": [
+      "2011-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sales alcalinas de los ácidos biliares emulsifican las grasas de la dieta.",
+     "preguntas": [
+      "2010-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una emulsión puede invertir sus fases si un cambio de temperatura altera la lipofilia del emulgente.",
+     "preguntas": [
+      "2013-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coalescencia es un fenómeno irreversible que afecta a la estabilidad de las emulsiones; el cremado y la floculación son reversibles.",
+     "preguntas": [
+      "2026-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las emulsiones A/O son más oclusivas que las O/A, reducen la evaporación de agua y mantienen mejor la hidratación de la piel.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las emulsiones O/A admiten aromatizantes en la fase acuosa, y por vía intramuscular pueden darse tanto A/O como O/A.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las microemulsiones son dispersiones transparentes, termodinámicamente estables, de una fase acuosa y otra oleosa, con gotículas del orden de nanómetros.",
+     "preguntas": [
+      "2019-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las microemulsiones tienen menor viscosidad que las emulsiones; su alto contenido en tensioactivos facilita la penetración transdérmica, pero puede resultar tóxico.",
+     "preguntas": [
+      "2025-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aerosol tipo niebla es un líquido disperso en un gas.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": "El enunciado lo llama coloidal, aunque las gotas de una niebla pueden superar el intervalo coloidal."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clases de tensioactivos",
+     "puntos": [
+      "Aniónicos: laurilsulfato sódico, jabones y sales biliares.",
+      "Catiónicos: cetrimida y cloruro de benzalconio, con acción antimicrobiana.",
+      "No iónicos: polisorbatos (Tween) y ésteres de sorbitano (Span); son los menos irritantes.",
+      "Anfóteros: lecitina y betaínas.",
+      "Trampa FIR: aniónicos y catiónicos son incompatibles entre sí."
+     ]
+    },
+    {
+     "titulo": "Escala HLB",
+     "puntos": [
+      "Va de lipófilo (valores bajos) a hidrófilo (valores altos).",
+      "De 3 a 6: emulgentes A/O. De 7 a 9: humectantes. De 8 a 16: emulgentes O/A. De 15 a 18: solubilizantes.",
+      "El HLB de una mezcla es la media ponderada de los HLB de sus componentes.",
+      "Los Span tienen HLB bajo y los Tween, alto."
+     ]
+    },
+    {
+     "titulo": "Signo de la emulsión",
+     "puntos": [
+      "Regla de Bancroft: la fase externa es aquella en la que el emulgente es más soluble.",
+      "La O/A se diluye con agua y conduce la electricidad; la A/O no.",
+      "La vía intravenosa solo admite O/A.",
+      "El calor deshidrata a los emulgentes no iónicos polioxietilenados, los vuelve más lipófilos y puede invertir la emulsión."
+     ]
+    },
+    {
+     "titulo": "Inestabilidad de las emulsiones",
+     "puntos": [
+      "Cremado: las gotas ascienden o descienden por diferencia de densidad; se corrige agitando.",
+      "Floculación: las gotas se agrupan sin fusionarse.",
+      "Coalescencia: las gotas se fusionan porque se rompe la película interfacial; acaba en separación de fases.",
+      "Maduración de Ostwald: las gotas grandes crecen a costa de las pequeñas."
+     ]
+    },
+    {
+     "titulo": "Microemulsiones",
+     "puntos": [
+      "Necesitan mucho tensioactivo y casi siempre un cotensioactivo.",
+      "Se forman espontáneamente, con poca energía.",
+      "Trampa FIR: la nanoemulsión también tiene gotas nanométricas, pero es termodinámicamente inestable.",
+      "Pueden llevar en cada fase compuestos incompatibles entre sí."
+     ]
+    },
+    {
+     "titulo": "Sistemas dispersos por fases",
+     "puntos": [
+      "Líquido en gas: niebla. Sólido en gas: humo o polvo.",
+      "Gas en líquido: espuma. Líquido en líquido: emulsión. Sólido en líquido: suspensión o sol.",
+      "Intervalo coloidal clásico: de 1 nm a 1 µm, según los autores."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué carga tiene el laurilsulfato sódico?",
+     "r": "Negativa: es aniónico."
+    },
+    {
+     "p": "¿Qué tipo de tensioactivo es un Tween?",
+     "r": "No iónico."
+    },
+    {
+     "p": "¿Qué fenómeno de las emulsiones es irreversible?",
+     "r": "La coalescencia."
+    },
+    {
+     "p": "¿Qué emulsión es más oclusiva?",
+     "r": "La A/O."
+    },
+    {
+     "p": "¿Son estables termodinámicamente las microemulsiones?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Es alta o baja la viscosidad de una microemulsión?",
+     "r": "Baja, menor que la de una emulsión."
+    },
+    {
+     "p": "¿Qué dispersa la niebla?",
+     "r": "Un líquido en un gas."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-15",
+   "nombre": "Formas cutáneas, transdérmicas y supositorios",
+   "resumen": "Aborda pomadas, cremas, geles y polvos cutáneos, el paso transdérmico y la vía rectal. Se pregunta la oclusividad de las bases, el factor de desplazamiento y los ensayos de los supositorios.",
+   "hechos": [
+    {
+     "texto": "Las pomadas hidrófobas son las formas semisólidas con mayor poder oclusivo.",
+     "preguntas": [
+      "2017-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una pomada hidrófila tiene como excipientes fundamentales macrogoles (PEG) líquidos y sólidos.",
+     "preguntas": [
+      "2017-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carbopol gelifica de forma dependiente del pH.",
+     "preguntas": [
+      "2017-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contenido de algunos principios activos de las formulaciones tópicas se expresa en unidades internacionales.",
+     "preguntas": [
+      "2016-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los polvos cutáneos pueden aplicarse sobre heridas abiertas o piel muy dañada solo si el preparado final es estéril.",
+     "preguntas": [
+      "2024-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por vía transdérmica no pueden utilizarse fármacos que requieran dosis elevadas ni que sufran metabolismo cutáneo.",
+     "preguntas": [
+      "2019-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La iontoforesis favorece la absorción cutánea de fármacos iónicos con una corriente eléctrica de baja intensidad.",
+     "preguntas": [
+      "2020-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de desplazamiento de un supositorio son los gramos de excipiente que desplaza un gramo de fármaco.",
+     "preguntas": [
+      "2012-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la Real Farmacopea Española, los supositorios se pueden preparar por moldeo y por compresión.",
+     "preguntas": [
+      "2021-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los excipientes de supositorio con glicerina llevan mucha más glicerina que gelatina; no es cierto que contengan un 20 % de glicerina y un 80 % de gelatina.",
+     "preguntas": [
+      "2016-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Añadir un 20 % de agua a la masa reduce el poder irritante de los supositorios de polietilenglicol, que pueden resultar frágiles.",
+     "preguntas": [
+      "2016-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de reblandecimiento es un ensayo específico de los supositorios con excipientes grasos.",
+     "preguntas": [
+      "2026-048"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bases semisólidas según su oclusividad",
+     "puntos": [
+      "De mayor a menor: pomada hidrófoba, crema A/O, crema O/A, gel acuoso.",
+      "Hidrófobas: vaselina, parafina, ceras, aceites y siliconas. Para piel seca o liquenificada.",
+      "Hidrófilas: macrogoles; se lavan con agua y son poco oclusivas.",
+      "Las lesiones exudativas piden formas acuosas, no oclusivas."
+     ]
+    },
+    {
+     "titulo": "Geles",
+     "puntos": [
+      "Los carbómeros (carbopol) son polímeros del ácido acrílico: al neutralizarlos se ionizan, se despliegan y espesan.",
+      "Los derivados de la celulosa gelifican sin depender apenas del pH.",
+      "La bentonita es una arcilla coloidal que forma geles tixotrópicos.",
+      "Los electrolitos reducen la viscosidad de los geles de carbómero."
+     ]
+    },
+    {
+     "titulo": "Vía transdérmica",
+     "puntos": [
+      "La barrera principal es el estrato córneo.",
+      "Conviene un fármaco potente (dosis diaria de pocos miligramos), de peso molecular menor de unos 500 Da y lipofilia intermedia.",
+      "Evita el primer paso hepático y da concentraciones estables, pero hay un tiempo de latencia.",
+      "Se favorece con promotores químicos, iontoforesis, ultrasonidos o microagujas."
+     ]
+    },
+    {
+     "titulo": "Excipientes de supositorios",
+     "puntos": [
+      "Lipófilos: manteca de cacao y glicéridos semisintéticos. Funden a la temperatura corporal.",
+      "Hidrófilos: gelatina-glicerina y macrogoles. Se disuelven en el fluido rectal.",
+      "La manteca de cacao tiene polimorfismo: si se sobrecalienta cristaliza en formas de bajo punto de fusión.",
+      "Una fórmula clásica de gelatina-glicerina lleva un 70 % de glicerina, un 20 % de gelatina y un 10 % de agua."
+     ]
+    },
+    {
+     "titulo": "Factor de desplazamiento",
+     "puntos": [
+      "Cantidad de excipiente = peso total del excipiente puro para llenar los moldes − factor × cantidad de fármaco.",
+      "Ejemplo: 10 moldes de 2 g, 5 g de fármaco y factor 0,6: excipiente = 20 − 0,6 × 5 = 17 g.",
+      "Trampa FIR: son gramos de excipiente por gramo de fármaco, no al revés ni por mililitro."
+     ]
+    },
+    {
+     "titulo": "Ensayos de supositorios",
+     "puntos": [
+      "Comunes: uniformidad de masa o contenido, disgregación y disolución o cesión.",
+      "Propio de los lipófilos: tiempo de reblandecimiento.",
+      "La disgregación admite 30 minutos en los lipófilos y 60 minutos en los hidrosolubles."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué forma semisólida es más oclusiva?",
+     "r": "La pomada hidrófoba."
+    },
+    {
+     "p": "¿Qué lleva una pomada hidrófila?",
+     "r": "Macrogoles líquidos y sólidos."
+    },
+    {
+     "p": "¿Qué polímero gelifica según el pH?",
+     "r": "El carbopol."
+    },
+    {
+     "p": "¿Qué indica el factor de desplazamiento?",
+     "r": "Gramos de excipiente desplazados por un gramo de fármaco."
+    },
+    {
+     "p": "¿Qué aporta la iontoforesis?",
+     "r": "Corriente de baja intensidad para absorber fármacos iónicos."
+    },
+    {
+     "p": "¿Se pueden hacer supositorios por compresión?",
+     "r": "Sí, la RFE admite moldeo y compresión."
+    },
+    {
+     "p": "¿Qué ensayo es específico de los supositorios grasos?",
+     "r": "El tiempo de reblandecimiento."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia_farmaceutica-16",
+   "nombre": "Vías pulmonar, nasal y oftálmica",
+   "resumen": "Cubre los inhaladores, los nebulizadores, las gotas nasales y los colirios y pomadas oftálmicas. Predominan las preguntas sobre propulsores, polvo seco y requisitos de esterilidad y tonicidad.",
+   "hechos": [
+    {
+     "texto": "En un aerosol con gas licuado, dentro del envase coexisten propulsor líquido y gaseoso, y la presión interior varía con la temperatura ambiente.",
+     "preguntas": [
+      "2010-035",
+      "2026-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los espaciadores son la mejor solución a la falta de coordinación entre la inhalación y el accionamiento de los inhaladores dosificadores.",
+     "preguntas": [
+      "2009-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Rotahaler es un inhalador de polvo seco unidosis.",
+     "preguntas": [
+      "2009-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhaladores de polvo seco suelen contener excipientes sólidos, como la lactosa.",
+     "preguntas": [
+      "2025-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La farmacopea exige para el polvo seco la uniformidad de dosis emitida, la dosis de partículas finas y el número de descargas por envase en multidosis, no el número mínimo de descargas para la dosis mínima recomendada.",
+     "preguntas": [
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el nebulizador a chorro, el gas comprimido atraviesa un sistema Venturi que crea un área de presión negativa.",
+     "preguntas": [
+      "2011-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las preparaciones líquidas para inhalación no presurizadas deben ser estériles si son unidosis, sin conservantes, o multidosis sin conservante.",
+     "preguntas": [
+      "2023-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las gotas nasales deben ser isoosmóticas o ligeramente hipertónicas.",
+     "preguntas": [
+      "2016-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pomadas oftálmicas pueden contener partículas sólidas, pero solo de tamaño controlado.",
+     "preguntas": [
+      "2015-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los vehículos hipotónicos son adecuados en colirios para el ojo seco.",
+     "preguntas": [
+      "2026-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los envases de los colirios suelen ser de polietileno o polipropileno.",
+     "preguntas": [
+      "2010-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Depósito pulmonar",
+     "puntos": [
+      "El intervalo respirable es de 1 a 5 µm de diámetro aerodinámico.",
+      "Las partículas mayores impactan en la orofaringe; las muy pequeñas, por debajo de 0,5 µm, pueden exhalarse.",
+      "Impactación en vías altas, sedimentación en bronquios y bronquiolos, difusión en alvéolos.",
+      "La inspiración lenta y profunda con pausa posterior mejora el depósito de los aerosoles presurizados."
+     ]
+    },
+    {
+     "titulo": "Inhaladores presurizados (pMDI)",
+     "puntos": [
+      "La dosis la mide la válvula y no depende del flujo inspiratorio.",
+      "La presión se mantiene constante al vaciarse, porque el líquido repone el gas.",
+      "Los clorofluorocarbonos se retiraron por dañar el ozono y se sustituyeron por hidrofluoroalcanos, que siguen siendo gases halogenados.",
+      "La cámara espaciadora reduce el depósito orofaríngeo y evita tener que coordinar."
+     ]
+    },
+    {
+     "titulo": "Inhaladores de polvo seco (DPI)",
+     "puntos": [
+      "Los activa la inspiración del paciente: no hace falta coordinar, pero sí un flujo suficiente.",
+      "La lactosa gruesa actúa como portador del fármaco micronizado.",
+      "Unidosis con cápsula: Rotahaler, Handihaler. Multidosis: Accuhaler (Diskus), Turbuhaler.",
+      "Trampa FIR: no llevan propulsor y no se usan con cámara espaciadora."
+     ]
+    },
+    {
+     "titulo": "Nebulizadores",
+     "puntos": [
+      "A chorro: gas comprimido y efecto Venturi.",
+      "Ultrasónico: un cristal piezoeléctrico; calienta el líquido y no conviene a proteínas ni suspensiones.",
+      "De malla: el líquido pasa por una lámina perforada que vibra; son silenciosos y portátiles."
+     ]
+    },
+    {
+     "titulo": "Vía nasal",
+     "puntos": [
+      "El pH conveniente está cerca del de la mucosa y la solución no debe frenar el movimiento ciliar.",
+      "Las preparaciones acuosas multidosis suelen llevar conservante.",
+      "Evita el primer paso hepático, por lo que también se usa con fin sistémico."
+     ]
+    },
+    {
+     "titulo": "Vía oftálmica",
+     "puntos": [
+      "Colirios y pomadas oftálmicas son siempre estériles.",
+      "Los multidosis llevan conservante, salvo que el envase mantenga la esterilidad; se desechan a las 4 semanas de abrirlos.",
+      "Tras cirugía o traumatismo ocular se usan preparaciones sin conservante, preferentemente unidosis.",
+      "Los viscosizantes, como la hipromelosa o el hialuronato, alargan el contacto con la córnea."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA respaldó en julio de 2025 la primera reformulación de un inhalador (Trixeo Aerosphere) con un gas propulsor de bajo impacto climático, con un potencial de calentamiento 1.000 veces menor.",
+     "fuente": "EMA 2025 · Primera reformulación de un inhalador con propulsor respetuoso con el medio ambiente",
+     "url": "https://www.ema.europa.eu/es/news/first-reformulation-inhaled-medicine-environmentally-friendly-gas-propellant",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué corrige la mala coordinación con un pMDI?",
+     "r": "El uso de un espaciador."
+    },
+    {
+     "p": "¿De qué depende la presión de un aerosol con gas licuado?",
+     "r": "De la temperatura ambiente."
+    },
+    {
+     "p": "¿Qué excipiente es habitual en los inhaladores de polvo seco?",
+     "r": "La lactosa."
+    },
+    {
+     "p": "¿Qué efecto usa el nebulizador a chorro?",
+     "r": "El efecto Venturi."
+    },
+    {
+     "p": "¿Qué tonicidad deben tener las gotas nasales?",
+     "r": "Isoosmótica o ligeramente hipertónica."
+    },
+    {
+     "p": "¿En qué patología conviene un colirio hipotónico?",
+     "r": "En el ojo seco."
+    },
+    {
+     "p": "¿Qué inhalador de polvo seco es unidosis?",
+     "r": "El Rotahaler."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-075": "tecnologia_farmaceutica-02",
+  "2009-076": "tecnologia_farmaceutica-12",
+  "2009-077": "tecnologia_farmaceutica-10",
+  "2009-078": "tecnologia_farmaceutica-11",
+  "2009-079": "tecnologia_farmaceutica-04",
+  "2009-080": "tecnologia_farmaceutica-13",
+  "2009-081": "tecnologia_farmaceutica-03",
+  "2009-082": "tecnologia_farmaceutica-02",
+  "2009-083": "tecnologia_farmaceutica-05",
+  "2009-084": "tecnologia_farmaceutica-04",
+  "2009-085": "tecnologia_farmaceutica-03",
+  "2009-089": "tecnologia_farmaceutica-16",
+  "2009-090": "tecnologia_farmaceutica-16",
+  "2009-091": "tecnologia_farmaceutica-08",
+  "2009-092": "tecnologia_farmaceutica-07",
+  "2010-034": "tecnologia_farmaceutica-08",
+  "2010-035": "tecnologia_farmaceutica-16",
+  "2010-036": "tecnologia_farmaceutica-08",
+  "2010-037": "tecnologia_farmaceutica-10",
+  "2010-038": "tecnologia_farmaceutica-14",
+  "2010-039": "tecnologia_farmaceutica-08",
+  "2010-040": "tecnologia_farmaceutica-01",
+  "2010-041": "tecnologia_farmaceutica-11",
+  "2010-042": "tecnologia_farmaceutica-12",
+  "2010-043": "tecnologia_farmaceutica-03",
+  "2010-044": "tecnologia_farmaceutica-11",
+  "2010-045": "tecnologia_farmaceutica-13",
+  "2010-046": "tecnologia_farmaceutica-01",
+  "2010-047": "tecnologia_farmaceutica-07",
+  "2010-048": "tecnologia_farmaceutica-14",
+  "2010-049": "tecnologia_farmaceutica-16",
+  "2010-050": "tecnologia_farmaceutica-02",
+  "2010-051": "tecnologia_farmaceutica-10",
+  "2010-052": "tecnologia_farmaceutica-03",
+  "2010-053": "tecnologia_farmaceutica-12",
+  "2010-132": "tecnologia_farmaceutica-16",
+  "2011-036": "tecnologia_farmaceutica-10",
+  "2011-037": "tecnologia_farmaceutica-02",
+  "2011-039": "tecnologia_farmaceutica-11",
+  "2011-040": "tecnologia_farmaceutica-02",
+  "2011-041": "tecnologia_farmaceutica-14",
+  "2011-042": "tecnologia_farmaceutica-02",
+  "2011-043": "tecnologia_farmaceutica-02",
+  "2011-044": "tecnologia_farmaceutica-12",
+  "2011-045": "tecnologia_farmaceutica-02",
+  "2011-046": "tecnologia_farmaceutica-10",
+  "2011-049": "tecnologia_farmaceutica-04",
+  "2011-050": "tecnologia_farmaceutica-06",
+  "2011-052": "tecnologia_farmaceutica-04",
+  "2011-053": "tecnologia_farmaceutica-06",
+  "2011-054": "tecnologia_farmaceutica-05",
+  "2011-055": "tecnologia_farmaceutica-16",
+  "2012-071": "tecnologia_farmaceutica-08",
+  "2012-072": "tecnologia_farmaceutica-08",
+  "2012-073": "tecnologia_farmaceutica-08",
+  "2012-074": "tecnologia_farmaceutica-09",
+  "2012-075": "tecnologia_farmaceutica-09",
+  "2012-076": "tecnologia_farmaceutica-08",
+  "2012-077": "tecnologia_farmaceutica-09",
+  "2012-078": "tecnologia_farmaceutica-01",
+  "2012-079": "tecnologia_farmaceutica-08",
+  "2012-080": "tecnologia_farmaceutica-15",
+  "2012-081": "tecnologia_farmaceutica-10",
+  "2012-082": "tecnologia_farmaceutica-06",
+  "2012-083": "tecnologia_farmaceutica-04",
+  "2012-084": "tecnologia_farmaceutica-07",
+  "2012-085": "tecnologia_farmaceutica-08",
+  "2012-086": "tecnologia_farmaceutica-09",
+  "2012-087": "tecnologia_farmaceutica-07",
+  "2012-088": "tecnologia_farmaceutica-04",
+  "2012-090": "tecnologia_farmaceutica-03",
+  "2012-257": "tecnologia_farmaceutica-11",
+  "2013-030": "tecnologia_farmaceutica-06",
+  "2013-031": "tecnologia_farmaceutica-06",
+  "2013-032": "tecnologia_farmaceutica-09",
+  "2013-033": "tecnologia_farmaceutica-01",
+  "2013-034": "tecnologia_farmaceutica-04",
+  "2013-035": "tecnologia_farmaceutica-14",
+  "2013-036": "tecnologia_farmaceutica-01",
+  "2013-037": "tecnologia_farmaceutica-06",
+  "2013-038": "tecnologia_farmaceutica-07",
+  "2013-039": "tecnologia_farmaceutica-08",
+  "2013-040": "tecnologia_farmaceutica-05",
+  "2013-041": "tecnologia_farmaceutica-08",
+  "2013-042": "tecnologia_farmaceutica-14",
+  "2013-044": "tecnologia_farmaceutica-10",
+  "2013-045": "tecnologia_farmaceutica-02",
+  "2014-031": "tecnologia_farmaceutica-12",
+  "2014-032": "tecnologia_farmaceutica-12",
+  "2014-033": "tecnologia_farmaceutica-12",
+  "2014-034": "tecnologia_farmaceutica-04",
+  "2014-035": "tecnologia_farmaceutica-12",
+  "2014-036": "tecnologia_farmaceutica-07",
+  "2014-037": "tecnologia_farmaceutica-08",
+  "2014-038": "tecnologia_farmaceutica-01",
+  "2014-039": "tecnologia_farmaceutica-09",
+  "2014-040": "tecnologia_farmaceutica-11",
+  "2014-041": "tecnologia_farmaceutica-11",
+  "2014-042": "tecnologia_farmaceutica-10",
+  "2014-043": "tecnologia_farmaceutica-07",
+  "2014-044": "tecnologia_farmaceutica-15",
+  "2014-114": "tecnologia_farmaceutica-01",
+  "2014-229": "tecnologia_farmaceutica-05",
+  "2015-031": "tecnologia_farmaceutica-06",
+  "2015-032": "tecnologia_farmaceutica-10",
+  "2015-033": "tecnologia_farmaceutica-04",
+  "2015-034": "tecnologia_farmaceutica-10",
+  "2015-035": "tecnologia_farmaceutica-16",
+  "2015-036": "tecnologia_farmaceutica-02",
+  "2015-037": "tecnologia_farmaceutica-04",
+  "2015-038": "tecnologia_farmaceutica-02",
+  "2015-039": "tecnologia_farmaceutica-13",
+  "2015-040": "tecnologia_farmaceutica-02",
+  "2015-041": "tecnologia_farmaceutica-12",
+  "2015-042": "tecnologia_farmaceutica-05",
+  "2015-043": "tecnologia_farmaceutica-04",
+  "2015-044": "tecnologia_farmaceutica-08",
+  "2015-045": "tecnologia_farmaceutica-02",
+  "2015-232": "tecnologia_farmaceutica-02",
+  "2016-114": "tecnologia_farmaceutica-16",
+  "2016-115": "tecnologia_farmaceutica-16",
+  "2016-116": "tecnologia_farmaceutica-05",
+  "2016-117": "tecnologia_farmaceutica-15",
+  "2016-118": "tecnologia_farmaceutica-10",
+  "2016-119": "tecnologia_farmaceutica-10",
+  "2016-120": "tecnologia_farmaceutica-02",
+  "2016-121": "tecnologia_farmaceutica-03",
+  "2016-122": "tecnologia_farmaceutica-09",
+  "2016-123": "tecnologia_farmaceutica-03",
+  "2016-127": "tecnologia_farmaceutica-15",
+  "2016-128": "tecnologia_farmaceutica-01",
+  "2017-034": "tecnologia_farmaceutica-15",
+  "2017-035": "tecnologia_farmaceutica-15",
+  "2017-036": "tecnologia_farmaceutica-15",
+  "2017-037": "tecnologia_farmaceutica-01",
+  "2017-038": "tecnologia_farmaceutica-02",
+  "2017-039": "tecnologia_farmaceutica-01",
+  "2017-040": "tecnologia_farmaceutica-11",
+  "2017-228": "tecnologia_farmaceutica-01",
+  "2018-035": "tecnologia_farmaceutica-06",
+  "2018-036": "tecnologia_farmaceutica-13",
+  "2018-037": "tecnologia_farmaceutica-13",
+  "2018-038": "tecnologia_farmaceutica-07",
+  "2018-039": "tecnologia_farmaceutica-13",
+  "2018-040": "tecnologia_farmaceutica-03",
+  "2018-042": "tecnologia_farmaceutica-01",
+  "2018-043": "tecnologia_farmaceutica-06",
+  "2019-037": "tecnologia_farmaceutica-12",
+  "2019-038": "tecnologia_farmaceutica-09",
+  "2019-039": "tecnologia_farmaceutica-14",
+  "2019-040": "tecnologia_farmaceutica-13",
+  "2019-041": "tecnologia_farmaceutica-11",
+  "2019-042": "tecnologia_farmaceutica-03",
+  "2019-043": "tecnologia_farmaceutica-07",
+  "2019-044": "tecnologia_farmaceutica-07",
+  "2019-045": "tecnologia_farmaceutica-13",
+  "2019-122": "tecnologia_farmaceutica-15",
+  "2019-228": "tecnologia_farmaceutica-11",
+  "2020-032": "tecnologia_farmaceutica-09",
+  "2020-033": "tecnologia_farmaceutica-10",
+  "2020-034": "tecnologia_farmaceutica-02",
+  "2020-035": "tecnologia_farmaceutica-15",
+  "2020-036": "tecnologia_farmaceutica-10",
+  "2020-037": "tecnologia_farmaceutica-10",
+  "2020-038": "tecnologia_farmaceutica-05",
+  "2021-032": "tecnologia_farmaceutica-16",
+  "2021-033": "tecnologia_farmaceutica-09",
+  "2021-034": "tecnologia_farmaceutica-04",
+  "2021-035": "tecnologia_farmaceutica-11",
+  "2021-036": "tecnologia_farmaceutica-11",
+  "2021-037": "tecnologia_farmaceutica-04",
+  "2021-038": "tecnologia_farmaceutica-15",
+  "2021-100": "tecnologia_farmaceutica-08",
+  "2022-038": "tecnologia_farmaceutica-07",
+  "2022-039": "tecnologia_farmaceutica-13",
+  "2022-040": "tecnologia_farmaceutica-07",
+  "2022-041": "tecnologia_farmaceutica-09",
+  "2022-043": "tecnologia_farmaceutica-03",
+  "2022-044": "tecnologia_farmaceutica-06",
+  "2023-043": "tecnologia_farmaceutica-10",
+  "2023-044": "tecnologia_farmaceutica-04",
+  "2023-045": "tecnologia_farmaceutica-12",
+  "2023-046": "tecnologia_farmaceutica-16",
+  "2023-047": "tecnologia_farmaceutica-03",
+  "2024-042": "tecnologia_farmaceutica-13",
+  "2024-043": "tecnologia_farmaceutica-15",
+  "2024-044": "tecnologia_farmaceutica-11",
+  "2024-045": "tecnologia_farmaceutica-14",
+  "2024-046": "tecnologia_farmaceutica-14",
+  "2024-047": "tecnologia_farmaceutica-04",
+  "2025-041": "tecnologia_farmaceutica-07",
+  "2025-042": "tecnologia_farmaceutica-01",
+  "2025-043": "tecnologia_farmaceutica-09",
+  "2025-044": "tecnologia_farmaceutica-11",
+  "2025-045": "tecnologia_farmaceutica-04",
+  "2025-046": "tecnologia_farmaceutica-14",
+  "2025-047": "tecnologia_farmaceutica-03",
+  "2025-116": "tecnologia_farmaceutica-12",
+  "2025-117": "tecnologia_farmaceutica-16",
+  "2026-041": "tecnologia_farmaceutica-09",
+  "2026-042": "tecnologia_farmaceutica-11",
+  "2026-043": "tecnologia_farmaceutica-06",
+  "2026-045": "tecnologia_farmaceutica-14",
+  "2026-046": "tecnologia_farmaceutica-16",
+  "2026-048": "tecnologia_farmaceutica-15",
+  "2026-049": "tecnologia_farmaceutica-06",
+  "2026-050": "tecnologia_farmaceutica-16",
+  "2026-205": "tecnologia_farmaceutica-12"
+ }
+}

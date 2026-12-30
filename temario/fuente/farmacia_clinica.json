@@ -1,0 +1,1657 @@
+{
+ "asig": "farmacia_clinica",
+ "temas": [
+  {
+   "id": "farmacia_clinica-01",
+   "nombre": "Farmacoeconomía, biosimilares y farmacia hospitalaria",
+   "resumen": "Reúne la evaluación económica de medicamentos, los acuerdos de riesgo compartido, los biosimilares y las funciones del servicio de farmacia. El FIR pide distinguir los cuatro análisis completos por cómo miden los resultados en salud.",
+   "hechos": [
+    {
+     "texto": "El análisis coste-beneficio transforma los efectos sobre la salud en unidades monetarias; el coste-utilidad no lo hace.",
+     "preguntas": [
+      "2011-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son evaluaciones económicas completas la minimización de costes, el coste-efectividad, el coste-utilidad y el coste-beneficio; un análisis de costes directos e indirectos, sin resultados en salud, es parcial.",
+     "preguntas": [
+      "2014-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuestionarios de calidad de vida general con varias preguntas son un método indirecto de medir preferencias; el juego estándar, la equivalencia temporal y las escalas son directos.",
+     "preguntas": [
+      "2011-239"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto más se acerca la utilidad a 1, mejor es la calidad de vida: entre 0,45, 0,68 y 0,95, el mejor estado es el de 0,95.",
+     "preguntas": [
+      "2014-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un descuento fijo sobre el precio no es un acuerdo de riesgo compartido; en estos el pago depende del resultado clínico, del volumen comprado o de la duración del tratamiento.",
+     "preguntas": [
+      "2022-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Erlotinib no tiene biosimilar porque es una molécula de síntesis química; filgrastim, insulina glargina y enoxaparina sí los tienen.",
+     "preguntas": [
+      "2022-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un biosimilar debe ser muy similar al medicamento de referencia en eficacia, seguridad y propiedades físicas, químicas y biológicas.",
+     "preguntas": [
+      "2026-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La responsabilidad técnica de adquirir los medicamentos en el hospital es del Servicio de Farmacia Hospitalaria.",
+     "preguntas": [
+      "2021-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La información de medicamentos, la farmacovigilancia intrahospitalaria, los estudios de utilización y la farmacocinética clínica son función de Farmacia Hospitalaria en colaboración con Farmacología Clínica y demás servicios clínicos.",
+     "preguntas": [
+      "2021-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Todo error de medicación que ocasiona daño al paciente se considera reacción adversa y debe notificarse al Sistema Español de Farmacovigilancia.",
+     "preguntas": [
+      "2023-192"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de evaluación completa",
+     "puntos": [
+      "Minimización de costes: resultados en salud equivalentes; se elige la opción más barata.",
+      "Coste-efectividad: resultados en unidades naturales, como años de vida ganados.",
+      "Coste-utilidad: resultados en años de vida ajustados por calidad (AVAC).",
+      "Coste-beneficio: todo en dinero; permite comparar programas sanitarios con los de otros sectores.",
+      "Todas comparan al menos dos alternativas en costes y en resultados."
+     ]
+    },
+    {
+     "titulo": "Medida de utilidades",
+     "puntos": [
+      "Escala: 1 equivale a salud perfecta y 0 a muerte; caben valores negativos para estados peores que la muerte.",
+      "AVAC = utilidad × años vividos en ese estado.",
+      "Directos: juego estándar (con riesgo), equivalencia temporal (sin riesgo) y escala visual.",
+      "Indirectos: cuestionarios como EQ-5D, a los que se aplican tarifas de la población."
+     ]
+    },
+    {
+     "titulo": "Conceptos de análisis",
+     "puntos": [
+      "Ratio coste-efectividad incremental = diferencia de costes / diferencia de efectos.",
+      "Ajuste temporal: los costes y efectos futuros se descuentan a valor presente.",
+      "Análisis de sensibilidad: comprueba si la conclusión resiste cambios en los supuestos.",
+      "La perspectiva (hospital, sistema sanitario o sociedad) decide qué costes se incluyen.",
+      "Coste de oportunidad: valor de la mejor alternativa a la que se renuncia."
+     ]
+    },
+    {
+     "titulo": "Acuerdos de acceso",
+     "puntos": [
+      "De base financiera: precio por volumen, techo de gasto o tope de coste por paciente.",
+      "De base clínica: pago por resultados o financiación condicionada a respuesta.",
+      "Buscan repartir la incertidumbre entre financiador y laboratorio.",
+      "Trampa FIR: una rebaja negociada, sin condición alguna, no reparte riesgo."
+     ]
+    },
+    {
+     "titulo": "Biosimilar y genérico",
+     "puntos": [
+      "Genérico: misma molécula de síntesis química; se demuestra bioequivalencia.",
+      "Biosimilar: medicamento biológico; exige comparabilidad de calidad, no clínica y clínica.",
+      "La extrapolación permite aprobar indicaciones del original no ensayadas si hay justificación científica.",
+      "En España los biológicos no se sustituyen en la oficina de farmacia sin autorización del prescriptor.",
+      "Las heparinas de bajo peso molecular son biológicos de origen animal: por eso enoxaparina tiene biosimilares."
+     ]
+    },
+    {
+     "titulo": "Farmacovigilancia y errores",
+     "puntos": [
+      "Error de medicación: fallo no intencionado en prescripción, dispensación, administración o seguimiento.",
+      "Con daño: es reacción adversa y se notifica; sin daño, interesa a los sistemas de seguridad del paciente.",
+      "Los profesionales sanitarios y los ciudadanos pueden notificar; el triángulo negro invertido señala seguimiento adicional."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Real Decreto 415/2026, de 27 de mayo, regula la evaluación de tecnologías sanitarias en España y separa la evaluación de medicamentos, a cargo de una oficina en la AEMPS, de la de tecnologías no farmacológicas.",
+     "fuente": "BOE 2026 · Real Decreto 415/2026",
+     "url": "https://www.boe.es/eli/es/rd/2026/05/27/415",
+     "anio": 2026
+    },
+    {
+     "texto": "El documento de reflexión de la EMA publicado en marzo de 2026 admite que los ensayos comparativos de eficacia pueden no ser necesarios en biosimilares de sustancias bien caracterizadas, si la comparabilidad analítica y la farmacocinética son sólidas.",
+     "fuente": "EMA 2026 · Reflection paper on a tailored clinical approach in biosimilar development",
+     "url": "https://www.ema.europa.eu/en/reflection-paper-tailored-clinical-approach-biosimilar-development",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué análisis expresa la salud en dinero?",
+     "r": "El coste-beneficio"
+    },
+    {
+     "p": "¿En qué se miden los resultados del coste-utilidad?",
+     "r": "En años de vida ajustados por calidad"
+    },
+    {
+     "p": "¿Qué utilidad tiene la salud perfecta?",
+     "r": "1"
+    },
+    {
+     "p": "¿Es un descuento fijo un acuerdo de riesgo compartido?",
+     "r": "No"
+    },
+    {
+     "p": "¿Por qué erlotinib no tiene biosimilar?",
+     "r": "Porque es una molécula de síntesis química"
+    },
+    {
+     "p": "¿Quién adquiere los medicamentos en el hospital?",
+     "r": "El Servicio de Farmacia Hospitalaria"
+    },
+    {
+     "p": "¿Cuándo se notifica un error de medicación a farmacovigilancia?",
+     "r": "Cuando causa daño al paciente"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-02",
+   "nombre": "Farmacocinética clínica, interacciones y administración",
+   "resumen": "Trata qué fármacos se monitorizan y con qué parámetro, las interacciones por CYP3A4 y los problemas de vía, excipientes y cirugía. Los casos con azoles y con cobicistat son los más frecuentes.",
+   "hechos": [
+    {
+     "texto": "Un amplio margen terapéutico hace innecesaria la monitorización; la justifican la variabilidad farmacocinética, la relación concentración-respuesta definida y la dificultad de valorar la respuesta clínica.",
+     "preguntas": [
+      "2016-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Digoxina requiere reducir la dosis en insuficiencia renal grave, porque se elimina sobre todo por el riñón.",
+     "preguntas": [
+      "2017-114"
+     ],
+     "nota": "Morfina, otra opción, también exige precaución y ajuste por la acumulación de su metabolito activo."
+    },
+    {
+     "texto": "El nomograma de Hartford ajusta la dosificación de aminoglucósidos administrados en dosis única diaria.",
+     "preguntas": [
+      "2017-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vancomicina se monitoriza con el cociente AUC/CMI, con objetivo de 400-600 mg·h/L.",
+     "preguntas": [
+      "2024-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Valles de vancomicina superiores a 20 mg/L se asocian a nefrotoxicidad, y digoxina por encima de 2 ng/mL, a bradicardia.",
+     "preguntas": [
+      "2025-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En gentamicina la toxicidad se vincula a concentraciones mínimas altas, no a picos de más de 15 mg/L, que con dosis única diaria son los buscados.",
+     "preguntas": [
+      "2025-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se determinan niveles plasmáticos de voriconazol por su toxicidad hepática.",
+     "preguntas": [
+      "2019-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de dar azatioprina se recomienda medir la actividad de la tiopurina metiltransferasa (TPMT).",
+     "preguntas": [
+      "2022-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ketoconazol aumenta la toxicidad de ciclosporina, y posaconazol obliga a reducir la dosis de venetoclax: ambos azoles inhiben CYP3A4.",
+     "preguntas": [
+      "2013-079",
+      "2024-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con darunavir/cobicistat el ansiolítico adecuado es lorazepam, que se elimina por glucuronidación; midazolam, triazolam y diazepam dependen de CYP3A4.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para mejorar la eficacia de meropenem en sepsis se alarga la perfusión, por ejemplo a 3 horas.",
+     "preguntas": [
+      "2025-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por sonda transpilórica, un fármaco que necesita el medio ácido del estómago para activarse puede perder eficacia.",
+     "preguntas": [
+      "2024-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fármacos irritantes, como cisplatino, se administran por un catéter central con la punta en la aurícula derecha; en la intolerancia hereditaria a la fructosa hay que evitar el sorbitol de las inmunoglobulinas.",
+     "preguntas": [
+      "2025-112",
+      "2025-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tirzepatida se suspende antes de una cirugía porque retrasa el vaciado gástrico; metformina, por riesgo de acidosis láctica, y prasugrel, por sangrado.",
+     "preguntas": [
+      "2025-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Índices farmacocinético-farmacodinámicos",
+     "puntos": [
+      "Concentración máxima/CMI: aminoglucósidos y daptomicina.",
+      "Tiempo sobre la CMI: betalactámicos; por eso sirven las perfusiones extendidas o continuas.",
+      "AUC/CMI: vancomicina, fluoroquinolonas, linezolid.",
+      "El efecto posantibiótico de los aminoglucósidos permite la dosis única diaria.",
+      "Trampa FIR: doblar la dosis de un betalactámico sube el pico, que no es lo que decide su eficacia."
+     ]
+    },
+    {
+     "titulo": "Fármacos que se monitorizan",
+     "puntos": [
+      "Estrecho margen: digoxina, litio, fenitoína, teofilina, ciclosporina, tacrólimus, aminoglucósidos y vancomicina.",
+      "Biológicos: infliximab y adalimumab, junto con anticuerpos antifármaco.",
+      "Fenitoína sigue cinética no lineal y va muy unida a albúmina: con hipoalbuminemia se corrige o se mide la fracción libre.",
+      "La muestra se toma en estado de equilibrio, tras 4-5 semividas, y casi siempre en el valle."
+     ]
+    },
+    {
+     "titulo": "CYP3A4",
+     "puntos": [
+      "Inhibidores potentes: ketoconazol, itraconazol, posaconazol, voriconazol, claritromicina, ritonavir y cobicistat.",
+      "Inductores: rifampicina, carbamazepina, fenitoína e hipérico.",
+      "Sustratos sensibles: midazolam, simvastatina, ciclosporina, tacrólimus, venetoclax.",
+      "Cambiar el azol a vía intravenosa no evita la interacción, porque también inhibe el metabolismo hepático.",
+      "Lorazepam, oxazepam y temazepam se conjugan directamente: preferibles con inhibidores y en hepatopatía."
+     ]
+    },
+    {
+     "titulo": "Farmacogenética",
+     "puntos": [
+      "TPMT inactiva las tiopurinas; con actividad baja se acumulan nucleótidos de tioguanina y hay mielosupresión.",
+      "Variantes de NUDT15 producen el mismo problema, sobre todo en población asiática.",
+      "Voriconazol depende de CYP2C19, muy variable entre personas.",
+      "DPYD se estudia antes de fluoropirimidinas."
+     ]
+    },
+    {
+     "titulo": "Sondas y vías",
+     "puntos": [
+      "Sonda gástrica: conserva el paso por el estómago. Transpilórica: lo evita y tolera peor las soluciones hiperosmolares, que causan diarrea.",
+      "El efecto de primer paso hepático se mantiene, porque la absorción sigue siendo intestinal.",
+      "No se trituran formas de liberación prolongada ni con cubierta entérica.",
+      "Lavar la sonda con agua antes y después; suspender la nutrición con fenitoína.",
+      "Irritantes y vesicantes: vía central, donde el flujo los diluye y reduce flebitis y extravasación."
+     ]
+    },
+    {
+     "titulo": "Manejo antes de una cirugía",
+     "puntos": [
+      "Insulina rápida: se omite en ayunas por riesgo de hipoglucemia.",
+      "Inhibidores de SGLT2: se suspenden unos días antes por cetoacidosis euglucémica.",
+      "Prasugrel se interrumpe al menos 7 días antes, ticagrelor unos 3-5 y clopidogrel unos 5.",
+      "No se deben retirar de golpe betabloqueantes ni corticoides crónicos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El comité de farmacovigilancia de la EMA (PRAC) recomendó en 2024 advertir del riesgo de aspiración con los agonistas del receptor de GLP-1 en anestesia general o sedación profunda, por el retraso del vaciado gástrico.",
+     "fuente": "EMA 2024 · Meeting highlights from the PRAC 8-11 July 2024",
+     "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-july-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué ajusta el nomograma de Hartford?",
+     "r": "La dosis de aminoglucósidos"
+    },
+    {
+     "p": "¿Qué objetivo de AUC/CMI tiene vancomicina?",
+     "r": "400-600 mg·h/L"
+    },
+    {
+     "p": "¿Qué se mide antes de azatioprina?",
+     "r": "La actividad de TPMT"
+    },
+    {
+     "p": "¿Qué benzodiazepina va bien con cobicistat?",
+     "r": "Lorazepam"
+    },
+    {
+     "p": "¿Cómo se optimiza meropenem?",
+     "r": "Alargando el tiempo de perfusión"
+    },
+    {
+     "p": "¿Qué excipiente se evita en la intolerancia a la fructosa?",
+     "r": "El sorbitol"
+    },
+    {
+     "p": "¿Qué azol se monitoriza por hepatotoxicidad?",
+     "r": "Voriconazol"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-03",
+   "nombre": "Tratamiento de las infecciones y prevención",
+   "resumen": "Resume qué antibiótico elegir en las infecciones que más caen: enterobacterias con BLEE, Clostridioides difficile, meningitis y Streptococcus agalactiae en el parto. Incluye VIH, criptococosis y vacunas en esplenectomizados.",
+   "hechos": [
+    {
+     "texto": "Las infecciones por enterobacterias productoras de betalactamasas de espectro extendido (BLEE) se tratan con carbapenémicos: imipenem, meropenem o ertapenem.",
+     "preguntas": [
+      "2009-025",
+      "2019-022",
+      "2023-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vancomicina por vía oral está indicada en la colitis y la diarrea por Clostridium difficile (hoy Clostridioides difficile).",
+     "preguntas": [
+      "2016-016",
+      "2019-019"
+     ],
+     "nota": "Fidaxomicina es hoy una alternativa preferente en varias guías, por causar menos recurrencias."
+    },
+    {
+     "texto": "El linfogranuloma venéreo se trata con doxiciclina.",
+     "preguntas": [
+      "2009-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La meningitis por Haemophilus influenzae b se trata con una cefalosporina de tercera generación, como cefotaxima.",
+     "preguntas": [
+      "2018-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la infección odontológica de un alérgico a penicilinas, clindamicina es la elección entre las opciones clásicas.",
+     "preguntas": [
+      "2018-084"
+     ],
+     "nota": "Por el riesgo de colitis por C. difficile, algunas guías prefieren hoy azitromicina en estos pacientes."
+    },
+    {
+     "texto": "La quimioprofilaxis de un contacto de tuberculosis con infección latente se hace con isoniazida.",
+     "preguntas": [
+      "2011-021"
+     ],
+     "nota": "También se recomiendan hoy pautas más cortas con rifampicina, sola o combinada con isoniazida."
+    },
+    {
+     "texto": "Una embarazada a término colonizada por Streptococcus agalactiae recibe profilaxis antibiótica intravenosa durante el parto.",
+     "preguntas": [
+      "2014-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las combinaciones con tenofovir disoproxilo se asocian a osteomalacia.",
+     "preguntas": [
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La meningoencefalitis criptocócica se induce con anfotericina B liposomal más flucitosina, que son sinérgicas; fluconazol oral previene la enfermedad en pacientes de alto riesgo.",
+     "preguntas": [
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxicidad principal de flucitosina es la supresión de la médula ósea; la de anfotericina B, la renal.",
+     "preguntas": [
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paciente esplenectomizado necesita vacunas frente a bacterias encapsuladas: neumococo, meningococo y Haemophilus influenzae b; la de Bordetella pertussis no forma parte de ese grupo.",
+     "preguntas": [
+      "2024-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enterobacterias resistentes",
+     "puntos": [
+      "Las BLEE hidrolizan penicilinas, cefalosporinas de tercera generación y aztreonam, pero no carbapenémicos ni cefamicinas.",
+      "Ertapenem no cubre Pseudomonas aeruginosa ni Acinetobacter.",
+      "Frente a carbapenemasas: ceftazidima/avibactam en KPC y OXA-48; aztreonam/avibactam en metalobetalactamasas.",
+      "En cistitis por BLEE pueden servir fosfomicina o nitrofurantoína."
+     ]
+    },
+    {
+     "titulo": "Clostridioides difficile",
+     "puntos": [
+      "Factores de riesgo: antibióticos previos, edad, hospitalización e inhibidores de la bomba de protones.",
+      "Vancomicina oral no se absorbe: actúa en la luz del colon. Por vía intravenosa no sirve para esto.",
+      "Metronidazol queda para casos leves sin otra opción o, intravenoso, en casos fulminantes.",
+      "Recurrencias: fidaxomicina, vancomicina en pauta descendente o trasplante de microbiota."
+     ]
+    },
+    {
+     "titulo": "Meningitis y criptococosis",
+     "puntos": [
+      "Meningitis bacteriana del adulto: cefalosporina de tercera generación más vancomicina; se añade ampicilina si hay riesgo de Listeria.",
+      "Dexametasona se da antes o con la primera dosis de antibiótico.",
+      "Criptococosis: inducción, consolidación con fluconazol a dosis altas y mantenimiento.",
+      "La anfotericina liposomal es menos nefrotóxica que la convencional, pero sigue exigiendo vigilar creatinina, potasio y magnesio."
+     ]
+    },
+    {
+     "titulo": "VIH",
+     "puntos": [
+      "Etapa 3 de los CDC (sida): menos de 200 linfocitos CD4/µL o enfermedad definitoria, como la candidiasis esofágica.",
+      "Carga viral por debajo de 50 copias/mL indica buen control y bajo riesgo de oportunistas.",
+      "Tenofovir disoproxilo: tubulopatía proximal con pérdida de fosfato y osteomalacia; tenofovir alafenamida afecta menos a riñón y hueso.",
+      "Enfuvirtida y los no análogos de nucleósidos no son activos frente al VIH-2."
+     ]
+    },
+    {
+     "titulo": "Profilaxis y vacunas",
+     "puntos": [
+      "Streptococcus agalactiae: cribado vaginal y rectal al final del embarazo; penicilina G o ampicilina en el parto.",
+      "Isoniazida: riesgo de hepatitis y neuropatía, que se previene con piridoxina.",
+      "Vacunas antes de esplenectomía programada: al menos 2 semanas antes; si es urgente, unas 2 semanas después.",
+      "Trampa FIR: la vacuna que no toca es la de una bacteria no encapsulada relevante para el bazo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Yeytuo (lenacapavir), inyección subcutánea cada seis meses, está autorizada en la UE desde agosto de 2025 como profilaxis preexposición frente al VIH-1 en adultos y adolescentes de al menos 35 kg.",
+     "fuente": "EMA 2025 · Yeytuo (lenacapavir)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yeytuo",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se tratan las infecciones graves por BLEE?",
+     "r": "Con carbapenémicos"
+    },
+    {
+     "p": "¿Cuándo se usa vancomicina oral?",
+     "r": "En la infección por Clostridioides difficile"
+    },
+    {
+     "p": "¿Qué fármaco trata el linfogranuloma venéreo?",
+     "r": "Doxiciclina"
+    },
+    {
+     "p": "¿Qué toxicidad limita a flucitosina?",
+     "r": "La supresión de la médula ósea"
+    },
+    {
+     "p": "¿Qué se hace en el parto si hay Streptococcus agalactiae?",
+     "r": "Profilaxis antibiótica intravenosa"
+    },
+    {
+     "p": "¿Qué efecto óseo causa tenofovir disoproxilo?",
+     "r": "Osteomalacia"
+    },
+    {
+     "p": "¿Qué vacunas necesita un esplenectomizado?",
+     "r": "Neumococo, meningococo y Haemophilus influenzae b"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-04",
+   "nombre": "Insuficiencia cardíaca, hipertensión, isquemia y dislipemia",
+   "resumen": "Cubre la terapia cuádruple de la insuficiencia cardíaca, el uso correcto de betabloqueantes y las precauciones con estatinas y fibratos. Sacubitrilo-valsartán es lo que más se repite.",
+   "hechos": [
+    {
+     "texto": "Sacubitrilo se usa siempre asociado a valsartán, un antagonista del receptor AT1 de la angiotensina II; solo no es eficaz en insuficiencia cardíaca.",
+     "preguntas": [
+      "2021-079",
+      "2026-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sacubitrilo-valsartán puede causar angioedema por aumento de bradicinina; está contraindicado con un IECA y exige vigilar el potasio.",
+     "preguntas": [
+      "2026-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En insuficiencia cardíaca con fracción de eyección reducida, empagliflozina se asocia a betabloqueante, espironolactona e INRA; su beneficio no depende del control glucémico.",
+     "preguntas": [
+      "2026-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia cardíaca congestiva aguda son útiles los diuréticos de asa.",
+     "preguntas": [
+      "2025-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En insuficiencia cardíaca no convienen los fármacos que aumentan la precarga; se busca reducirla y modular los sistemas simpático y renina-angiotensina-aldosterona.",
+     "preguntas": [
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los IECA están indicados en el hipertenso con diabetes porque previenen la progresión de la nefropatía diabética.",
+     "preguntas": [
+      "2019-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Suspender de golpe un betabloqueante en la cardiopatía isquémica puede aumentar el riesgo de muerte súbita.",
+     "preguntas": [
+      "2023-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nitratos, como dinitrato de isosorbida, pueden causar hipotensión ortostática.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En hipertensión pulmonar se combinan inhibidores de la fosfodiesterasa 5 con antagonistas, no agonistas, del receptor de la endotelina.",
+     "preguntas": [
+      "2024-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las estatinas no son de elección en la embarazada con dislipemia.",
+     "preguntas": [
+      "2022-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fibratos con estatinas aumentan el riesgo de rabdomiólisis, fibratos potencian los anticoagulantes orales y fluconazol puede elevar atorvastatina.",
+     "preguntas": [
+      "2022-088"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Insuficiencia cardíaca con fracción reducida",
+     "puntos": [
+      "Se define por una fracción de eyección del 40 % o menor; preservada, del 50 % o mayor.",
+      "Cuatro pilares: INRA o IECA, betabloqueante, antagonista del receptor mineralocorticoide e inhibidor de SGLT2.",
+      "Betabloqueantes con beneficio demostrado: bisoprolol, carvedilol, metoprolol succinato y nebivolol.",
+      "Los diuréticos de asa alivian la congestión, pero no han demostrado reducir la mortalidad.",
+      "Evitar: AINE, verapamilo, diltiazem, glitazonas y saxagliptina."
+     ]
+    },
+    {
+     "titulo": "Sacubitrilo-valsartán",
+     "puntos": [
+      "Sacubitrilo es un profármaco; su metabolito inhibe la neprilisina.",
+      "La neprilisina degrada péptidos natriuréticos y bradicinina: al inhibirla, ambos aumentan.",
+      "Hay que dejar pasar 36 horas entre un IECA y sacubitrilo-valsartán.",
+      "Efectos adversos: hipotensión, hiperpotasemia y deterioro renal.",
+      "Trampa FIR: sacubitrilo aumenta los péptidos natriuréticos, no los reduce."
+     ]
+    },
+    {
+     "titulo": "Inhibidores de SGLT2",
+     "puntos": [
+      "Bloquean la reabsorción de glucosa y sodio en el túbulo proximal: producen glucosuria.",
+      "Reducen hospitalizaciones por insuficiencia cardíaca, con o sin diabetes, y frenan la enfermedad renal.",
+      "Riesgos: micosis genital, hipovolemia y cetoacidosis con glucemia poco elevada.",
+      "No están indicados en diabetes tipo 1."
+     ]
+    },
+    {
+     "titulo": "Cardiopatía isquémica",
+     "puntos": [
+      "Betabloqueantes: reducen frecuencia, contractilidad y consumo de oxígeno.",
+      "No se usan en monoterapia en la angina vasoespástica, donde se prefieren calcioantagonistas y nitratos.",
+      "Pueden enmascarar los síntomas adrenérgicos de la hipoglucemia.",
+      "Nitratos: dejar un intervalo libre para evitar tolerancia; contraindicados con inhibidores de la fosfodiesterasa 5."
+     ]
+    },
+    {
+     "titulo": "Hipertensión pulmonar",
+     "puntos": [
+      "Vía de la endotelina: bosentán, ambrisentán y macitentán, todos teratógenos.",
+      "Vía del óxido nítrico: sildenafilo, tadalafilo y riociguat.",
+      "Vía de la prostaciclina: epoprostenol, treprostinilo, iloprost y selexipag.",
+      "Riociguat no se combina con inhibidores de la fosfodiesterasa 5.",
+      "Causas secundarias: cardiopatía izquierda, enfermedad pulmonar, tromboembolia crónica y esquistosomiasis."
+     ]
+    },
+    {
+     "titulo": "Hipolipemiantes",
+     "puntos": [
+      "Estatinas: inhiben la HMG-CoA reductasa y aumentan los receptores de LDL.",
+      "Simvastatina, lovastatina y atorvastatina usan CYP3A4; rosuvastatina y pravastatina apenas.",
+      "Si hay que asociar un fibrato, se prefiere fenofibrato y se evita gemfibrozilo.",
+      "Alternativas: ezetimiba, inhibidores de PCSK9, ácido bempedoico e inclisirán.",
+      "En el embarazo, las resinas no se absorben y son una opción clásica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Winrevair (sotatercept), inhibidor de la señalización de la activina, está autorizado en la UE para la hipertensión arterial pulmonar del adulto en combinación con otros tratamientos, por vía subcutánea cada tres semanas.",
+     "fuente": "EMA 2024 · Winrevair (sotatercept)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se asocia siempre sacubitrilo?",
+     "r": "Con valsartán"
+    },
+    {
+     "p": "¿Por qué causa angioedema sacubitrilo-valsartán?",
+     "r": "Por aumento de bradicinina"
+    },
+    {
+     "p": "¿Qué diurético alivia la congestión aguda?",
+     "r": "Un diurético de asa"
+    },
+    {
+     "p": "¿Qué pasa si se retira de golpe un betabloqueante?",
+     "r": "Aumenta el riesgo de muerte súbita"
+    },
+    {
+     "p": "¿Qué antihipertensivo protege el riñón del diabético?",
+     "r": "Un IECA"
+    },
+    {
+     "p": "¿Qué riesgo tiene unir fibrato y estatina?",
+     "r": "Rabdomiólisis"
+    },
+    {
+     "p": "¿Depende empagliflozina de la glucemia en insuficiencia cardíaca?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-05",
+   "nombre": "Anticoagulación y antitrombóticos",
+   "resumen": "Resume cuándo anticoagular en la fibrilación auricular, qué fármaco elegir y cómo se controla. Se añade la conducta ante la trombocitopenia inducida por heparina.",
+   "hechos": [
+    {
+     "texto": "Una mujer de 82 años con hipertensión, diabetes y fibrilación auricular de diagnóstico reciente cumple criterios de anticoagulación oral.",
+     "preguntas": [
+      "2023-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fibrilación auricular no valvular con mal control del INR con acenocumarol, se suspende y se cambia a un anticoagulante de acción directa, como apixabán.",
+     "preguntas": [
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dabigatrán es una buena elección en fibrilación auricular no valvular con alto riesgo de hemorragia intracraneal.",
+     "preguntas": [
+      "2026-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticoagulantes directos no se eligen en prótesis valvulares mecánicas ni en síndrome antifosfolipídico, y dabigatrán está contraindicado con aclaramiento de creatinina muy bajo.",
+     "preguntas": [
+      "2026-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si las plaquetas caen de forma marcada hacia el séptimo día de heparina, se suspende la heparina y se administra fondaparinux.",
+     "preguntas": [
+      "2022-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heparina no fraccionada se ajusta con el TTPA y warfarina con el INR; el tiempo de trombina no sirve para ajustar los fibrinolíticos.",
+     "preguntas": [
+      "2020-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuándo anticoagular en la fibrilación auricular",
+     "puntos": [
+      "CHA2DS2-VASc: insuficiencia cardíaca, hipertensión, diabetes, enfermedad vascular, edad 65-74 y sexo femenino suman 1; edad de 75 o más e ictus previo suman 2.",
+      "La paciente de 82 años hipertensa y diabética suma 5 puntos.",
+      "El riesgo de sangrado se evalúa para corregir factores modificables, no para negar el tratamiento.",
+      "El ácido acetilsalicílico no es alternativa para prevenir el ictus.",
+      "El control de frecuencia frena el nodo auriculoventricular; el control de ritmo busca el ritmo sinusal."
+     ]
+    },
+    {
+     "titulo": "Antagonistas de la vitamina K",
+     "puntos": [
+      "Inhiben la epóxido reductasa de vitamina K; el efecto pleno tarda varios días.",
+      "Objetivo habitual de INR: 2-3, mayor en algunas prótesis mecánicas.",
+      "Siguen siendo la elección en prótesis mecánicas y estenosis mitral moderada o grave.",
+      "Muchas interacciones: amiodarona, azoles, metronidazol y cotrimoxazol aumentan el INR; rifampicina lo reduce.",
+      "Sobredosis: vitamina K y, si hay sangrado grave, concentrado de complejo protrombínico."
+     ]
+    },
+    {
+     "titulo": "Anticoagulantes de acción directa",
+     "puntos": [
+      "Dabigatrán: inhibe la trombina, se elimina sobre todo por el riñón y su antídoto es idarucizumab.",
+      "Rivaroxabán, apixabán y edoxabán: inhiben el factor Xa; andexanet alfa se autorizó para revertir los dos primeros.",
+      "Apixabán es el que menos depende del riñón.",
+      "Como grupo causan menos hemorragia intracraneal que los antagonistas de la vitamina K.",
+      "Trampa FIR: argatrobán es intravenoso y no sirve para el tratamiento crónico."
+     ]
+    },
+    {
+     "titulo": "Trombocitopenia inducida por heparina",
+     "puntos": [
+      "Se debe a anticuerpos contra el complejo heparina-factor 4 plaquetario; aparece a los 5-10 días.",
+      "La puntuación 4T valora caída de plaquetas, tiempo, trombosis y otras causas.",
+      "No se cambia a heparina de bajo peso molecular, por reactividad cruzada.",
+      "No se transfunden plaquetas de rutina ni se inicia un antagonista de la vitamina K hasta que se recuperen.",
+      "Alternativas: argatrobán, bivalirudina, fondaparinux o anticoagulantes directos."
+     ]
+    },
+    {
+     "titulo": "Heparinas",
+     "puntos": [
+      "La no fraccionada inhibe trombina y factor Xa a través de la antitrombina; se revierte con protamina.",
+      "Las de bajo peso molecular inhiben más el factor Xa; protamina solo las revierte en parte.",
+      "Con aclaramiento de creatinina menor de 30 mL/min hay que ajustar la dosis de enoxaparina.",
+      "Efectos adversos: sangrado, hiperpotasemia y osteoporosis con uso prolongado."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC de 2024 usa la escala CHA2DS2-VA, que suprime el sexo: recomienda anticoagular con 2 puntos o más y considerarlo con 1.",
+     "fuente": "ESC 2024 · Guidelines for the management of atrial fibrillation, resumen del ACC",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/17/04/05/2024-ESC-guidelines-for-af-esc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué se hace si el INR no se controla en fibrilación auricular no valvular?",
+     "r": "Cambiar a un anticoagulante directo"
+    },
+    {
+     "p": "¿Qué se da al suspender heparina por trombocitopenia?",
+     "r": "Fondaparinux"
+    },
+    {
+     "p": "¿Con qué se controla la heparina no fraccionada?",
+     "r": "Con el TTPA"
+    },
+    {
+     "p": "¿Qué anticoagulante conviene si hay riesgo de hemorragia intracraneal?",
+     "r": "Dabigatrán"
+    },
+    {
+     "p": "¿Qué fármaco lleva una prótesis valvular mecánica?",
+     "r": "Un antagonista de la vitamina K"
+    },
+    {
+     "p": "¿Qué antídoto tiene dabigatrán?",
+     "r": "Idarucizumab"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-06",
+   "nombre": "Riñón, electrolitos, fluidoterapia, metabolismo y hueso",
+   "resumen": "Reúne la enfermedad renal crónica, la eritropoyetina, los trastornos de potasio, calcio y fósforo, la fluidoterapia y la osteoporosis. Incluye también diabetes, gota e hiperplasia prostática.",
+   "hechos": [
+    {
+     "texto": "El efecto adverso más frecuente de la eritropoyetina es la hipertensión, no la hipotensión; su respuesta depende del hierro disponible y la vía subcutánea permite usar menos dosis.",
+     "preguntas": [
+      "2022-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diálisis peritoneal produce complicaciones metabólicas como hipoproteinemia, por pérdida de proteínas en el dializado.",
+     "preguntas": [
+      "2023-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corregir la acidosis metabólica con bicarbonato sódico retrasa la progresión de la enfermedad renal crónica.",
+     "preguntas": [
+      "2025-091"
+     ],
+     "nota": "La evidencia es dispar: hay ensayos favorables y otros sin beneficio renal."
+    },
+    {
+     "texto": "La suma de AINE, ARA-II y diurético aumenta el riesgo de insuficiencia renal aguda.",
+     "preguntas": [
+      "2026-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclosilicato de sodio y zirconio es un intercambiador muy selectivo de potasio que favorece su excreción en la hiperpotasemia.",
+     "preguntas": [
+      "2024-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Furosemida aumenta la eliminación urinaria de calcio y no explica una hipercalcemia; en la hipercalcemia grave se usan calcitonina y ácido zoledrónico.",
+     "preguntas": [
+      "2025-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratar la hipofosfatemia ligada al X con dosis altas de fosfato y calcitriol puede causar nefrocalcinosis.",
+     "preguntas": [
+      "2024-075"
+     ],
+     "nota": "Burosumab, anticuerpo contra FGF23, es hoy una alternativa que evita este tratamiento."
+    },
+    {
+     "texto": "Holliday-Segar para un niño de 30 kg: 1.500 + 20 × 10 = 1.700 mL al día, a 60 + 1 × 10 = 70 mL/h.",
+     "preguntas": [
+      "2024-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las soluciones balanceadas tienen menos cloro que el cloruro sódico al 0,9 %; Ringer lactato es un cristaloide y la albúmina al 20 %, un coloide.",
+     "preguntas": [
+      "2025-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los bifosfonatos se reevalúan a los 5 años si el riesgo de fractura es moderado, por el riesgo de osteonecrosis y de fracturas atípicas de fémur.",
+     "preguntas": [
+      "2026-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Repaglinida puede usarse en insuficiencia renal y en personas de edad avanzada.",
+     "preguntas": [
+      "2023-096"
+     ],
+     "nota": "La ficha técnica advierte de que no hay ensayos en mayores de 75 años."
+    },
+    {
+     "texto": "El síndrome de hipersensibilidad al alopurinol es más frecuente en personas de origen coreano o tailandés que en caucásicos.",
+     "preguntas": [
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hiperplasia benigna de próstata los antagonistas alfa-1 adrenérgicos son los fármacos de elección.",
+     "preguntas": [
+      "2022-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enfermedad renal crónica",
+     "puntos": [
+      "Frenan la progresión: IECA o ARA-II, inhibidores de SGLT2 y, en diabetes tipo 2 con albuminuria, finerenona.",
+      "«Triple golpe»: el IECA o ARA-II dilata la arteriola eferente, el AINE contrae la aferente y el diurético reduce el volumen.",
+      "Anemia: se corrige antes el hierro; la hemoglobina no debe subir más de 2 g/dL al mes ni normalizarse del todo, por riesgo trombótico.",
+      "Diálisis peritoneal: riesgo de peritonitis, hiperglucemia por la glucosa del líquido y pérdida de proteínas."
+     ]
+    },
+    {
+     "titulo": "Potasio",
+     "puntos": [
+      "Hiperpotasemia grave: gluconato cálcico estabiliza la membrana cardíaca sin bajar el potasio.",
+      "Insulina con glucosa y salbutamol lo introducen en la célula; la insulina exige vigilar la hipoglucemia.",
+      "Resinas, patirómero y ciclosilicato de sodio y zirconio lo eliminan por las heces.",
+      "Los betabloqueantes, IECA, ARA-II, espironolactona y trimetoprima lo elevan."
+     ]
+    },
+    {
+     "titulo": "Calcio y fósforo",
+     "puntos": [
+      "Calcio corregido = calcio total + 0,8 × (4 − albúmina en g/dL).",
+      "La hipercalcemia acorta el QT y causa estreñimiento, poliuria y somnolencia.",
+      "Primer paso: suero salino. Calcitonina actúa en horas; los bifosfonatos, en días.",
+      "Trampa FIR: las tiazidas retienen calcio y la furosemida lo elimina.",
+      "FGF23 reduce la reabsorción renal de fosfato y la 1-alfa-hidroxilasa: por eso se da calcitriol y no colecalciferol. En niños causa raquitismo."
+     ]
+    },
+    {
+     "titulo": "Fluidoterapia",
+     "puntos": [
+      "Holliday-Segar diario: 100 mL/kg hasta 10 kg, 50 mL/kg de 11 a 20 kg y 20 mL/kg a partir de ahí.",
+      "Por hora, regla 4-2-1 con los mismos tramos de peso.",
+      "El suero salino en grandes volúmenes causa acidosis hiperclorémica.",
+      "Bicarbonato 1/6 molar: isotónico, para acidosis metabólica."
+     ]
+    },
+    {
+     "titulo": "Osteoporosis",
+     "puntos": [
+      "Antirresortivos: bifosfonatos, denosumab y raloxifeno. Anabólicos: teriparatida y abaloparatida. Romosozumab tiene acción doble.",
+      "La secuencia correcta es anabólico y después antirresortivo; denosumab no es anabólico.",
+      "Al suspender denosumab hay efecto rebote con fracturas vertebrales: se continúa con un bifosfonato.",
+      "Raloxifeno: solo posmenopáusicas; riesgo de tromboembolismo. Teriparatida: contraindicada con hipercalcemia."
+     ]
+    },
+    {
+     "titulo": "Diabetes, gota y próstata",
+     "puntos": [
+      "Repaglinida: secretagogo rápido y corto, metabolismo hepático; se toma con la comida y se omite si no se come.",
+      "Alopurinol: la hipersensibilidad aparece a las semanas, se asocia a HLA-B*58:01, insuficiencia renal y dosis inicial alta; puede ser mortal.",
+      "Alfa-1-bloqueantes: alivio en días. Inhibidores de la 5-alfa-reductasa: reducen el volumen prostático en meses.",
+      "Tamsulosina se asocia al síndrome del iris flácido en la cirugía de cataratas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía KDIGO 2026 de anemia en enfermedad renal crónica sugiere un agente estimulante de la eritropoyesis, antes que un inhibidor de la prolil hidroxilasa del HIF, como primera línea tras corregir otras causas, y no combinarlos.",
+     "fuente": "KDIGO 2026 · Clinical Practice Guideline for the Management of Anemia in CKD",
+     "url": "https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el efecto adverso más frecuente de la eritropoyetina?",
+     "r": "La hipertensión"
+    },
+    {
+     "p": "¿Qué combinación favorece el fallo renal agudo?",
+     "r": "AINE, ARA-II o IECA y diurético"
+    },
+    {
+     "p": "¿Qué capta el ciclosilicato de sodio y zirconio?",
+     "r": "Potasio"
+    },
+    {
+     "p": "¿Qué hace furosemida con el calcio?",
+     "r": "Aumenta su eliminación urinaria"
+    },
+    {
+     "p": "¿Cuánto líquido diario necesita un niño de 30 kg?",
+     "r": "1.700 mL"
+    },
+    {
+     "p": "¿Cuándo se reevalúan los bifosfonatos?",
+     "r": "A los 5 años"
+    },
+    {
+     "p": "¿Qué fármacos se eligen en la hiperplasia benigna de próstata?",
+     "r": "Los antagonistas alfa-1 adrenérgicos"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-07",
+   "nombre": "Oncología y hematología",
+   "resumen": "Relaciona cada alteración molecular con su fármaco dirigido y repasa la toxicidad de la inmunoterapia y las terapias celulares. Se repiten EGFR, ALK y el síndrome de liberación de citocinas.",
+   "hechos": [
+    {
+     "texto": "El adenocarcinoma de pulmón metastásico con mutación de EGFR, como la deleción del exón 19, se trata con osimertinib.",
+     "preguntas": [
+      "2023-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alectinib se dirige al reordenamiento de ALK, que suele aparecer en personas no fumadoras con cáncer de pulmón.",
+     "preguntas": [
+      "2024-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucemia mieloide crónica se trata con imatinib, inhibidor de la tirosina quinasa BCR::ABL1.",
+     "preguntas": [
+      "2014-155"
+     ],
+     "nota": "También son primera línea hoy dasatinib, nilotinib, bosutinib y asciminib."
+    },
+    {
+     "texto": "El subtipo luminal del cáncer de mama expresa receptores de estrógenos, de progesterona o ambos, y no suele sobreexpresar HER2.",
+     "preguntas": [
+      "2024-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los efectos inmunomediados graves de la inmunoterapia se tratan con corticoides.",
+     "preguntas": [
+      "2023-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, hipotensión y distrés respiratorio tras un anticuerpo biespecífico indican síndrome de liberación de citocinas.",
+     "preguntas": [
+      "2023-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los CAR-T sí tienen riesgo de neurotoxicidad; tisagenlecleucel se dirige a CD19 y el síndrome de liberación de citocinas se trata con tocilizumab.",
+     "preguntas": [
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "N-acetilcisteína reduce la toxicidad de la acroleína generada por ciclofosfamida, al aportar grupos tiol.",
+     "preguntas": [
+      "2012-009"
+     ],
+     "nota": "El protector urotelial indicado y usado en la práctica es mesna, que no figuraba entre las opciones."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cáncer de pulmón no microcítico",
+     "puntos": [
+      "Adenocarcinoma: se estudian EGFR, ALK, ROS1, BRAF, KRAS G12C, MET, RET, NTRK y HER2.",
+      "EGFR: osimertinib. ALK: alectinib, brigatinib y lorlatinib. ROS1: crizotinib y entrectinib. BRAF V600E: dabrafenib con trametinib.",
+      "Sin diana: inmunoterapia contra PD-1 o PD-L1, sola o con quimioterapia según la expresión.",
+      "El carcinoma escamoso es no microcítico; el microcítico es otra entidad, muy ligada al tabaco.",
+      "En estadio IV la cirugía no busca la curación."
+     ]
+    },
+    {
+     "titulo": "Cáncer de mama",
+     "puntos": [
+      "Luminal A: receptores hormonales positivos, HER2 negativo y Ki-67 bajo.",
+      "Luminal B: mayor proliferación. HER2: trastuzumab y pertuzumab. Triple negativo: sin las tres dianas.",
+      "Tamoxifeno: antes y después de la menopausia. Inhibidores de la aromatasa: solo posmenopáusicas o con supresión ovárica.",
+      "Inhibidores de CDK4/6 (palbociclib, ribociclib, abemaciclib) con hormonoterapia en enfermedad avanzada.",
+      "BRCA1 y BRCA2 aumentan también el riesgo de ovario, próstata y páncreas; permiten usar inhibidores de PARP."
+     ]
+    },
+    {
+     "titulo": "Inmunoterapia",
+     "puntos": [
+      "Anti-PD-1: nivolumab y pembrolizumab. Anti-PD-L1: atezolizumab y durvalumab. Anti-CTLA-4: ipilimumab.",
+      "Se pueden combinar anti-PD-1 y anti-CTLA-4, con más toxicidad.",
+      "Toxicidad inmunomediada: colitis, neumonitis, hepatitis, dermatitis, tiroiditis e hipofisitis.",
+      "En los casos graves se suspende el fármaco; la colitis que no responde a corticoides se trata con infliximab."
+     ]
+    },
+    {
+     "titulo": "CAR-T y biespecíficos",
+     "puntos": [
+      "CAR-T: linfocitos T del paciente modificados con un receptor quimérico. Dianas: CD19 y BCMA.",
+      "Biespecíficos: acercan la célula T (CD3) a la tumoral, como blinatumomab (CD19) o teclistamab (BCMA).",
+      "Síndrome de liberación de citocinas: fiebre, hipotensión e hipoxia, con interleucina 6 como mediador central.",
+      "Neurotoxicidad (ICANS): confusión, afasia y convulsiones; se trata con corticoides."
+     ]
+    },
+    {
+     "titulo": "Quimioterapia y otras dianas",
+     "puntos": [
+      "Ciclofosfamida e ifosfamida: la acroleína causa cistitis hemorrágica; hidratación y mesna.",
+      "Bevacizumab: hipertensión, proteinuria, sangrado y mala cicatrización.",
+      "Rituximab: anti-CD20; reactiva la hepatitis B. Gemtuzumab ozogamicina: anti-CD33.",
+      "Trampa FIR: los antiangiogénicos suben la presión arterial, no la bajan."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Datroway (datopotamab deruxtecán) está autorizado en la UE para el cáncer de mama metastásico con receptores hormonales positivos y HER2 negativo ya tratado con hormonoterapia y al menos una línea de quimioterapia.",
+     "fuente": "EMA 2025 · Datroway (datopotamab deruxtecan)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/datroway",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué fármaco se usa con EGFR mutado en pulmón?",
+     "r": "Osimertinib"
+    },
+    {
+     "p": "¿Qué diana tiene alectinib?",
+     "r": "El reordenamiento de ALK"
+    },
+    {
+     "p": "¿Con qué se tratan los efectos inmunomediados graves?",
+     "r": "Con corticoides"
+    },
+    {
+     "p": "¿Qué fármaco trata la liberación de citocinas?",
+     "r": "Tocilizumab"
+    },
+    {
+     "p": "¿A qué antígeno se dirige tisagenlecleucel?",
+     "r": "A CD19"
+    },
+    {
+     "p": "¿Qué fármaco se asocia a la leucemia mieloide crónica?",
+     "r": "Imatinib"
+    },
+    {
+     "p": "¿Qué metabolito de ciclofosfamida daña la vejiga?",
+     "r": "La acroleína"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-08",
+   "nombre": "Respiratorio, digestivo y enfermedades inflamatorias",
+   "resumen": "Agrupa EPOC, asma grave, fibrosis quística, reflujo, estreñimiento y los biológicos en psoriasis, artritis y enfermedad inflamatoria intestinal. El FIR plantea casos en los que decide la enfermedad acompañante.",
+   "hechos": [
+    {
+     "texto": "El uso prolongado de corticoides inhalados se asocia a candidiasis orofaríngea y a pérdida de densidad ósea.",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el asma grave no controlado con dermatitis atópica refractaria se elige dupilumab, indicado en ambas enfermedades.",
+     "preguntas": [
+      "2024-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Elexacaftor es un corrector de CFTR, con mecanismo distinto al de ivacaftor (potenciador), y se usa siempre combinado, no en monoterapia.",
+     "preguntas": [
+      "2025-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El uso crónico de un inhibidor de la bomba de protones aumenta el riesgo de fracturas, importante si ya hay osteoporosis.",
+     "preguntas": [
+      "2026-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Metilnaltrexona trata el estreñimiento por morfina al bloquear los receptores opioides periféricos.",
+     "preguntas": [
+      "2014-099"
+     ],
+     "nota": "Las guías la reservan para cuando fallan los laxantes osmóticos o estimulantes, que son la primera opción."
+    },
+    {
+     "texto": "Los preparados de fosfato de sodio no son de elección en ancianos ni en insuficiencia renal; naloxegol sirve en el estreñimiento por opioides.",
+     "preguntas": [
+      "2023-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colitis ulcerosa no controlada con mesalazina y azatioprina puede tratarse con infliximab.",
+     "preguntas": [
+      "2024-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de Crohn con infliximab bajo y pocos anticuerpos antifármaco se intensifica la pauta: más dosis o intervalos más cortos.",
+     "preguntas": [
+      "2025-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una paciente con psoriasis y tuberculosis pulmonar activa, primero se trata la tuberculosis y después se inicia el biológico, por ejemplo adalimumab.",
+     "preguntas": [
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Certolizumab pegol es el antagonista del TNF adecuado para una paciente con artritis reumatoide grave que desea embarazo.",
+     "preguntas": [
+      "2025-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la artritis psoriásica que fracasa con adalimumab, upadacitinib es una opción oral para quien teme las agujas.",
+     "preguntas": [
+      "2025-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "EPOC y asma",
+     "puntos": [
+      "EPOC: la base son los broncodilatadores de acción larga (LAMA y LABA); el corticoide inhalado se añade con exacerbaciones y eosinófilos altos.",
+      "Enjuagar la boca tras el corticoide inhalado previene la candidiasis.",
+      "Los corticoides orales se reservan para las exacerbaciones, en ciclos cortos.",
+      "Asma: el LABA nunca se usa sin corticoide inhalado.",
+      "Biológicos: omalizumab (IgE); mepolizumab, reslizumab y benralizumab (vía de IL-5); dupilumab (IL-4 e IL-13); tezepelumab (TSLP)."
+     ]
+    },
+    {
+     "titulo": "Fibrosis quística",
+     "puntos": [
+      "Herencia autosómica recesiva; F508del es la variante más frecuente y produce una proteína mal plegada que se degrada.",
+      "Correctores: tezacaftor, elexacaftor y lumacaftor llevan más proteína a la membrana.",
+      "Potenciador: ivacaftor aumenta el tiempo de apertura del canal.",
+      "Infección crónica por Pseudomonas aeruginosa: tobramicina, colistina o aztreonam inhalados.",
+      "El trasplante pulmonar es una opción en la insuficiencia terminal."
+     ]
+    },
+    {
+     "titulo": "Reflujo y estreñimiento",
+     "puntos": [
+      "Inhibidores de la bomba de protones a largo plazo: fracturas, hipomagnesemia, déficit de B12 e infección por C. difficile.",
+      "Omeprazol y esomeprazol inhiben CYP2C19 y reducen la activación de clopidogrel; se prefiere pantoprazol.",
+      "Opioides: el laxante se pauta desde el inicio; no conviene uno formador de bolo.",
+      "Metilnaltrexona no cruza la barrera hematoencefálica y no quita la analgesia; contraindicada en obstrucción intestinal.",
+      "Los lubricantes a largo plazo reducen la absorción de vitaminas liposolubles."
+     ]
+    },
+    {
+     "titulo": "Antagonistas del TNF",
+     "puntos": [
+      "Antes de iniciar: descartar tuberculosis latente y hepatitis B; evitar vacunas vivas.",
+      "Tuberculosis activa: contraindica todos, también certolizumab.",
+      "Certolizumab carece de región Fc y apenas atraviesa la placenta.",
+      "También se evitan en insuficiencia cardíaca moderada o grave y en enfermedad desmielinizante.",
+      "Metotrexato y leflunomida son teratógenos: se retiran antes del embarazo."
+     ]
+    },
+    {
+     "titulo": "Niveles de infliximab",
+     "puntos": [
+      "Nivel bajo sin anticuerpos o con pocos: intensificar.",
+      "Nivel bajo con anticuerpos altos: cambiar a otro antagonista del TNF.",
+      "Nivel adecuado con síntomas: cambiar de mecanismo de acción.",
+      "Trampa FIR: antes de cambiar de fármaco hay que mirar los dos datos, nivel y anticuerpos."
+     ]
+    },
+    {
+     "titulo": "Inhibidores de JAK",
+     "puntos": [
+      "Tofacitinib, baricitinib, upadacitinib y filgotinib: orales.",
+      "Riesgos: infecciones, herpes zóster, tromboembolismo, eventos cardiovasculares y cáncer.",
+      "La EMA pide usarlos solo sin alternativa en mayores de 65 años, fumadores o con riesgo cardiovascular o tumoral.",
+      "Están contraindicados en tuberculosis activa y en el embarazo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Exdensur (depemokimab), anticuerpo contra IL-5 que se inyecta cada 6 meses, está autorizado en la UE desde febrero de 2026 como tratamiento añadido del asma grave con inflamación de tipo 2 desde los 12 años.",
+     "fuente": "EMA 2026 · Exdensur (depemokimab)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur",
+     "anio": 2026
+    },
+    {
+     "texto": "Alyftrek (deutivacaftor, tezacaftor y vanzacaftor), de toma única diaria, está autorizado en la UE para la fibrosis quística desde los 6 años con al menos una mutación de CFTR que no sea de clase I.",
+     "fuente": "EMA 2025 · Alyftrek",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alyftrek",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué biológico sirve para asma grave y dermatitis atópica?",
+     "r": "Dupilumab"
+    },
+    {
+     "p": "¿Qué tipo de modulador es elexacaftor?",
+     "r": "Un corrector de CFTR"
+    },
+    {
+     "p": "¿Qué se hace con infliximab bajo y pocos anticuerpos?",
+     "r": "Intensificar la pauta"
+    },
+    {
+     "p": "¿Qué antagonista del TNF se prefiere si se desea embarazo?",
+     "r": "Certolizumab pegol"
+    },
+    {
+     "p": "¿Qué se trata antes, la tuberculosis activa o la psoriasis?",
+     "r": "La tuberculosis"
+    },
+    {
+     "p": "¿Qué riesgo óseo tiene un inhibidor de la bomba de protones?",
+     "r": "Fracturas"
+    },
+    {
+     "p": "¿Cómo actúa metilnaltrexona?",
+     "r": "Bloquea receptores opioides periféricos"
+    }
+   ]
+  },
+  {
+   "id": "farmacia_clinica-09",
+   "nombre": "Neurología y psiquiatría",
+   "resumen": "Trata la esclerosis múltiple y la neuromielitis óptica, la esclerosis lateral amiotrófica, la agitación en la demencia y el síndrome de piernas inquietas. Natalizumab y su relación con el virus JC es el dato más técnico.",
+   "hechos": [
+    {
+     "texto": "Riluzol, usado en la esclerosis lateral amiotrófica, disminuye la liberación de glutamato.",
+     "preguntas": [
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Risperidona es el antipsicótico con indicación en la agitación y la agresividad de la enfermedad de Alzheimer.",
+     "preguntas": [
+      "2022-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de piernas inquietas se emplean ropinirol, pramipexol y rotigotina, pero no cabergolina.",
+     "preguntas": [
+      "2022-094"
+     ],
+     "nota": "Hoy se tiende a empezar por gabapentinoides, porque los agonistas dopaminérgicos pueden agravar los síntomas a la larga."
+    },
+    {
+     "texto": "El bloqueo del complemento y el de la señalización de la interleucina 6 son útiles en la neuromielitis óptica.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticuerpos anti-acuaporina 4 son propios de la neuromielitis óptica, no de la esclerosis múltiple.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aumentan el riesgo de leucoencefalopatía multifocal progresiva con natalizumab los anticuerpos contra el virus JC, más de 2 años de tratamiento y los inmunosupresores previos; los antidepresivos tricíclicos no.",
+     "preguntas": [
+      "2025-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esclerosis múltiple",
+     "puntos": [
+      "Brote: metilprednisolona intravenosa a dosis altas.",
+      "Eficacia moderada: interferón beta, acetato de glatirámero, teriflunomida y dimetilfumarato.",
+      "Alta eficacia: natalizumab, ocrelizumab, ofatumumab, alemtuzumab y cladribina.",
+      "Forma progresiva primaria: ocrelizumab es el fármaco autorizado; hay muchos más para las formas recurrentes."
+     ]
+    },
+    {
+     "titulo": "Natalizumab",
+     "puntos": [
+      "Anticuerpo contra la integrina alfa-4: impide el paso de linfocitos al sistema nervioso central.",
+      "La leucoencefalopatía multifocal progresiva se debe a la reactivación del virus JC.",
+      "Se vigila con serología del virus JC y su índice, y con resonancia periódica.",
+      "Ampliar el intervalo entre dosis reduce el riesgo.",
+      "Trampa FIR: el riesgo sube con la duración, la serología y la inmunosupresión previa."
+     ]
+    },
+    {
+     "titulo": "Neuromielitis óptica",
+     "puntos": [
+      "Diana: acuaporina 4 de los astrocitos; causa neuritis óptica y mielitis extensa.",
+      "Complemento (C5): eculizumab y ravulizumab.",
+      "Interleucina 6: satralizumab y tocilizumab. Linfocito B: inebilizumab y rituximab.",
+      "Algunos fármacos de la esclerosis múltiple, como interferón beta, natalizumab o fingolimod, pueden empeorarla."
+     ]
+    },
+    {
+     "titulo": "Esclerosis lateral amiotrófica",
+     "puntos": [
+      "Degeneran la primera y la segunda motoneurona.",
+      "Riluzol prolonga modestamente la supervivencia; hay que vigilar transaminasas y neutrófilos.",
+      "El soporte respiratorio y nutricional influye tanto o más que el fármaco.",
+      "Natalizumab y glatirámero no se usan aquí: son de la esclerosis múltiple."
+     ]
+    },
+    {
+     "titulo": "Demencia y conducta",
+     "puntos": [
+      "Primero, medidas no farmacológicas y buscar dolor, infección o fármacos anticolinérgicos.",
+      "Risperidona: hasta 6 semanas, en agresividad persistente con riesgo de daño.",
+      "Los antipsicóticos aumentan el ictus y la mortalidad en ancianos con demencia.",
+      "En la demencia con cuerpos de Lewy se evitan por la gran sensibilidad extrapiramidal.",
+      "Clozapina exige control de neutrófilos por agranulocitosis."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Piernas inquietas: medir ferritina y corregir el hierro bajo antes de dar fármacos.",
+      "Cabergolina y pergolida, derivados ergóticos, se asocian a valvulopatía cardíaca.",
+      "Los agonistas dopaminérgicos pueden causar ludopatía y otros trastornos del control de impulsos.",
+      "La hiponatremia crónica se corrige despacio: subir más de 8-10 mmol/L al día puede causar desmielinización osmótica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Qalsody (tofersen), oligonucleótido antisentido intratecal, está autorizado en la UE en circunstancias excepcionales para adultos con esclerosis lateral amiotrófica por mutación de SOD1, cerca del 2 % de los casos.",
+     "fuente": "EMA 2024 · Qalsody (tofersen)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qalsody",
+     "anio": 2024
+    },
+    {
+     "texto": "Leqembi (lecanemab), anticuerpo contra beta-amiloide, está autorizado en la UE desde abril de 2025 para la enfermedad de Alzheimer precoz en adultos con una o ninguna copia del gen ApoE4, en programas de acceso controlado.",
+     "fuente": "EMA 2025 · Leqembi (lecanemab)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo actúa riluzol?",
+     "r": "Disminuye la liberación de glutamato"
+    },
+    {
+     "p": "¿Qué antipsicótico tiene indicación en la agitación del Alzheimer?",
+     "r": "Risperidona"
+    },
+    {
+     "p": "¿Qué agonista dopaminérgico no se usa en piernas inquietas?",
+     "r": "Cabergolina"
+    },
+    {
+     "p": "¿Qué virus causa la leucoencefalopatía multifocal progresiva?",
+     "r": "El virus JC"
+    },
+    {
+     "p": "¿Qué anticuerpo define la neuromielitis óptica?",
+     "r": "El anti-acuaporina 4"
+    },
+    {
+     "p": "¿Qué vías se bloquean en la neuromielitis óptica?",
+     "r": "El complemento y la interleucina 6"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-020": "farmacia_clinica-03",
+  "2009-025": "farmacia_clinica-03",
+  "2011-021": "farmacia_clinica-03",
+  "2011-099": "farmacia_clinica-04",
+  "2011-238": "farmacia_clinica-01",
+  "2011-239": "farmacia_clinica-01",
+  "2012-009": "farmacia_clinica-07",
+  "2013-079": "farmacia_clinica-02",
+  "2014-015": "farmacia_clinica-03",
+  "2014-099": "farmacia_clinica-08",
+  "2014-155": "farmacia_clinica-07",
+  "2014-211": "farmacia_clinica-01",
+  "2014-212": "farmacia_clinica-01",
+  "2016-016": "farmacia_clinica-03",
+  "2016-032": "farmacia_clinica-02",
+  "2017-114": "farmacia_clinica-02",
+  "2017-231": "farmacia_clinica-02",
+  "2018-023": "farmacia_clinica-03",
+  "2018-084": "farmacia_clinica-03",
+  "2019-019": "farmacia_clinica-03",
+  "2019-022": "farmacia_clinica-03",
+  "2019-028": "farmacia_clinica-02",
+  "2019-095": "farmacia_clinica-04",
+  "2020-049": "farmacia_clinica-05",
+  "2021-079": "farmacia_clinica-04",
+  "2021-080": "farmacia_clinica-04",
+  "2021-165": "farmacia_clinica-01",
+  "2021-166": "farmacia_clinica-01",
+  "2022-080": "farmacia_clinica-02",
+  "2022-081": "farmacia_clinica-09",
+  "2022-082": "farmacia_clinica-06",
+  "2022-086": "farmacia_clinica-09",
+  "2022-088": "farmacia_clinica-04",
+  "2022-089": "farmacia_clinica-06",
+  "2022-094": "farmacia_clinica-09",
+  "2022-095": "farmacia_clinica-04",
+  "2022-187": "farmacia_clinica-01",
+  "2022-188": "farmacia_clinica-01",
+  "2022-204": "farmacia_clinica-05",
+  "2023-035": "farmacia_clinica-03",
+  "2023-070": "farmacia_clinica-05",
+  "2023-075": "farmacia_clinica-09",
+  "2023-085": "farmacia_clinica-08",
+  "2023-086": "farmacia_clinica-06",
+  "2023-088": "farmacia_clinica-08",
+  "2023-090": "farmacia_clinica-07",
+  "2023-091": "farmacia_clinica-02",
+  "2023-092": "farmacia_clinica-07",
+  "2023-093": "farmacia_clinica-03",
+  "2023-094": "farmacia_clinica-06",
+  "2023-096": "farmacia_clinica-06",
+  "2023-108": "farmacia_clinica-04",
+  "2023-192": "farmacia_clinica-01",
+  "2023-200": "farmacia_clinica-07",
+  "2024-068": "farmacia_clinica-06",
+  "2024-069": "farmacia_clinica-04",
+  "2024-070": "farmacia_clinica-07",
+  "2024-075": "farmacia_clinica-06",
+  "2024-076": "farmacia_clinica-07",
+  "2024-080": "farmacia_clinica-06",
+  "2024-083": "farmacia_clinica-03",
+  "2024-089": "farmacia_clinica-08",
+  "2024-090": "farmacia_clinica-08",
+  "2024-092": "farmacia_clinica-08",
+  "2024-093": "farmacia_clinica-03",
+  "2024-112": "farmacia_clinica-02",
+  "2024-113": "farmacia_clinica-02",
+  "2024-114": "farmacia_clinica-02",
+  "2025-068": "farmacia_clinica-04",
+  "2025-069": "farmacia_clinica-06",
+  "2025-071": "farmacia_clinica-08",
+  "2025-074": "farmacia_clinica-06",
+  "2025-079": "farmacia_clinica-02",
+  "2025-082": "farmacia_clinica-07",
+  "2025-083": "farmacia_clinica-05",
+  "2025-084": "farmacia_clinica-08",
+  "2025-087": "farmacia_clinica-08",
+  "2025-089": "farmacia_clinica-09",
+  "2025-091": "farmacia_clinica-06",
+  "2025-112": "farmacia_clinica-02",
+  "2025-113": "farmacia_clinica-02",
+  "2025-118": "farmacia_clinica-02",
+  "2025-126": "farmacia_clinica-02",
+  "2025-206": "farmacia_clinica-08",
+  "2026-077": "farmacia_clinica-06",
+  "2026-078": "farmacia_clinica-04",
+  "2026-080": "farmacia_clinica-04",
+  "2026-081": "farmacia_clinica-05",
+  "2026-091": "farmacia_clinica-06",
+  "2026-092": "farmacia_clinica-08",
+  "2026-112": "farmacia_clinica-01"
+ }
+}

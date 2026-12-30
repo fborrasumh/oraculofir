@@ -1,0 +1,145 @@
+@biologia_molecular-01|Molécula o proteína|Componente|Propiedad|Consecuencia
+a1=DNA; a2=RNA; a3=Topoisomerasas; a4=Histonas; a5=Proteínas SMC; a6=Proteínas reguladoras
+b1=Grupos fosfato; b2=Timina; b3=Uracilo; b4=OH en 2’; b5=Hebra única; b6=Nucleosomas; b7=Surcos de la hélice
+c1=Carga negativa; c2=Hélices A y B; c3=Superenrollamiento; c4=Secuencias específicas; c5=Pares de bases
+d1=Giro a la derecha; d2=Sensibilidad a la hidrólisis; d3=Estructura secundaria; d4=Cromosomas condensados; d5=Cromatina
+a1>b1 contiene 1; b1>c1 aportan 1; a1>b2 contiene 3; a2>b3 contiene 3; a2>b4 tiene 5,23; b4>d2 aumenta la 5,24; a2>b5 suele tener 6; b5>d3 al plegarse, forma 6; a1>c2 adopta 7; c2>d1 tienen 7; a3>c3 controlan el 10; a4>b6 forman 11,30; b6>d5 al plegarse, forman 11; a5>d4 mantienen 12; a6>b7 se unen a 9; b7>c5 exponen 9,22; c5>c4 permiten reconocer 9
+T DNA y RNA|DNA|RNA
+r Pentosa|Desoxirribosa|Ribosa|23
+r Base propia|Timina|Uracilo|3
+r Bases comunes|A, G y C|A, G y C|2
+r Lugar principal en eucariotas|-|Citoplasma|14
+@biologia_molecular-02|Elemento|Tipo o secuencia|Propiedad|Significado
+a1=Gen eucariota; a2=Cromosoma lineal; a3=Copias defectuosas; a4=DNA móvil; a5=DNA mitocondrial; a6=Telomerasa
+b1=Intrones; b2=Exones; b3=Telómeros; b4=Pseudogén; b5=Gen truncado; b6=Transposones; b7=DNA satélite
+c1=mRNA maduro; c2=DNA repetitivo; c3=Pérdida de un extremo; c4=Transcriptasa inversa; c5=Herencia materna
+d1=Se transcriben y no se traducen; d2=Acortamiento en cada replicación; d3=Copia no funcional; d4=Cambio de lugar en el genoma; d5=Centrómeros y telómeros
+a1>b1 contiene 1,2; b1>d1 son regiones que 1; a1>b2 contiene 15; b2>c1 permanecen en el 15; a2>b3 acaba en 8; b3>c2 contienen 8; b3>d2 sufren 8; a3>b4 incluyen el 4; b4>d3 es una 4; a3>b5 incluyen el 5; b5>c3 se debe a la 5; a4>b6 incluye los 6; b6>d4 producen un 6; a2>b7 contiene 7; b7>d5 se asocia a 7; a6>b3 sintetiza 9; a6>c4 es una 9; a5>c5 permite seguir la 10
+T Vocabulario del genoma|Qué es
+r Marco de lectura abierto|Entre codón de inicio y de terminación|3
+r Polimorfismo|Variación entre individuos|11
+r Secuenciación|Obtener el orden de nucleótidos|12
+r Transcriptoma|RNA mensajero de un organismo|13
+@biologia_molecular-03|Proceso|Proteína|Acción|Resultado
+a1=Replicación; a2=Horquilla; a3=Hebra rezagada; a4=Origen eucariota; a5=Polimerasa eucariota
+b1=Helicasa; b2=SSB; b3=Primasa; b4=DNA polimerasa I; b5=DNA ligasa; b6=PCNA; b7=ORC
+c1=Puentes de hidrógeno; c2=DNA de cadena sencilla; c3=Cebador de RNA; c4=Fragmentos de Okazaki; c5=Baja procesividad
+d1=Dos moléculas semiconservadas; d2=Hebra continua; d3=Copia de fragmentos largos; d4=Inicio de la síntesis
+a1>a2 avanza por la 2; a1>d1 produce 1; a2>b1 contiene 3; b1>c1 rompe 3; a2>b2 contiene 4; b2>c2 estabiliza el 4; a2>b3 contiene 5; b3>c3 sintetiza el 5; c3>d4 permite el 5; a3>c4 se forma con 6; a3>b5 necesita la 7; b5>c4 une los 7; c4>d2 unidos, forman una 7; b4>c5 tiene 9; b4>c3 elimina el 23; a5>b6 se apoya en el 10; b6>d3 favorece la 10; a4>b7 es reconocido por 11
+T Quién hace qué|E. coli|Eucariotas
+r Reconocer el origen|DnaA|ORC|11,16,18
+r Helicasa|DnaB|MCM|16,18
+r Pinza deslizante|Subunidad beta|PCNA|10,27
+r Quitar cebadores|Pol I|FEN1 y RNasa H|23,28
+r Longitud de Okazaki|1.000-2.000 nucleótidos|100-200 nucleótidos|21
+@biologia_molecular-04|Daño o cambio|Vía o tipo|Pieza clave|Efecto
+a1=Sustitución de una base; a2=Base dañada; a3=Lesión voluminosa; a4=Error de replicación; a5=DNA de cadena sencilla
+b1=Mutación sin sentido; b2=Escisión de bases; b3=Escisión de nucleótidos; b4=Reparación mismatch; b5=RecA
+c1=Codón de terminación; c2=DNA glucosilasa; c3=Sitio apurínico; c4=Metilación; c5=LexA; c6=Hélice distorsionada
+d1=Proteína truncada; d2=Hebra parental; d3=Genes SOS; d4=Xeroderma pigmentoso; d5=Síndrome de Lynch
+a1>b1 puede causar una 1,3; b1>c1 crea un 1; c1>d1 prematuro, da una 2; a2>b2 se corrige por 4,19; b2>c2 empieza con la 4; c2>c3 genera un 5,20; a3>b3 se corrige por 6; a3>c6 causa una 6; b3>d4 si falla, causa 24; a4>b4 se corrige por 7; b4>c4 se guía por la 8; c4>d2 identifica la 8; b4>d5 si falla, causa 27; a5>b5 activa a 30; b5>c5 provoca el corte de 30; b5>d3 induce los 10
+T Reparación|Qué corrige|Proteína destacada
+r Bases (BER)|Bases dañadas|DNA glucosilasa|4,19
+r Nucleótidos (NER)|Lesiones voluminosas|UvrA, UvrB y UvrC|6,23
+r Mismatch (MMR)|Errores de replicación|MutS, MutL y MutH|7,25
+r Reversión directa|Dímeros de pirimidina|Fotoliasa|28
+@biologia_molecular-05|Enzima|Factor o sitio|Producto|Inhibidor o uso
+a1=RNA polimerasa I; a2=RNA polimerasa II; a3=RNA polimerasa III; a4=RNA polimerasa bacteriana; a5=Polinucleótido fosforilasa; a6=Virus RNA positivo
+b1=TFIIH; b2=Factor sigma; b3=Promotor procariota; b4=Copia RNA negativa
+c1=rRNA 28S y 18S; c2=Precursor del mRNA; c3=rRNA 5S y tRNA; c4=Híbrido RNA-DNA; c5=RNA sin molde; c6=Genoma viral y mRNA
+d1=Actinomicina D; d2=Alfa-amanitina; d3=Rifampicina; d4=Código genético
+a1>c1 sintetiza 1; a2>c2 sintetiza el 2; a3>c3 sintetiza 3; a2>b1 es fosforilada por 7; a4>b2 necesita el 5; b2>b3 reconoce el 5; a4>c4 forma un 8; a2>c4 forma un 8; a5>c5 fabrica 12; a5>d4 ayudó a deducir el 12; a6>b4 genera una 13; b4>c6 sirve para hacer 13; a2>d2 es inhibida por 28; a4>d3 es inhibida por 27; a4>d1 es inhibida por 10,29; a2>d1 es inhibida por 10,29
+T Inhibidores de la transcripción|Diana|Dónde actúa
+r Actinomicina D|DNA, se intercala|Procariotas y eucariotas|10,29
+r Rifampicina|Subunidad beta|Bacterias|27
+r Alfa-amanitina|RNA polimerasa II|Eucariotas|28
+r Cordicepina|Extremo de la cadena|-|11,30
+@biologia_molecular-06|Regulador|Mecanismo|Diana|Efecto
+a1=Operón lac; a2=Represor con correpresor; a3=Factores de transcripción; a4=Acetilasas de histonas; a5=HDAC; a6=Metilación del DNA; a7=RISC; a8=Impronta genómica
+b1=Lactosa; b2=AMPc; b3=Cremallera de leucinas; b4=Acetilación; b5=siRNA; b6=microRNA
+c1=DNA; c2=Histonas; c3=Unión entre proteínas; c4=Alelo de un progenitor; c5=mRNA diana
+d1=Activación de la transcripción; d2=Silenciamiento génico
+a1>b1 requiere 1; a1>b2 requiere 1; b2>d1 con CAP, favorece la 16; a2>d2 favorece el 2; a3>c1 se unen al 4; a3>b3 pueden tener una 5,22; b3>c3 permite la 5; a4>b4 realizan la 25; b4>c2 separa del DNA las 8; b4>d1 facilita la 8; a5>d2 favorecen el 9; a6>d2 favorece el 10; a7>b5 utiliza 13; a7>b6 utiliza 13; b5>c5 suelen cortar el 34; b6>c5 frenan el 34; a8>c4 silencia el 11
+T Marcas y estado del gen|Efecto en la transcripción
+r Eucromatina|Activa|7
+r Heterocromatina|Inactiva|7
+r Histonas acetiladas|Facilitada|8
+r Histonas desacetiladas|Silenciada|9
+r DNA metilado|Inactivada|10
+@biologia_molecular-07|RNA|Modificación|Actor o señal|Resultado
+a1=Pre-mRNA; a2=mRNA maduro; a3=Precursor del tRNA; a4=mRNA de la apoB; a5=Ribozima
+b1=Caperuza 5’; b2=Corte y empalme; b3=Poliadenilación; b4=Adición de CCA; b5=Edición; b6=Empalme alternativo
+c1=Guanililtransferasa; c2=Espliceosoma; c3=Señal en el mRNA; c4=Citosina desaminada; c5=Poros nucleares; c6=Actividad catalítica
+d1=Protección ante ribonucleasas; d2=Inicio de la traducción; d3=Eliminación de intrones; d4=Varias proteínas de un gen; d5=Carga del aminoácido; d6=Dos isoformas
+a1>b1 recibe la 1; b1>c1 necesita 4; b1>d1 aporta 2; b1>d2 ayuda a localizar el 3; a1>b2 sufre 1,5; b2>c2 lo facilita el 6; b2>d3 consigue la 5; a1>b6 puede sufrir 7; b6>d4 permite obtener 7; a1>b3 sufre 1,8; b3>c3 se guía por una 9; a2>c5 sale por los 10; a3>b4 sufre la 12; b4>d5 permite la 12; a4>b5 sufre 13; b5>c4 consiste en una 13; b5>d6 origina 13; a5>c6 es un RNA con 14
+T Modificaciones del mRNA|Lugar|Función
+r Caperuza|Extremo 5’|Protege y marca el inicio|2,3
+r Cola poli(A)|Extremo 3’|Alarga la vida del mRNA|8,25
+r Corte y empalme|Intrones|Los elimina|5
+r Edición de apoB|Una citosina|Crea un codón UAA|13,31
+@biologia_molecular-08|Pieza|Rasgo|Proceso|Consecuencia
+a1=Código genético; a2=mRNA; a3=tRNA; a4=Aminoacil-tRNA sintetasas; a5=Ribosoma
+b1=Degenerado; b2=Universal; b3=Codón AUG; b4=Anticodón; b5=Extremo CCA; b6=Corrección propia
+c1=Unión del aminoácido; c2=Inicio de la traducción; c3=Apareamiento de bases
+d1=Varios codones por aminoácido; d2=Proteína humana en bacterias; d3=Síntesis de proteínas; d4=Error no reparable; d5=Fidelidad
+a1>b1 es 1; b1>d1 significa 1; a1>b2 es 2; b2>d2 permite obtener una 2; a2>b3 contiene el 3; b3>c2 marca el 3; a3>b4 lleva el 18; b4>c3 participa en el 5,18; a2>c3 participa en el 5; a3>b5 acaba en 17; b5>c1 es el lugar de 17; a4>c1 catalizan la 6; a4>b6 tienen 7; b6>d5 mejora la 7,23; c1>d3 es necesaria para la 6; a3>a5 lleva aminoácidos al 4; a5>d4 si se equivoca, da un 8
+T El código en números|Dato
+r Codones totales|64|9
+r Codones con aminoácido|61|9
+r Metionina y triptófano|Un solo codón|11
+r Leucina, serina y arginina|Seis codones|11
+@biologia_molecular-09|Etapa o elemento|Componente|Reconoce o contiene|Función
+a1=Inicio bacteriano; a2=Inicio eucariota; a3=Elongación; a4=Terminación eucariota; a5=Proteína terminada
+b1=Shine-Dalgarno; b2=Subunidad 40S; b3=Peptidil transferasa; b4=eRF1; b5=Prenilación; b6=Anclaje GPI; b7=Señal nuclear; b8=Sitios A, P y E
+c1=RNA ribosómico; c2=Codones de parada; c3=Cisteína cercana al final; c4=Tres manosas; c5=Metionina; c6=RNA de transferencia
+d1=Elección del codón de inicio; d2=Enlace peptídico; d3=Entrada en el núcleo; d4=Unión a la membrana
+a1>b1 utiliza la 4; b1>c1 se aparea con el 4; b1>d1 permite la 4; a2>b2 utiliza la 2,18; a2>c5 incorpora primero 5; a3>b8 usa los 3,20; b8>c6 alojan el 3; a3>b3 depende de la 6,21; b3>c1 está formada por 7,15; b3>d2 forma el 6,7; a4>b4 necesita 8; b4>c2 reconoce los tres 8; a5>b5 puede sufrir 11; b5>c3 necesita una 11; a5>b6 puede llevar un 12; b6>c4 contiene 12; b6>d4 logra la 29; a5>b7 puede llevar una 10; b7>d3 dirige la 10,31
+T Bacterias y eucariotas|Bacterias|Eucariotas
+r Ribosoma|70S|80S|13,14
+r Subunidad pequeña|30S|40S|2,13
+r Primer aminoácido|Formilmetionina|Metionina|5,17
+r mRNA policistrónico|Sí|No|9
+r Factor que lee la parada|RF1 y RF2|eRF1|8,25
+@biologia_molecular-10|Herramienta|Elemento|Característica|Resultado
+a1=Enzima de restricción; a2=Metilación bacteriana; a3=Clonación molecular; a4=PCR-RFLP; a5=Vector
+b1=Secuencia palindrómica; b2=Las dos hebras; b3=DNA ligasa; b4=Plásmido; b5=Fago; b6=YAC; b7=Enzima HhaI
+c1=Extremos cohesivos; c2=Extremos romos; c3=Origen de replicación; c4=Mayor capacidad; c5=Diana GCGC
+d1=DNA recombinante; d2=DNA propio intacto; d3=Copia autónoma en el huésped; d4=Alelo G; d5=Unión fácil
+a1>b1 reconoce una 1; a1>b2 corta 2; a1>c1 puede dejar 3; a1>c2 puede dejar 3; c1>d5 permiten una 15; a2>d2 mantiene el 5; a3>a5 introduce DNA en un 6; a3>b3 utiliza 20; b3>d1 al unir piezas, forma 20; a5>b4 puede ser un 7; a5>b5 puede ser un 7; a5>b6 puede ser un 7,8; b6>c4 es el de 8; b4>c3 necesita un 9; c3>d3 permite la 9; a4>b7 utilizó la 10; b7>c5 corta la 10,32; c5>d4 se conserva en el 10,32
+T Vectores|Capacidad aproximada
+r Plásmido|10 kilobases|23
+r Cósmido|45 kilobases|23
+r BAC|300 kilobases|24
+r YAC|1.000 kilobases o más|8,24
+@biologia_molecular-11|Técnica|Material necesario|Paso|Para qué sirve
+a1=PCR; a2=RT-PCR; a3=Northern blot; a4=ChIP; a5=FISH; a6=CRISPR-Cas9
+b1=Dos cebadores de DNA; b2=Polimerasa termorresistente; b3=Transcriptasa inversa; b4=Sonda fluorescente; b5=Anticuerpo; b6=RNA guía
+c1=Separación por calor; c2=Síntesis de cDNA; c3=Electroforesis; c4=Microscopía; c5=Cromatina fragmentada
+d1=Copias de una secuencia de DNA; d2=Identificar RNA; d3=Unión de proteínas al DNA; d4=Ver traslocaciones; d5=Cortar un DNA elegido
+a1>b1 necesita 2; a1>b2 necesita una 3; a1>c1 empieza con la 3,8; a1>d1 genera 1; a2>b3 necesita 4,12; b3>c2 cataliza la 4; a3>c3 requiere 19; a3>d2 sirve para 5; a4>b5 utiliza un 23; b5>c5 precipita la 23; a4>d3 localiza la 6; a5>b4 utiliza una 20; b4>c4 se observa por 7,20; a5>d4 permite 20; a6>b6 utiliza un 25; b6>d5 dirige a Cas9 para 25
+T Los tres blots|Molécula|Se detecta con
+r Southern|DNA|Sonda|16
+r Northern|RNA|Sonda|5,17
+r Western|Proteínas|Anticuerpos|18
+@biologia_molecular-12|Enfermedad|Gen o proteína|Herencia o grupo
+a1=Osteogénesis imperfecta; a2=Fibrosis quística; a3=Distrofia de Duchenne; a4=Fenilcetonuria; a5=Enfermedad de Fabry; a6=Hipercolesterolemia familiar; a7=Distrofia miotónica; a8=Hemoglobina H; a9=Síndrome de Leigh; a10=Síndrome de Zellweger; a11=Hipertermia maligna
+b1=Colágeno de tipo I; b2=Canal CFTR; b3=Distrofina; b4=Fenilalanina hidroxilasa; b5=Alfa-galactosidasa A; b6=Receptor de LDL; b7=Triplete CTG; b8=Tres genes alfa perdidos
+c1=Autosómica dominante; c2=Autosómica recesiva; c3=Ligada al cromosoma X; c4=Enfermedad mitocondrial; c5=Enfermedad peroxisomal; c6=Alfa-talasemia
+a1>b1 se debe a fallos del 1; a2>b2 se debe a fallos del 8; a3>b3 se debe a falta de 9; a3>c3 es 23; a4>b4 se debe a déficit de 7; a4>c2 es 7; a5>b5 se debe a déficit de 11; a5>c3 es 11; a6>b6 suele alterar el 10; a6>c1 es 10; a7>b7 expande el 13; a7>c1 es 25; a8>b8 se debe a 5; a8>c6 es una forma de 6; a9>c4 es una 3; a10>c5 es una 4; a11>c1 es 12
+T Alfa-talasemias|Genes perdidos|Hemoglobina típica
+r Portador silente|Uno|-|19
+r Rasgo alfa-talasémico|Dos|-|19
+r Enfermedad por HbH|Tres|Cuatro cadenas beta|5,20
+r Hidropesía fetal|Cuatro|Hemoglobina de Bart|21
+@biologia_molecular-13|Enfermedad o fármaco|Gen o cambio|Mecanismo|Consecuencia
+a1=Leucemia mieloide crónica; a2=Leucemia promielocítica; a3=Linfoma del manto; a4=Policitemia vera; a5=Von Hippel-Lindau; a6=Capecitabina; a7=Clomipramina; a8=Cáncer de mama
+b1=BCR/ABL; b2=Receptor alfa de retinoico; b3=Traslocación 11-14; b4=JAK2 V617F; b5=Gen VHL; b6=DPD; b7=CYP2C19; b8=BRCA1
+c1=Tirosina cinasa activa; c2=Ciclina D1; c3=HIF-1 alfa acumulado
+d1=Paso a la fase S; d2=Factores angiogénicos; d3=Toxicidad grave; d4=Reducir la dosis inicial
+a1>b1 se define por 1; b1>c1 produce una 15; a2>b2 altera el 2; a3>b3 presenta la 3; b3>c2 aumenta la 3,17; c2>d1 empuja al 3; a4>b4 suele presentar 4,5; a5>b5 se debe al 8,21; b5>c3 si falla, deja el 8,20; c3>d2 aumenta los 8,20; a6>b6 se inactiva por la 9,22; b6>d3 si falta, causa 9,24; b6>d4 si es baja, aconseja 9; a7>b7 obliga a valorar 10; a8>b8 se asocia a mutar 7
+T Fármaco y gen que se estudia|Gen
+r Capecitabina|DPYD (DPD)|9,22
+r Irinotecán|UGT1A1|25
+r Clomipramina|CYP2C19 y CYP2D6|10,26
+r Clopidogrel|CYP2C19|26
+r Azatioprina|TPMT y NUDT15|27

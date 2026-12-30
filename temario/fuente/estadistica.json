@@ -1,0 +1,1627 @@
+{
+ "asig": "estadistica",
+ "temas": [
+  {
+   "id": "estadistica-01",
+   "nombre": "Estadística descriptiva: posición, dispersión y forma",
+   "resumen": "Resume las medidas que describen una muestra: tendencia central, posición, dispersión y forma. El FIR clasifica cada índice en su grupo y pide calcular medianas y rangos intercuartílicos sencillos.",
+   "hechos": [
+    {
+     "texto": "La media muestral es una medida de tendencia central.",
+     "preguntas": [
+      "2009-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer cuartil o percentil 25 es el valor por debajo del cual, o en él, queda el 25 % de los individuos de la muestra.",
+     "preguntas": [
+      "2009-061",
+      "2011-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuartiles son los 3 valores que dividen la muestra ordenada en 4 grupos de igual tamaño.",
+     "preguntas": [
+      "2022-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El segundo cuartil coincide con la mediana.",
+     "preguntas": [
+      "2014-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mediana es el valor central de los datos ordenados: en 90, 104, 165, 180 y 203 es 165.",
+     "preguntas": [
+      "2015-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la serie 0, 1, 3, 4, 4, 5, 8 y 9 coinciden la mediana y la moda, que valen 4; la media es 4,25.",
+     "preguntas": [
+      "2020-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desviación típica y el rango intercuartílico son medidas de dispersión.",
+     "preguntas": [
+      "2010-233",
+      "2018-208",
+      "2025-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La varianza es la media de los cuadrados de las diferencias entre cada valor y la media aritmética.",
+     "preguntas": [
+      "2022-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rango intercuartílico no se afecta por los datos atípicos, a diferencia de la media, el rango, la varianza y la desviación estándar.",
+     "preguntas": [
+      "2015-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rango intercuartílico = Q3 − Q1. En 0, 0, 0, 2, 3, 4, 5, 5, 5 y 16 es 5 − 0 = 5; en 1, 2, 2, 2, 3, 4, 9, 9, 9 y 16 es 9 − 2 = 7.",
+     "preguntas": [
+      "2019-205",
+      "2024-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curtosis es una medida de forma.",
+     "preguntas": [
+      "2012-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una distribución platicúrtica es más aplanada que la normal; la respuesta oficial sostiene que sus valores se acumulan en las colas.",
+     "preguntas": [
+      "2022-184"
+     ],
+     "nota": "Respuesta oficial discutible: con la definición actual, la platicúrtica (curtosis menor que la normal) tiene colas más ligeras. Las colas pesadas son propias de la leptocúrtica."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tendencia central",
+     "puntos": [
+      "Media: usa todos los datos y es sensible a los valores extremos.",
+      "Mediana: deja la mitad de los datos a cada lado. Con un número par de datos es la media de los dos centrales.",
+      "Moda: valor más frecuente; es la única que sirve para variables nominales.",
+      "En una distribución simétrica y unimodal las tres coinciden; con asimetría positiva la media suele superar a la mediana."
+     ]
+    },
+    {
+     "titulo": "Posición",
+     "puntos": [
+      "Los percentiles dividen la muestra en 100 partes, los deciles en 10 y los cuartiles en 4.",
+      "P25 = Q1; P50 = Q2 = mediana; P75 = Q3.",
+      "Trampa FIR: son 3 cuartiles para hacer 4 grupos, no 4 cuartiles.",
+      "El percentil 90 deja por debajo el 90 % de los valores."
+     ]
+    },
+    {
+     "titulo": "Dispersión",
+     "puntos": [
+      "Rango o amplitud: máximo menos mínimo.",
+      "La desviación estándar es la raíz cuadrada de la varianza y tiene las unidades de la variable.",
+      "La varianza muestral como estimador divide entre n − 1.",
+      "Coeficiente de variación = desviación estándar / media; sin unidades, compara variables distintas."
+     ]
+    },
+    {
+     "titulo": "Cómo calcular el rango intercuartílico",
+     "puntos": [
+      "Ordenar los datos y partirlos por la mediana en dos mitades.",
+      "Q1 es la mediana de la mitad inferior; Q3, la de la superior.",
+      "Restar Q3 − Q1. Hay varios métodos de cálculo y pueden diferir algo en muestras pequeñas."
+     ]
+    },
+    {
+     "titulo": "Forma",
+     "puntos": [
+      "Asimetría: positiva si la cola larga está a la derecha y negativa si está a la izquierda.",
+      "Curtosis: compara las colas y el pico con los de la normal, que es mesocúrtica.",
+      "Leptocúrtica: más apuntada y con colas más pesadas. Platicúrtica: más aplanada.",
+      "Una distribución puede ser platicúrtica y simétrica: forma y simetría son conceptos distintos."
+     ]
+    },
+    {
+     "titulo": "Qué medidas emparejar",
+     "puntos": [
+      "Datos simétricos sin extremos: media y desviación estándar.",
+      "Datos asimétricos o con atípicos: mediana y rango intercuartílico.",
+      "Datos nominales: moda y porcentajes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué coincide el segundo cuartil?",
+     "r": "Con la mediana."
+    },
+    {
+     "p": "¿Cuántos cuartiles hay?",
+     "r": "Tres, que forman cuatro grupos."
+    },
+    {
+     "p": "¿Qué medida de dispersión resiste los atípicos?",
+     "r": "El rango intercuartílico."
+    },
+    {
+     "p": "¿Qué es la varianza?",
+     "r": "La media de los cuadrados de las diferencias respecto a la media."
+    },
+    {
+     "p": "¿Qué tipo de medida es la curtosis?",
+     "r": "De forma."
+    },
+    {
+     "p": "¿Cuál es la mediana de 180, 203, 104, 90 y 165?",
+     "r": "165."
+    },
+    {
+     "p": "¿Qué significa que 160 cm sea el percentil 25?",
+     "r": "Que el 25 % mide 160 cm o menos."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-02",
+   "nombre": "Tipos de variables y representación gráfica",
+   "resumen": "Clasifica las variables y asocia cada una con el gráfico que le corresponde. Lo más preguntado es qué contiene el diagrama de caja y qué tipo de variable es un ejemplo dado.",
+   "hechos": [
+    {
+     "texto": "El sexo y el grupo sanguíneo son variables cualitativas (categóricas) nominales.",
+     "preguntas": [
+      "2016-208",
+      "2018-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nacionalidad es una variable categórica con más de 2 categorías.",
+     "preguntas": [
+      "2021-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad es una variable cuantitativa continua.",
+     "preguntas": [
+      "2020-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un parámetro es una medida descriptiva de la variable en la población.",
+     "preguntas": [
+      "2021-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagrama de sectores es adecuado para una variable cualitativa como el grupo sanguíneo.",
+     "preguntas": [
+      "2012-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagrama de caja representa la mediana y los percentiles P25 y P75.",
+     "preguntas": [
+      "2024-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un diagrama de caja y bigotes, la caja abarca el rango intercuartílico.",
+     "preguntas": [
+      "2011-236",
+      "2019-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El extremo superior de la caja corresponde al tercer cuartil.",
+     "preguntas": [
+      "2013-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagrama de tallo y hojas muestra la distribución de frecuencias de una variable cuantitativa.",
+     "preguntas": [
+      "2022-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico de violín combina un diagrama de cajas con la gráfica de densidad de probabilidad de la variable.",
+     "preguntas": [
+      "2023-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagrama cuantil-cuantil normal (Q-Q plot) sirve para comprobar si una variable sigue una distribución normal.",
+     "preguntas": [
+      "2013-211"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de variables",
+     "puntos": [
+      "Cualitativa nominal: categorías sin orden, como el grupo sanguíneo.",
+      "Cualitativa ordinal: categorías con orden, como un dolor leve, moderado o intenso.",
+      "Cuantitativa discreta: solo valores aislados, como el número de hijos.",
+      "Cuantitativa continua: cualquier valor dentro de un intervalo, como el peso.",
+      "Trampa FIR: la edad es continua aunque se anote en años cumplidos."
+     ]
+    },
+    {
+     "titulo": "Parámetro y estadístico",
+     "puntos": [
+      "Parámetro: describe la población; suele ser desconocido y se escribe con letra griega (μ, σ, π).",
+      "Estadístico: se calcula con la muestra y sirve para estimar el parámetro.",
+      "Una muestra representativa permite inferir; el muestreo aleatorio ayuda a lograrlo."
+     ]
+    },
+    {
+     "titulo": "Gráficos para variables cualitativas",
+     "puntos": [
+      "Sectores: proporciones de un todo; útil con pocas categorías.",
+      "Barras: separadas entre sí, una por categoría.",
+      "Las variables discretas también se representan con barras."
+     ]
+    },
+    {
+     "titulo": "Gráficos para variables cuantitativas",
+     "puntos": [
+      "Histograma: barras contiguas cuya área es proporcional a la frecuencia.",
+      "Tallo y hojas: conserva los valores originales.",
+      "Violín: añade al diagrama de caja la forma de la distribución.",
+      "Nube de puntos: relación entre dos variables cuantitativas."
+     ]
+    },
+    {
+     "titulo": "El diagrama de caja",
+     "puntos": [
+      "Borde inferior, Q1; línea interior, mediana; borde superior, Q3.",
+      "Los bigotes suelen llegar hasta el último dato situado a menos de 1,5 veces el rango intercuartílico de la caja.",
+      "Los puntos que quedan fuera de los bigotes son valores atípicos.",
+      "No muestra la desviación estándar ni, en su versión clásica, la media."
+     ]
+    },
+    {
+     "titulo": "Comprobar la normalidad",
+     "puntos": [
+      "Gráficos: histograma y Q-Q plot; en este, los puntos de una variable normal siguen la recta.",
+      "Pruebas de bondad de ajuste: Shapiro-Wilk y Kolmogorov-Smirnov.",
+      "En esas pruebas la hipótesis nula es la normalidad: p > 0,05 significa que no se rechaza."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de variable es el grupo sanguíneo?",
+     "r": "Cualitativa nominal."
+    },
+    {
+     "p": "¿Qué tipo de variable es la edad?",
+     "r": "Cuantitativa continua."
+    },
+    {
+     "p": "¿Qué representa la caja del box-plot?",
+     "r": "El rango intercuartílico."
+    },
+    {
+     "p": "¿A qué corresponde el borde superior de la caja?",
+     "r": "Al tercer cuartil."
+    },
+    {
+     "p": "¿Qué combina un gráfico de violín?",
+     "r": "Un diagrama de cajas y la densidad de probabilidad."
+    },
+    {
+     "p": "¿Qué gráfico comprueba la normalidad?",
+     "r": "El Q-Q plot."
+    },
+    {
+     "p": "¿Qué describe un parámetro?",
+     "r": "A la población."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-03",
+   "nombre": "Distribuciones de probabilidad y estimación",
+   "resumen": "Trata de las leyes binomial, de Poisson y normal, el error estándar y los intervalos de confianza. El FIR pide reconocer la binomial en un enunciado y calcular el error estándar de la media.",
+   "hechos": [
+    {
+     "texto": "El número de éxitos en n ensayos independientes con la misma probabilidad sigue una distribución binomial, por ejemplo los pacientes que responden entre 10 tratados.",
+     "preguntas": [
+      "2009-060",
+      "2014-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para calcular la probabilidad de que en un grupo de 15 personas haya exactamente 7 enfermos, con un 10 % de afectados, se usa la distribución binomial.",
+     "preguntas": [
+      "2012-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de Poisson describe bien las características poco frecuentes (π < 0,05) en muestras muy grandes (n ≥ 100).",
+     "preguntas": [
+      "2020-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con n grande, la proporción muestral sigue aproximadamente una normal de media p y varianza p(1 − p)/n.",
+     "preguntas": [
+      "2016-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error estándar de la media es la desviación estándar dividida entre la raíz de n: con varianza 25 y n = 100, vale 5/10 = 0,50.",
+     "preguntas": [
+      "2019-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo de confianza del 95 % estima la media de la población, no el rango donde está el 95 % de los individuos.",
+     "preguntas": [
+      "2009-058"
+     ],
+     "nota": "La clave habla de un 95 % de probabilidad de que la media esté en el intervalo. En rigor frecuentista, el 95 % es la proporción de intervalos que contendrían la media al repetir el muestreo."
+    },
+    {
+     "texto": "En un intervalo de predicción de una proporción, α es la probabilidad de no contener las proporciones muestrales p.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Distribución binomial",
+     "puntos": [
+      "Condiciones: n fijo, dos resultados posibles, probabilidad p constante e independencia entre ensayos.",
+      "Media = n·p; varianza = n·p·(1 − p).",
+      "Probabilidad de k éxitos: combinaciones de n sobre k × p^k × (1 − p)^(n − k).",
+      "Ejemplo: con n = 10 y p = 0,8, la media es 8 y la varianza, 1,6."
+     ]
+    },
+    {
+     "titulo": "Distribución de Poisson",
+     "puntos": [
+      "Modela sucesos raros por unidad de tiempo, espacio o población.",
+      "Tiene un solo parámetro, λ, que es a la vez la media y la varianza.",
+      "Aproxima a la binomial cuando n es grande y p pequeña, con λ = n·p."
+     ]
+    },
+    {
+     "titulo": "Distribución normal",
+     "puntos": [
+      "Es simétrica, con forma de campana y definida por la media y la desviación estándar.",
+      "Entre la media ± 1,96 desviaciones estándar está el 95 % de los valores.",
+      "La normal tipificada tiene media 0 y desviación 1: z = (x − μ)/σ.",
+      "Teorema central del límite: la media muestral tiende a la normal al crecer n, sea cual sea la distribución de origen, si su varianza es finita."
+     ]
+    },
+    {
+     "titulo": "Desviación estándar y error estándar",
+     "puntos": [
+      "La desviación estándar mide la variabilidad entre individuos.",
+      "El error estándar mide la precisión de la estimación y baja al aumentar n.",
+      "Para reducir el error estándar a la mitad hay que multiplicar n por 4.",
+      "Trampa FIR: si el enunciado da la varianza, primero hay que sacar la raíz cuadrada."
+     ]
+    },
+    {
+     "titulo": "Intervalo de confianza",
+     "puntos": [
+      "Para la media: media ± z × error estándar; con σ desconocida y n pequeño se usa la t de Student.",
+      "Más confianza da un intervalo más ancho; más tamaño muestral, uno más estrecho.",
+      "Con dos muestras independientes y varianzas iguales, la t tiene n1 + n2 − 2 grados de libertad."
+     ]
+    },
+    {
+     "titulo": "Confianza y predicción",
+     "puntos": [
+      "Intervalo de confianza: parte de la muestra y busca el parámetro.",
+      "Intervalo de predicción: parte del parámetro conocido y busca los valores que darán las muestras.",
+      "α es siempre el complemento: 1 − α es el nivel de confianza o de predicción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué distribución siguen los éxitos en n ensayos independientes?",
+     "r": "La binomial."
+    },
+    {
+     "p": "¿Qué ley se usa con sucesos raros y muestras muy grandes?",
+     "r": "La de Poisson."
+    },
+    {
+     "p": "¿Cómo se calcula el error estándar de la media?",
+     "r": "Desviación estándar entre la raíz de n."
+    },
+    {
+     "p": "¿Cuál es la varianza de una proporción muestral?",
+     "r": "p(1 − p)/n."
+    },
+    {
+     "p": "¿Varianza 25 y n = 100: qué error estándar hay?",
+     "r": "0,50."
+    },
+    {
+     "p": "¿Qué estima un intervalo de confianza de la media?",
+     "r": "La media de la población."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-04",
+   "nombre": "Contraste de hipótesis y elección de la prueba",
+   "resumen": "Explica los errores de tipo I y II, el valor p y qué prueba conviene a cada diseño. El FIR pregunta definiciones casi literales y la prueba adecuada según normalidad, varianzas e independencia.",
+   "hechos": [
+    {
+     "texto": "El error de tipo I es rechazar la hipótesis nula cuando es verdadera; su probabilidad es α.",
+     "preguntas": [
+      "2016-210",
+      "2023-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error de tipo II es aceptar (no rechazar) la hipótesis nula cuando es verdadera la alternativa.",
+     "preguntas": [
+      "2017-208"
+     ],
+     "nota": "La opción 2 de esa pregunta, aceptar la nula siendo falsa, equivale a lo mismo."
+    },
+    {
+     "texto": "El valor p es la probabilidad de observar diferencias iguales o mayores que las halladas en la muestra si la hipótesis nula fuese cierta.",
+     "preguntas": [
+      "2013-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el intervalo de confianza del 95 % de una diferencia de medias incluye el 0, como (−3,2; 1,4), la diferencia no es estadísticamente significativa.",
+     "preguntas": [
+      "2026-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para contrastar una media con varianza desconocida, muestra pequeña y población normal se usa la t de Student.",
+     "preguntas": [
+      "2010-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dos medias independientes, normalidad (Kolmogorov-Smirnov p > 0,05) y varianzas desiguales (Levene p < 0,05), corresponde el test t de Welch.",
+     "preguntas": [
+      "2026-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para estudiar la asociación entre dos variables cualitativas, como vacunarse y tener gripe, se usa una tabla de contingencia con una prueba de independencia.",
+     "preguntas": [
+      "2011-233",
+      "2014-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La U de Mann-Whitney compara dos muestras independientes que no cumplen criterios de normalidad.",
+     "preguntas": [
+      "2023-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contraste de rangos con signo de Wilcoxon es no paramétrico y su hipótesis se refiere a la mediana.",
+     "preguntas": [
+      "2011-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Kruskal-Wallis es una prueba no paramétrica de comparación de variables cuantitativas.",
+     "preguntas": [
+      "2024-188"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lógica del contraste",
+     "puntos": [
+      "Hipótesis nula (H0): no hay diferencia o asociación. Alternativa (H1): sí la hay.",
+      "Se rechaza H0 si p < α, que suele fijarse en 0,05 antes del estudio.",
+      "No rechazar H0 no demuestra que sea cierta: puede faltar tamaño muestral.",
+      "Trampa FIR: el valor p no es la probabilidad de que H0 sea cierta."
+     ]
+    },
+    {
+     "titulo": "Errores y potencia",
+     "puntos": [
+      "α: probabilidad de error de tipo I, un falso positivo.",
+      "β: probabilidad de error de tipo II, un falso negativo.",
+      "Potencia = 1 − β: probabilidad de detectar una diferencia que existe.",
+      "La potencia crece con el tamaño muestral y con la magnitud del efecto, y baja si hay mucha variabilidad."
+     ]
+    },
+    {
+     "titulo": "Pruebas paramétricas",
+     "puntos": [
+      "Dos medias independientes: t de Student si las varianzas son iguales; t de Welch si no lo son.",
+      "Dos medias apareadas: t para datos apareados.",
+      "Tres o más medias independientes: ANOVA, seguida de comparaciones múltiples corregidas.",
+      "Requisitos: normalidad, o muestras grandes, e independencia de las observaciones."
+     ]
+    },
+    {
+     "titulo": "Pruebas no paramétricas",
+     "puntos": [
+      "Dos grupos independientes: U de Mann-Whitney.",
+      "Dos grupos apareados: Wilcoxon de rangos con signo.",
+      "Tres o más grupos independientes: Kruskal-Wallis. Apareados: Friedman.",
+      "Trabajan con rangos, por lo que resisten mejor los valores atípicos."
+     ]
+    },
+    {
+     "titulo": "Variables cualitativas",
+     "puntos": [
+      "Chi-cuadrado de independencia: compara frecuencias observadas y esperadas.",
+      "Grados de libertad = (filas − 1) × (columnas − 1); en una tabla 2 × 2 hay 1.",
+      "Test exacto de Fisher si las frecuencias esperadas son pequeñas.",
+      "Datos apareados: McNemar."
+     ]
+    },
+    {
+     "titulo": "Pruebas previas",
+     "puntos": [
+      "Normalidad: Shapiro-Wilk o Kolmogorov-Smirnov; p > 0,05 no la rechaza.",
+      "Homogeneidad de varianzas: Levene; p < 0,05 indica varianzas distintas.",
+      "Intervalo de confianza: una diferencia es significativa si excluye el 0, y una razón (OR, RR) si excluye el 1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un error de tipo I?",
+     "r": "Rechazar la hipótesis nula siendo cierta."
+    },
+    {
+     "p": "¿Qué es un error de tipo II?",
+     "r": "No rechazar la hipótesis nula siendo cierta la alternativa."
+    },
+    {
+     "p": "¿Qué prueba se usa con normalidad y varianzas distintas?",
+     "r": "La t de Welch."
+    },
+    {
+     "p": "¿Qué prueba compara dos muestras independientes no normales?",
+     "r": "La U de Mann-Whitney."
+    },
+    {
+     "p": "¿Qué prueba asocia dos variables cualitativas?",
+     "r": "Tabla de contingencia con prueba de independencia."
+    },
+    {
+     "p": "¿Qué indica un IC 95 % de la diferencia de medias que contiene el 0?",
+     "r": "Que no hay diferencia significativa."
+    },
+    {
+     "p": "¿Qué medida contrasta el test de Wilcoxon?",
+     "r": "La mediana."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-05",
+   "nombre": "Correlación, regresión, concordancia y supervivencia",
+   "resumen": "Abarca el coeficiente de Pearson y sus límites, los modelos de regresión, la concordancia entre métodos y el análisis de supervivencia. La trampa habitual es confundir correlación con concordancia.",
+   "hechos": [
+    {
+     "texto": "El coeficiente de Pearson resume la relación lineal entre dos variables cuantitativas, como índice de masa corporal y presión arterial sistólica en una nube de puntos ascendente.",
+     "preguntas": [
+      "2026-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un coeficiente de Pearson de 0,95 indica una fuerte asociación lineal creciente.",
+     "preguntas": [
+      "2012-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si los puntos se alinean en una recta decreciente, r = −1.",
+     "preguntas": [
+      "2016-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuadrado del coeficiente de Pearson es el coeficiente de determinación.",
+     "preguntas": [
+      "2014-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de Spearman se calcula con las ordenaciones de los valores, por lo que apenas le afectan los valores extremos.",
+     "preguntas": [
+      "2021-177"
+     ],
+     "nota": "La clave da por válido que comprueba relaciones lineales; en rigor mide relaciones monótonas, sean o no lineales."
+    },
+    {
+     "texto": "El coeficiente de Pearson no es adecuado para valorar la concordancia entre dos métodos cuantitativos; sí lo son Bland-Altman, el coeficiente de correlación intraclase y el de Lin.",
+     "preguntas": [
+      "2024-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente kappa evalúa la reproducibilidad de variables categóricas.",
+     "preguntas": [
+      "2025-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la regresión logística simple, la variable dependiente es siempre binaria.",
+     "preguntas": [
+      "2023-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de riesgo de un análisis de supervivencia es una tasa de incidencia.",
+     "preguntas": [
+      "2024-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regresión de Cox, o de riesgos proporcionales, es un modelo semiparamétrico que no supone una distribución de los tiempos; sus coeficientes son logaritmos de razones de riesgo.",
+     "preguntas": [
+      "2025-210"
+     ],
+     "nota": "Clave discutible: señala como incorrecto que asuma observaciones independientes, pero el modelo de Cox estándar sí lo asume."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coeficiente de Pearson",
+     "puntos": [
+      "Va de −1 a 1. El signo da el sentido y el valor absoluto, la fuerza.",
+      "r = 0 indica ausencia de relación lineal, no ausencia de relación.",
+      "El valor de r no es la pendiente: puntos perfectamente alineados con pendiente 0,7 dan r = 1.",
+      "Trampa FIR: la correlación no demuestra causalidad."
+     ]
+    },
+    {
+     "titulo": "Coeficiente de determinación",
+     "puntos": [
+      "r² es la proporción de la variación de una variable que se explica por su relación lineal con la otra.",
+      "Ejemplo: r = −0,9 da r² = 0,81, es decir, el 81 %.",
+      "Se interpreta en porcentaje y nunca es negativo en la regresión lineal simple."
+     ]
+    },
+    {
+     "titulo": "Modelos de regresión",
+     "puntos": [
+      "Lineal: variable dependiente cuantitativa. Y = a + bX, donde b es el cambio de Y por unidad de X.",
+      "Logística: dependiente binaria; la exponencial del coeficiente es la odds ratio.",
+      "Cox: dependiente tiempo hasta un suceso; la exponencial del coeficiente es la hazard ratio.",
+      "Las independientes pueden ser cuantitativas o cualitativas en los tres."
+     ]
+    },
+    {
+     "titulo": "Concordancia",
+     "puntos": [
+      "Dos métodos pueden tener r = 1 y no coincidir, si uno mide siempre más que el otro.",
+      "Bland-Altman representa la diferencia frente a la media de los dos métodos.",
+      "El kappa descuenta el acuerdo debido al azar: 1 es acuerdo perfecto y 0, el esperado por azar.",
+      "Con categorías ordinales se usa el kappa ponderado."
+     ]
+    },
+    {
+     "titulo": "Análisis de supervivencia",
+     "puntos": [
+      "Estudia el tiempo hasta un suceso y admite datos censurados.",
+      "Kaplan-Meier estima la curva de supervivencia; el log-rank compara curvas.",
+      "La función de riesgo (hazard) es la tasa instantánea del suceso en quienes aún no lo han sufrido.",
+      "Riesgos proporcionales: la razón de riesgos entre grupos es constante en el tiempo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es r al cuadrado?",
+     "r": "El coeficiente de determinación."
+    },
+    {
+     "p": "¿Qué valor de r da una recta decreciente perfecta?",
+     "r": "−1."
+    },
+    {
+     "p": "¿Sirve Pearson para medir concordancia?",
+     "r": "No; se usan Bland-Altman, intraclase o Lin."
+    },
+    {
+     "p": "¿Qué índice mide la concordancia de variables categóricas?",
+     "r": "El kappa."
+    },
+    {
+     "p": "¿Cómo es la variable dependiente en la regresión logística?",
+     "r": "Binaria."
+    },
+    {
+     "p": "¿Qué es la función de riesgo?",
+     "r": "Una tasa de incidencia."
+    },
+    {
+     "p": "¿Con qué se calcula el coeficiente de Spearman?",
+     "r": "Con las ordenaciones de los valores."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-06",
+   "nombre": "Validez de las pruebas diagnósticas",
+   "resumen": "Define sensibilidad, especificidad, valores predictivos y curva ROC. Se repite que los valores predictivos dependen de la prevalencia y que la sensibilidad y la especificidad no.",
+   "hechos": [
+    {
+     "texto": "La sensibilidad es la probabilidad de que la prueba sea positiva si el sujeto tiene la enfermedad: enfermos con resultado positivo entre el total de enfermos.",
+     "preguntas": [
+      "2014-149",
+      "2020-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La especificidad es la probabilidad de que la prueba sea negativa si el sujeto no tiene la enfermedad.",
+     "preguntas": [
+      "2018-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si una prueba no da ningún falso positivo, su especificidad es del 100 %.",
+     "preguntas": [
+      "2017-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una prueba con sensibilidad del 100 % no tiene falsos negativos, así que su valor predictivo negativo es del 100 %.",
+     "preguntas": [
+      "2023-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una prueba con sensibilidad del 100 % y especificidad del 50 % produce muchos falsos positivos.",
+     "preguntas": [
+      "2026-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor predictivo positivo depende de la sensibilidad, de la especificidad y de la prevalencia de la enfermedad.",
+     "preguntas": [
+      "2019-208",
+      "2021-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al aumentar la prevalencia, el valor predictivo positivo aumenta.",
+     "preguntas": [
+      "2025-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al aumentar la prevalencia, el valor predictivo negativo disminuye.",
+     "preguntas": [
+      "2024-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un área bajo la curva ROC de 0,50 significa que la prueba no tiene capacidad de discriminación.",
+     "preguntas": [
+      "2024-187"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tabla 2 × 2",
+     "puntos": [
+      "VP: enfermo con prueba positiva. FN: enfermo con prueba negativa.",
+      "FP: sano con prueba positiva. VN: sano con prueba negativa.",
+      "Sensibilidad = VP/(VP + FN). Especificidad = VN/(VN + FP).",
+      "VPP = VP/(VP + FP). VPN = VN/(VN + FN).",
+      "Trampa FIR: la sensibilidad divide entre los enfermos; el VPP, entre los positivos."
+     ]
+    },
+    {
+     "titulo": "Ejemplo numérico",
+     "puntos": [
+      "1.000 personas, prevalencia del 10 %, sensibilidad del 90 % y especificidad del 90 %.",
+      "VP = 90, FN = 10, FP = 90, VN = 810.",
+      "VPP = 90/180 = 50 %. VPN = 810/820 = 98,8 %.",
+      "Con una prevalencia del 50 % el VPP subiría al 90 %, sin cambiar la prueba."
+     ]
+    },
+    {
+     "titulo": "Cuándo interesa cada una",
+     "puntos": [
+      "Alta sensibilidad: cribado y enfermedades graves que no se deben pasar por alto; un negativo ayuda a descartar.",
+      "Alta especificidad: confirmación; un positivo ayuda a afirmar el diagnóstico.",
+      "En serie (se exigen todas positivas) sube la especificidad; en paralelo (basta una) sube la sensibilidad."
+     ]
+    },
+    {
+     "titulo": "Curva ROC",
+     "puntos": [
+      "Representa la sensibilidad frente a 1 − especificidad para todos los puntos de corte.",
+      "El área va de 0,5, sin discriminación, a 1, discriminación perfecta.",
+      "Si los enfermos tienen valores altos, bajar el punto de corte aumenta la sensibilidad y reduce la especificidad.",
+      "El índice de Youden (sensibilidad + especificidad − 1) ayuda a elegir el punto de corte."
+     ]
+    },
+    {
+     "titulo": "Cocientes de probabilidad",
+     "puntos": [
+      "Positivo = sensibilidad/(1 − especificidad). Negativo = (1 − sensibilidad)/especificidad.",
+      "No dependen directamente de la prevalencia.",
+      "Odds posprueba = odds preprueba × cociente de probabilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide la sensibilidad?",
+     "r": "La probabilidad de positivo en los enfermos."
+    },
+    {
+     "p": "¿Qué mide la especificidad?",
+     "r": "La probabilidad de negativo en los no enfermos."
+    },
+    {
+     "p": "¿Qué pasa con el VPP si sube la prevalencia?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Qué pasa con el VPN si sube la prevalencia?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "¿Qué implica no tener falsos positivos?",
+     "r": "Especificidad del 100 %."
+    },
+    {
+     "p": "¿Qué indica un área ROC de 0,50?",
+     "r": "Que la prueba no discrimina."
+    },
+    {
+     "p": "¿Qué VPN tiene una prueba con sensibilidad del 100 %?",
+     "r": "Del 100 %."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-07",
+   "nombre": "Diseños epidemiológicos, ensayos clínicos y medidas de frecuencia",
+   "resumen": "Compara los estudios observacionales y experimentales, los sesgos y las medidas como odds, tasa y razón. El tema favorito es el estudio de casos y controles: observacional, barato y útil en enfermedades raras.",
+   "hechos": [
+    {
+     "texto": "Los estudios de casos y controles son observacionales.",
+     "preguntas": [
+      "2019-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de casos y controles son relativamente baratos y no son adecuados para estudiar exposiciones poco frecuentes.",
+     "preguntas": [
+      "2025-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los casos y controles se utilizan en enfermedades poco frecuentes, no en las muy frecuentes.",
+     "preguntas": [
+      "2026-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para investigar una relación causal entre un factor y una enfermedad, como Streptococcus gallolyticus y cáncer colorrectal, conviene un estudio analítico observacional de cohortes.",
+     "preguntas": [
+      "2017-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sesgo de inclusión se produce al seleccionar controles con patologías relacionadas con la exposición estudiada.",
+     "preguntas": [
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una variable de confusión está relacionada tanto con la exposición como con la variable respuesta.",
+     "preguntas": [
+      "2025-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un estudio experimental cruzado se asigna al azar el orden de aplicación de los tratamientos.",
+     "preguntas": [
+      "2018-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el simple ciego, el paciente desconoce a qué grupo ha sido asignado.",
+     "preguntas": [
+      "2018-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ensayos en fase II se hacen en un número moderado de pacientes para ver si el tratamiento es eficaz, evaluar efectos secundarios y buscar dosis y duración.",
+     "preguntas": [
+      "2024-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La odds es el cociente entre la probabilidad de que ocurra un suceso y la de que no ocurra.",
+     "preguntas": [
+      "2017-206",
+      "2023-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tasa expresa el cambio de una magnitud por unidad de cambio de otra.",
+     "preguntas": [
+      "2020-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de masa corporal es una razón.",
+     "preguntas": [
+      "2023-209"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estudios observacionales",
+     "puntos": [
+      "Transversal: mide exposición y enfermedad a la vez; da la prevalencia.",
+      "Casos y controles: parte de la enfermedad y mira hacia atrás la exposición; da la odds ratio.",
+      "Cohortes: parte de la exposición y sigue a los sujetos; da la incidencia y el riesgo relativo.",
+      "Ecológico: la unidad de análisis es el grupo, no el individuo."
+     ]
+    },
+    {
+     "titulo": "Casos y controles frente a cohortes",
+     "puntos": [
+      "Casos y controles: enfermedades raras o de latencia larga, varias exposiciones, rápido y barato.",
+      "Cohortes: exposiciones raras, varias enfermedades y secuencia temporal clara; lento y caro.",
+      "Los controles deben proceder de la misma población que los casos.",
+      "Trampa FIR: enfermedad rara, casos y controles; exposición rara, cohortes."
+     ]
+    },
+    {
+     "titulo": "Sesgos y confusión",
+     "puntos": [
+      "Selección: los grupos no son comparables por cómo se eligieron. Aquí entra el sesgo de inclusión o de Berkson.",
+      "Información: la medida es errónea, como en el sesgo de memoria.",
+      "Un factor de confusión no debe ser un paso intermedio entre la exposición y la enfermedad.",
+      "Se controla con asignación aleatoria, restricción, emparejamiento, estratificación o análisis multivariante."
+     ]
+    },
+    {
+     "titulo": "Ensayo clínico",
+     "puntos": [
+      "Paralelo: cada grupo recibe un tratamiento. Cruzado: cada sujeto recibe todos en orden aleatorio, con un período de lavado.",
+      "Doble ciego: ni el paciente ni el investigador conocen la asignación.",
+      "Análisis por intención de tratar: cada sujeto se analiza en el grupo que le tocó.",
+      "El cruzado reduce la variabilidad, pero solo vale para enfermedades crónicas y estables."
+     ]
+    },
+    {
+     "titulo": "Fases del desarrollo clínico",
+     "puntos": [
+      "I: pocos voluntarios, en general sanos; farmacocinética y tolerabilidad.",
+      "II: número moderado de pacientes; prueba de eficacia y búsqueda de dosis.",
+      "III: muchos pacientes; confirma eficacia y seguridad frente al control.",
+      "IV: tras la comercialización; efectos raros o a largo plazo."
+     ]
+    },
+    {
+     "titulo": "Medidas de frecuencia y asociación",
+     "puntos": [
+      "Proporción: el numerador está incluido en el denominador. Va de 0 a 1.",
+      "Razón: numerador y denominador son cantidades distintas, como el peso entre la talla al cuadrado.",
+      "Tasa: incluye el tiempo en el denominador.",
+      "Una probabilidad de 0,8 equivale a una odds de 0,8/0,2 = 4."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La declaración CONSORT 2025 actualiza cómo publicar ensayos aleatorizados: lista de 30 ítems, con siete nuevos y una sección de ciencia abierta.",
+     "fuente": "CONSORT 2025 · Guía actualizada para comunicar ensayos aleatorizados",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40228833/",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía ICH E6(R3) de buena práctica clínica se aplica en la Unión Europea desde el 23 de julio de 2025 (principios y anexo 1).",
+     "fuente": "EMA 2025 · ICH E6, buena práctica clínica",
+     "url": "https://www.ema.europa.eu/en/ich-e6-good-clinical-practice-scientific-guideline",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de estudio es el de casos y controles?",
+     "r": "Observacional analítico."
+    },
+    {
+     "p": "¿Para qué enfermedades sirve el de casos y controles?",
+     "r": "Para las poco frecuentes."
+    },
+    {
+     "p": "¿Qué se aleatoriza en un ensayo cruzado?",
+     "r": "El orden de los tratamientos."
+    },
+    {
+     "p": "¿Quién desconoce la asignación en el simple ciego?",
+     "r": "El paciente."
+    },
+    {
+     "p": "¿Qué es una odds?",
+     "r": "La probabilidad de que ocurra entre la de que no ocurra."
+    },
+    {
+     "p": "¿Con qué se relaciona un factor de confusión?",
+     "r": "Con la exposición y con la respuesta."
+    },
+    {
+     "p": "¿Qué fase busca la dosis en un número moderado de pacientes?",
+     "r": "La fase II."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-08",
+   "nombre": "Economía de la salud y dosis diaria definida",
+   "resumen": "Compara los tipos de evaluación económica y define la dosis diaria definida. El FIR pregunta sobre todo el coste-utilidad y sus años de vida ajustados por calidad (AVAC).",
+   "hechos": [
+    {
+     "texto": "La eficiencia consiste en maximizar los beneficios del uso de unos recursos escasos.",
+     "preguntas": [
+      "2013-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación económica se usa en la financiación de medicamentos para ser más eficiente, no para gastar menos.",
+     "preguntas": [
+      "2015-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En economía de la salud los costes no se restringen al sector sanitario: también los hay fuera de él.",
+     "preguntas": [
+      "2010-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los costes asociados a la pérdida de productividad se llaman costes indirectos.",
+     "preguntas": [
+      "2012-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación más amplia y completa se hace desde el punto de vista de la sociedad.",
+     "preguntas": [
+      "2012-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si dos tratamientos difieren poco en supervivencia pero uno se tolera mucho mejor, el análisis adecuado es el de coste-utilidad.",
+     "preguntas": [
+      "2010-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un resultado en euros por año de vida ajustado por calidad procede de un estudio de coste-utilidad.",
+     "preguntas": [
+      "2012-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los años de vida ajustados por calidad (AVAC) son la medida de efecto más usada en los estudios de coste-utilidad.",
+     "preguntas": [
+      "2013-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un análisis de coste-efectividad, la efectividad de las alternativas debe medirse en las mismas unidades.",
+     "preguntas": [
+      "2012-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disponibilidad a pagar se utiliza para valorar los efectos sobre la salud.",
+     "preguntas": [
+      "2012-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coste esperado pondera cada coste por su probabilidad: 0,40 × 2.000 + 0,60 × 5.000 = 3.800 euros.",
+     "preguntas": [
+      "2015-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dosis diaria definida (DDD) es la dosis media diaria de mantenimiento de un medicamento en su indicación principal.",
+     "preguntas": [
+      "2010-236",
+      "2015-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DDD se expresa como peso o cantidad de sustancia.",
+     "preguntas": [
+      "2013-212"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de evaluación completa",
+     "puntos": [
+      "Minimización de costes: los efectos son equivalentes y solo se comparan costes.",
+      "Coste-efectividad: efecto en unidades naturales, como años de vida o mmHg.",
+      "Coste-utilidad: efecto en AVAC.",
+      "Coste-beneficio: costes y efectos en unidades monetarias.",
+      "Es completa si compara costes y efectos de dos o más alternativas."
+     ]
+    },
+    {
+     "titulo": "Utilidad y AVAC",
+     "puntos": [
+      "La utilidad valora un estado de salud, en general entre 0 (muerte) y 1 (salud perfecta).",
+      "AVAC = años de vida × utilidad: 10 años con utilidad 0,7 son 7 AVAC.",
+      "Algunos instrumentos admiten valores negativos para estados considerados peores que la muerte."
+     ]
+    },
+    {
+     "titulo": "Relación coste-efectividad incremental",
+     "puntos": [
+      "Es la diferencia de costes dividida entre la diferencia de efectos de dos alternativas.",
+      "Una opción más barata y más eficaz es dominante.",
+      "Se compara con un umbral de disponibilidad a pagar.",
+      "Trampa FIR: ser eficiente no es ser el más barato."
+     ]
+    },
+    {
+     "titulo": "Tipos de coste",
+     "puntos": [
+      "Directos sanitarios: fármacos, consultas, ingresos.",
+      "Directos no sanitarios: transporte o cuidados informales.",
+      "Indirectos: pérdida de productividad.",
+      "Intangibles: dolor o sufrimiento, difíciles de medir."
+     ]
+    },
+    {
+     "titulo": "Eficacia, efectividad y eficiencia",
+     "puntos": [
+      "Eficacia: resultado en condiciones ideales, como las de un ensayo clínico.",
+      "Efectividad: resultado en la práctica habitual.",
+      "Eficiencia: relación entre resultados y recursos empleados.",
+      "Coste de oportunidad: beneficio que se pierde por no usar el recurso en la mejor alternativa."
+     ]
+    },
+    {
+     "titulo": "Dosis diaria definida",
+     "puntos": [
+      "Unidad técnica de la OMS para comparar consumos, asociada a la clasificación ATC y referida a adultos.",
+      "No es una recomendación de dosis ni coincide siempre con la dosis prescrita.",
+      "DHD: DDD por 1.000 habitantes y día.",
+      "Encaja mal con las combinaciones, porque se asigna por principio activo y vía."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Ministerio de Sanidad publicó en marzo de 2024 una guía de evaluación económica de medicamentos: perspectiva prioritaria del financiador público y descuento anual del 3 % para costes y efectos.",
+     "fuente": "Comité Asesor de la Prestación Farmacéutica 2024 · Guía de evaluación económica de medicamentos",
+     "url": "https://www.mscbs.gob.es/areas/farmacia/comitesAdscritos/prestacionFarmaceutica/docs/20240227_CAPF_Guia_EE_definitiva.pdf",
+     "anio": 2024
+    },
+    {
+     "texto": "Desde el 12 de enero de 2025 los nuevos medicamentos oncológicos y de terapia avanzada pasan en la UE por una evaluación clínica conjunta, que no entra en precio ni reembolso.",
+     "fuente": "Comisión Europea · Evaluaciones clínicas conjuntas de medicamentos",
+     "url": "https://health.ec.europa.eu/health-technology-assessment/implementation-regulation-health-technology-assessment/joint-clinical-assessments_en",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué análisis usa los AVAC?",
+     "r": "El de coste-utilidad."
+    },
+    {
+     "p": "¿Qué es la eficiencia?",
+     "r": "Obtener el máximo beneficio de recursos escasos."
+    },
+    {
+     "p": "¿Qué tipo de coste es la pérdida de productividad?",
+     "r": "Indirecto."
+    },
+    {
+     "p": "¿Qué perspectiva es la más amplia?",
+     "r": "La de la sociedad."
+    },
+    {
+     "p": "¿Qué es la DDD?",
+     "r": "La dosis media diaria de mantenimiento en la indicación principal."
+    },
+    {
+     "p": "¿En qué se expresa la DDD?",
+     "r": "En peso o cantidad de sustancia."
+    },
+    {
+     "p": "¿Qué exige un análisis de coste-efectividad?",
+     "r": "Medir la efectividad en las mismas unidades."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-09",
+   "nombre": "Salud pública y vigilancia epidemiológica",
+   "resumen": "Recoge preguntas sueltas de salud pública: cobertura vacunal crítica, enfermedades de declaración obligatoria, agua de consumo, determinantes de la salud y notificación del maltrato infantil.",
+   "hechos": [
+    {
+     "texto": "La cobertura crítica de vacunación es el porcentaje de población que debe estar inmunizada para que el potencial de transmisión del microorganismo sea menor de 1.",
+     "preguntas": [
+      "2016-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión arterial es el principal factor de riesgo del ictus, tanto isquémico como hemorrágico.",
+     "preguntas": [
+      "2021-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el agua de consumo apta debe haber 0 UFC de Clostridium perfringens, incluidas sus esporas, en 100 mL.",
+     "preguntas": [
+      "2026-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la identificación del carbunco hay que tener en cuenta la profesión del paciente.",
+     "preguntas": [
+      "2026-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los determinantes de la salud se relacionan con los comportamientos compartidos por un grupo social en un momento dado, y muchos se pueden modificar.",
+     "preguntas": [
+      "2026-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema de enfermedades de declaración obligatoria (EDO) forma parte de la red de vigilancia epidemiológica y busca detectar pronto problemas de salud.",
+     "preguntas": [
+      "2026-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La declaración de las EDO no es voluntaria ni exclusiva de Atención Primaria: obliga a todos los médicos y recoge los casos nuevos de la semana epidemiológica en curso.",
+     "preguntas": [
+      "2026-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un maltrato infantil con criterios de urgencia, la comunicación se hace de forma inmediata, preferentemente por teléfono.",
+     "preguntas": [
+      "2026-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Inmunidad de grupo",
+     "puntos": [
+      "R0: número medio de contagios que causa un caso en una población totalmente susceptible.",
+      "Si el número reproductivo efectivo es menor de 1, la transmisión se extingue.",
+      "Umbral de inmunidad = 1 − 1/R0: con R0 = 4 hace falta el 75 %.",
+      "Si la vacuna no es del todo eficaz, la cobertura necesaria es mayor que ese umbral."
+     ]
+    },
+    {
+     "titulo": "Vigilancia epidemiológica",
+     "puntos": [
+      "Es la recogida, el análisis y la difusión sistemáticos de datos para actuar.",
+      "EDO: declaración obligatoria ante la sospecha o la confirmación, según la enfermedad.",
+      "Redes centinela: médicos voluntarios que notifican una muestra de casos.",
+      "Trampa FIR: lo voluntario es la red centinela, no el sistema EDO."
+     ]
+    },
+    {
+     "titulo": "Agua de consumo",
+     "puntos": [
+      "Clostridium perfringens forma esporas que resisten la cloración.",
+      "Por eso es un buen indicador de la eficacia del tratamiento frente a formas resistentes, como los quistes de protozoos.",
+      "Escherichia coli y los enterococos intestinales indican contaminación fecal; tampoco deben estar en 100 mL."
+     ]
+    },
+    {
+     "titulo": "Carbunco",
+     "puntos": [
+      "Lo causa Bacillus anthracis, bacilo grampositivo esporulado.",
+      "Es una zoonosis de herbívoros: afecta a ganaderos, veterinarios, matarifes y trabajadores de lana o cuero.",
+      "Formas: cutánea, la más frecuente; pulmonar y digestiva, más graves."
+     ]
+    },
+    {
+     "titulo": "Determinantes de la salud",
+     "puntos": [
+      "Modelo de Lalonde: biología humana, medio ambiente, estilo de vida y sistema sanitario.",
+      "Los sociales, como educación, renta o vivienda, explican buena parte de las desigualdades.",
+      "La edad y la herencia no se modifican; los hábitos y el entorno, sí.",
+      "Factores modificables del ictus: hipertensión, tabaco, diabetes, dislipemia y fibrilación auricular."
+     ]
+    },
+    {
+     "titulo": "Maltrato infantil",
+     "puntos": [
+      "Todo profesional que detecte indicios tiene el deber de comunicarlos.",
+      "La sospecha fundada basta; no hace falta tener la certeza.",
+      "La urgencia se valora por el riesgo inmediato para el menor."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Real Decreto 568/2024 creó la Red Estatal de Vigilancia en Salud Pública, que amplía la vigilancia más allá de las enfermedades transmisibles e incluye un sistema de alerta precoz y respuesta rápida.",
+     "fuente": "BOE 2024 · Real Decreto 568/2024, de 18 de junio",
+     "url": "https://www.boe.es/eli/es/rd/2024/06/18/568",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué transmisión se busca con la cobertura crítica?",
+     "r": "Un potencial de transmisión menor de 1."
+    },
+    {
+     "p": "¿Cuál es el principal factor de riesgo del ictus?",
+     "r": "La hipertensión arterial."
+    },
+    {
+     "p": "¿Cuánto Clostridium perfringens se admite en el agua?",
+     "r": "0 UFC en 100 mL."
+    },
+    {
+     "p": "¿Qué dato orienta hacia el carbunco?",
+     "r": "La profesión del paciente."
+    },
+    {
+     "p": "¿Es voluntaria la declaración de las EDO?",
+     "r": "No, es obligatoria."
+    },
+    {
+     "p": "¿Cómo se comunica un maltrato infantil urgente?",
+     "r": "De inmediato, preferentemente por teléfono."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-058": "estadistica-03",
+  "2009-059": "estadistica-01",
+  "2009-060": "estadistica-03",
+  "2009-061": "estadistica-01",
+  "2010-231": "estadistica-05",
+  "2010-232": "estadistica-04",
+  "2010-233": "estadistica-01",
+  "2010-234": "estadistica-03",
+  "2010-235": "estadistica-08",
+  "2010-236": "estadistica-08",
+  "2010-237": "estadistica-08",
+  "2011-233": "estadistica-04",
+  "2011-234": "estadistica-04",
+  "2011-235": "estadistica-01",
+  "2011-236": "estadistica-02",
+  "2012-052": "estadistica-01",
+  "2012-053": "estadistica-03",
+  "2012-054": "estadistica-01",
+  "2012-055": "estadistica-05",
+  "2012-056": "estadistica-02",
+  "2012-153": "estadistica-08",
+  "2012-154": "estadistica-08",
+  "2012-155": "estadistica-08",
+  "2012-156": "estadistica-08",
+  "2012-157": "estadistica-08",
+  "2012-158": "estadistica-08",
+  "2013-208": "estadistica-04",
+  "2013-209": "estadistica-02",
+  "2013-210": "estadistica-05",
+  "2013-211": "estadistica-02",
+  "2013-212": "estadistica-08",
+  "2013-213": "estadistica-08",
+  "2013-214": "estadistica-08",
+  "2014-149": "estadistica-06",
+  "2014-207": "estadistica-04",
+  "2014-208": "estadistica-05",
+  "2014-209": "estadistica-03",
+  "2014-210": "estadistica-01",
+  "2015-163": "estadistica-03",
+  "2015-207": "estadistica-03",
+  "2015-208": "estadistica-01",
+  "2015-209": "estadistica-04",
+  "2015-210": "estadistica-01",
+  "2015-211": "estadistica-08",
+  "2015-212": "estadistica-08",
+  "2015-213": "estadistica-08",
+  "2015-229": "estadistica-08",
+  "2016-021": "estadistica-09",
+  "2016-207": "estadistica-03",
+  "2016-208": "estadistica-02",
+  "2016-209": "estadistica-05",
+  "2016-210": "estadistica-04",
+  "2017-205": "estadistica-06",
+  "2017-206": "estadistica-07",
+  "2017-207": "estadistica-04",
+  "2017-208": "estadistica-04",
+  "2017-209": "estadistica-07",
+  "2018-205": "estadistica-07",
+  "2018-206": "estadistica-07",
+  "2018-207": "estadistica-06",
+  "2018-208": "estadistica-01",
+  "2018-209": "estadistica-02",
+  "2019-204": "estadistica-07",
+  "2019-205": "estadistica-01",
+  "2019-206": "estadistica-02",
+  "2019-207": "estadistica-03",
+  "2019-208": "estadistica-06",
+  "2020-158": "estadistica-02",
+  "2020-159": "estadistica-01",
+  "2020-160": "estadistica-07",
+  "2020-161": "estadistica-06",
+  "2020-176": "estadistica-03",
+  "2021-061": "estadistica-09",
+  "2021-158": "estadistica-02",
+  "2021-159": "estadistica-06",
+  "2021-160": "estadistica-02",
+  "2021-161": "estadistica-03",
+  "2021-177": "estadistica-05",
+  "2022-183": "estadistica-02",
+  "2022-184": "estadistica-01",
+  "2022-185": "estadistica-01",
+  "2022-186": "estadistica-01",
+  "2023-183": "estadistica-02",
+  "2023-184": "estadistica-07",
+  "2023-185": "estadistica-04",
+  "2023-186": "estadistica-06",
+  "2023-187": "estadistica-04",
+  "2023-188": "estadistica-05",
+  "2023-209": "estadistica-07",
+  "2024-183": "estadistica-01",
+  "2024-184": "estadistica-05",
+  "2024-185": "estadistica-02",
+  "2024-186": "estadistica-05",
+  "2024-187": "estadistica-06",
+  "2024-188": "estadistica-04",
+  "2024-189": "estadistica-07",
+  "2024-208": "estadistica-06",
+  "2025-183": "estadistica-01",
+  "2025-184": "estadistica-07",
+  "2025-185": "estadistica-05",
+  "2025-186": "estadistica-06",
+  "2025-187": "estadistica-07",
+  "2025-188": "estadistica-07",
+  "2025-210": "estadistica-05",
+  "2026-020": "estadistica-09",
+  "2026-024": "estadistica-09",
+  "2026-181": "estadistica-04",
+  "2026-182": "estadistica-04",
+  "2026-183": "estadistica-06",
+  "2026-184": "estadistica-05",
+  "2026-197": "estadistica-09",
+  "2026-198": "estadistica-09",
+  "2026-199": "estadistica-07",
+  "2026-200": "estadistica-09"
+ }
+}

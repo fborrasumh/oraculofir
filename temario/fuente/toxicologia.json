@@ -1,0 +1,1659 @@
+{
+ "asig": "toxicologia",
+ "temas": [
+  {
+   "id": "toxicologia-01",
+   "nombre": "Conceptos, dosis y ensayos de toxicidad",
+   "resumen": "Vocabulario básico de la toxicología, valores de referencia y pruebas para detectar efectos tóxicos. El FIR pregunta NOAEL, IDA, TLV, la diferencia entre peligro y riesgo y, casi siempre, el test de Ames.",
+   "hechos": [
+    {
+     "texto": "Mateo Orfila es considerado el padre de la toxicología moderna.",
+     "preguntas": [
+      "2014-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo es la probabilidad de que se produzcan efectos adversos por la exposición a un agente tóxico.",
+     "preguntas": [
+      "2015-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NOAEL corresponde a la región de la curva dosis-respuesta en la que los efectos no son medibles.",
+     "preguntas": [
+      "2024-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ingesta diaria admisible (IDA) de un aditivo se calcula a partir del NOAEL obtenido en animales.",
+     "preguntas": [
+      "2015-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IDA es uno de los índices de referencia de los aditivos alimentarios.",
+     "preguntas": [
+      "2019-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor umbral límite (TLV) es el nivel de un producto químico en el ambiente laboral que no debe superarse para evitar daño al trabajador.",
+     "preguntas": [
+      "2012-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la dosis letal 50, la toxina botulínica es más tóxica que la estricnina, la nicotina, la morfina y el curare.",
+     "preguntas": [
+      "2014-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de Ames detecta mutaciones génicas: es un ensayo de mutagénesis.",
+     "preguntas": [
+      "2013-187",
+      "2026-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el test de Ames, un compuesto es mutágeno si provoca la reversión de las características de crecimiento de Salmonella.",
+     "preguntas": [
+      "2014-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo de captación de rojo neutro (NRU) en células 3T3 evalúa la fototoxicidad dérmica.",
+     "preguntas": [
+      "2018-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los carcinógenos epigenéticos suelen ser sustancias que no reaccionan directamente con el DNA.",
+     "preguntas": [
+      "2016-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para identificar el peligro se usan ensayos in vitro, datos epidemiológicos y análisis estructura-actividad, pero no la susceptibilidad individual.",
+     "preguntas": [
+      "2019-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis del pelo permite conocer la exposición a tóxicos en el pasado.",
+     "preguntas": [
+      "2015-181"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Palabras que no son sinónimas",
+     "puntos": [
+      "Peligro: capacidad propia de una sustancia para causar daño.",
+      "Riesgo: probabilidad de que el daño ocurra; depende del peligro y de la exposición.",
+      "Paracelso formuló la idea de que la dosis hace al veneno; Orfila fundó la toxicología moderna.",
+      "Trampa FIR: una sustancia muy peligrosa supone poco riesgo si no hay exposición."
+     ]
+    },
+    {
+     "titulo": "Valores de la curva dosis-respuesta",
+     "puntos": [
+      "NOAEL: mayor dosis ensayada sin efecto adverso observado. LOAEL: menor dosis con efecto adverso observado.",
+      "DL50: dosis que mata a la mitad de los animales; cuanto menor es, más tóxica es la sustancia.",
+      "La dosis «benchmark» (BMD) es una alternativa moderna al NOAEL, obtenida al modelizar toda la curva."
+     ]
+    },
+    {
+     "titulo": "Valores que protegen a las personas",
+     "puntos": [
+      "La IDA se expresa en mg por kg de peso y día y vale para toda la vida.",
+      "Se obtiene dividiendo el NOAEL por un factor de seguridad, habitualmente 100: 10 por la diferencia entre especies y 10 por la variación entre personas.",
+      "La ingesta diaria tolerable (IDT) se usa para contaminantes, que no se añaden a propósito.",
+      "El TLV se refiere al aire del lugar de trabajo; en España se usan los VLA."
+     ]
+    },
+    {
+     "titulo": "Evaluación del riesgo",
+     "puntos": [
+      "Tiene cuatro etapas: identificación del peligro, caracterización del peligro, evaluación de la exposición y caracterización del riesgo.",
+      "La susceptibilidad de cada individuo importa en etapas posteriores, no para identificar el peligro.",
+      "Los modelos QSAR predicen toxicidad a partir de la estructura química."
+     ]
+    },
+    {
+     "titulo": "Mutagénesis y carcinogénesis",
+     "puntos": [
+      "Ames usa cepas de Salmonella typhimurium que necesitan histidina; las revertientes crecen sin ella.",
+      "Se añade fracción S9 de hígado para detectar mutágenos que requieren activación metabólica.",
+      "Las aberraciones cromosómicas y las aneuploidías se estudian con otras pruebas, como el ensayo de micronúcleos.",
+      "Los carcinógenos genotóxicos dañan el DNA; los epigenéticos actúan, por ejemplo, estimulando la proliferación."
+     ]
+    },
+    {
+     "titulo": "Muestras biológicas",
+     "puntos": [
+      "Sangre y orina informan de exposiciones recientes, de horas a días.",
+      "El pelo crece aproximadamente 1 cm al mes y guarda un registro de meses.",
+      "También es útil para detectar arsénico y drogas de abuso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién es el padre de la toxicología moderna?",
+     "r": "Mateo Orfila."
+    },
+    {
+     "p": "¿De qué dato sale la IDA?",
+     "r": "Del NOAEL obtenido en animales."
+    },
+    {
+     "p": "¿Qué mide el test de Ames?",
+     "r": "La capacidad de producir mutaciones génicas."
+    },
+    {
+     "p": "¿Qué bacteria usa el test de Ames?",
+     "r": "Salmonella."
+    },
+    {
+     "p": "¿Qué es el riesgo?",
+     "r": "La probabilidad de daño por exposición a un tóxico."
+    },
+    {
+     "p": "¿Qué evalúa el ensayo 3T3 NRU?",
+     "r": "La fototoxicidad dérmica."
+    },
+    {
+     "p": "¿Qué ofrece el análisis del pelo?",
+     "r": "Información sobre la exposición pasada."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-02",
+   "nombre": "Absorción, biotransformación y metabolitos reactivos",
+   "resumen": "Cómo entra un tóxico y cómo el metabolismo puede volverlo más dañino. El FIR insiste en los epóxidos de aflatoxina y benzo(a)pireno, la acroleína de la ciclofosfamida, el paraoxón y la conjugación con glutatión.",
+   "hechos": [
+    {
+     "texto": "La difusión pasiva es el principal mecanismo de absorción de tóxicos en las vías digestiva y respiratoria.",
+     "preguntas": [
+      "2012-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las glutatión transferasas intervienen en la formación de mercapturatos.",
+     "preguntas": [
+      "2010-199",
+      "2017-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paratión se transforma en paraoxón, responsable de su toxicidad, mediante una desulfuración.",
+     "preguntas": [
+      "2010-200",
+      "2017-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metabolismo oxidativo de los anillos aromáticos forma epóxidos, intermedios reactivos responsables de su toxicidad.",
+     "preguntas": [
+      "2023-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aflatoxina B1 es hepatotóxica porque el hígado la convierte en un epóxido.",
+     "preguntas": [
+      "2014-001",
+      "2015-007",
+      "2021-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El epóxido de la aflatoxina se une de forma covalente a la guanina del DNA, lo que explica su acción cancerígena.",
+     "preguntas": [
+      "2014-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El benzo(a)pireno es cancerígeno por su biotransformación en un epóxido.",
+     "preguntas": [
+      "2015-182"
+     ],
+     "nota": "Matiz: el carcinógeno final es un diol-epóxido, que se forma a través de un dihidrodiol."
+    },
+    {
+     "texto": "La acroleína, producida al metabolizarse la ciclofosfamida, es responsable de la cistitis hemorrágica.",
+     "preguntas": [
+      "2016-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La N-acetilcisteína puede disminuir la toxicidad de la ciclofosfamida debida a la acroleína.",
+     "preguntas": [
+      "2025-004"
+     ],
+     "nota": "Matiz: el protector habitual en la práctica es el mesna, que no figuraba entre las opciones."
+    },
+    {
+     "texto": "El radical hidroxilo es la especie radicalaria de oxígeno más reactiva y peligrosa.",
+     "preguntas": [
+      "2014-186"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Entrada y distribución",
+     "puntos": [
+      "Atraviesan mejor las membranas las moléculas liposolubles, pequeñas y no ionizadas.",
+      "Los gases y vapores pasan muy rápido por el alvéolo, que tiene gran superficie y una barrera fina.",
+      "Los tóxicos muy liposolubles, como los organoclorados, se acumulan en la grasa."
+     ]
+    },
+    {
+     "titulo": "Reacciones de fase I y fase II",
+     "puntos": [
+      "Fase I: oxidación, reducción e hidrólisis; destaca el citocromo P450.",
+      "Fase II: conjugación con ácido glucurónico, sulfato, glutatión, aminoácidos, acetilo o metilo.",
+      "El conjugado con glutatión pierde glutamato y glicina, se acetila la cisteína y se elimina como ácido mercaptúrico.",
+      "Trampa FIR: las glutatión transferasas no forman glucurónidos; eso lo hacen las UGT."
+     ]
+    },
+    {
+     "titulo": "Bioactivación",
+     "puntos": [
+      "Es la formación de un metabolito más tóxico que el compuesto original.",
+      "Los electrófilos se unen a proteínas y DNA; el glutatión los neutraliza.",
+      "Desulfuración: se cambia el enlace P=S por P=O, y el paraoxón resultante inhibe con fuerza la acetilcolinesterasa.",
+      "La epóxido hidrolasa convierte epóxidos en dioles y suele detoxificar, aunque en el benzo(a)pireno participa en la activación."
+     ]
+    },
+    {
+     "titulo": "Aflatoxinas y benzo(a)pireno",
+     "puntos": [
+      "Las aflatoxinas las producen hongos como Aspergillus flavus en cereales y frutos secos mal conservados.",
+      "El epóxido de la aflatoxina B1 se forma en el doble enlace 8,9.",
+      "El riesgo de hepatocarcinoma se multiplica si hay infección por el virus de la hepatitis B.",
+      "El benzo(a)pireno es un hidrocarburo aromático policíclico del humo del tabaco y de las combustiones."
+     ]
+    },
+    {
+     "titulo": "Ciclofosfamida",
+     "puntos": [
+      "Es un profármaco que se activa en el hígado; da mostaza de fosforamida, que es la activa, y acroleína.",
+      "La acroleína se elimina por la orina y daña la mucosa de la vejiga.",
+      "Mesna y N-acetilcisteína tienen un grupo tiol que reacciona con la acroleína."
+     ]
+    },
+    {
+     "titulo": "Estrés oxidativo",
+     "puntos": [
+      "La reacción de Fenton genera radical hidroxilo a partir de peróxido de hidrógeno y Fe2+.",
+      "La superóxido dismutasa convierte el superóxido en peróxido; catalasa y glutatión peroxidasa eliminan el peróxido.",
+      "El peróxido de hidrógeno no es un radical, aunque sí una especie reactiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se absorben la mayoría de los tóxicos?",
+     "r": "Por difusión pasiva."
+    },
+    {
+     "p": "¿Qué producto final dan las glutatión transferasas?",
+     "r": "Los mercapturatos."
+    },
+    {
+     "p": "¿Qué reacción activa el paratión?",
+     "r": "La desulfuración a paraoxón."
+    },
+    {
+     "p": "¿Qué metabolito hace tóxica a la aflatoxina B1?",
+     "r": "Un epóxido."
+    },
+    {
+     "p": "¿A qué base del DNA se une la aflatoxina activada?",
+     "r": "A la guanina."
+    },
+    {
+     "p": "¿Qué metabolito de la ciclofosfamida daña la vejiga?",
+     "r": "La acroleína."
+    },
+    {
+     "p": "¿Cuál es el radical de oxígeno más reactivo?",
+     "r": "El radical hidroxilo."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-03",
+   "nombre": "Toxíndromes, descontaminación y depuración",
+   "resumen": "Reconocer el síndrome tóxico por la exploración y elegir cómo impedir la absorción o acelerar la eliminación. El FIR pregunta la tríada opioide, el síndrome atropínico, el carbón activado y cuándo alcalinizar o dializar.",
+   "hechos": [
+    {
+     "texto": "Depresión del sistema nervioso central, bradipnea y miosis definen el toxíndrome opioide.",
+     "preguntas": [
+      "2024-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Midriasis arreactiva y sequedad de piel y boca indican intoxicación por sustancias atropínicas.",
+     "preguntas": [
+      "2018-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El toxíndrome serotoninérgico cursa con alteración de la conciencia, hiperactividad autonómica y alteraciones neuromusculares.",
+     "preguntas": [
+      "2025-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carbón activado se recomienda en la intoxicación por betabloqueantes y antagonistas del calcio; no sirve para alcoholes, metales pesados ni disolventes orgánicos.",
+     "preguntas": [
+      "2025-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sulfatos sódico y magnésico son purgantes y por eso favorecen la eliminación del tóxico.",
+     "preguntas": [
+      "2009-231"
+     ],
+     "nota": "Los catárticos ya no se recomiendan de forma rutinaria en las intoxicaciones."
+    },
+    {
+     "texto": "En la sobredosis de salicilatos se alcaliniza la orina para que se excreten más rápidamente.",
+     "preguntas": [
+      "2010-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay intoxicación grave por salicilatos, con más de 100 mg/dL, fallo hepático y renal y desequilibrio ácido-base, se emplea hemodiálisis.",
+     "preguntas": [
+      "2026-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoperfusión depura la sangre al hacerla pasar por una columna de carbón activado.",
+     "preguntas": [
+      "2018-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los toxíndromes de un vistazo",
+     "puntos": [
+      "Opioide: coma, respiración lenta y pupilas puntiformes; responde a naloxona.",
+      "Anticolinérgico: midriasis, piel seca y caliente, retención urinaria, íleo y delirio.",
+      "Colinérgico: miosis, salivación, lagrimeo, broncorrea, diarrea y bradicardia.",
+      "Simpaticomimético: midriasis, taquicardia, hipertensión y piel sudorosa.",
+      "Trampa FIR: el sudor separa al simpaticomimético, que suda, del anticolinérgico, que tiene la piel seca."
+     ]
+    },
+    {
+     "titulo": "Síndrome serotoninérgico",
+     "puntos": [
+      "Aparece al sumar fármacos serotoninérgicos: ISRS, IMAO, tramadol, linezolid o triptanes, entre otros.",
+      "Son típicos el clonus, la hiperreflexia, el temblor y la hipertermia.",
+      "Se retiran los fármacos, se dan benzodiacepinas y puede usarse ciproheptadina.",
+      "El síndrome neuroléptico maligno da rigidez en tubo de plomo y se instaura más despacio."
+     ]
+    },
+    {
+     "titulo": "Descontaminación digestiva",
+     "puntos": [
+      "El carbón activado adsorbe el tóxico y rinde más en la primera hora.",
+      "Dosis habitual en adultos: 25-100 g.",
+      "No adsorbe bien alcoholes, hierro, litio, ácidos ni álcalis.",
+      "Está contraindicado si la vía aérea no está protegida o si hay cáusticos.",
+      "El jarabe de ipecacuana ya no se recomienda."
+     ]
+    },
+    {
+     "titulo": "Eliminación renal",
+     "puntos": [
+      "Los ácidos débiles se ionizan en orina alcalina y no se reabsorben: es la trampa iónica.",
+      "Se usa bicarbonato sódico intravenoso y se vigila el potasio.",
+      "Sirve para salicilatos y fenobarbital; acidificar la orina ya no se recomienda.",
+      "Trampa FIR: alcalinizar acelera la salida del salicilato, no la retrasa."
+     ]
+    },
+    {
+     "titulo": "Depuración extrarrenal",
+     "puntos": [
+      "La hemodiálisis elimina tóxicos pequeños, hidrosolubles, con poca unión a proteínas y bajo volumen de distribución.",
+      "Ejemplos: metanol, etilenglicol, litio y salicilatos.",
+      "Además corrige la acidosis y las alteraciones iónicas.",
+      "La hemofiltración retira líquido y solutos por convección; la plasmaféresis sustituye el plasma."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué toxíndrome da coma, bradipnea y miosis?",
+     "r": "El opioide."
+    },
+    {
+     "p": "¿Qué sugiere midriasis con piel y boca secas?",
+     "r": "Intoxicación por sustancias atropínicas."
+    },
+    {
+     "p": "¿Para qué se alcaliniza la orina en la sobredosis de salicilatos?",
+     "r": "Para excretarlos antes."
+    },
+    {
+     "p": "¿Qué usa la hemoperfusión?",
+     "r": "Una columna de carbón activado."
+    },
+    {
+     "p": "¿Qué técnica se elige en la intoxicación grave por salicilatos con fallo renal?",
+     "r": "La hemodiálisis."
+    },
+    {
+     "p": "¿Sirve el carbón activado para alcoholes?",
+     "r": "No, tampoco para metales pesados."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-04",
+   "nombre": "Paracetamol y antídotos de fármacos",
+   "resumen": "Mecanismo y tratamiento de la sobredosis de paracetamol y parejas de fármaco y antídoto. Es el bloque más repetido de la toxicología FIR: N-acetilcisteína, naloxona, flumazenil y anticuerpos antidigoxina.",
+   "hechos": [
+    {
+     "texto": "La intoxicación por paracetamol se trata con N-acetilcisteína.",
+     "preguntas": [
+      "2010-116",
+      "2012-232",
+      "2015-180",
+      "2016-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El responsable de la toxicidad del paracetamol es la NAPQI, metabolito intermedio, no final, de su biotransformación.",
+     "preguntas": [
+      "2026-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Químicamente, el metabolito electrófilo tóxico del paracetamol es una iminoquinona.",
+     "preguntas": [
+      "2019-015",
+      "2022-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo de daño hepático grave por paracetamol aumenta si el citocromo P450 está inducido.",
+     "preguntas": [
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La naloxona se utiliza en la intoxicación por opiáceos.",
+     "preguntas": [
+      "2009-229",
+      "2014-183",
+      "2016-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flumazenil se utiliza en la intoxicación por benzodiacepinas.",
+     "preguntas": [
+      "2010-198",
+      "2013-182",
+      "2017-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fragmentos Fab de anticuerpos se emplean como antídoto de la digoxina.",
+     "preguntas": [
+      "2009-232",
+      "2014-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El azul de metileno no es antídoto de la carboxihemoglobinemia; el nitrito de amilo sí se ha usado frente al cianuro.",
+     "preguntas": [
+      "2019-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué pasa con el paracetamol",
+     "puntos": [
+      "A dosis terapéuticas se conjuga sobre todo con glucurónico y sulfato.",
+      "Una pequeña parte pasa por CYP2E1 y otros citocromos y da NAPQI, que se neutraliza con glutatión.",
+      "En la sobredosis se saturan las conjugaciones, se agota el glutatión y la NAPQI se une a proteínas del hepatocito.",
+      "La necrosis es centrolobulillar.",
+      "Trampa FIR: inducir la glucuronidación o la sulfatación protege; inducir el citocromo P450 perjudica."
+     ]
+    },
+    {
+     "titulo": "Curso clínico",
+     "puntos": [
+      "Primeras 24 horas: náuseas o ningún síntoma.",
+      "Entre 24 y 72 horas: dolor en hipocondrio derecho y subida de transaminasas.",
+      "Entre 72 y 96 horas: máximo daño hepático, con posible encefalopatía y coagulopatía.",
+      "Después, recuperación completa o fallo hepático."
+     ]
+    },
+    {
+     "titulo": "Tratamiento del paracetamol",
+     "puntos": [
+      "El nomograma de Rumack-Matthew usa la concentración desde las 4 horas tras una ingesta única.",
+      "La N-acetilcisteína repone glutatión y es casi totalmente eficaz si se inicia en las primeras 8 horas.",
+      "Puede causar reacciones anafilactoides por vía intravenosa.",
+      "Alcoholismo crónico, malnutrición e inductores como la isoniazida aumentan el riesgo."
+     ]
+    },
+    {
+     "titulo": "Naloxona y flumazenil",
+     "puntos": [
+      "Naloxona: antagonista opioide competitivo de acción corta; hay que vigilar la vuelta de la depresión respiratoria.",
+      "Puede desencadenar un síndrome de abstinencia.",
+      "Flumazenil: antagonista competitivo del sitio de las benzodiacepinas en el receptor GABA A.",
+      "Puede provocar convulsiones si se han tomado antidepresivos tricíclicos o hay dependencia de benzodiacepinas.",
+      "Trampa FIR: el flumazenil no revierte los barbitúricos, aunque también actúen en GABA A."
+     ]
+    },
+    {
+     "titulo": "Otras parejas que hay que saber",
+     "puntos": [
+      "Digoxina: anticuerpos Fab, sobre todo con arritmias graves o hiperpotasemia.",
+      "Betabloqueantes: glucagón e insulina a dosis altas. Heparina: protamina.",
+      "Antivitamina K: vitamina K y concentrado de complejo protrombínico. Dabigatrán: idarucizumab.",
+      "Isoniazida: piridoxina. Metotrexato: folinato cálcico. Anestésicos locales: emulsión lipídica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de la American Heart Association sobre intoxicaciones graves recomienda insulina a dosis altas de forma precoz en la intoxicación grave por betabloqueantes o antagonistas del calcio.",
+     "fuente": "AHA 2023 · Focused Update on Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning",
+     "url": "https://professional.heart.org/en/science-news/2023-american-heart-association-focused-update-on-the-management-of-patients-with-cardiac-arrest",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el antídoto del paracetamol?",
+     "r": "La N-acetilcisteína."
+    },
+    {
+     "p": "¿Qué metabolito del paracetamol es tóxico?",
+     "r": "La NAPQI, una iminoquinona."
+    },
+    {
+     "p": "¿Qué inducción aumenta el daño por paracetamol?",
+     "r": "La del citocromo P450."
+    },
+    {
+     "p": "¿Qué intoxicación revierte la naloxona?",
+     "r": "La de opiáceos."
+    },
+    {
+     "p": "¿Qué intoxicación revierte el flumazenil?",
+     "r": "La de benzodiacepinas."
+    },
+    {
+     "p": "¿Para qué fármaco se usan fragmentos Fab?",
+     "r": "Para la digoxina."
+    },
+    {
+     "p": "¿Sirve el azul de metileno para la carboxihemoglobinemia?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-05",
+   "nombre": "Toxicidad de fármacos y drogas",
+   "resumen": "Cuadros tóxicos propios de antidepresivos, cocaína y fármacos que dañan las células de la sangre. El FIR pregunta el QRS en los tricíclicos, la crisis hipertensiva por IMAO y el déficit de G6PD.",
+   "hechos": [
+    {
+     "texto": "El ensanchamiento del QRS en el electrocardiograma condiciona el pronóstico de la intoxicación por antidepresivos tricíclicos.",
+     "preguntas": [
+      "2026-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcohol, antipsicóticos y antihistamínicos H1 potencian la toxicidad de los tricíclicos; los anticolinesterásicos, no.",
+     "preguntas": [
+      "2025-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis hipertensiva es la manifestación más significativa de la intoxicación por IMAO, sobre todo si se asocian tricíclicos, anfetaminas o alimentos ricos en tiramina.",
+     "preguntas": [
+      "2026-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobredosis de cocaína causa infarto, isquemia miocárdica y arritmias, pero no efectos parasimpaticomiméticos.",
+     "preguntas": [
+      "2021-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MPTP afecta a las neuronas dopaminérgicas.",
+     "preguntas": [
+      "2022-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de glucosa-6-fosfato deshidrogenasa disminuye el potencial reductor del hematíe y facilita la anemia hemolítica por medicamentos.",
+     "preguntas": [
+      "2026-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre alta, úlceras orales necróticas y deterioro general al reiniciar un fármaco ya tomado hacen pensar en agranulocitosis inmunoalérgica.",
+     "preguntas": [
+      "2018-061"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antidepresivos tricíclicos",
+     "puntos": [
+      "Bloquean los canales de sodio cardíacos: ensanchan el QRS y causan hipotensión y arritmias ventriculares.",
+      "Tienen además efecto anticolinérgico, antihistamínico y bloqueante alfa-1.",
+      "Un QRS mayor de 100 ms avisa de riesgo de convulsiones, y mayor de 160 ms, de arritmias ventriculares.",
+      "Se tratan con bicarbonato sódico intravenoso.",
+      "Trampa FIR: el síndrome anticolinérgico ayuda al diagnóstico, pero el pronóstico lo da el electrocardiograma."
+     ]
+    },
+    {
+     "titulo": "IMAO y tiramina",
+     "puntos": [
+      "La MAO-A intestinal degrada la tiramina de la dieta; si se inhibe, la tiramina llega a la sangre y libera noradrenalina.",
+      "Son ricos en tiramina los quesos curados, los embutidos y algunas bebidas fermentadas.",
+      "Con ISRS u otros serotoninérgicos el peligro es el síndrome serotoninérgico.",
+      "Moclobemida es un inhibidor reversible de la MAO-A y tiene menos riesgo con la dieta."
+     ]
+    },
+    {
+     "titulo": "Cocaína",
+     "puntos": [
+      "Bloquea la recaptación de noradrenalina, dopamina y serotonina: es simpaticomimética.",
+      "También bloquea canales de sodio, de ahí su efecto anestésico local y el riesgo de arritmias.",
+      "Las benzodiacepinas son la primera medida ante agitación, hipertensión o dolor torácico.",
+      "Con alcohol se forma cocaetileno, también cardiotóxico."
+     ]
+    },
+    {
+     "titulo": "MPTP",
+     "puntos": [
+      "Es una impureza de un opioide sintético ilegal que causó parkinsonismo.",
+      "La MAO-B lo convierte en MPP+, que entra en la neurona por el transportador de dopamina.",
+      "El MPP+ inhibe el complejo I mitocondrial."
+     ]
+    },
+    {
+     "titulo": "Sangre y fármacos",
+     "puntos": [
+      "El déficit de G6PD se hereda ligado al X; falta NADPH para regenerar el glutatión.",
+      "Desencadenan hemólisis primaquina, dapsona, rasburicasa, azul de metileno y las habas.",
+      "Agranulocitosis: neutrófilos por debajo de 500 por microlitro; causas clásicas son metamizol, antitiroideos y clozapina.",
+      "Al reexponerse, la agranulocitosis inmunitaria puede reaparecer en pocos días."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué signo marca el pronóstico en la intoxicación por tricíclicos?",
+     "r": "El ensanchamiento del QRS."
+    },
+    {
+     "p": "¿Qué complicación destaca en la intoxicación por IMAO?",
+     "r": "La crisis hipertensiva."
+    },
+    {
+     "p": "¿Qué neuronas destruye el MPTP?",
+     "r": "Las dopaminérgicas."
+    },
+    {
+     "p": "¿Qué déficit enzimático favorece la hemólisis por fármacos?",
+     "r": "El de G6PD."
+    },
+    {
+     "p": "¿Qué efecto no produce la cocaína?",
+     "r": "El parasimpaticomimético."
+    },
+    {
+     "p": "¿Qué sugieren fiebre y úlceras orales al reiniciar un fármaco?",
+     "r": "Agranulocitosis inmunoalérgica."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-06",
+   "nombre": "Plaguicidas",
+   "resumen": "Insecticidas organofosforados y herbicida paraquat. El FIR repite el mecanismo (inhibición de la acetilcolinesterasa), la pareja atropina más oxima y el daño pulmonar del paraquat.",
+   "hechos": [
+    {
+     "texto": "Los plaguicidas organofosforados inhiben la acetilcolinesterasa.",
+     "preguntas": [
+      "2012-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pralidoxima se administra en la intoxicación grave por organofosforados para revertir los efectos nicotínicos periféricos.",
+     "preguntas": [
+      "2009-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calambres, fasciculaciones, hipotensión y broncoconstricción tras usar organofosforados sin protección indican una crisis colinérgica, en la que está indicada la pralidoxima.",
+     "preguntas": [
+      "2014-090"
+     ],
+     "nota": "Matiz: en la práctica lo primero es la atropina, que no figuraba entre las opciones; la oxima se añade a ella."
+    },
+    {
+     "texto": "La atropina se recomienda en la intoxicación por insecticidas organofosforados.",
+     "preguntas": [
+      "2021-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento de la intoxicación por organofosforados combina atropina y una oxima, sea pralidoxima u obidoxima.",
+     "preguntas": [
+      "2023-174",
+      "2026-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principal órgano afectado por el herbicida paraquat es el pulmón.",
+     "preguntas": [
+      "2013-184",
+      "2014-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismo de organofosforados y carbamatos",
+     "puntos": [
+      "Los organofosforados fosforilan la serina del centro activo de la acetilcolinesterasa y se acumula acetilcolina.",
+      "Con el tiempo el enlace se vuelve estable, proceso llamado envejecimiento, y la oxima deja de servir.",
+      "Los carbamatos carbamilan la enzima, que se recupera sola: su inhibición es reversible.",
+      "Entre los organofosforados están paratión, malatión y clorpirifos; los agentes nerviosos como el sarín actúan igual."
+     ]
+    },
+    {
+     "titulo": "Cuadro clínico",
+     "puntos": [
+      "Muscarínico: miosis, salivación, broncorrea, broncoespasmo, bradicardia, vómitos y diarrea.",
+      "Nicotínico: fasciculaciones, calambres, debilidad y parálisis.",
+      "Central: ansiedad, convulsiones y coma.",
+      "Se confirma midiendo la colinesterasa plasmática y la eritrocitaria; esta última refleja mejor la de la sinapsis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Retirar la ropa, lavar la piel y proteger al personal que atiende.",
+      "Atropina: bloquea receptores muscarínicos; se ajusta hasta secar las secreciones bronquiales, no por el tamaño pupilar.",
+      "Oximas: reactivan la enzima y actúan sobre los signos nicotínicos, que la atropina no corrige.",
+      "Benzodiacepinas si hay convulsiones.",
+      "Trampa FIR: neostigmina, fisostigmina, acetilcolina y succinilcolina empeoran el cuadro."
+     ]
+    },
+    {
+     "titulo": "Formas tardías",
+     "puntos": [
+      "Síndrome intermedio: debilidad proximal y respiratoria entre 1 y 4 días después.",
+      "Neuropatía retardada: aparece a las 1-3 semanas y se relaciona con la esterasa diana neuropática.",
+      "Por eso conviene vigilar aunque la crisis inicial haya cedido."
+     ]
+    },
+    {
+     "titulo": "Paraquat y otros plaguicidas",
+     "puntos": [
+      "El paraquat entra en los neumocitos por el sistema de transporte de poliaminas y sufre ciclos redox que generan radicales.",
+      "Tras la ingestión hay lesiones cáusticas y fallo renal, y después fibrosis pulmonar progresiva.",
+      "Se debe evitar el oxígeno suplementario salvo hipoxemia importante, porque aumenta el daño.",
+      "Los organoclorados, como el DDT, son liposolubles, persistentes y neurotóxicos.",
+      "Los rodenticidas cumarínicos inhiben el reciclaje de la vitamina K y causan hemorragias."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima inhiben los organofosforados?",
+     "r": "La acetilcolinesterasa."
+    },
+    {
+     "p": "¿Qué dos antídotos se combinan en los organofosforados?",
+     "r": "Atropina y una oxima."
+    },
+    {
+     "p": "¿Qué efectos revierte la pralidoxima?",
+     "r": "Los nicotínicos periféricos."
+    },
+    {
+     "p": "¿Qué órgano daña sobre todo el paraquat?",
+     "r": "El pulmón."
+    },
+    {
+     "p": "¿Qué oximas se usan?",
+     "r": "Pralidoxima y obidoxima."
+    },
+    {
+     "p": "¿Qué signo nicotínico es típico de los organofosforados?",
+     "r": "Las fasciculaciones."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-07",
+   "nombre": "Metales pesados",
+   "resumen": "Órgano diana y tratamiento de la intoxicación por plomo, mercurio, cadmio y cobre. El FIR pregunta sobre todo que el cadmio daña el riñón, el mercurio orgánico el cerebro, y qué quelante se usa.",
+   "hechos": [
+    {
+     "texto": "El cadmio produce daño renal como efecto tóxico principal en la exposición crónica.",
+     "preguntas": [
+      "2009-227",
+      "2016-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras ingerir cadmio, el órgano más afectado es el riñón, no el estómago; la proteinuria es uno de sus signos.",
+     "preguntas": [
+      "2017-183",
+      "2024-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cadmio se excreta muy lentamente y su semivida puede ser de años.",
+     "preguntas": [
+      "2024-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mercurio orgánico afecta sobre todo al cerebro.",
+     "preguntas": [
+      "2009-228",
+      "2016-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El edetato cálcico (EDTA-Ca) es un quelante empleado en la intoxicación por plomo.",
+     "preguntas": [
+      "2012-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La penicilamina se utiliza en la enfermedad de Wilson y en intoxicaciones por diversos metales pesados.",
+     "preguntas": [
+      "2018-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La población pediátrica es más vulnerable, no menos, a la neurotoxicidad del plomo.",
+     "preguntas": [
+      "2019-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plomo produce anemia al alterar la formación de hemoglobina.",
+     "preguntas": [
+      "2019-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el saturnismo se eliminan por la orina ácido delta-aminolevulínico y coproporfirina III, no coproporfirina I.",
+     "preguntas": [
+      "2019-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El saturnismo se comporta como una porfiria adquirida, inhibe la pirimidina 5’-nucleotidasa del eritrocito y da punteado basófilo.",
+     "preguntas": [
+      "2019-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Plomo",
+     "puntos": [
+      "Inhibe la ALA deshidratasa y la ferroquelatasa: suben el ácido delta-aminolevulínico y la protoporfirina del eritrocito.",
+      "En adultos da dolor abdominal, neuropatía motora con mano caída, hipertensión y nefropatía; en niños, encefalopatía y retraso cognitivo.",
+      "Se deposita en el hueso, donde permanece años o décadas.",
+      "La plumbemia es la prueba de elección para valorar la exposición.",
+      "El plomo orgánico, como el tetraetilo de plomo, es muy liposoluble y afecta sobre todo al sistema nervioso central."
+     ]
+    },
+    {
+     "titulo": "Mercurio",
+     "puntos": [
+      "Elemental: su vapor se inhala y daña el pulmón y el sistema nervioso; se manifiesta con temblor y eretismo.",
+      "Inorgánico: las sales son corrosivas y dañan el riñón.",
+      "Orgánico: el metilmercurio cruza las barreras hematoencefálica y placentaria y se acumula en grandes peces.",
+      "Trampa FIR: riñón para las sales de mercurio, cerebro para el mercurio orgánico."
+     ]
+    },
+    {
+     "titulo": "Cadmio",
+     "puntos": [
+      "Fuentes: tabaco, baterías, fundiciones y alimentos cultivados en suelos contaminados.",
+      "Se une a la metalotioneína y se acumula en la corteza renal.",
+      "Causa daño tubular con proteinuria de bajo peso molecular, como la beta-2-microglobulina.",
+      "La enfermedad de Itai-itai, en Japón, unió nefropatía y osteomalacia con dolor óseo.",
+      "La utilidad de los quelantes en el cadmio es limitada y se reduce a la exposición aguda."
+     ]
+    },
+    {
+     "titulo": "Quelantes",
+     "puntos": [
+      "Dimercaprol (BAL): intramuscular, para arsénico, mercurio inorgánico y plomo grave; no se usa en el metilmercurio.",
+      "Succímero (DMSA): oral, útil en niños con plomo.",
+      "Edetato cálcico disódico: intravenoso; si se usara la sal sin calcio, causaría hipocalcemia.",
+      "Deferoxamina: hierro. Penicilamina y trientina: cobre.",
+      "Trampa FIR: la deferoxamina es para el hierro y el aluminio, no para el plomo."
+     ]
+    },
+    {
+     "titulo": "Otros metales",
+     "puntos": [
+      "Arsénico: gastroenteritis, neuropatía, líneas de Mees e hiperqueratosis; es cancerígeno para piel, pulmón y vejiga.",
+      "Hierro: en niños, gastroenteritis hemorrágica y después acidosis y fallo hepático.",
+      "Talio: alopecia y neuropatía dolorosa; se trata con azul de Prusia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Real Decreto 846/2026 baja los límites laborales del plomo inorgánico a 0,03 mg/m³ en aire y 15 µg por 100 ml de sangre; el límite en sangre será transitoriamente de 30 µg hasta el 31 de diciembre de 2028.",
+     "fuente": "BOE 2026 · Real Decreto 846/2026, de 21 de octubre",
+     "url": "https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-A-2026-22080.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué órgano daña sobre todo el cadmio?",
+     "r": "El riñón."
+    },
+    {
+     "p": "¿Qué órgano daña el mercurio orgánico?",
+     "r": "El cerebro."
+    },
+    {
+     "p": "¿Qué quelante se usa en la intoxicación por plomo?",
+     "r": "El EDTA cálcico."
+    },
+    {
+     "p": "¿Qué coproporfirina aparece en orina en el saturnismo?",
+     "r": "La III."
+    },
+    {
+     "p": "¿Quiénes son más vulnerables al plomo?",
+     "r": "Los niños."
+    },
+    {
+     "p": "¿Qué quelante se usa en la enfermedad de Wilson?",
+     "r": "La penicilamina."
+    },
+    {
+     "p": "¿Qué se ve en los hematíes en el saturnismo?",
+     "r": "Punteado basófilo."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-08",
+   "nombre": "Monóxido de carbono, cianuro, metahemoglobina y alcoholes tóxicos",
+   "resumen": "Tóxicos que impiden transportar o usar el oxígeno y alcoholes cuyos metabolitos causan el daño. El FIR pregunta a qué hierro se une cada uno y con qué se trata.",
+   "hechos": [
+    {
+     "texto": "El monóxido de carbono ejerce sus efectos hematotóxicos en los eritrocitos.",
+     "preguntas": [
+      "2010-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carboxihemoglobina se eleva por la exposición a monóxido de carbono.",
+     "preguntas": [
+      "2016-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cianuro es tóxico porque forma un complejo con el hierro trivalente (Fe3+) de la citocromo oxidasa.",
+     "preguntas": [
+      "2013-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La antimicina y el cianuro actúan sobre los citocromos de la cadena de transporte electrónico mitocondrial.",
+     "preguntas": [
+      "2014-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El azul de metileno revierte la metahemoglobinemia causada por tóxicos.",
+     "preguntas": [
+      "2016-192",
+      "2023-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El etanol se utiliza en la intoxicación por metanol.",
+     "preguntas": [
+      "2012-230"
+     ],
+     "nota": "Hoy se prefiere el fomepizol; el etanol queda como alternativa si no se dispone de él."
+    },
+    {
+     "texto": "El etanol puede utilizarse como antídoto del etilenglicol.",
+     "preguntas": [
+      "2013-183"
+     ],
+     "nota": "Hoy se prefiere el fomepizol; el etanol queda como alternativa si no se dispone de él."
+    },
+    {
+     "texto": "Tras ingerir metanol o etilenglicol, el gap osmolar es alto al principio, antes de que los alcoholes se metabolicen.",
+     "preguntas": [
+      "2025-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Monóxido de carbono",
+     "puntos": [
+      "Se une al Fe2+ de la hemoglobina con una afinidad más de 200 veces mayor que la del oxígeno.",
+      "Desplaza la curva de disociación a la izquierda: el oxígeno que queda se libera peor.",
+      "El pulsioxímetro convencional da una saturación falsamente normal; hace falta cooximetría.",
+      "Se trata con oxígeno al 100 %, y en casos graves se valora la cámara hiperbárica."
+     ]
+    },
+    {
+     "titulo": "Cianuro",
+     "puntos": [
+      "Bloquea el complejo IV; la célula no usa el oxígeno y aparece acidosis láctica grave.",
+      "Fuentes: humo de incendios, industria, almendras amargas y nitroprusiato en dosis altas.",
+      "La hidroxicobalamina lo capta y forma cianocobalamina; es de elección en víctimas de incendios.",
+      "Los nitritos crean metahemoglobina, cuyo Fe3+ atrae al cianuro; el tiosulfato aporta azufre para formar tiocianato.",
+      "Trampa FIR: el cianuro se une al Fe3+ de la oxidasa, y el monóxido de carbono, al Fe2+ de la hemoglobina."
+     ]
+    },
+    {
+     "titulo": "Metahemoglobina",
+     "puntos": [
+      "Es hemoglobina con el hierro oxidado a Fe3+, incapaz de transportar oxígeno.",
+      "Causas: nitritos, benzocaína, prilocaína, dapsona y anilinas.",
+      "La sangre tiene color chocolate, con cianosis que no mejora con oxígeno.",
+      "El azul de metileno actúa como reductor gracias al NADPH; en el déficit de G6PD no funciona y puede causar hemólisis."
+     ]
+    },
+    {
+     "titulo": "Metanol y etilenglicol",
+     "puntos": [
+      "La alcohol deshidrogenasa inicia su conversión en metabolitos tóxicos.",
+      "El metanol da ácido fórmico, que daña el nervio óptico y puede causar ceguera.",
+      "El etilenglicol da ácido glicólico y oxalato, que precipita con calcio y daña el riñón.",
+      "Al avanzar el metabolismo baja el gap osmolar y sube el gap aniónico, con acidosis metabólica."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de los alcoholes tóxicos",
+     "puntos": [
+      "Etanol y fomepizol bloquean la alcohol deshidrogenasa: el primero compite como sustrato y el segundo la inhibe.",
+      "Se añade bicarbonato para la acidosis y hemodiálisis en casos graves.",
+      "Folinato ayuda a eliminar el fórmico; tiamina y piridoxina se usan con el etilenglicol.",
+      "Trampa FIR: el fomepizol no actúa inhibiendo CYP3A4, y el oxalato no procede del metanol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué células actúa el monóxido de carbono?",
+     "r": "En los eritrocitos."
+    },
+    {
+     "p": "¿A qué hierro se une el cianuro?",
+     "r": "Al trivalente de la citocromo oxidasa."
+    },
+    {
+     "p": "¿Con qué se trata la metahemoglobinemia?",
+     "r": "Con azul de metileno."
+    },
+    {
+     "p": "¿Qué indica una carboxihemoglobina alta?",
+     "r": "Exposición a monóxido de carbono."
+    },
+    {
+     "p": "¿Qué antídoto clásico comparten metanol y etilenglicol?",
+     "r": "El etanol."
+    },
+    {
+     "p": "¿Cómo está al principio el gap osmolar tras ingerir metanol?",
+     "r": "Elevado."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-09",
+   "nombre": "Contaminantes industriales y disruptores endocrinos",
+   "resumen": "Sustancias del trabajo, los envases y el ambiente, con su órgano diana. El FIR pregunta por asbesto, sílice, tetracloruro de carbono, bisfenol A y bifenilos policlorados.",
+   "hechos": [
+    {
+     "texto": "El tetracloruro de carbono produce daño hepático como efecto tóxico principal.",
+     "preguntas": [
+      "2010-201",
+      "2014-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un exceso de tiocianato en la dieta altera la glándula tiroides.",
+     "preguntas": [
+      "2009-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inhalación de sílice produce fibrosis pulmonar.",
+     "preguntas": [
+      "2017-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición laboral al asbesto puede causar mesotelioma pleural maligno.",
+     "preguntas": [
+      "2020-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición crónica al asbesto causa mesotelioma, fibrosis y cáncer de pulmón, pero no enfisema.",
+     "preguntas": [
+      "2023-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bisfenol A puede proceder de los envases alimentarios de policarbonato.",
+     "preguntas": [
+      "2018-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bisfenol A es un disruptor endocrino con actividad estrogénica; no desmieliniza el nervio óptico.",
+     "preguntas": [
+      "2016-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bisfenol A, ftalatos y DDT comparten ser disruptores endocrinos.",
+     "preguntas": [
+      "2017-179"
+     ],
+     "nota": "El enunciado dice «DTT», errata evidente por DDT."
+    },
+    {
+     "texto": "Los bifenilos policlorados actúan como disruptores estrogénicos.",
+     "preguntas": [
+      "2021-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hidrocarburos clorados pueden causar una enfermedad de la piel que afecta a las glándulas sebáceas.",
+     "preguntas": [
+      "2020-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La iperita o gas mostaza es un agente vesicante.",
+     "preguntas": [
+      "2015-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Disolventes y órgano diana",
+     "puntos": [
+      "Tetracloruro de carbono: el CYP2E1 lo convierte en radical triclorometilo, que peroxida los lípidos del hepatocito.",
+      "Benceno: médula ósea, con aplasia y leucemia mieloide aguda.",
+      "n-Hexano: neuropatía periférica por su metabolito 2,5-hexanodiona.",
+      "Tolueno: sistema nervioso central; por abuso crónico, acidosis tubular renal."
+     ]
+    },
+    {
+     "titulo": "Polvos y pulmón",
+     "puntos": [
+      "Neumoconiosis: enfermedad por depósito de polvo mineral. Las más típicas son silicosis, asbestosis y la del carbón.",
+      "La silicosis aumenta el riesgo de tuberculosis.",
+      "El asbesto y el tabaco multiplican juntos el riesgo de cáncer de pulmón; el mesotelioma no depende del tabaco.",
+      "Trampa FIR: el paraquat y la bleomicina también dan fibrosis pulmonar, pero no por inhalación habitual."
+     ]
+    },
+    {
+     "titulo": "Disruptores endocrinos",
+     "puntos": [
+      "Son sustancias que alteran el sistema hormonal y causan por ello efectos adversos.",
+      "Los ftalatos son plastificantes, sobre todo del PVC, con efecto antiandrogénico.",
+      "El DDT y su metabolito DDE son persistentes; el DDE es antiandrogénico.",
+      "El bisfenol A es el monómero del policarbonato y de resinas epoxi de latas."
+     ]
+    },
+    {
+     "titulo": "Contaminantes orgánicos persistentes",
+     "puntos": [
+      "Los bifenilos policlorados son sintéticos, liposolubles y muy persistentes; se usaron en transformadores eléctricos.",
+      "También alteran la función tiroidea y el neurodesarrollo.",
+      "El cloracné, con quistes y comedones, es típico de las dioxinas; estas actúan por el receptor AhR.",
+      "La Convención de Estocolmo regula estas sustancias."
+     ]
+    },
+    {
+     "titulo": "Tiroides y agentes de guerra",
+     "puntos": [
+      "El tiocianato compite con el yoduro en su entrada al tiroides; procede de coles, mandioca y humo del tabaco.",
+      "El perclorato actúa de forma parecida.",
+      "La iperita es un agente alquilante: causa ampollas en la piel y lesiona ojos y vías respiratorias tras unas horas de latencia.",
+      "Trampa FIR: la iperita es un arma química vesicante; no es neurotóxica como el sarín ni un arma biológica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Reglamento (UE) 2024/3190 prohíbe desde el 20 de enero de 2025 el bisfenol A en materiales en contacto con alimentos, como plásticos y barnices de latas, con periodos transitorios y excepciones muy limitadas.",
+     "fuente": "UE 2024 · Reglamento (UE) 2024/3190",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3190/oj/eng",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué órgano daña el tetracloruro de carbono?",
+     "r": "El hígado."
+    },
+    {
+     "p": "¿Qué tumor pleural causa el asbesto?",
+     "r": "El mesotelioma maligno."
+    },
+    {
+     "p": "¿Qué enfermedad no causa el asbesto?",
+     "r": "El enfisema."
+    },
+    {
+     "p": "¿De qué envases procede el bisfenol A?",
+     "r": "De los de policarbonato."
+    },
+    {
+     "p": "¿Qué comparten bisfenol A, ftalatos y DDT?",
+     "r": "Son disruptores endocrinos."
+    },
+    {
+     "p": "¿Qué glándula altera el tiocianato?",
+     "r": "El tiroides."
+    },
+    {
+     "p": "¿Qué tipo de agente es la iperita?",
+     "r": "Vesicante."
+    }
+   ]
+  },
+  {
+   "id": "toxicologia-10",
+   "nombre": "Toxinas naturales: marinas, bacterianas, de plantas y de setas",
+   "resumen": "Diana molecular de las toxinas y cuadros por marisco, pescado y setas. El FIR repite la estricnina en el receptor de glicina y el bloqueo de canales de sodio por tetrodotoxina y saxitoxina.",
+   "hechos": [
+    {
+     "texto": "La estricnina causa convulsiones porque bloquea el receptor de glicina.",
+     "preguntas": [
+      "2013-185",
+      "2017-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las excitotoxinas activan receptores NMDA.",
+     "preguntas": [
+      "2015-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxina botulínica bloquea la liberación de acetilcolina.",
+     "preguntas": [
+      "2016-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tetrodotoxina bloquea los canales de sodio.",
+     "preguntas": [
+      "2017-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La saxitoxina, sintetizada por algunos dinoflagelados, bloquea los canales de sodio dependientes de voltaje.",
+     "preguntas": [
+      "2023-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las saxitoxinas causan la intoxicación paralizante por consumo de moluscos.",
+     "preguntas": [
+      "2018-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciguatera se produce al ingerir peces grandes que han acumulado la toxina.",
+     "preguntas": [
+      "2024-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amanitina es la toxina responsable de la intoxicación grave por Amanita phalloides.",
+     "preguntas": [
+      "2018-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome coprínico, por setas Coprinus, solo aparece si se toma alcohol a la vez o algún tiempo después, por un efecto disulfiram.",
+     "preguntas": [
+      "2025-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Toxinas que actúan en la neurona",
+     "puntos": [
+      "Estricnina: antagonista de la glicina en la médula espinal; causa espasmos con la conciencia conservada.",
+      "Toxina botulínica: proteasa que corta proteínas SNARE; produce parálisis flácida descendente.",
+      "Toxina tetánica: impide liberar glicina y GABA en la médula; produce parálisis espástica.",
+      "Picrotoxina: bloquea el canal del receptor GABA A.",
+      "Trampa FIR: la botulínica actúa antes de la sinapsis; la tubocurarina y la alfa-bungarotoxina, en el receptor nicotínico."
+     ]
+    },
+    {
+     "titulo": "Toxinas marinas",
+     "puntos": [
+      "Paralizante: saxitoxina. Amnésica: ácido domoico, que activa receptores de glutamato.",
+      "Diarreica: ácido okadaico, que inhibe fosfatasas de proteínas.",
+      "Tetrodotoxina: pez globo y pulpo de anillos azules; causa parálisis respiratoria.",
+      "Estas toxinas resisten la cocción."
+     ]
+    },
+    {
+     "titulo": "Ciguatera",
+     "puntos": [
+      "La ciguatoxina procede de dinoflagelados del género Gambierdiscus.",
+      "Mantiene abiertos los canales de sodio, al revés que la tetrodotoxina.",
+      "Da vómitos y diarrea, hormigueos e inversión de la sensación de frío y calor.",
+      "No tiene antídoto específico."
+     ]
+    },
+    {
+     "titulo": "Setas de latencia larga",
+     "puntos": [
+      "Suelen dar síntomas a partir de las 6 horas y son las más graves.",
+      "Amanita phalloides: la alfa-amanitina inhibe la RNA polimerasa II; hay diarrea intensa, falsa mejoría y fallo hepático.",
+      "Cortinarius: la orellanina causa fallo renal tras varios días.",
+      "Gyromitra: giromitrina; puede causar convulsiones, que se tratan con piridoxina."
+     ]
+    },
+    {
+     "titulo": "Setas de latencia corta y tratamiento",
+     "puntos": [
+      "Muscarínico: Inocybe y Clitocybe; dan sudor, salivación y miosis, y se trata con atropina.",
+      "Coprínico: la coprina inhibe la aldehído deshidrogenasa; causa rubor, cefalea y taquicardia al beber.",
+      "En la intoxicación por amanitina se usan rehidratación, carbón activado en dosis repetidas y silibinina; a veces hace falta trasplante hepático.",
+      "Trampa FIR: la muscarina no es la causa del cuadro grave de Amanita phalloides."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué receptor bloquea la estricnina?",
+     "r": "El de la glicina."
+    },
+    {
+     "p": "¿Qué canales bloquean tetrodotoxina y saxitoxina?",
+     "r": "Los de sodio."
+    },
+    {
+     "p": "¿Qué hace la toxina botulínica?",
+     "r": "Bloquea la liberación de acetilcolina."
+    },
+    {
+     "p": "¿Qué toxina causa la intoxicación paralizante por moluscos?",
+     "r": "La saxitoxina."
+    },
+    {
+     "p": "¿Cómo se adquiere la ciguatera?",
+     "r": "Al comer peces grandes que acumulan la toxina."
+    },
+    {
+     "p": "¿Qué toxina es la grave en Amanita phalloides?",
+     "r": "La amanitina."
+    },
+    {
+     "p": "¿Qué setas dan efecto disulfiram con alcohol?",
+     "r": "Las del género Coprinus."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-114": "toxicologia-06",
+  "2009-226": "toxicologia-09",
+  "2009-227": "toxicologia-07",
+  "2009-228": "toxicologia-07",
+  "2009-229": "toxicologia-04",
+  "2009-231": "toxicologia-03",
+  "2009-232": "toxicologia-04",
+  "2010-116": "toxicologia-04",
+  "2010-195": "toxicologia-08",
+  "2010-197": "toxicologia-03",
+  "2010-198": "toxicologia-04",
+  "2010-199": "toxicologia-02",
+  "2010-200": "toxicologia-02",
+  "2010-201": "toxicologia-09",
+  "2012-228": "toxicologia-01",
+  "2012-229": "toxicologia-02",
+  "2012-230": "toxicologia-08",
+  "2012-231": "toxicologia-04",
+  "2012-232": "toxicologia-04",
+  "2012-233": "toxicologia-06",
+  "2012-234": "toxicologia-07",
+  "2012-235": "toxicologia-06",
+  "2012-260": "toxicologia-10",
+  "2013-182": "toxicologia-04",
+  "2013-183": "toxicologia-08",
+  "2013-184": "toxicologia-06",
+  "2013-185": "toxicologia-10",
+  "2013-186": "toxicologia-08",
+  "2013-187": "toxicologia-01",
+  "2014-001": "toxicologia-02",
+  "2014-090": "toxicologia-06",
+  "2014-136": "toxicologia-08",
+  "2014-180": "toxicologia-01",
+  "2014-181": "toxicologia-04",
+  "2014-182": "toxicologia-09",
+  "2014-183": "toxicologia-04",
+  "2014-184": "toxicologia-06",
+  "2014-185": "toxicologia-01",
+  "2014-186": "toxicologia-02",
+  "2014-187": "toxicologia-01",
+  "2015-007": "toxicologia-02",
+  "2015-180": "toxicologia-04",
+  "2015-181": "toxicologia-01",
+  "2015-182": "toxicologia-02",
+  "2015-184": "toxicologia-09",
+  "2015-185": "toxicologia-01",
+  "2015-186": "toxicologia-01",
+  "2015-187": "toxicologia-10",
+  "2016-011": "toxicologia-02",
+  "2016-157": "toxicologia-08",
+  "2016-186": "toxicologia-04",
+  "2016-187": "toxicologia-07",
+  "2016-188": "toxicologia-07",
+  "2016-189": "toxicologia-03",
+  "2016-190": "toxicologia-09",
+  "2016-191": "toxicologia-10",
+  "2016-192": "toxicologia-08",
+  "2016-193": "toxicologia-04",
+  "2016-233": "toxicologia-01",
+  "2017-179": "toxicologia-09",
+  "2017-180": "toxicologia-09",
+  "2017-181": "toxicologia-10",
+  "2017-182": "toxicologia-10",
+  "2017-183": "toxicologia-07",
+  "2017-184": "toxicologia-02",
+  "2017-185": "toxicologia-02",
+  "2017-186": "toxicologia-04",
+  "2018-061": "toxicologia-05",
+  "2018-185": "toxicologia-06",
+  "2018-186": "toxicologia-10",
+  "2018-187": "toxicologia-10",
+  "2018-188": "toxicologia-07",
+  "2018-189": "toxicologia-01",
+  "2018-190": "toxicologia-03",
+  "2018-191": "toxicologia-03",
+  "2018-192": "toxicologia-09",
+  "2019-015": "toxicologia-04",
+  "2019-063": "toxicologia-07",
+  "2019-188": "toxicologia-07",
+  "2019-189": "toxicologia-04",
+  "2019-190": "toxicologia-01",
+  "2019-191": "toxicologia-01",
+  "2020-147": "toxicologia-09",
+  "2020-162": "toxicologia-09",
+  "2021-013": "toxicologia-02",
+  "2021-147": "toxicologia-05",
+  "2021-148": "toxicologia-06",
+  "2021-185": "toxicologia-09",
+  "2022-012": "toxicologia-04",
+  "2022-171": "toxicologia-04",
+  "2022-172": "toxicologia-05",
+  "2023-009": "toxicologia-02",
+  "2023-171": "toxicologia-09",
+  "2023-172": "toxicologia-10",
+  "2023-173": "toxicologia-08",
+  "2023-174": "toxicologia-06",
+  "2024-171": "toxicologia-10",
+  "2024-172": "toxicologia-03",
+  "2024-173": "toxicologia-01",
+  "2024-202": "toxicologia-07",
+  "2025-004": "toxicologia-02",
+  "2025-142": "toxicologia-08",
+  "2025-170": "toxicologia-03",
+  "2025-171": "toxicologia-10",
+  "2025-172": "toxicologia-08",
+  "2025-173": "toxicologia-03",
+  "2025-174": "toxicologia-05",
+  "2026-102": "toxicologia-06",
+  "2026-164": "toxicologia-01",
+  "2026-165": "toxicologia-05",
+  "2026-168": "toxicologia-04",
+  "2026-169": "toxicologia-05",
+  "2026-209": "toxicologia-03",
+  "2026-210": "toxicologia-05"
+ }
+}

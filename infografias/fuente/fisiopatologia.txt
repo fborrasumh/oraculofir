@@ -1,0 +1,163 @@
+@fisiopatologia-01|Enfermedad|Mecanismo|Estructura afectada|Manifestación
+a1=Insuficiencia aórtica; a2=Insuficiencia mitral; a3=Estenosis aórtica; a4=Cor pulmonale; a5=Insuficiencia cardíaca; a6=Tetralogía de Fallot; a7=Extrasístole
+b1=Sobrecarga de volumen; b2=Sobrecarga de presión; b3=Hipertensión pulmonar; b4=Angiotensina II; b5=Foco ectópico
+c1=Ventrículo izquierdo; c2=Aurícula izquierda; c3=Ventrículo derecho; c4=Capilar pulmonar
+d1=Hipertrofia excéntrica; d2=Hipertrofia concéntrica; d3=Aumento de la poscarga; d4=Edema pulmonar; d5=Ortopnea
+a1>b1 produce 12; a1>d1 produce 1; a2>b1 produce 2; a2>c1 sobrecarga 2; a2>c2 sobrecarga 2; a3>b2 produce 11; a4>b3 es secundario a 4; a4>c3 sobrecarga 4; a5>b4 activa 7,16
+a6>c3 cursa con hipertrofia del 10; a7>b5 nace en un 8; b1>d1 causa 12; b2>d2 causa 11; b4>d3 causa 7; c4>d4 con presión alta causa 5; d4>d5 se manifiesta con 6
+T Valvulopatía|Sobrecarga|Rasgo
+r Insuficiencia aórtica|Volumen|Pulso saltón|1,12,25
+r Insuficiencia mitral|Volumen|Aurícula y ventrículo izquierdos|2,27
+r Estenosis aórtica|Presión|Angina, síncope y disnea|11,24
+r Estenosis mitral|-|Crece la aurícula izquierda|26
+
+@fisiopatologia-02|Causa|Alteración|Mecanismo|Consecuencia
+a1=Disfunción endotelial; a2=Hipercolesterolemia familiar; a3=Hipertensión arterial; a4=Hemorragia; a5=Anafilaxia; a6=Monóxido de carbono; a7=Isquemia aguda completa
+b1=Aterosclerosis; b2=Shock hipovolémico; b3=Shock distributivo; b4=Shock séptico; b5=Hipoxia anémica
+c1=Óxido nítrico bajo; c2=Receptor de LDL; c3=Resistencias altas; c4=Resistencias bajas; c5=Receptor V1 de vasopresina
+d1=Menor flujo coronario; d2=Hipertrofia ventricular; d3=Ictus; d4=Parálisis; d5=Gasto cardíaco bajo
+a1>b1 inicia 10; a1>c1 cursa con 1; a2>c2 se debe a mutación del 14; a3>d2 causa 4; a3>d3 causa 4; a4>b2 causa 25; a5>b3 causa 6; a6>b5 produce 9; a7>d4 cursa con 5
+b1>d1 es la causa habitual de 2; b2>c3 cursa con 7; b2>d5 cursa con 7; b3>c4 cursa con 28; b4>b3 es un tipo de 28; b4>c5 puede tratarse por el 8
+T Shock|Gasto|Resistencias
+r Hipovolémico|Bajo|Altas|7,25
+r Cardiogénico|Bajo|Altas|26
+r Obstructivo|Bajo|-|27
+r Distributivo|-|Bajas|6,28
+
+@fisiopatologia-03|Enfermedad|Causa o base|Lesión o alteración|Consecuencia
+a1=Enfisema; a2=Bronquitis crónica; a3=EPOC; a4=Asma; a5=Fibrosis quística; a6=Tríada de Samter
+b1=Tabaco; b2=Déficit de alfa-1-antitripsina; b3=Canal CFTR; b4=Intolerancia a la aspirina; b5=Inflamación de tipo 2
+c1=Destrucción de paredes alveolares; c2=Hipersecreción mucosa; c3=Pólipos nasales; c4=Hiperreactividad bronquial; c5=Cisteinil-leucotrienos
+d1=Obstrucción irreversible; d2=Obstrucción reversible; d3=Acidosis respiratoria; d4=Cloro alto en el sudor; d5=Cor pulmonale
+a1>c1 se caracteriza por 1; a2>c2 se caracteriza por 2; a3>b1 se debe sobre todo a 12; a3>d1 produce 3; a3>d5 avanzada causa 15; b2>c1 favorece 1,17; a4>b5 suele tener 21; a4>c4 cursa con 20
+a4>d2 produce 20; a4>d3 en un ataque puede dar 5; a5>b3 altera el 24; a5>d4 cursa con 6; a6>b4 incluye 7; a6>c3 incluye 7; a6>a4 incluye 7; b4>c5 se asocia a más 23
+T Enfermedad|Rasgo|Obstrucción
+r Enfisema|Paredes alveolares destruidas|Progresiva|1,3
+r Bronquitis crónica|Hipersecreción mucosa|Progresiva|2,3
+r Asma|Hiperreactividad bronquial|Variable y reversible|20
+
+@fisiopatologia-04|Causa|Mecanismo|Enfermedad|Consecuencia
+a1=Falta de surfactante; a2=Compresión alveolar; a3=Aire en la pleura; a4=Aurícula izquierda; a5=Hipoxia alveolar; a6=Trombosis venosa profunda
+b1=Presión hidrostática pleural alta; b2=Presión elevada; b3=Vasoconstricción pulmonar; b4=Zonas sin perfusión
+c1=Atelectasia; c2=Neumotórax; c3=Derrame pleural; c4=Hipertensión pulmonar; c5=Tromboembolismo pulmonar; c6=Fibrosis pulmonar idiopática
+d1=Colapso alveolar; d2=Efecto espacio muerto; d3=Patrón restrictivo; d4=Sin tratamiento curativo
+a1>c1 causa 3; a2>c1 causa 2; a3>c2 define el 4; b1>c3 produce 5; a4>b2 puede tener 6; b2>c4 causa 6; a5>b3 provoca 24; b3>c4 causa 7
+a6>c5 origina 26; b4>d2 producen 10; c5>d2 altera la perfusión con 10; c5>c4 favorece 8; c1>d1 consiste en 1; c1>d3 produce 1; c6>d3 produce 30; c6>d4 está hoy 9
+T Proceso|Qué ocurre|Dato clave
+r Atelectasia|Colapso alveolar|Falta de surfactante o compresión|1,2,3
+r Neumotórax|Entra aire en la pleura|A tensión es una urgencia|4,21
+r Derrame pleural|Sube la presión hidrostática|Trasudado o exudado|5,18,19
+r Tromboembolismo|Zonas sin perfusión|Efecto espacio muerto|10
+
+@fisiopatologia-05|Enfermedad|Causa o lesión|Alteración|Hallazgo
+a1=Síndrome nefrótico; a2=Síndrome nefrítico agudo; a3=Enfermedad renal crónica; a4=Nefritis intersticial aguda; a5=Cálculo de estruvita
+b1=Lesión de la barrera glomerular; b2=Inflamación glomerular; b3=Pérdida de nefronas; b4=Omeprazol; b5=Orina alcalina infectada
+c1=Proteinuria; c2=Filtrado reducido; c3=Hiperfiltración; c4=Falta de eritropoyetina
+d1=Edema; d2=Hiperlipidemia; d3=Oliguria; d4=Hematuria; d5=Anemia; d6=Leucocituria
+a1>b1 se debe a 1; b1>c1 causa 1; a1>d1 cursa con 2; a1>d2 cursa con 3; a2>b2 se debe a 14; a2>c1 cursa con 4; a2>d3 cursa con 4; a2>d4 cursa con 4; b2>c2 causa 14
+a3>b3 supone 6; b3>c3 provoca al inicio 6; a3>c4 cursa con 22; c4>d5 causa 5,22; a4>b4 puede deberse a 8,20; a4>c2 cursa con 8; a4>d6 cursa con 8; a5>b5 se forma en 7
+T Rasgo|Nefrótico|Nefrítico
+r Proteinuria|Más de 3,5 g en 24 horas|No nefrótica|9,13
+r Orina|Sin poliuria|Oliguria y hematuria|3,4
+r Lípidos|Altos|-|3,16
+r Mecanismo|Barrera dañada|Inflamación|1,14
+
+@fisiopatologia-06|Enfermedad|Defecto|Alteración|Consecuencia
+a1=Diabetes mellitus; a2=SIADH; a3=Enfermedad de Addison; a4=Síndrome de Gitelman; a5=Síndrome de Liddle; a6=Acidosis tubular renal; a7=Lisis tumoral; a8=Insuficiencia renal aguda
+b1=Glucosa en el túbulo proximal; b2=Falta de aldosterona; b3=Cotransportador sodio-cloruro; b4=ENaC hiperactivo
+c1=Hiponatremia; c2=Hiperpotasemia; c3=Hipopotasemia; c4=Hiperfosfatemia; c5=Hiato aniónico normal
+d1=Poliuria osmótica; d2=Alcalosis metabólica; d3=Hipertensión; d4=Acidosis metabólica
+a1>b1 aumenta la 1; b1>d1 causa 1; a2>c1 se caracteriza por 2; a3>b2 se debe a 15; a3>c1 cursa con 3; b2>c2 causa 15; a4>b3 altera el 5; a4>d2 cursa con 5; a4>c3 cursa con 5
+a5>b4 se debe a 22; a5>c3 cursa con 6; a5>d2 cursa con 6; a5>d3 cursa con 6; a6>c5 tiene 7; a6>d4 causa 7; a7>c4 produce 8; a7>c2 produce 28; a8>c2 produce 4
+T Tubulopatía|Lugar o canal|Hipertensión
+r Bartter|Asa de Henle|No|20,23
+r Gitelman|Túbulo distal|No|5,23
+r Liddle|ENaC|Sí|6,22,23
+
+@fisiopatologia-07|Enfermedad|Origen|Hormona|Manifestación
+a1=Síndrome de Cushing; a2=Enfermedad de Addison; a3=Hiperaldosteronismo primario; a4=Déficit de 21-hidroxilasa; a5=Feocromocitoma; a6=Acromegalia; a7=Síndrome de Kallmann; a8=Hipotiroidismo subclínico
+b1=Suprarrenal insuficiente; b2=Nódulo suprarrenal; b3=Médula suprarrenal; b4=Hiperplasia suprarrenal
+c1=Glucocorticoides altos; c2=ACTH alta; c3=Aldosterona baja; c4=Hormona del crecimiento alta; c5=TSH alta con T4 normal; c6=Falta de GnRH
+d1=Alcalosis metabólica; d2=Linfopenia; d3=17-cetosteroides altos; d4=Anosmia; d5=Hipertensión
+a1>c1 se debe a 2; a1>d1 cursa con 3; a1>d2 cursa con 3; a2>b1 se debe a 1; a2>c2 cursa con 1; a2>c3 cursa con 1; a3>b2 puede deberse a 4; a3>d1 cursa con 4; a3>d5 cursa con 4
+a4>b4 produce 5; a4>d3 cursa con 5; a5>b3 nace en la 6; a6>c4 se debe a 9; a7>c6 se debe a 30; a7>d4 cursa con 10; a8>c5 se define por 8
+T Situación tiroidea|TSH|T4
+r Hipotiroidismo primario|Alta|Baja|25
+r Hipotiroidismo subclínico|Alta|Normal|8
+r Hipotiroidismo central|Baja o normal|Baja|25
+r Hipertiroidismo primario|Baja|Alta|26
+r Tirotoxicosis no hipertiroidea|Baja|Alta|7
+
+@fisiopatologia-08|Enfermedad|Causa o base|Alteración|Manifestación
+a1=Diabetes de tipo 1; a2=Diabetes de tipo 2; a3=Hiperparatiroidismo primario; a4=Hipoparatiroidismo; a5=Enfermedad de Paget; a6=Gota; a7=Enfermedad de Wilson; a8=Niemann-Pick
+b1=Destrucción de células beta; b2=Resistencia a la insulina; b3=PTH alta; b4=Osteoblastos y osteoclastos; b5=Gen ATP7B; b6=Falta de esfingomielinasa ácida
+c1=Hipercalcemia; c2=Hipocalcemia; c3=Exceso de ácido úrico; c4=Acumulación de cobre
+d1=Cetoacidosis; d2=Coma hiperosmolar; d3=Tetania; d4=Anillos de Kayser-Fleischer
+a1>b1 se debe a 13; a1>d1 puede complicarse con 3; a2>b2 cursa con 14; a2>d2 puede complicarse con 3; a3>b3 cursa con 5; a3>c1 causa 5,6; a4>c2 causa 7; c2>d3 desencadena 7
+a5>b4 activa en exceso 8; a6>c3 se debe a 9; a7>b5 se debe a mutación del 30; a7>c4 cursa con 10; a7>d4 muestra 10; a8>b6 se debe a 12,33
+T Trastorno|Calcio|Fósforo|PTH
+r Hiperparatiroidismo primario|Alto|Bajo|Alta|5,21
+r Secundario a enfermedad renal|Bajo o normal|Alto|Alta|22
+r Hipercalcemia tumoral|Alto|-|Suprimida|6,23
+
+@fisiopatologia-09|Enfermedad|Causa o lugar|Alteración|Consecuencia
+a1=Acalasia; a2=Zollinger-Ellison; a3=Gastritis atrófica de tipo A; a4=Enfermedad celíaca; a5=Enfermedad de Crohn; a6=Colitis ulcerosa; a7=Diarrea osmótica
+b1=Esfínter esofágico inferior; b2=Tumor productor de gastrina; b3=Células parietales; b4=Gluten; b5=Sustancias no absorbibles; b6=Helicobacter pylori
+c1=Peristaltismo reducido; c2=Exceso de ácido; c3=Falta de ácido; c4=Lesión de la mucosa intestinal; c5=Estenosis
+d1=Úlcera péptica; d2=Malabsorción; d3=Fístulas perianales; d4=Obstrucción intestinal; d5=Anemia
+a1>b1 afecta al 1; a1>c1 cursa con 1; a2>b2 se debe a 14; b2>c2 causa 4,14; a2>d1 produce 2; b6>d1 causa 3; a3>b3 destruye 15; a3>c3 cursa con 4,15; a4>b4 es una respuesta al 20
+a4>c4 produce 5; c4>d2 causa 5; a5>d3 puede presentar 8; a5>c5 puede causar 10,26; c5>d4 causa 10; a6>d5 grave puede causar 9; a7>b5 se debe a 6
+T Rasgo|Crohn|Colitis ulcerosa
+r Localización|De boca a ano|Recto y colon|26,27
+r Distribución|A saltos|Continua|26,27
+r Profundidad|Transmural|Solo mucosa|26,27
+r Complicación|Fístulas y estenosis|Hemorragia y megacolon|8,9,10,29
+
+@fisiopatologia-10|Enfermedad|Causa o defecto|Alteración|Consecuencia
+a1=Síndrome de Gilbert; a2=Crigler-Najjar; a3=Dubin-Johnson; a4=Coledocolitiasis; a5=Colangitis biliar primaria; a6=Hipertensión portal; a7=Pancreatitis aguda; a8=Pancreatitis crónica
+b1=UGT1A1; b2=MRP2; b3=Litiasis biliar; b4=Tripsina activada; b5=Retención renal de sodio; b6=Déficit de lipasa
+c1=Bilirrubina no conjugada alta; c2=Bilirrubina conjugada alta; c3=Colestasis; c4=Amilasa y lipasa altas
+d1=Ictericia; d2=Ascitis; d3=Autodigestión pancreática; d4=Maldigestión; d5=Prurito
+a1>b1 tiene reducida la 17; a1>c1 cursa con 1; a2>c1 cursa con 2; a3>b2 tiene un defecto de 19; a3>c2 cursa con 19; a3>d1 cursa con 3; a4>c3 causa 4,5; c3>d1 puede causar 4; a5>c3 cursa con 11; a5>d5 cursa con 11
+a6>b5 se acompaña de 6; b5>d2 contribuye a 6; a7>b3 se debe sobre todo a 7; a7>b4 cursa con 8; b4>d3 causa 8; a7>c4 cursa con 9; a8>b6 cursa con 10; b6>d4 causa 10
+T Síndrome|Bilirrubina|Defecto
+r Gilbert|No conjugada|UGT1A1 reducida|1,17
+r Crigler-Najjar|No conjugada|Falta de UGT1A1|2,18
+r Dubin-Johnson|Conjugada|MRP2|3,19
+r Rotor|Conjugada|-|19
+
+@fisiopatologia-11|Enfermedad o síndrome|Lesión|Alteración|Signo
+a1=Enfermedad de Parkinson; a2=Enfermedad de Huntington; a3=Síndrome piramidal; a4=Segunda motoneurona; a5=Síndrome cerebeloso; a6=Miastenia grave; a7=Difteria; a8=Vasculitis
+b1=Sustancia negra; b2=Ganglios basales; b3=Vaina de mielina; b4=Vasa nervorum; b5=Unión mioneuronal
+c1=Dopamina baja; c2=Transmisión disminuida; c3=Multineuropatía
+d1=Rigidez y temblor; d2=Micrografía; d3=Corea; d4=Hiperreflexia; d5=Hiporreflexia; d6=Ataxia
+a1>b1 lesiona la 2; b1>c1 dañada deja la 2,3; a1>d1 cursa con 1,4; a1>d2 cursa con 1; a2>b2 lesiona los 5; a2>d3 cursa con 21; a3>d4 cursa con 6; a4>d5 cursa con 8
+a5>d6 cursa con 27; a6>b5 afecta a la 12; b5>c2 en la miastenia tiene 12; a7>b3 lesiona la 10; a8>b4 puede dañar los 11; b4>c3 inflamados causan 11
+T Rasgo|Primera motoneurona|Segunda motoneurona
+r Tono|Espasticidad|Hipotonía|6,8
+r Reflejos|Aumentados|Disminuidos|6,8
+r Signo propio|Babinski|Fasciculaciones|23,24
+
+@fisiopatologia-12|Enfermedad|Factor o causa|Mecanismo|Manifestación o tratamiento
+a1=Ictus isquémico; a2=Accidente isquémico transitorio; a3=Enfermedad de Alzheimer; a4=Encefalopatía de Wernicke; a5=Glaucoma agudo; a6=Degeneración macular húmeda
+b1=Aterosclerosis; b2=ApoE ε4; b3=Hemodiálisis intermitente; b4=Ángulo estrecho; b5=VEGF
+c1=Placas de beta-amiloide; c2=Falta de tiamina; c3=Neovasos coroideos; c4=Émbolo carotídeo; c5=Tau hiperfosforilada
+d1=Amaurosis fugax; d2=Confusión y ataxia; d3=Dolor y ojo rojo; d4=Faricimab intravítreo
+a1>b1 se debe sobre todo a 1; a2>d1 puede dar 2; c4>d1 causa 11; a3>b2 tiene como riesgo 3; a3>c1 presenta 13; a3>c5 presenta 13; a4>b3 tiene como riesgo 4; a4>c2 se debe a 18; b3>c2 favorece 4,18
+a4>d2 cursa con 19; a5>b4 suele ser de 5; a5>d3 cursa con 25; a6>b5 depende de 6; a6>c3 presenta 29; a6>d4 se trata con 7; b5>d4 es bloqueado por 31
+T Degeneración macular|Lesión|Antiangiogénicos
+r Seca|Drusas y atrofia|No indicados|7,28
+r Húmeda|Neovasos coroideos|Indicados|6,7,29
+
+@fisiopatologia-13|Enfermedad|Causa o defecto|Mecanismo|Consecuencia
+a1=Anemia ferropénica; a2=Hemoglobinuria paroxística nocturna; a3=Factor V de Leiden; a4=Déficit de antitrombina III; a5=Síndrome de HELLP; a6=Fiebre; a7=Caquexia; a8=Déficit de vitamina K
+b1=Pérdida crónica de sangre; b2=Falta de anclaje GPI; b3=Disfunción endotelial; b4=Prostaglandina E2; b5=TNF-α
+c1=Lisis por complemento; c2=Resistencia a la proteína C activada; c3=Centro termorregulador; c4=Aclorhidria
+d1=Trombosis; d2=Hemorragia; d3=Plaquetas bajas; d4=Hemólisis
+a1>b1 suele deberse a 1; a1>c4 puede deberse a 2; a2>b2 se debe a 3; b2>c1 facilita 3; c1>d4 produce 3,17; a2>d1 puede causar 17; a3>c2 produce 4; c2>d1 favorece 4,21
+a4>d1 favorece 5,22; a5>b3 se debe a 6; a5>d3 cursa con 23; a5>d4 cursa con 23; a6>b4 está mediada por 7; b4>c3 actúa sobre 7; a7>b5 está favorecida por 8; a8>d2 puede causar 5
+T Alteración|Efecto|Motivo
+r Déficit de antitrombina III|Trombosis|Falta un anticoagulante|5,22
+r Factor V de Leiden|Trombosis venosa|Resiste a la proteína C activada|4,21
+r Déficit de vitamina K|Hemorragia|Faltan factores II, VII, IX y X|5,19
+r Trombocitopenia|Hemorragia|-|5

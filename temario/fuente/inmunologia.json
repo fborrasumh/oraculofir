@@ -1,0 +1,2355 @@
+{
+ "asig": "inmunologia",
+ "temas": [
+  {
+   "id": "inmunologia-01",
+   "nombre": "Inmunidad innata, fagocitos y receptores de patrones",
+   "resumen": "Primera línea de defensa: barreras, fagocitos, receptores que reconocen patrones microbianos y mediadores de la inflamación. El FIR pregunta sobre todo qué reconoce cada receptor tipo Toll y qué hacen monocitos, macrófagos y neutrófilos.",
+   "hechos": [
+    {
+     "texto": "Los receptores tipo Toll (TLR) son moléculas que expresan las células del sistema inmune para reconocer estructuras microbianas conservadas.",
+     "preguntas": [
+      "2018-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TLR4 reconoce el lipopolisacárido (LPS) de las bacterias gramnegativas.",
+     "preguntas": [
+      "2012-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El imiquimod, usado en verrugas genitales y carcinoma basocelular superficial, activa los TLR7 y TLR8, que reconocen ARN monocatenario.",
+     "preguntas": [
+      "2024-200"
+     ],
+     "nota": "El imiquimod no es un ARN, como dice el enunciado: es una molécula pequeña (imidazoquinolina) que imita su efecto sobre TLR7 y TLR8."
+    },
+    {
+     "texto": "Los TLR señalizan e inducen citocinas, pero no median la fagocitosis; sí la median los receptores de manosa, los de complemento y los receptores carroñeros.",
+     "preguntas": [
+      "2024-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A diferencia de los receptores de la inmunidad específica, los de la innata están dirigidos a estructuras microbianas y no a estructuras propias.",
+     "preguntas": [
+      "2009-073"
+     ],
+     "nota": "Respuesta discutible hoy: algunos receptores innatos también detectan señales propias de daño celular (DAMP) y ácidos nucleicos propios mal localizados."
+    },
+    {
+     "texto": "Los monocitos de la sangre son las células circulantes que se diferencian a macrófagos en los tejidos.",
+     "preguntas": [
+      "2019-218",
+      "2021-168",
+      "2022-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una de las primeras respuestas innatas a la infección es que los macrófagos residentes producen citocinas que atraen neutrófilos al foco.",
+     "preguntas": [
+      "2017-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los macrófagos activados fagocitan y matan microbios, secretan TNF e IL-1 y, controlada la infección, eliminan el tejido muerto y fomentan la reparación.",
+     "preguntas": [
+      "2017-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta innata frente a bacterias extracelulares usa complemento, macrófagos activados por TLR e inflamación; la activación de células NK no forma parte de ella.",
+     "preguntas": [
+      "2011-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bacterias fagocitadas e intracelulares las combaten sobre todo los fagocitos; las células NK destacan frente a células infectadas por virus y células tumorales.",
+     "preguntas": [
+      "2025-194"
+     ],
+     "nota": "Discutible: las NK también ayudan frente a bacterias intracelulares, porque su IFN-γ activa al macrófago. En 2019-224 el FIR dio por buena una frase que les atribuía ese papel."
+    },
+    {
+     "texto": "Los eosinófilos son un 2-3 % de los leucocitos, se elevan en la alergia y liberan sustancias tóxicas para los parásitos, pero su capacidad fagocítica es inferior a la de los neutrófilos.",
+     "preguntas": [
+      "2017-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína C reactiva, reactante de fase aguda, se une a polisacáridos de numerosas bacterias y hongos y activa el complemento.",
+     "preguntas": [
+      "2026-204"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rasgos generales de la inmunidad innata",
+     "puntos": [
+      "Actúa en minutos u horas, está preformada y no necesita contacto previo con el microbio.",
+      "Sus receptores están codificados en la línea germinal: no se generan por recombinación génica, a diferencia del TCR y las inmunoglobulinas.",
+      "Reconoce patrones moleculares asociados a patógenos (PAMP) y señales de daño (DAMP).",
+      "No genera la memoria clonal específica que caracteriza a los linfocitos T y B."
+     ]
+    },
+    {
+     "titulo": "Receptores de reconocimiento de patrones",
+     "puntos": [
+      "TLR de superficie: TLR4 (LPS), TLR5 (flagelina), TLR2 con TLR1 o TLR6 (lipopéptidos y componentes de la pared).",
+      "TLR endosómicos: TLR3 (ARN bicatenario), TLR7 y TLR8 (ARN monocatenario), TLR9 (ADN con motivos CpG no metilados).",
+      "Los receptores tipo NOD son citosólicos; algunos forman el inflamasoma, que activa la caspasa-1 y libera IL-1β.",
+      "Trampa FIR: flagelina es TLR5 y LPS es TLR4; ambos aparecen juntos como opciones."
+     ]
+    },
+    {
+     "titulo": "Células fagocíticas",
+     "puntos": [
+      "Neutrófilos: leucocitos más abundantes en sangre, vida corta y primeros en llegar al foco.",
+      "Los neutrófilos liberan redes de cromatina llamadas trampas extracelulares (NET), que atrapan microbios.",
+      "Macrófagos: vida larga, residentes en tejidos (Kupffer en hígado, microglía en el sistema nervioso, alveolares en pulmón).",
+      "El estallido oxidativo de neutrófilos y macrófagos depende de la NADPH-oxidasa, que forma superóxido."
+     ]
+    },
+    {
+     "titulo": "Respuesta inflamatoria aguda",
+     "puntos": [
+      "TNF e IL-1 activan el endotelio para que exprese selectinas y ligandos de integrinas.",
+      "La quimiocina CXCL8 (IL-8) atrae neutrófilos.",
+      "La IL-6 es el principal estímulo hepático para sintetizar reactantes de fase aguda.",
+      "La proteína C reactiva se une a la fosfocolina de la superficie microbiana y activa el complemento por la vía clásica a través de C1q."
+     ]
+    },
+    {
+     "titulo": "Defensa antiviral innata",
+     "puntos": [
+      "Los interferones de tipo I (IFN-α e IFN-β) inducen un estado antiviral en las células vecinas.",
+      "También aumentan la expresión de MHC de clase I y activan las células NK.",
+      "Las células dendríticas plasmocitoides son grandes productoras de interferón de tipo I."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué reconoce el TLR4?",
+     "r": "El lipopolisacárido (LPS) de las bacterias gramnegativas."
+    },
+    {
+     "p": "¿Sobre qué TLR actúa el imiquimod?",
+     "r": "Sobre TLR7 y TLR8."
+    },
+    {
+     "p": "¿Qué célula sanguínea da lugar a los macrófagos tisulares?",
+     "r": "El monocito."
+    },
+    {
+     "p": "¿Inducen fagocitosis los TLR?",
+     "r": "No; inducen señalización y citocinas."
+    },
+    {
+     "p": "¿A quién atraen primero las citocinas del macrófago residente?",
+     "r": "A los neutrófilos."
+    },
+    {
+     "p": "¿Fagocitan más los eosinófilos que los neutrófilos?",
+     "r": "No, fagocitan menos."
+    },
+    {
+     "p": "¿Qué hace la proteína C reactiva al unirse a polisacáridos microbianos?",
+     "r": "Activa el complemento."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-02",
+   "nombre": "Células NK, citotoxicidad y apoptosis",
+   "resumen": "Cómo eligen sus dianas las células NK y cómo matan ellas y los linfocitos T citotóxicos. El FIR insiste en la pérdida de MHC de clase I y en la función de perforina y granzimas.",
+   "hechos": [
+    {
+     "texto": "La pérdida de moléculas de histocompatibilidad de clase I hace a una célula susceptible a la lisis por linfocitos NK.",
+     "preguntas": [
+      "2009-066",
+      "2012-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de las células NK depende del balance entre las señales de sus receptores activadores e inhibidores.",
+     "preguntas": [
+      "2024-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína MIC-A, inducida por el estrés celular, es reconocida por el receptor activador NKG2D.",
+     "preguntas": [
+      "2015-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las perforinas están en los gránulos de las células NK e intervienen en la apoptosis de la célula diana.",
+     "preguntas": [
+      "2018-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La granzima B es una proteasa de las células T citotóxicas que activa una vía de apoptosis en la célula diana.",
+     "preguntas": [
+      "2010-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La familia de proteínas Bcl-2 está relacionada con la regulación de la apoptosis.",
+     "preguntas": [
+      "2010-246"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué son las células NK",
+     "puntos": [
+      "Linfocitos de la inmunidad innata: no tienen TCR ni BCR y no reordenan sus genes de receptor.",
+      "En humanos su fenotipo es CD3 negativo y CD56 positivo; muchas expresan además CD16.",
+      "Tienen gránulos citotóxicos preformados, por lo que matan sin sensibilización previa.",
+      "Actúan frente a células tumorales y células infectadas por virus."
+     ]
+    },
+    {
+     "titulo": "Reconocimiento de la diana",
+     "puntos": [
+      "Hipótesis de lo propio perdido: el MHC de clase I de la célula sana inhibe a la NK; si falta, la inhibición desaparece.",
+      "Los receptores KIR inhibidores reconocen moléculas HLA de clase I.",
+      "CD94/NKG2A reconoce HLA-E y también es inhibidor.",
+      "NKG2D es activador y reconoce ligandos de estrés como MIC-A y MIC-B.",
+      "Trampa FIR: la célula sin MHC de clase I escapa del linfocito T CD8+, pero queda expuesta a la NK."
+     ]
+    },
+    {
+     "titulo": "Mecanismos de muerte",
+     "puntos": [
+      "La perforina forma poros que permiten la entrada de las granzimas en la célula diana.",
+      "La granzima B activa caspasas, y la célula muere por apoptosis.",
+      "Segunda vía: el ligando de Fas (FasL) se une a Fas (CD95) y activa la caspasa-8.",
+      "Citotoxicidad celular dependiente de anticuerpos (ADCC): la NK se une por CD16 (FcγRIIIA) a la IgG que recubre la diana."
+     ]
+    },
+    {
+     "titulo": "Regulación de la apoptosis",
+     "puntos": [
+      "Bcl-2 y Bcl-xL son antiapoptóticas; Bax y Bak son proapoptóticas.",
+      "Bax y Bak permeabilizan la membrana externa mitocondrial y sale el citocromo c.",
+      "El citocromo c forma el apoptosoma y activa la caspasa-9, que activa las caspasas efectoras.",
+      "La apoptosis no provoca inflamación, a diferencia de la necrosis."
+     ]
+    },
+    {
+     "titulo": "Citocinas y células NK",
+     "puntos": [
+      "La IL-12, la IL-15 y los interferones de tipo I activan las células NK.",
+      "Las NK activadas producen IFN-γ, que activa al macrófago.",
+      "Trampa FIR: las NK producen IFN-γ (tipo II); no son la fuente principal de los interferones de tipo I."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pérdida hace vulnerable a una célula frente a las NK?",
+     "r": "La del MHC de clase I."
+    },
+    {
+     "p": "¿Qué receptor reconoce MIC-A?",
+     "r": "NKG2D."
+    },
+    {
+     "p": "¿Dónde se almacenan las perforinas?",
+     "r": "En los gránulos de las células citotóxicas, como las NK."
+    },
+    {
+     "p": "¿Qué hace la granzima B?",
+     "r": "Activa una vía de apoptosis en la célula diana."
+    },
+    {
+     "p": "¿Con qué proceso se relaciona la familia Bcl-2?",
+     "r": "Con la apoptosis."
+    },
+    {
+     "p": "¿De qué depende que una NK se active?",
+     "r": "Del balance entre receptores activadores e inhibidores."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-03",
+   "nombre": "Sistema del complemento y opsonización",
+   "resumen": "Vías de activación, funciones, regulación y déficits del complemento. El FIR pregunta qué activa cada vía, qué fragmentos son anafilotoxinas y qué infecciones aparecen cuando falta un componente.",
+   "hechos": [
+    {
+     "texto": "El complemento se activa por tres vías: clásica, alternativa y de las lectinas.",
+     "preguntas": [
+      "2015-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía clásica se pone en marcha tras la unión de los anticuerpos a sus antígenos específicos.",
+     "preguntas": [
+      "2016-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía clásica la inician IgM, IgG o la proteína C reactiva unidas a la bacteria; la IgA no la activa.",
+     "preguntas": [
+      "2022-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vía de las lectinas, la lectina de unión a manosa (MBL) se une a la superficie del patógeno y permite activar MASP1 y MASP2.",
+     "preguntas": [
+      "2019-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía de las lectinas solo se diferencia de la clásica en las fases iniciales.",
+     "preguntas": [
+      "2024-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin C4 no puede formarse la C3 convertasa de la vía de las lectinas (ni la de la clásica); la vía alternativa sigue funcionando y permite generar anafilotoxinas y MAC.",
+     "preguntas": [
+      "2023-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C5a es una anafilotoxina y participa en la inflamación.",
+     "preguntas": [
+      "2009-067",
+      "2010-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La opsonización es la fijación de proteínas del complemento o anticuerpos a la superficie de antígenos particulados para facilitar su fagocitosis.",
+     "preguntas": [
+      "2021-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de C6, C7, C8 o C9 predispone a infecciones diseminadas por Neisseria.",
+     "preguntas": [
+      "2020-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El angioedema hereditario se debe a la deficiencia congénita del inhibidor de C1 (C1-INH).",
+     "preguntas": [
+      "2012-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tres vías y un punto común",
+     "puntos": [
+      "Clásica: C1 (C1q, C1r y C1s) reconoce el complejo antígeno-anticuerpo y corta C4 y C2.",
+      "Lectinas: MBL y ficolinas reconocen azúcares microbianos; las MASP cortan C4 y C2.",
+      "Alternativa: hidrólisis espontánea de C3 y factores B, D y properdina; no necesita anticuerpos.",
+      "C3 convertasa clásica y de las lectinas: C4b2a. C3 convertasa alternativa: C3bBb.",
+      "Las tres convergen en la rotura de C3."
+     ]
+    },
+    {
+     "titulo": "Funciones de los fragmentos",
+     "puntos": [
+      "C3b: opsonina que reconoce el receptor CR1 del fagocito.",
+      "C3a y C5a: anafilotoxinas; C5a es la más potente y además atrae neutrófilos.",
+      "C5b-C9: complejo de ataque a la membrana (MAC), que abre poros en la membrana.",
+      "Trampa FIR: el fragmento «b» de C3 opsoniza; el fragmento «a» inflama."
+     ]
+    },
+    {
+     "titulo": "Anticuerpos y vía clásica",
+     "puntos": [
+      "La IgM pentamérica unida al antígeno es la activadora más eficaz.",
+      "C1q se une a la región Fc del anticuerpo, no a la Fab.",
+      "Entre las IgG, IgG3 e IgG1 activan bien; IgG4 no activa la vía clásica."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "C1-INH inactiva C1r, C1s y las MASP, y también la calicreína y el factor XII.",
+      "El factor I degrada C3b y C4b con cofactores como el factor H o la C4bBP.",
+      "DAF (CD55) acelera la disociación de las convertasas; CD59 impide que se complete el MAC.",
+      "El déficit adquirido del anclaje GPI de CD55 y CD59 causa la hemoglobinuria paroxística nocturna."
+     ]
+    },
+    {
+     "titulo": "Déficits",
+     "puntos": [
+      "C1, C4 y C2: enfermedad por inmunocomplejos parecida al lupus.",
+      "C3: infecciones piógenas graves de repetición.",
+      "C5 a C9: infecciones por Neisseria.",
+      "En el angioedema hereditario el edema se debe a la bradicinina; por eso no responde bien a antihistamínicos ni a adrenalina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El garadacimab, anticuerpo contra el factor XII activado, está autorizado en la UE para la prevención habitual de los ataques de angioedema hereditario desde los 12 años.",
+     "fuente": "EMA 2025 · Andembry, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/andembry",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas vías activan el complemento?",
+     "r": "Tres: clásica, alternativa y de las lectinas."
+    },
+    {
+     "p": "¿Qué vía activan los complejos antígeno-anticuerpo?",
+     "r": "La clásica."
+    },
+    {
+     "p": "¿Qué inmunoglobulina no activa la vía clásica: IgM, IgG o IgA?",
+     "r": "La IgA."
+    },
+    {
+     "p": "¿Qué proteasas activa la MBL?",
+     "r": "MASP1 y MASP2."
+    },
+    {
+     "p": "Nombra una anafilotoxina.",
+     "r": "C5a."
+    },
+    {
+     "p": "¿Qué germen aprovecha el déficit de C6-C9?",
+     "r": "Neisseria."
+    },
+    {
+     "p": "¿Qué falta en el angioedema hereditario?",
+     "r": "El inhibidor de C1."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-04",
+   "nombre": "MHC, CD1 y presentación de antígenos",
+   "resumen": "Estructura de las moléculas que presentan antígenos y rutas de procesamiento. Lo más preguntado: la beta-2 microglobulina, la hendidura del MHC de clase I y la vía endosómica de la clase II.",
+   "hechos": [
+    {
+     "texto": "La beta-2 microglobulina es un componente del MHC de clase I.",
+     "preguntas": [
+      "2011-245",
+      "2012-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MHC de clase I aloja el péptido que ve el linfocito T CD8+ en la hendidura entre los dominios alfa-1 y alfa-2 de su cadena alfa.",
+     "preguntas": [
+      "2012-256",
+      "2016-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vía del MHC de clase II el antígeno se internaliza, se procesa y se une a la molécula MHC-II en los endosomas.",
+     "preguntas": [
+      "2011-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antígenos exógenos se procesan en compartimentos endosómicos con pH bajo.",
+     "preguntas": [
+      "2021-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la presentación por la vía endocítica intervienen CLIP, HLA-DM y moléculas de clase II como HLA-DQ.",
+     "preguntas": [
+      "2022-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CD1 es una molécula similar a las MHC de clase I.",
+     "preguntas": [
+      "2011-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las moléculas CD1 se expresan en algunos timocitos, células dendríticas, monocitos y macrófagos.",
+     "preguntas": [
+      "2015-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los superantígenos son proteínas bacterianas o virales que se unen, sin ser procesadas, al MHC de clase II y al dominio variable de la cadena beta del TCR, y activan células T.",
+     "preguntas": [
+      "2016-219"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "MHC de clase I",
+     "puntos": [
+      "Loci clásicos humanos: HLA-A, HLA-B y HLA-C.",
+      "Cadena alfa polimórfica con tres dominios, unida a la beta-2 microglobulina, que no es polimórfica.",
+      "Se expresa en casi todas las células nucleadas; falta en los hematíes.",
+      "Presenta péptidos de unos 8-10 aminoácidos a linfocitos T CD8+."
+     ]
+    },
+    {
+     "titulo": "MHC de clase II",
+     "puntos": [
+      "Loci clásicos: HLA-DP, HLA-DQ y HLA-DR.",
+      "Dos cadenas, alfa y beta; la hendidura la forman los dominios alfa-1 y beta-1.",
+      "Se expresa en células presentadoras profesionales: dendríticas, macrófagos y linfocitos B, y también en el epitelio tímico.",
+      "Presenta péptidos más largos a linfocitos T CD4+."
+     ]
+    },
+    {
+     "titulo": "Vía endógena o citosólica",
+     "puntos": [
+      "El proteasoma corta la proteína citosólica en péptidos.",
+      "El transportador TAP los introduce en el retículo endoplásmico.",
+      "Tapasina, calreticulina y ERp57 ayudan a cargar el péptido en la clase I.",
+      "Trampa FIR: TAP y tapasina son de la clase I; cadena invariante, CLIP y HLA-DM, de la clase II."
+     ]
+    },
+    {
+     "titulo": "Vía exógena o endocítica",
+     "puntos": [
+      "La cadena invariante tapa la hendidura de la clase II en el retículo endoplásmico y la dirige a los endosomas.",
+      "Allí se degrada y queda el fragmento CLIP.",
+      "HLA-DM retira CLIP y facilita la entrada del péptido.",
+      "Presentación cruzada: un antígeno exógeno se presenta en clase I a linfocitos T CD8+; la hacen sobre todo células dendríticas."
+     ]
+    },
+    {
+     "titulo": "Presentación no convencional y superantígenos",
+     "puntos": [
+      "CD1 presenta lípidos y glucolípidos, también asociada a beta-2 microglobulina.",
+      "CD1d presenta a las células NKT.",
+      "Los superantígenos activan muchos clones de T a la vez y provocan una liberación masiva de citocinas.",
+      "Ejemplo: la toxina del síndrome de choque tóxico de Staphylococcus aureus."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué molécula forma parte la beta-2 microglobulina?",
+     "r": "Del MHC de clase I."
+    },
+    {
+     "p": "¿Dónde se aloja el péptido en el MHC de clase I?",
+     "r": "Entre los dominios alfa-1 y alfa-2."
+    },
+    {
+     "p": "¿Dónde se cargan los péptidos en el MHC de clase II?",
+     "r": "En los endosomas."
+    },
+    {
+     "p": "¿Cómo es el pH donde se procesan los antígenos exógenos?",
+     "r": "Bajo (ácido)."
+    },
+    {
+     "p": "¿A qué se parece CD1?",
+     "r": "A las moléculas MHC de clase I."
+    },
+    {
+     "p": "¿A qué dos moléculas se une un superantígeno?",
+     "r": "Al MHC de clase II y a la cadena beta variable del TCR."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-05",
+   "nombre": "Células dendríticas, órganos linfoides y migración",
+   "resumen": "Dónde y cómo se encuentran el antígeno y el linfocito, y qué moléculas guían a las células. El FIR repite el lugar de activación del linfocito T, el papel de la L-selectina y las quimiocinas del ganglio.",
+   "hechos": [
+    {
+     "texto": "La activación de los linfocitos T específicos de antígeno ocurre en los ganglios linfáticos por contacto con células dendríticas.",
+     "preguntas": [
+      "2019-217",
+      "2020-169",
+      "2021-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células dendríticas llevan los antígenos desde el foco de infección al ganglio para presentarlos a los linfocitos T.",
+     "preguntas": [
+      "2022-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ganglio, las células dendríticas maduras se sitúan en el paracórtex e interaccionan con linfocitos T CD4+ y CD8+.",
+     "preguntas": [
+      "2019-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al madurar, la célula dendrítica reduce su capacidad endocítica.",
+     "preguntas": [
+      "2015-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células dendríticas foliculares fijan inmunocomplejos y mantienen el antígeno en forma nativa para los linfocitos B.",
+     "preguntas": [
+      "2018-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células M captan y transportan antígenos en el tejido linfoide asociado a mucosas, como el intestinal.",
+     "preguntas": [
+      "2013-219",
+      "2018-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La L-selectina distingue a los linfocitos T vírgenes de los T efectores activados.",
+     "preguntas": [
+      "2013-232",
+      "2014-235"
+     ],
+     "nota": "No es exclusiva de los vírgenes: los linfocitos T de memoria central también la expresan."
+    },
+    {
+     "texto": "La L-selectina facilita la unión de los linfocitos T al endotelio y participa en su extravasación.",
+     "preguntas": [
+      "2016-224",
+      "2018-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos T vírgenes usan CCR7 y L-selectina para entrar en el ganglio linfático.",
+     "preguntas": [
+      "2014-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CCR7 dirige a los linfocitos T vírgenes al paracórtex del ganglio; CCR5 no cumple esa función.",
+     "preguntas": [
+      "2020-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El receptor CXCR5 guía a los linfocitos B hacia los folículos, atraídos por CXCL13; CXCL5 no hace esa función.",
+     "preguntas": [
+      "2024-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido retinoico que reciben los linfocitos activados en las placas de Peyer les da un fenotipo de alojamiento intestinal.",
+     "preguntas": [
+      "2026-194"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órganos linfoides",
+     "puntos": [
+      "Primarios: médula ósea (maduración de B) y timo (maduración de T).",
+      "Secundarios: ganglios, bazo y tejido linfoide de mucosas; en ellos se inicia la respuesta adaptativa.",
+      "Ganglio: folículos con linfocitos B en la corteza, linfocitos T en el paracórtex y células plasmáticas en la médula.",
+      "El bazo filtra antígenos de la sangre; el ganglio, los de la linfa."
+     ]
+    },
+    {
+     "titulo": "Vida de la célula dendrítica",
+     "puntos": [
+      "Inmadura en tejidos: mucha endocitosis y poca capacidad de activar linfocitos.",
+      "El contacto con el microbio la madura: suben CCR7, MHC y moléculas coestimuladoras CD80 y CD86.",
+      "CCR7 la guía por la linfa hasta el paracórtex.",
+      "Las células de Langerhans son las dendríticas de la epidermis."
+     ]
+    },
+    {
+     "titulo": "Dendrítica no es lo mismo que dendrítica folicular",
+     "puntos": [
+      "La dendrítica clásica procesa el antígeno y presenta péptidos a linfocitos T.",
+      "La folicular está en el folículo y no presenta péptidos en MHC-II a los T: muestra antígeno nativo a los B.",
+      "Retiene los inmunocomplejos mediante receptores de Fc y de complemento.",
+      "Trampa FIR: si la opción dice «linfocitos T», no es la folicular."
+     ]
+    },
+    {
+     "titulo": "Extravasación de leucocitos",
+     "puntos": [
+      "Rodamiento: selectinas (L en leucocitos, E y P en endotelio) que se unen a azúcares.",
+      "Activación: quimiocinas que activan las integrinas.",
+      "Adhesión firme: LFA-1 con ICAM-1 y VLA-4 con VCAM-1.",
+      "Los linfocitos vírgenes entran en el ganglio por las vénulas de endotelio alto."
+     ]
+    },
+    {
+     "titulo": "Quimiocinas y destino",
+     "puntos": [
+      "CCR7 con CCL19 y CCL21: zona T del ganglio.",
+      "CXCR5 con CXCL13: folículo; lo usan linfocitos B y T foliculares colaboradores.",
+      "CXCL8: atrae neutrófilos.",
+      "CCR9 e integrina α4β7: intestino, inducidos por el ácido retinoico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se activan los linfocitos T vírgenes?",
+     "r": "En los ganglios linfáticos, con células dendríticas."
+    },
+    {
+     "p": "¿En qué zona del ganglio están las dendríticas maduras?",
+     "r": "En el paracórtex."
+    },
+    {
+     "p": "¿Qué pierde la célula dendrítica al madurar?",
+     "r": "Capacidad endocítica."
+    },
+    {
+     "p": "¿Qué hacen las células dendríticas foliculares?",
+     "r": "Retienen antígeno nativo para los linfocitos B."
+    },
+    {
+     "p": "¿Qué par usa el T virgen para entrar en el ganglio?",
+     "r": "CCR7 y L-selectina."
+    },
+    {
+     "p": "¿Qué señal da alojamiento intestinal en las placas de Peyer?",
+     "r": "El ácido retinoico."
+    },
+    {
+     "p": "¿Qué quimiocina atrae células al folículo?",
+     "r": "CXCL13, mediante CXCR5."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-06",
+   "nombre": "Timo, receptor de antígeno del linfocito T y recombinación",
+   "resumen": "Maduración tímica de los linfocitos T, estructura del TCR con CD3 y generación de su diversidad. Se repiten la selección positiva y negativa, qué reconoce un TCR y qué ocurre si falta CD3.",
+   "hechos": [
+    {
+     "texto": "El timo es el órgano donde maduran los linfocitos T.",
+     "preguntas": [
+      "2019-219",
+      "2022-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La selección tímica elimina los linfocitos T cuyo TCR se une a moléculas propias y selecciona los que reconocen el MHC propio.",
+     "preguntas": [
+      "2019-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La selección negativa de los timocitos produce tolerancia a los antígenos propios.",
+     "preguntas": [
+      "2012-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TCR reconoce un péptido antigénico asociado a una molécula presentadora.",
+     "preguntas": [
+      "2020-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cadenas CD3 participan en la transducción de la señal de activación del linfocito T; no reconocen el antígeno.",
+     "preguntas": [
+      "2010-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afinidad del TCR por el complejo péptido-MHC no basta para activar un linfocito T virgen: hacen falta interacciones accesorias con la célula presentadora.",
+     "preguntas": [
+      "2024-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los segmentos génicos V, D y J están relacionados con la expresión de los receptores de los linfocitos T y B.",
+     "preguntas": [
+      "2013-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TCR no sufre hipermutación somática, a diferencia de las inmunoglobulinas.",
+     "preguntas": [
+      "2020-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desoxinucleotidil transferasa terminal (TdT) añade nucleótidos N al azar durante la recombinación somática.",
+     "preguntas": [
+      "2026-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células NKT con TCR alfa/beta reconocen lípidos presentados por CD1.",
+     "preguntas": [
+      "2021-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin expresión de CD3 se afecta la respuesta de los linfocitos T frente a virus y bacterias intracelulares.",
+     "preguntas": [
+      "2026-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un individuo sin CD3ε solo puede montar la respuesta innata y la humoral T-independiente.",
+     "preguntas": [
+      "2017-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Maduración en el timo",
+     "puntos": [
+      "Los precursores llegan de la médula ósea como dobles negativos (CD4− CD8−).",
+      "Pasan a dobles positivos (CD4+ CD8+) en la corteza y acaban como simples positivos en la médula.",
+      "Selección positiva: en la corteza, sobre el epitelio tímico; asegura la restricción por el MHC propio.",
+      "Selección negativa: sobre todo en la médula; elimina por apoptosis los que reconocen lo propio con mucha afinidad.",
+      "El gen AIRE permite expresar en el timo proteínas propias de otros tejidos."
+     ]
+    },
+    {
+     "titulo": "Estructura del receptor",
+     "puntos": [
+      "Heterodímero alfa/beta (mayoritario) o gamma/delta, siempre acompañado de CD3.",
+      "CD3 (γ, δ, ε) y la cadena zeta llevan motivos ITAM, que se fosforilan.",
+      "La cinasa Lck, unida a CD4 o CD8, inicia la fosforilación; después actúa ZAP-70.",
+      "CD4 se une al MHC de clase II y CD8 al de clase I, en regiones no polimórficas."
+     ]
+    },
+    {
+     "titulo": "Recombinación somática",
+     "puntos": [
+      "Cadena beta del TCR: segmentos V, D y J. Cadena alfa: segmentos V y J.",
+      "RAG1 y RAG2 cortan el ADN; Artemisa abre las horquillas; la TdT añade nucleótidos N.",
+      "CDR3, donde se unen los segmentos, es la región más variable y contacta con el péptido.",
+      "Exclusión alélica: el reordenamiento correcto de un alelo bloquea el del otro."
+     ]
+    },
+    {
+     "titulo": "TCR frente a BCR",
+     "puntos": [
+      "El BCR reconoce antígeno en forma nativa; el TCR necesita que se lo presenten.",
+      "El BCR se secreta como anticuerpo; el TCR no se secreta.",
+      "Solo el BCR tiene hipermutación somática y cambio de isotipo.",
+      "Trampa FIR: ambos comparten la recombinación V(D)J, pero no la hipermutación."
+     ]
+    },
+    {
+     "titulo": "Otras poblaciones T",
+     "puntos": [
+      "Los linfocitos T gamma/delta no dependen de la presentación clásica por MHC y abundan en epitelios.",
+      "Las NKT invariantes responden rápido y producen muchas citocinas.",
+      "Las células MAIT reconocen metabolitos de la vitamina B2 presentados por MR1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Función principal del timo?",
+     "r": "La maduración de los linfocitos T."
+    },
+    {
+     "p": "¿Qué consigue la selección negativa?",
+     "r": "Tolerancia a los antígenos propios."
+    },
+    {
+     "p": "¿Qué reconoce un TCR?",
+     "r": "Un péptido unido a una molécula presentadora."
+    },
+    {
+     "p": "¿Para qué sirve CD3?",
+     "r": "Para transmitir la señal de activación."
+    },
+    {
+     "p": "¿Qué enzima añade nucleótidos N?",
+     "r": "La TdT."
+    },
+    {
+     "p": "¿Hay hipermutación somática en el TCR?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué respuesta conserva un paciente sin CD3ε?",
+     "r": "La innata y la humoral T-independiente."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-07",
+   "nombre": "Activación del linfocito T, coestimulación y memoria",
+   "resumen": "Señales que activan o frenan al linfocito T y características de la memoria inmunológica. CD28, CTLA-4 y la quiescencia de las células de memoria son las preguntas repetidas.",
+   "hechos": [
+    {
+     "texto": "Los linfocitos T dan respuestas clonales; macrófagos, neutrófilos, células dendríticas y NK, no.",
+     "preguntas": [
+      "2009-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CD28 aporta la segunda señal, o señal coestimuladora, en la activación de los linfocitos T.",
+     "preguntas": [
+      "2023-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "B7-1 (CD80) es una molécula con actividad coestimuladora.",
+     "preguntas": [
+      "2016-222"
+     ],
+     "nota": "B7-1 se expresa sobre todo en la célula presentadora; el receptor coestimulador del linfocito T es CD28."
+    },
+    {
+     "texto": "CTLA-4 está relacionado con un proceso de inhibición de las células T.",
+     "preguntas": [
+      "2011-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unión de CTLA-4 a CD80/CD86 frena al linfocito T; la segunda señal de activación es CD28 con CD80/CD86.",
+     "preguntas": [
+      "2021-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células T de memoria son quiescentes y reaccionan con más intensidad cuando vuelven a exponerse al antígeno.",
+     "preguntas": [
+      "2019-220",
+      "2020-171",
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria inmunológica es una característica de la inmunidad adaptativa y reside en los linfocitos.",
+     "preguntas": [
+      "2025-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos T clásicamente llamados supresores se identifican porque reaccionan con el anticuerpo monoclonal anti-CD8; los colaboradores expresan CD4.",
+     "preguntas": [
+      "2021-053"
+     ],
+     "nota": "Terminología antigua: hoy la supresión se atribuye sobre todo a los linfocitos T reguladores CD4+ CD25+ FOXP3+."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las tres señales",
+     "puntos": [
+      "Primera: TCR con el complejo péptido-MHC, reforzada por CD4 o CD8.",
+      "Segunda: CD28 del linfocito con CD80 (B7-1) o CD86 (B7-2) de la célula presentadora.",
+      "Tercera: citocinas que dirigen la diferenciación.",
+      "Primera señal sin segunda: anergia, un estado de falta de respuesta."
+     ]
+    },
+    {
+     "titulo": "Tras la activación",
+     "puntos": [
+      "El linfocito T activado secreta IL-2 y expresa su receptor de alta afinidad, cuya cadena alfa es CD25.",
+      "La IL-2 promueve la proliferación de los linfocitos T.",
+      "El linfocito T activado expresa CD40L (CD154), que se une a CD40 del linfocito B, la dendrítica o el macrófago.",
+      "Ciclosporina y tacrolimus inhiben la calcineurina y reducen la síntesis de IL-2."
+     ]
+    },
+    {
+     "titulo": "Frenos o puntos de control",
+     "puntos": [
+      "CTLA-4 se une a CD80 y CD86 con más afinidad que CD28.",
+      "PD-1 se une a PD-L1 y PD-L2 y frena al linfocito T en los tejidos.",
+      "Ipilimumab bloquea CTLA-4; nivolumab y pembrolizumab bloquean PD-1.",
+      "Abatacept es CTLA-4 unido a Fc: impide la coestimulación y se usa en la artritis reumatoide.",
+      "Trampa FIR: CD28 y CTLA-4 comparten ligandos, pero tienen efectos opuestos."
+     ]
+    },
+    {
+     "titulo": "Memoria inmunológica",
+     "puntos": [
+      "Memoria central: expresa CCR7 y L-selectina y circula por los ganglios.",
+      "Memoria efectora: carece de CCR7 y patrulla los tejidos.",
+      "La respuesta secundaria es más rápida e intensa que la primaria.",
+      "Las células de memoria persisten sin antígeno gracias a citocinas como IL-7 e IL-15."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué molécula da la segunda señal al linfocito T?",
+     "r": "CD28."
+    },
+    {
+     "p": "¿Qué efecto tiene CTLA-4?",
+     "r": "Inhibe a la célula T."
+    },
+    {
+     "p": "¿Cuáles son los ligandos de CD28?",
+     "r": "CD80 (B7-1) y CD86 (B7-2)."
+    },
+    {
+     "p": "¿Cómo están las T de memoria en reposo?",
+     "r": "Quiescentes."
+    },
+    {
+     "p": "¿En qué células reside la memoria inmunológica?",
+     "r": "En los linfocitos."
+    },
+    {
+     "p": "¿Qué leucocitos dan respuestas clonales?",
+     "r": "Los linfocitos."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-08",
+   "nombre": "Subpoblaciones de linfocitos T y citocinas",
+   "resumen": "Perfiles Th1, Th2, Th17 y Treg: qué los induce, qué secretan y contra qué actúan. Es el bloque de citocinas más repetido del examen.",
+   "hechos": [
+    {
+     "texto": "La respuesta adaptativa CD4+ frente a bacterias intracelulares es de tipo Th1 y está inducida por IL-12 e IFN-γ.",
+     "preguntas": [
+      "2017-222",
+      "2020-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células dendríticas mieloides sintetizan IL-12.",
+     "preguntas": [
+      "2015-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El IFN-γ es la citocina de los linfocitos Th1; los Th2 no lo secretan.",
+     "preguntas": [
+      "2015-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos Th17 producen IL-17 e inducen una respuesta inflamatoria.",
+     "preguntas": [
+      "2020-170",
+      "2022-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La principal función efectora de los linfocitos Th17 es reclutar neutrófilos al lugar de la infección.",
+     "preguntas": [
+      "2013-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos Th17 abundan en las mucosas e inducen la producción de péptidos antimicrobianos.",
+     "preguntas": [
+      "2025-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos T reguladores (Treg) producen IL-10 y TGF-β e inducen una respuesta antiinflamatoria.",
+     "preguntas": [
+      "2019-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de crecimiento transformante beta (TGF-β) es una citocina con acción supresora.",
+     "preguntas": [
+      "2012-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta adaptativa eficaz frente a los hongos es fundamentalmente Th1 y Th17, no Th2.",
+     "preguntas": [
+      "2019-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta Th2 se asocia a los alérgenos, con liberación de histamina por los mastocitos.",
+     "preguntas": [
+      "2020-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Th1",
+     "puntos": [
+      "Inductores: IL-12 e IFN-γ. Factor de transcripción: T-bet.",
+      "Secreta IFN-γ, IL-2 y TNF.",
+      "Activa a los macrófagos para que destruyan los microbios fagocitados.",
+      "Diana típica: bacterias intracelulares como las micobacterias."
+     ]
+    },
+    {
+     "titulo": "Th2",
+     "puntos": [
+      "Inductor: IL-4. Factor de transcripción: GATA-3.",
+      "Secreta IL-4 (cambio a IgE), IL-5 (eosinófilos) e IL-13 (moco e hiperreactividad).",
+      "Diana típica: helmintos; responsable de la alergia.",
+      "Dupilumab bloquea el receptor compartido por IL-4 e IL-13."
+     ]
+    },
+    {
+     "titulo": "Th17",
+     "puntos": [
+      "Inductores: TGF-β con IL-6; la IL-23 los mantiene. Factor de transcripción: RORγt.",
+      "Secreta IL-17 e IL-22.",
+      "Diana típica: bacterias extracelulares y hongos.",
+      "Participa en la psoriasis: secukinumab bloquea la IL-17A."
+     ]
+    },
+    {
+     "titulo": "Treg y colaboradores foliculares",
+     "puntos": [
+      "Treg: CD4+ CD25+ con el factor de transcripción FOXP3.",
+      "La mutación de FOXP3 causa el síndrome IPEX, con autoinmunidad grave.",
+      "Tfh: expresan CXCR5, producen IL-21 y ayudan al linfocito B en el centro germinal.",
+      "Trampa FIR: el TGF-β solo favorece Treg; con IL-6 favorece Th17."
+     ]
+    },
+    {
+     "titulo": "Citocinas que conviene emparejar",
+     "puntos": [
+      "IL-2: proliferación de linfocitos T.",
+      "IL-10 y TGF-β: supresión.",
+      "IL-1, IL-6 y TNF: inflamación aguda y fiebre.",
+      "IL-12: respuesta Th1; la producen dendríticas y macrófagos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Nobel de Medicina de 2025 premió a Brunkow, Ramsdell y Sakaguchi por los descubrimientos sobre la tolerancia inmunitaria periférica: los linfocitos T reguladores y el gen FOXP3.",
+     "fuente": "Asamblea Nobel 2025 · Nota de prensa",
+     "url": "https://nobelprize.org/prizes/medicine/2025/press-release",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué citocinas inducen la respuesta Th1?",
+     "r": "IL-12 e IFN-γ."
+    },
+    {
+     "p": "¿A qué células recluta la respuesta Th17?",
+     "r": "A los neutrófilos."
+    },
+    {
+     "p": "¿Qué secretan los Treg?",
+     "r": "IL-10 y TGF-β."
+    },
+    {
+     "p": "¿Qué células mieloides producen IL-12?",
+     "r": "Las células dendríticas mieloides."
+    },
+    {
+     "p": "¿Secretan IFN-γ los Th2?",
+     "r": "No, es propio de los Th1."
+    },
+    {
+     "p": "¿Qué perfiles T protegen frente a los hongos?",
+     "r": "Th1 y Th17."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-09",
+   "nombre": "Linfocito B, centro germinal y maduración de la afinidad",
+   "resumen": "Del linfocito B virgen a la célula plasmática: receptor, fases de maduración y reacción del centro germinal. La hipermutación somática y su relación con la afinidad es lo más preguntado.",
+   "hechos": [
+    {
+     "texto": "CD19 es un antígeno que se expresa en los linfocitos B.",
+     "preguntas": [
+      "2020-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El receptor de la célula B es una inmunoglobulina de membrana asociada a Ig-alfa e Ig-beta, que contienen motivos ITAM.",
+     "preguntas": [
+      "2016-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células B vírgenes maduras expresan a la vez IgM e IgD de membrana.",
+     "preguntas": [
+      "2014-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase antígeno-independiente de la maduración B ocurre en la médula ósea; la antígeno-dependiente, en los órganos linfoides secundarios.",
+     "preguntas": [
+      "2017-219",
+      "2024-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células plasmáticas proceden de la diferenciación de células B.",
+     "preguntas": [
+      "2011-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los ganglios linfáticos las células B se activan y se diferencian a células plasmáticas que secretan anticuerpos de alta afinidad.",
+     "preguntas": [
+      "2021-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para producir anticuerpos de alta afinidad, la célula B necesita el contacto directo con una célula T CD4+ colaboradora activada en el ganglio.",
+     "preguntas": [
+      "2023-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antígenos multivalentes microbianos pueden activar al linfocito B por el BCR y los receptores de patrones, sin ayuda del linfocito T.",
+     "preguntas": [
+      "2021-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el centro germinal hay expansión clonal, cambio de isotipo, hipermutación somática y diferenciación.",
+     "preguntas": [
+      "2023-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La maduración de la afinidad ocurre en linfocitos B maduros, en respuesta a antígenos proteicos T-dependientes, y requiere el centro germinal.",
+     "preguntas": [
+      "2010-244",
+      "2011-249",
+      "2020-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipermutación somática genera linfocitos B con receptores de distinta afinidad por un mismo antígeno y es responsable de la maduración de la afinidad.",
+     "preguntas": [
+      "2012-064",
+      "2018-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la hipermutación, las células dendríticas foliculares participan en la selección positiva de los linfocitos B con mayor afinidad.",
+     "preguntas": [
+      "2026-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Desarrollo en la médula ósea",
+     "puntos": [
+      "Orden: pro-B, pre-B (con receptor pre-B), B inmaduro (IgM) y B maduro (IgM e IgD).",
+      "Primero se reordena la cadena pesada (V, D y J) y después la ligera (V y J).",
+      "La tirosina cinasa de Bruton (BTK) es necesaria para pasar de la fase pre-B.",
+      "Tolerancia central: edición del receptor o eliminación de los clones autorreactivos."
+     ]
+    },
+    {
+     "titulo": "Marcadores",
+     "puntos": [
+      "CD19 y CD20 son marcadores de linfocito B.",
+      "La célula plasmática pierde CD20 y expresa CD38 y CD138.",
+      "CD21 es el receptor de complemento CR2 y también el receptor del virus de Epstein-Barr.",
+      "Rituximab se une a CD20; por eso no elimina las células plasmáticas."
+     ]
+    },
+    {
+     "titulo": "Respuesta T-dependiente",
+     "puntos": [
+      "La célula B capta el antígeno con su BCR, lo procesa y lo presenta en MHC de clase II al linfocito T CD4+.",
+      "CD40L del linfocito T con CD40 del B es la señal clave.",
+      "Produce anticuerpos de alta afinidad, cambio de isotipo y memoria.",
+      "Antígenos: proteínas."
+     ]
+    },
+    {
+     "titulo": "Respuesta T-independiente",
+     "puntos": [
+      "Antígenos: polisacáridos y otras estructuras repetitivas que entrecruzan muchos BCR.",
+      "Predomina la IgM, de baja afinidad y con escasa memoria.",
+      "Los niños menores de 2 años responden mal; por eso las vacunas de polisacáridos se conjugan con proteínas."
+     ]
+    },
+    {
+     "titulo": "Centro germinal",
+     "puntos": [
+      "Zona oscura: proliferación e hipermutación somática. Zona clara: selección.",
+      "La enzima AID (desaminasa inducida por activación) inicia la hipermutación y el cambio de isotipo.",
+      "Los clones con mejor afinidad compiten por el antígeno de la dendrítica folicular y por la ayuda del T folicular.",
+      "Trampa FIR: la recombinación V(D)J ocurre en la médula ósea, antes del antígeno; la hipermutación, después."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué marcador es propio del linfocito B: CD2, CD3 o CD19?",
+     "r": "CD19."
+    },
+    {
+     "p": "¿Qué moléculas señalizan junto al BCR?",
+     "r": "Ig-alfa e Ig-beta."
+    },
+    {
+     "p": "¿Qué inmunoglobulinas de membrana tiene la B virgen madura?",
+     "r": "IgM e IgD."
+    },
+    {
+     "p": "¿Dónde ocurre la fase antígeno-independiente?",
+     "r": "En la médula ósea."
+    },
+    {
+     "p": "¿Qué mecanismo explica la maduración de la afinidad?",
+     "r": "La hipermutación somática."
+    },
+    {
+     "p": "¿Qué célula T ayuda al B a producir alta afinidad?",
+     "r": "La CD4+ colaboradora."
+    },
+    {
+     "p": "¿Qué célula muestra el antígeno en la selección del centro germinal?",
+     "r": "La dendrítica folicular."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-10",
+   "nombre": "Inmunoglobulinas, anticuerpos terapéuticos y vacunas",
+   "resumen": "Estructura y función de los isotipos, uso de anticuerpos como fármacos o reactivos y componentes de las vacunas. Caen el cambio de isotipo, el adyuvante y las vacunas de polisacárido.",
+   "hechos": [
+    {
+     "texto": "El isotipo de un anticuerpo lo determinan las regiones constantes de las cadenas pesadas.",
+     "preguntas": [
+      "2011-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cambio de isotipo consiste en cambiar la región constante de la cadena pesada de las inmunoglobulinas en un linfocito B maduro.",
+     "preguntas": [
+      "2025-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IL-4 induce el cambio de isotipo a IgE.",
+     "preguntas": [
+      "2014-223"
+     ],
+     "nota": "Pregunta discutible: otra opción era TGF-β e IgA, pareja que también es correcta."
+    },
+    {
+     "texto": "La IgM es la primera inmunoglobulina que se produce en la respuesta primaria.",
+     "preguntas": [
+      "2018-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la macroglobulinemia de Waldenström se produce una cantidad elevada de IgM.",
+     "preguntas": [
+      "2012-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas del grupo sanguíneo A tienen aloanticuerpos naturales anti-B.",
+     "preguntas": [
+      "2009-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los anticuerpos quiméricos o humanizados de ratón y humano, la especificidad reside en la parte murina.",
+     "preguntas": [
+      "2010-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un anticuerpo unido a un fármaco aprovecha su especificidad para que la acción del fármaco se ejerza sobre las células a las que se une.",
+     "preguntas": [
+      "2023-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La citometría de flujo muestra cómo se distribuyen las células de una población según la cantidad de un antígeno de superficie.",
+     "preguntas": [
+      "2010-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adyuvante es un activador del sistema inmune que aumenta la eficacia de la vacuna.",
+     "preguntas": [
+      "2019-215",
+      "2021-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna frente a Haemophilus influenzae B contiene polisacárido capsular.",
+     "preguntas": [
+      "2020-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vacunas de DNA no contienen el antígeno, sino la información genética para que lo fabrique el vacunado.",
+     "preguntas": [
+      "2010-258"
+     ],
+     "nota": "Lo mismo vale para las vacunas de ARN mensajero, posteriores a la pregunta."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estructura",
+     "puntos": [
+      "Dos cadenas pesadas y dos ligeras (kappa o lambda) unidas por puentes disulfuro.",
+      "Fab: une el antígeno con las regiones variables. Fc: funciones efectoras.",
+      "Las regiones hipervariables (CDR) forman el sitio de unión; hay tres por cada cadena.",
+      "La papaína da dos Fab y un Fc; la pepsina, un F(ab')2."
+     ]
+    },
+    {
+     "titulo": "Isotipos",
+     "puntos": [
+      "IgG: la más abundante en suero; atraviesa la placenta y tiene vida media de unos 21 días (la IgG3, menos).",
+      "IgM: pentámero con cadena J y 10 sitios de unión.",
+      "IgA: dimérica en las secreciones; es la principal en las mucosas.",
+      "IgE: unida a mastocitos y basófilos; alergia y helmintos.",
+      "IgD: receptor de membrana del linfocito B virgen maduro."
+     ]
+    },
+    {
+     "titulo": "Cambio de isotipo",
+     "puntos": [
+      "Cambia la función del anticuerpo, no su especificidad: la región variable se conserva.",
+      "Necesita la enzima AID y la señal CD40-CD40L.",
+      "IL-4 favorece IgE; TGF-β favorece IgA; IFN-γ favorece subclases de IgG.",
+      "Trampa FIR: la adición aleatoria de nucleótidos es de la recombinación V(D)J, no del cambio de isotipo."
+     ]
+    },
+    {
+     "titulo": "Anticuerpos terapéuticos",
+     "puntos": [
+      "Sufijos clásicos: -omab (murino), -ximab (quimérico), -zumab (humanizado) y -umab (humano).",
+      "Quimérico: región variable murina entera. Humanizado: solo las CDR son murinas.",
+      "Conjugados anticuerpo-fármaco: anticuerpo, enlazador y citotóxico; ejemplo, trastuzumab emtansina.",
+      "Se administran por vía parenteral, porque por vía oral se degradarían."
+     ]
+    },
+    {
+     "titulo": "Vacunas",
+     "puntos": [
+      "Atenuadas: microbio vivo debilitado; en general contraindicadas en inmunodeprimidos y embarazadas.",
+      "Inactivadas, de subunidades, de toxoide (tétanos y difteria) y de ácidos nucleicos.",
+      "Polisacárido conjugado a proteína: convierte la respuesta en T-dependiente y protege a lactantes.",
+      "Adyuvantes: sales de aluminio (el clásico), MF59 y los sistemas AS."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La vacuna de ARN mensajero mResvia frente al virus respiratorio sincitial fue autorizada en la UE en agosto de 2024.",
+     "fuente": "EMA 2024 · mResvia, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mresvia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué determina el isotipo?",
+     "r": "La región constante de la cadena pesada."
+    },
+    {
+     "p": "¿Qué citocina induce IgE?",
+     "r": "La IL-4."
+    },
+    {
+     "p": "¿Qué inmunoglobulina aparece primero en la respuesta primaria?",
+     "r": "La IgM."
+    },
+    {
+     "p": "¿Qué inmunoglobulina aumenta en la enfermedad de Waldenström?",
+     "r": "La IgM."
+    },
+    {
+     "p": "¿Qué anticuerpos naturales tiene una persona del grupo A?",
+     "r": "Anti-B."
+    },
+    {
+     "p": "¿Para qué sirve un adyuvante?",
+     "r": "Para aumentar la eficacia de la vacuna."
+    },
+    {
+     "p": "¿Qué parte da la especificidad a un anticuerpo quimérico?",
+     "r": "La murina."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-11",
+   "nombre": "Hipersensibilidad y alergia",
+   "resumen": "Los cuatro tipos de hipersensibilidad, sus mediadores y sus ejemplos clínicos. El FIR pregunta casi siempre por la IgE en el tipo I y por la respuesta celular del tipo IV.",
+   "hechos": [
+    {
+     "texto": "La hipersensibilidad de tipo I o inmediata está mediada por IgE, que es la inmunoglobulina que hay que solicitar al laboratorio si se sospecha.",
+     "preguntas": [
+      "2013-224",
+      "2016-158",
+      "2017-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los basófilos, igual que los mastocitos, expresan el receptor de alta afinidad para la IgE.",
+     "preguntas": [
+      "2012-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción alérgica inmediata se dispara por la activación y desgranulación de los mastocitos a través de los receptores FcεRI.",
+     "preguntas": [
+      "2026-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los individuos atópicos responden al alérgeno con más IL-4, que induce el cambio de isotipo a IgE.",
+     "preguntas": [
+      "2021-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por helmintos y la respuesta a un alérgeno comparten un nivel elevado de IgE en suero.",
+     "preguntas": [
+      "2018-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipersensibilidad de tipo III se caracteriza por el depósito de inmunocomplejos.",
+     "preguntas": [
+      "2014-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipersensibilidad de tipo IV o retardada se debe a linfocitos Th1 y linfocitos T CD8+.",
+     "preguntas": [
+      "2016-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dermatitis por contacto, por ejemplo al níquel, es una hipersensibilidad de tipo IV.",
+     "preguntas": [
+      "2016-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Mantoux (reacción a la tuberculina) es una reacción de hipersensibilidad retardada.",
+     "preguntas": [
+      "2014-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de Gell y Coombs",
+     "puntos": [
+      "Tipo I: IgE y mastocitos; aparece en minutos.",
+      "Tipo II: IgG o IgM contra antígenos de células o de la matriz.",
+      "Tipo III: inmunocomplejos que se depositan y activan el complemento.",
+      "Tipo IV: linfocitos T; aparece a las 24-72 horas."
+     ]
+    },
+    {
+     "titulo": "Tipo I: fases",
+     "puntos": [
+      "Sensibilización: el alérgeno induce respuesta Th2, IL-4 e IgE, que se fija a los mastocitos.",
+      "Reexposición: el alérgeno entrecruza la IgE unida a FcεRI y el mastocito se desgranula.",
+      "Fase inmediata: histamina, triptasa, leucotrienos y prostaglandina D2.",
+      "Fase tardía, horas después: eosinófilos y células Th2.",
+      "La triptasa sérica ayuda a confirmar una anafilaxia."
+     ]
+    },
+    {
+     "titulo": "Tipos II y III: ejemplos",
+     "puntos": [
+      "Tipo II: reacción transfusional, enfermedad hemolítica del recién nacido y síndrome de Goodpasture.",
+      "Tipo II por anticuerpos contra receptores: Graves (estimulan) y miastenia grave (bloquean).",
+      "Tipo III: enfermedad del suero, reacción de Arthus y nefritis lúpica.",
+      "En el tipo III el complemento atrae neutrófilos, que dañan el tejido."
+     ]
+    },
+    {
+     "titulo": "Tipo IV: ejemplos",
+     "puntos": [
+      "Dermatitis de contacto: el hapteno (níquel) se une a proteínas propias.",
+      "Tuberculina: se lee a las 48-72 horas midiendo la induración, no el eritema.",
+      "Los granulomas son una forma crónica con macrófagos activados.",
+      "Trampa FIR: si no hay anticuerpos y tarda días, es tipo IV."
+     ]
+    },
+    {
+     "titulo": "Tratamiento con base inmunológica",
+     "puntos": [
+      "Anafilaxia: adrenalina intramuscular como primera elección.",
+      "Omalizumab se une a la IgE libre e impide que se fije a FcεRI.",
+      "Los antihistamínicos H1 alivian síntomas; no sustituyen a la adrenalina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Eurneffy, primer aerosol nasal de adrenalina para el tratamiento urgente de reacciones alérgicas, fue autorizado en la UE en agosto de 2024.",
+     "fuente": "EMA 2024 · Eurneffy, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eurneffy",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué inmunoglobulina media la hipersensibilidad de tipo I?",
+     "r": "La IgE."
+    },
+    {
+     "p": "¿Qué receptor dispara la desgranulación del mastocito?",
+     "r": "FcεRI."
+    },
+    {
+     "p": "¿Qué caracteriza el tipo III?",
+     "r": "El depósito de inmunocomplejos."
+    },
+    {
+     "p": "¿De qué tipo es la dermatitis por níquel?",
+     "r": "Tipo IV."
+    },
+    {
+     "p": "¿De qué tipo es la reacción de Mantoux?",
+     "r": "Retardada, tipo IV."
+    },
+    {
+     "p": "¿Qué citocina producen en exceso los atópicos?",
+     "r": "IL-4."
+    },
+    {
+     "p": "¿Qué comparten helmintosis y alergia?",
+     "r": "IgE sérica elevada."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-12",
+   "nombre": "Autoinmunidad",
+   "resumen": "Pérdida de tolerancia, autoanticuerpos y diferencia entre enfermedades sistémicas y de un solo órgano. El lupus y la enfermedad de Graves son los ejemplos preferidos.",
+   "hechos": [
+    {
+     "texto": "Reconocer antígenos propios no equivale a tener una enfermedad autoinmune: sirve para mantener la población de linfocitos y hacen falta más factores para romper la tolerancia.",
+     "preguntas": [
+      "2022-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lupus eritematoso sistémico se asocia a autoanticuerpos contra el DNA.",
+     "preguntas": [
+      "2009-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el lupus eritematoso sistémico son esperables niveles bajos de factores del complemento.",
+     "preguntas": [
+      "2023-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artritis reumatoide, el síndrome de Sjögren y el lupus eritematoso sistémico son enfermedades autoinmunes sistémicas.",
+     "preguntas": [
+      "2016-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Graves se debe a anticuerpos activadores del receptor de tirotropina (TSH).",
+     "preguntas": [
+      "2021-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes de tipo 1 es una enfermedad autoinmune.",
+     "preguntas": [
+      "2014-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El interferón beta se utiliza para tratar una enfermedad autoinmunitaria, la esclerosis múltiple.",
+     "preguntas": [
+      "2009-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Guillain-Barré, el pénfigo vulgar y la enfermedad de Graves están causados por anticuerpos; el síndrome de neurotoxicidad asociada a células efectoras (ICANS) no lo está.",
+     "preguntas": [
+      "2024-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tolerancia y su ruptura",
+     "puntos": [
+      "Tolerancia central: eliminación de clones autorreactivos en timo y médula ósea.",
+      "Tolerancia periférica: anergia, eliminación y supresión por linfocitos T reguladores.",
+      "Factores de riesgo: genes (sobre todo HLA), infecciones, hormonas y otros factores ambientales.",
+      "Mimetismo molecular: un antígeno microbiano parecido a uno propio, como en la fiebre reumática."
+     ]
+    },
+    {
+     "titulo": "Enfermedades de un órgano",
+     "puntos": [
+      "Graves: anticuerpos que estimulan el receptor de TSH; hipertiroidismo.",
+      "Hashimoto: anticuerpos contra la peroxidasa tiroidea; hipotiroidismo.",
+      "Miastenia grave: anticuerpos contra el receptor de acetilcolina.",
+      "Diabetes de tipo 1: linfocitos T destruyen las células beta; anticuerpos anti-GAD como marcador.",
+      "Pénfigo vulgar: anticuerpos contra desmogleínas, que mantienen unidos los queratinocitos."
+     ]
+    },
+    {
+     "titulo": "Enfermedades sistémicas",
+     "puntos": [
+      "Lupus: los anticuerpos antinucleares son sensibles; anti-DNA de doble cadena y anti-Sm son específicos.",
+      "Artritis reumatoide: factor reumatoide y anticuerpos antipéptido citrulinado.",
+      "Sjögren: anti-Ro (SSA) y anti-La (SSB), con ojos y boca secos.",
+      "Trampa FIR: los antipéptido citrulinado apuntan a artritis reumatoide, no a lupus."
+     ]
+    },
+    {
+     "titulo": "Lupus y complemento",
+     "puntos": [
+      "Los inmunocomplejos activan la vía clásica y consumen C3 y C4.",
+      "El complemento bajo con anti-DNA alto suele acompañar a la actividad, sobre todo renal.",
+      "Es una hipersensibilidad de tipo III.",
+      "El déficit hereditario de C1q o C4 predispone al lupus."
+     ]
+    },
+    {
+     "titulo": "Asociaciones HLA y tratamientos",
+     "puntos": [
+      "HLA-B27: espondilitis anquilosante. HLA-DQ2 y DQ8: enfermedad celíaca.",
+      "HLA-DR3 y DR4: diabetes de tipo 1. HLA-DR4: artritis reumatoide.",
+      "ICANS es una complicación de las células CAR-T causada por citocinas y activación celular, no por anticuerpos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Teizeild (teplizumab) está autorizado en la UE desde enero de 2026 para retrasar el paso al estadio 3 de la diabetes de tipo 1 en pacientes de 8 años o más en estadio 2.",
+     "fuente": "EMA 2026 · Teizeild, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Contra qué autoantígeno hay anticuerpos típicos en el lupus?",
+     "r": "Contra el DNA."
+    },
+    {
+     "p": "¿Cómo está el complemento en el lupus activo?",
+     "r": "Bajo."
+    },
+    {
+     "p": "¿Qué hacen los anticuerpos de la enfermedad de Graves?",
+     "r": "Activan el receptor de TSH."
+    },
+    {
+     "p": "¿Qué enfermedad autoinmune se trata con interferón beta?",
+     "r": "La esclerosis múltiple."
+    },
+    {
+     "p": "¿Causan anticuerpos el ICANS?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué tienen en común artritis reumatoide, Sjögren y lupus?",
+     "r": "Son autoinmunes sistémicas."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-13",
+   "nombre": "Trasplante, rechazo e injerto contra huésped",
+   "resumen": "Inmunología del trasplante: tipos de rechazo, prueba cruzada y enfermedad de injerto contra huésped. Es un tema corto y muy repetido.",
+   "hechos": [
+    {
+     "texto": "En el rechazo de injertos, las moléculas de histocompatibilidad actúan como verdaderos antígenos.",
+     "preguntas": [
+      "2009-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rechazo hiperagudo está mediado por anticuerpos preformados frente a antígenos vasculares del injerto; ocurre en minutos u horas y obstruye sus vasos con trombos.",
+     "preguntas": [
+      "2009-065",
+      "2017-217",
+      "2026-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba cruzada (crossmatch) detecta en el receptor anticuerpos contra los antígenos de histocompatibilidad del donante.",
+     "preguntas": [
+      "2017-218",
+      "2025-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de injerto contra huésped puede aparecer tras un trasplante de médula ósea.",
+     "preguntas": [
+      "2009-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de injerto contra huésped se inicia cuando los linfocitos T maduros del injerto reaccionan contra los antígenos del huésped.",
+     "preguntas": [
+      "2017-221",
+      "2020-167"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de injerto",
+     "puntos": [
+      "Autoinjerto: del propio individuo. Isoinjerto: entre gemelos idénticos.",
+      "Aloinjerto: entre individuos de la misma especie; es el habitual en clínica.",
+      "Xenoinjerto: entre especies distintas.",
+      "Los antígenos menores de histocompatibilidad también pueden causar rechazo aunque el HLA sea idéntico."
+     ]
+    },
+    {
+     "titulo": "Tipos de rechazo",
+     "puntos": [
+      "Hiperagudo: minutos u horas; anticuerpos ya presentes contra HLA o grupo ABO.",
+      "Agudo: días a meses; linfocitos T y también anticuerpos de nueva aparición.",
+      "Crónico: meses a años; fibrosis y estrechamiento de los vasos del injerto.",
+      "El agudo celular responde a corticoides; el hiperagudo no tiene tratamiento eficaz y se previene.",
+      "Trampa FIR: hiperagudo es igual a anticuerpos preformados, no a linfocitos T."
+     ]
+    },
+    {
+     "titulo": "Compatibilidad antes del trasplante",
+     "puntos": [
+      "Grupo ABO compatible.",
+      "Tipaje HLA: los loci más importantes en el riñón son A, B y DR.",
+      "Prueba cruzada: suero del receptor con linfocitos del donante; si es positiva, riesgo de rechazo hiperagudo.",
+      "Sensibilizan al receptor las transfusiones, los embarazos y los trasplantes previos."
+     ]
+    },
+    {
+     "titulo": "Reconocimiento alogénico",
+     "puntos": [
+      "Directo: los T del receptor reconocen el HLA intacto de las células presentadoras del donante.",
+      "Indirecto: las células presentadoras del receptor procesan el HLA del donante y presentan sus péptidos.",
+      "El directo domina en el rechazo agudo; el indirecto se relaciona con el crónico."
+     ]
+    },
+    {
+     "titulo": "Injerto contra huésped",
+     "puntos": [
+      "Requisitos: injerto con linfocitos T competentes, huésped inmunodeprimido y diferencias de histocompatibilidad.",
+      "Órganos típicos de la forma aguda: piel, hígado e intestino.",
+      "Profilaxis clásica: ciclosporina o tacrolimus con metotrexato.",
+      "Eliminar los T del injerto reduce la enfermedad, pero aumenta la recaída y el fallo del injerto."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en agosto de 2024 axatilimab, anticuerpo que bloquea el receptor CSF-1R de monocitos y macrófagos, para la enfermedad de injerto contra huésped crónica tras al menos dos líneas de tratamiento sistémico.",
+     "fuente": "FDA 2024 · Axatilimab en la enfermedad de injerto contra huésped crónica",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-axatilimab-csfr-chronic-graft-versus-host-disease",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué media el rechazo hiperagudo?",
+     "r": "Anticuerpos preformados del receptor."
+    },
+    {
+     "p": "¿Cuánto tarda el rechazo hiperagudo?",
+     "r": "Minutos u horas."
+    },
+    {
+     "p": "¿Qué busca la prueba cruzada?",
+     "r": "Anticuerpos del receptor contra el donante."
+    },
+    {
+     "p": "¿Tras qué trasplante es típica la enfermedad de injerto contra huésped?",
+     "r": "El de médula ósea."
+    },
+    {
+     "p": "¿Qué células la inician?",
+     "r": "Los linfocitos T maduros del injerto."
+    },
+    {
+     "p": "¿Qué moléculas son los antígenos principales del rechazo?",
+     "r": "Las de histocompatibilidad (HLA)."
+    }
+   ]
+  },
+  {
+   "id": "inmunologia-14",
+   "nombre": "Inmunodeficiencias primarias y secundarias",
+   "resumen": "Defectos de linfocitos, fagocitos y complemento, con el gen o la célula afectada y las infecciones típicas. La enfermedad granulomatosa crónica y el síndrome de DiGeorge caen una y otra vez.",
+   "hechos": [
+    {
+     "texto": "La enfermedad granulomatosa crónica se debe a un defecto de la NADPH-oxidasa de los fagocitos, que no forman superóxido ni otras especies reactivas de oxígeno.",
+     "preguntas": [
+      "2010-249",
+      "2018-217",
+      "2026-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad granulomatosa crónica es un déficit de la capacidad microbicida de los fagocitos.",
+     "preguntas": [
+      "2014-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de DiGeorge se debe a la aplasia o hipoplasia del timo por un desarrollo defectuoso.",
+     "preguntas": [
+      "2015-218",
+      "2018-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de DiGeorge cursa con inmunodeficiencia de células T.",
+     "preguntas": [
+      "2013-218",
+      "2025-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La deficiencia de adenosina desaminasa (ADA) causa una inmunodeficiencia severa combinada (SCID).",
+     "preguntas": [
+      "2012-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los síndromes de Chédiak-Higashi y de Job está alterada la quimiotaxis de los neutrófilos.",
+     "preguntas": [
+      "2019-072"
+     ],
+     "nota": "Discutible: en Chédiak-Higashi también falla la destrucción intracelular por mala fusión de los lisosomas, y en el síndrome de Job el defecto principal es de STAT3 y de los Th17."
+    },
+    {
+     "texto": "Los déficits de complemento aumentan las infecciones por bacterias extracelulares, como Neisseria, no las víricas.",
+     "preguntas": [
+      "2023-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome inflamatorio de reconstitución inmunitaria (SIRI) es un cuadro inflamatorio paradójico que aparece al iniciar el tratamiento antirretroviral en la infección avanzada por VIH.",
+     "preguntas": [
+      "2025-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pistas por tipo de infección",
+     "puntos": [
+      "Déficit de anticuerpos: bacterias encapsuladas en vías respiratorias, desde los 6 meses al perder la IgG materna.",
+      "Déficit de T: virus, hongos y Pneumocystis, desde los primeros meses.",
+      "Déficit de fagocitos: abscesos por estafilococos y hongos como Aspergillus.",
+      "Déficit de complemento terminal: Neisseria."
+     ]
+    },
+    {
+     "titulo": "Defectos de linfocitos B",
+     "puntos": [
+      "Agammaglobulinemia de Bruton: mutación de BTK, ligada al cromosoma X; no hay linfocitos B maduros.",
+      "Déficit selectivo de IgA: el más frecuente; muchos casos son asintomáticos.",
+      "Inmunodeficiencia común variable: hipogammaglobulinemia de inicio más tardío.",
+      "Síndrome de hiper-IgM: la forma clásica es un defecto de CD40L, sin cambio de isotipo."
+     ]
+    },
+    {
+     "titulo": "Defectos de linfocitos T y combinados",
+     "puntos": [
+      "DiGeorge: deleción 22q11; timo, paratiroides (hipocalcemia) y cardiopatía.",
+      "SCID ligada al X: defecto de la cadena gamma común de receptores de citocinas.",
+      "SCID por ADA: se acumulan metabolitos tóxicos para los linfocitos.",
+      "Wiskott-Aldrich: eccema, plaquetas pequeñas y escasas e infecciones.",
+      "Síndrome del linfocito desnudo: falta la expresión de MHC, de clase II en su forma clásica."
+     ]
+    },
+    {
+     "titulo": "Defectos de fagocitos",
+     "puntos": [
+      "Granulomatosa crónica: se diagnostica con la prueba de dihidrorrodamina por citometría.",
+      "En ella son típicas las infecciones por microbios catalasa positivos.",
+      "Déficit de adhesión leucocitaria: falta CD18; caída tardía del cordón y ausencia de pus.",
+      "Chédiak-Higashi: gránulos gigantes y albinismo parcial.",
+      "Trampa FIR: DiGeorge es timo, Bruton es linfocito B y granulomatosa crónica es NADPH-oxidasa."
+     ]
+    },
+    {
+     "titulo": "Inmunodeficiencias secundarias",
+     "puntos": [
+      "Son más frecuentes que las primarias: malnutrición, fármacos inmunosupresores, tumores y VIH.",
+      "El VIH infecta linfocitos T CD4+; con menos de 200 células/µl aparecen infecciones oportunistas.",
+      "El SIRI refleja la recuperación de la respuesta frente a gérmenes ya presentes, como micobacterias."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Joenja (leniolisib), inhibidor de PI3K delta, se autorizó en la UE en 2026 en circunstancias excepcionales para el síndrome de PI3K delta activada, una inmunodeficiencia primaria.",
+     "fuente": "EMA 2026 · Joenja, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/joenja",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima falla en la enfermedad granulomatosa crónica?",
+     "r": "La NADPH-oxidasa."
+    },
+    {
+     "p": "¿Qué órgano falta en el síndrome de DiGeorge?",
+     "r": "El timo."
+    },
+    {
+     "p": "¿Qué linfocitos faltan en el síndrome de DiGeorge?",
+     "r": "Los linfocitos T."
+    },
+    {
+     "p": "¿Qué causa el déficit de ADA?",
+     "r": "Una inmunodeficiencia severa combinada."
+    },
+    {
+     "p": "¿Qué función del neutrófilo falla en Chédiak-Higashi y Job según el FIR?",
+     "r": "La quimiotaxis."
+    },
+    {
+     "p": "¿Qué es el SIRI?",
+     "r": "Una inflamación paradójica al iniciar antirretrovirales en VIH avanzado."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-065": "inmunologia-13",
+  "2009-066": "inmunologia-02",
+  "2009-067": "inmunologia-03",
+  "2009-068": "inmunologia-10",
+  "2009-069": "inmunologia-12",
+  "2009-070": "inmunologia-07",
+  "2009-071": "inmunologia-13",
+  "2009-072": "inmunologia-12",
+  "2009-073": "inmunologia-01",
+  "2009-255": "inmunologia-13",
+  "2010-241": "inmunologia-10",
+  "2010-242": "inmunologia-03",
+  "2010-243": "inmunologia-06",
+  "2010-244": "inmunologia-09",
+  "2010-245": "inmunologia-04",
+  "2010-246": "inmunologia-02",
+  "2010-247": "inmunologia-02",
+  "2010-248": "inmunologia-04",
+  "2010-249": "inmunologia-14",
+  "2010-250": "inmunologia-10",
+  "2010-258": "inmunologia-10",
+  "2011-243": "inmunologia-10",
+  "2011-244": "inmunologia-04",
+  "2011-245": "inmunologia-04",
+  "2011-246": "inmunologia-07",
+  "2011-247": "inmunologia-09",
+  "2011-248": "inmunologia-01",
+  "2011-249": "inmunologia-09",
+  "2011-250": "inmunologia-04",
+  "2012-062": "inmunologia-14",
+  "2012-063": "inmunologia-11",
+  "2012-064": "inmunologia-09",
+  "2012-065": "inmunologia-03",
+  "2012-066": "inmunologia-06",
+  "2012-067": "inmunologia-02",
+  "2012-068": "inmunologia-01",
+  "2012-069": "inmunologia-08",
+  "2012-070": "inmunologia-04",
+  "2012-213": "inmunologia-11",
+  "2012-254": "inmunologia-10",
+  "2012-256": "inmunologia-04",
+  "2013-218": "inmunologia-14",
+  "2013-219": "inmunologia-05",
+  "2013-220": "inmunologia-08",
+  "2013-221": "inmunologia-11",
+  "2013-222": "inmunologia-06",
+  "2013-223": "inmunologia-04",
+  "2013-224": "inmunologia-11",
+  "2013-225": "inmunologia-06",
+  "2013-232": "inmunologia-05",
+  "2014-217": "inmunologia-14",
+  "2014-218": "inmunologia-11",
+  "2014-219": "inmunologia-05",
+  "2014-220": "inmunologia-07",
+  "2014-221": "inmunologia-12",
+  "2014-222": "inmunologia-09",
+  "2014-223": "inmunologia-10",
+  "2014-224": "inmunologia-11",
+  "2014-225": "inmunologia-09",
+  "2014-235": "inmunologia-05",
+  "2015-217": "inmunologia-04",
+  "2015-218": "inmunologia-14",
+  "2015-219": "inmunologia-03",
+  "2015-220": "inmunologia-07",
+  "2015-221": "inmunologia-05",
+  "2015-222": "inmunologia-08",
+  "2015-223": "inmunologia-06",
+  "2015-224": "inmunologia-08",
+  "2015-225": "inmunologia-02",
+  "2016-158": "inmunologia-11",
+  "2016-217": "inmunologia-09",
+  "2016-218": "inmunologia-11",
+  "2016-219": "inmunologia-04",
+  "2016-220": "inmunologia-03",
+  "2016-221": "inmunologia-04",
+  "2016-222": "inmunologia-07",
+  "2016-223": "inmunologia-12",
+  "2016-224": "inmunologia-05",
+  "2016-225": "inmunologia-03",
+  "2016-235": "inmunologia-11",
+  "2017-059": "inmunologia-01",
+  "2017-217": "inmunologia-13",
+  "2017-218": "inmunologia-13",
+  "2017-219": "inmunologia-09",
+  "2017-220": "inmunologia-01",
+  "2017-221": "inmunologia-13",
+  "2017-222": "inmunologia-08",
+  "2017-223": "inmunologia-01",
+  "2017-224": "inmunologia-06",
+  "2017-225": "inmunologia-11",
+  "2018-217": "inmunologia-14",
+  "2018-218": "inmunologia-02",
+  "2018-219": "inmunologia-05",
+  "2018-220": "inmunologia-05",
+  "2018-221": "inmunologia-01",
+  "2018-222": "inmunologia-11",
+  "2018-223": "inmunologia-10",
+  "2018-224": "inmunologia-09",
+  "2018-225": "inmunologia-05",
+  "2018-235": "inmunologia-14",
+  "2019-072": "inmunologia-14",
+  "2019-215": "inmunologia-10",
+  "2019-216": "inmunologia-06",
+  "2019-217": "inmunologia-05",
+  "2019-218": "inmunologia-01",
+  "2019-219": "inmunologia-06",
+  "2019-220": "inmunologia-07",
+  "2019-221": "inmunologia-08",
+  "2019-222": "inmunologia-05",
+  "2019-223": "inmunologia-02",
+  "2019-224": "inmunologia-08",
+  "2019-225": "inmunologia-03",
+  "2020-024": "inmunologia-03",
+  "2020-025": "inmunologia-10",
+  "2020-054": "inmunologia-09",
+  "2020-167": "inmunologia-13",
+  "2020-168": "inmunologia-08",
+  "2020-169": "inmunologia-05",
+  "2020-170": "inmunologia-08",
+  "2020-171": "inmunologia-07",
+  "2020-172": "inmunologia-06",
+  "2020-173": "inmunologia-08",
+  "2020-174": "inmunologia-05",
+  "2020-175": "inmunologia-06",
+  "2020-177": "inmunologia-09",
+  "2021-053": "inmunologia-07",
+  "2021-066": "inmunologia-12",
+  "2021-167": "inmunologia-10",
+  "2021-168": "inmunologia-01",
+  "2021-169": "inmunologia-05",
+  "2021-170": "inmunologia-09",
+  "2021-171": "inmunologia-09",
+  "2021-172": "inmunologia-06",
+  "2021-173": "inmunologia-03",
+  "2021-174": "inmunologia-07",
+  "2021-175": "inmunologia-04",
+  "2021-176": "inmunologia-11",
+  "2022-192": "inmunologia-12",
+  "2022-193": "inmunologia-04",
+  "2022-194": "inmunologia-10",
+  "2022-195": "inmunologia-03",
+  "2022-196": "inmunologia-07",
+  "2022-197": "inmunologia-01",
+  "2022-198": "inmunologia-06",
+  "2022-199": "inmunologia-05",
+  "2022-200": "inmunologia-08",
+  "2023-079": "inmunologia-12",
+  "2023-194": "inmunologia-10",
+  "2023-195": "inmunologia-03",
+  "2023-196": "inmunologia-09",
+  "2023-197": "inmunologia-09",
+  "2023-198": "inmunologia-07",
+  "2023-199": "inmunologia-14",
+  "2024-071": "inmunologia-12",
+  "2024-194": "inmunologia-02",
+  "2024-195": "inmunologia-03",
+  "2024-196": "inmunologia-01",
+  "2024-197": "inmunologia-09",
+  "2024-198": "inmunologia-06",
+  "2024-199": "inmunologia-05",
+  "2024-200": "inmunologia-01",
+  "2025-194": "inmunologia-01",
+  "2025-195": "inmunologia-13",
+  "2025-196": "inmunologia-07",
+  "2025-197": "inmunologia-10",
+  "2025-198": "inmunologia-08",
+  "2025-199": "inmunologia-14",
+  "2025-200": "inmunologia-14",
+  "2026-190": "inmunologia-09",
+  "2026-191": "inmunologia-14",
+  "2026-192": "inmunologia-11",
+  "2026-193": "inmunologia-13",
+  "2026-194": "inmunologia-05",
+  "2026-195": "inmunologia-06",
+  "2026-196": "inmunologia-06",
+  "2026-204": "inmunologia-01"
+ }
+}

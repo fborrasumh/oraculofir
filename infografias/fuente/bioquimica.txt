@@ -1,0 +1,400 @@
+@bioquimica-01|Protagonista|Propiedad|Consecuencia|Ejemplo
+a1=Agua; a2=Seres vivos; a3=ATP; a4=Hierro (Fe2+); a5=Ácido ascórbico
+b1=Molécula polar; b2=Enlaces de hidrógeno; b3=Sistema abierto; b4=Energía de hidrólisis intermedia; b5=Reacción de Fenton
+c1=Buen disolvente; c2=Nutrientes de alta entalpía; c3=Radical hidroxilo; c4=Compuestos que lo superan
+d1=1,3-bisfosfoglicerato; d2=Fosfoenolpiruvato; d3=Productos de alta entropía; d4=Alto punto de ebullición
+a1>b1 es una 1,7; a1>b2 forma 1,8; b1>c1 es un 1; b2>c1 explican que sea 1; b2>d4 causan 8
+a2>b3 son un 2; a2>c2 ingieren 3; c2>d3 se convierten en 3; a3>b4 tiene 18; a3>c4 tiene 4,16
+c4>d1 incluyen 4,16; c4>d2 incluyen 16; a4>b5 genera radicales por 5,19; b5>c3 produce 19; a5>c3 capta radicales como 6,22
+T Compuestos fosfato|Hidrólisis frente al ATP|¿Fosforila ADP?
+r 1,3-bisfosfoglicerato|Libera más energía|Sí|4,16
+r Fosfoenolpiruvato|Libera más energía|Sí|16
+r Fosfocreatina|Libera más energía|Sí|16
+r Glucosa-6-fosfato|Libera menos energía|No|4,17
+r Glicerol-3-fosfato|Libera menos energía|No|4,17
+
+@bioquimica-02|Objeto|Rasgo|Detalle|Aplicación
+a1=Enlace peptídico; a2=Aminoácidos básicos; a3=Aminoácidos apolares; a4=Punto isoeléctrico; a5=Degradación de Edman; a6=Cisteína
+b1=Plano peptídico; b2=Doble enlace parcial; b3=Lisina; b4=Arginina; b5=Metionina; b6=Alanina; b7=pH menor que el pI; b8=Fenilisotiocianato
+c1=Giro libre; c2=Carga neta positiva; c3=Aminoácido no esencial; c4=Derivado PTH
+d1=Heparina; d2=Cátodo; d3=177Lu-oxodotreotida
+a1>b1 define un 1; a1>b2 tiene carácter de 2; b2>c1 impide el 2; a2>b3 incluyen la 7,13; a2>b4 incluyen la 7,13
+a2>c2 tienen 7; b3>d1 se une a la 8; b3>d3 se infunde con 7; b4>d3 se infunde con 7; a3>b5 incluyen la 3,10
+a3>b6 incluyen la 10; b6>c3 es un 4; a6>c3 es un 5; a4>b7 se compara con el 6; b7>c2 produce 6,18
+c2>d2 lleva hacia el 6,18; a5>b8 usa 25; a5>c4 libera el 9,25
+T Aminoácidos|Cadena lateral|¿Esencial?
+r Metionina|Apolar, con azufre|Sí|3,4,14
+r Alanina|Apolar|No|4,10
+r Cisteína|Polar sin carga|No|5,12
+r Triptófano|Aromática|Sí|4,14
+r Lisina|Básica|Sí|7,13,14
+r Glutamina|Polar sin carga|No|4,12
+
+@bioquimica-03|Proteína o ayuda|Rasgo|Detalle|Relevancia
+a1=Chaperonas; a2=Puentes disulfuro; a3=Colágeno; a4=α-queratina; a5=Mioglobina; a6=Albúmina; a7=α-sinucleína
+b1=Plegamiento controlado; b2=Cisteínas; b3=Glicina; b4=Hidroxiprolina; b5=Proteína fibrosa; b6=Hélice α; b7=Fármacos ácidos
+c1=Una de cada tres posiciones; c2=Vitamina C; c3=Estructura terciaria; c4=Síntesis hepática
+d1=Escorbuto; d2=Cuerpos de Lewy; d3=Presión coloidosmótica
+a1>b1 favorecen un 1; a2>b2 unen 2; a2>c3 estabilizan la 2; a3>b3 es rico en 5; a3>b4 contiene 6
+b3>c1 ocupa 5; b4>c2 se forma con 21; c2>d1 si falta causa 26; a4>b5 es una 3; a5>b6 se pliega en 4
+a6>b7 se une a 9; a6>c4 es de 10; a6>d3 mantiene la 10; a7>d2 forma los 8
+T Marcadores y proteínas|Qué son|Qué indican o hacen
+r Piridolina|Marcador óseo|Resorción|7
+r Osteocalcina|Marcador óseo|Formación|7
+r Fosfatasa alcalina ósea|Marcador óseo|Formación|7
+r Lisozima|Proteína globular|Enzima|3
+r Albúmina|Proteína del plasma|3,5-5,5 g/dL|10
+
+@bioquimica-04|Molécula|Estructura|Comportamiento|Modulador
+a1=Hemoglobina; a2=Mioglobina; a3=Hemoglobina fetal; a4=Metahemoglobina; a5=Grupo hemo; a6=Catalasa
+b1=Cuatro cadenas; b2=Una cadena; b3=Cadenas α2γ2; b4=Hierro Fe3+; b5=Protoporfirina con Fe2+
+c1=Unión cooperativa; c2=Curva hiperbólica; c3=Baja afinidad por el oxígeno; c4=Oxígeno
+d1=2,3-BPG; d2=pH bajo y CO2 alto; d3=Hipoxia
+a1>b1 tiene 13; a1>c1 muestra 3; a2>b2 tiene 2,12; a2>c2 sigue una 3; a3>b3 tiene 1
+a4>b4 tiene 8; b4>c4 no transporta 26; a5>b5 consta de 9; b5>c4 une 17; a6>a5 contiene un 10
+a2>a5 contiene un 2; c3>d1 se debe a más 6; c3>d2 se debe a 5; d3>d1 eleva el 7; c3>c4 favorece ceder 5,14
+T Hemoglobinas del adulto|Cadenas|Proporción
+r HbA|α2β2|Más del 95 %|22
+r HbA2|α2δ2|2-3 %|23
+r HbF|α2γ2|1 % o menos|1,24
+
+@bioquimica-05|Trastorno|Defecto|Consecuencia|Dato clave
+a1=Drepanocitosis; a2=Talasemias; a3=Déficit de piruvato quinasa; a4=Hemocromatosis primaria; a5=Enfermedad de Wilson; a6=Enfermedad de Menkes
+b1=Hemoglobina S; b2=Menos cadenas de globina; b3=Exceso de absorción de hierro; b4=ATP7B; b5=ATP7A
+c1=Anemia hemolítica; c2=Depósito de hierro; c3=Ceruloplasmina baja; c4=Déficit de cobre; c5=Anemia microcítica
+d1=Resistencia a P. falciparum; d2=Cobre alto en orina; d3=Pelo ensortijado; d4=Flebotomías
+a1>b1 se debe a la 1; b1>d1 aporta 2; a2>b2 producen 3; a2>c5 causan 16; a3>c1 causa 4
+a4>b3 se debe a un 6; a4>d4 se trata con 22; b3>c2 provoca 6; a5>b4 altera el gen 24; a5>c3 cursa con 7,26
+c3>d2 se acompaña de 8,26; a6>b5 altera el gen 25; a6>c4 causa 25; a6>d3 cursa con 25
+T Wilson y Menkes|Gen|Cobre
+r Wilson|ATP7B|Se deposita; alto en orina|8,24
+r Menkes|ATP7A|No sale del enterocito; déficit|9,25
+
+@bioquimica-06|Enzima|Porfiria o efecto|Rasgo|Dato
+a1=ALA sintasa; a2=ALA deshidratasa; a3=Uroporfirinógeno III sintasa; a4=Coproporfirinógeno oxidasa; a5=Ferroquelatasa; a6=Hemo oxigenasa; a7=Uroporfirinógeno descarboxilasa
+b1=Glicina y succinil-CoA; b2=Porfiria aguda; b3=Porfiria eritropoyética congénita; b4=Coproporfiria hereditaria; b5=Protoporfiria eritropoyética; b6=Porfiria cutánea tarda; b7=Hemo
+c1=ALA urinario normal; c2=Dolor abdominal; c3=Ampollas por el sol; c4=Biliverdina
+d1=Monóxido de carbono; d2=Plomo; d3=No causa porfiria
+a1>b1 une 2; a1>d3 si falta 6; a2>b2 si falta causa una 3,14; a3>b3 si falta causa la 7,8; b3>c1 cursa con 7
+a4>b4 si falta causa la 5; b4>c2 cursa con 14,15; b2>c2 cursa con 15; a5>b5 si falta causa la 4,20; a7>b6 si falta causa la 6,18
+b6>c3 produce 18; a6>b7 rompe el 9; b7>c4 se degrada a 9,24; a6>d1 libera 9; a5>d2 se inhibe con 21
+T Déficit y enfermedad|Enfermedad|Signo
+r ALA sintasa 2|Anemia sideroblástica|No es una porfiria|6,22
+r Coproporfirinógeno oxidasa|Coproporfiria hereditaria|Crisis agudas|5,14
+r Uroporfirinógeno III sintasa|Porfiria eritropoyética congénita|Orina rojiza|7,19
+r Ferroquelatasa|Protoporfiria eritropoyética|Dolor al sol sin ampollas|4,20
+
+@bioquimica-07|Concepto|Elemento|Ejemplo|Detalle
+a1=Enzimas; a2=Sitio activo; a3=Serina proteasas; a4=Transferasas; a5=Actividad enzimática; a6=Zimógenos
+b1=Energía de activación; b2=Constante de equilibrio; b3=Cadenas laterales; b4=Serina; b5=Quinasas; b6=Katal; b7=Actividad específica
+c1=Tripsina; c2=Quimotripsina; c3=Elastasa; c4=Tripsinógeno; c5=Lipasa pancreática
+d1=Orlistat; d2=Autocatálisis; d3=Proteína total
+a1>b1 disminuyen la 1; a1>b2 no cambian la 1; a2>b3 contiene 2; a3>b4 usan en la catálisis una 20; a3>c1 incluyen la 7
+a3>c2 incluyen la 7; a3>c3 incluyen la 7; a4>b5 incluyen las 4,12; a5>b6 se mide en 5; a5>b7 se expresa como 6
+b7>d3 se refiere a la 6; a6>c4 incluyen el 24; c4>d2 se activa por 8; b4>d1 se une de forma covalente al 9,10; c5>d1 se inhibe con 10
+T Clases de enzimas|Clase|Función
+r Lactato deshidrogenasa|Oxidorreductasa|Transfiere electrones|4,12
+r Nucleósido monofosfato quinasa|Transferasa|Transfiere grupos|3,4
+r Quimotripsina|Hidrolasa|Rompe enlaces con agua|4,13
+r Fumarasa|Liasa|Rompe o forma enlaces sin agua añadida|4,13
+r Aminoacil-tRNA sintetasa|Ligasa|Une moléculas con gasto de ATP|4,14
+
+@bioquimica-08|Tipo|Se une a o es|Efecto|Lectura
+a1=Inhibidor competitivo; a2=Inhibidor no competitivo; a3=Inhibidor mixto; a4=Enzima alostérica; a5=Pentostatina; a6=Enzima michaeliana
+b1=Enzima libre; b2=Enzima y complejo; b3=Estado de transición; b4=Efector homotrópico; b5=Modelo de Monod
+c1=Km aparente mayor; c2=Vmax menor; c3=Km mayor o menor; c4=Curva sigmoidea; c5=El propio sustrato
+d1=Exceso de sustrato; d2=Pendiente Km/Vmax
+a1>b1 se une a la 17; a1>c1 produce una 3; a1>d1 se vence con un 4; a2>b2 se une a 18; a2>c2 produce una 5
+a3>b2 se une a 20; a3>c3 produce una 6; a4>b4 tiene un 11,28; b4>c5 es 11; a4>b5 se explica con el 10
+a4>c4 sigue una 9; a5>b3 imita el 8; a6>d2 da en dobles recíprocos 7
+T Inhibición reversible|Km|Vmax|Lineweaver-Burk
+r Competitiva|Sube|Igual|Corte en ordenadas|3,17,21
+r No competitiva pura|Igual|Baja|Corte en abscisas|5,18,22
+r Acompetitiva|Baja|Baja|Rectas paralelas|19,23
+r Mixta|Sube o baja|Baja|-|6,20
+
+@bioquimica-09|Vitamina|Forma activa|Grupo o función|Enzima o proceso
+a1=Tiamina (B1); a2=Biotina (B7); a3=Ácido pantoténico (B5); a4=Riboflavina (B2); a5=Piridoxina (B6); a6=Vitamina C; a7=Vitamina D; a8=Vitamina A
+b1=Pirofosfato de tiamina; b2=Biocitina; b3=Coenzima A; b4=FAD; b5=Piridoxal fosfato; b6=1,25-dihidroxivitamina D; b7=Ácido retinoico
+c1=Grupos aldehído; c2=Grupos carboxilo; c3=Grupos acilo; c4=Grupos amino; c5=Colágeno
+d1=Transcetolasa; d2=Succinato deshidrogenasa; d3=Epidermis; d4=Riñón
+a1>b1 da 15; b1>c1 transfiere 5; b1>d1 es coenzima de la 6; a2>b2 actúa como 3; b2>c2 transporta 3
+a3>b3 forma la 15; b3>c3 transfiere 4; a4>b4 da 13; b4>d2 es coenzima de la 8; a5>b5 da 16
+b5>c4 transfiere 5; a6>c5 permite hidroxilar el 9; a7>b6 se activa a 10; b6>d4 se genera en el 10; a8>b7 da 11; b7>d3 ayuda a regenerar la 11
+T Déficits de vitaminas|Enfermedad
+r B1|Beriberi y Wernicke|19
+r B3|Pelagra|19
+r C|Escorbuto|20
+r B12|Anemia megaloblástica y daño neurológico|21
+r D|Raquitismo y osteomalacia|22
+
+@bioquimica-10|Grupo|Molécula|Unidad o rasgo|Función o dato
+a1=Monosacáridos; a2=Homopolisacáridos; a3=Glucosaminoglucanos; a4=Proteoglucanos; a5=Glucoproteínas
+b1=Glucosa; b2=Glucógeno; b3=Quitina; b4=Celulosa; b5=Hialuronano; b6=Heparina; b7=Condroitín sulfato; b8=Agrecán; b9=Fibronectina
+c1=Forma de piranosa; c2=N-acetilglucosamina; c3=Amilopectina; c4=Heteropolisacárido; c5=Más glúcido que proteína
+d1=Anticoagulante; d2=Enlace β(1→4)
+a1>b1 incluyen la 2,10; b1>c1 en agua adopta la 2; a2>b2 incluyen el 4; a2>b3 incluyen la 3,4; a2>b4 incluyen la 4
+b2>c3 se parece a la 9; b3>c2 se compone de 19; b4>d2 tiene 19; a3>b5 incluyen el 5; a3>b6 incluyen la 25
+a3>b7 incluyen el 5; b5>c4 es un 4; b6>c4 es un 3; b6>d1 es un 25; a4>b8 incluyen el 6
+a4>c5 tienen 8,27; a5>b9 incluyen la 6
+T Polisacáridos|Tipo|Unidad o rasgo
+r Quitina|Homopolisacárido|N-acetilglucosamina β(1→4)|3,19
+r Celulosa|Homopolisacárido|Glucosa β(1→4)|4,19
+r Glucógeno|Homopolisacárido|Ramas cada 8-12 residuos|4,18
+r Hialuronano|Heteropolisacárido|No sulfatado|4,24
+r Heparina|Heteropolisacárido|El más sulfatado|3,25
+
+@bioquimica-11|Familia|Molécula|Rasgo|Función o destino
+a1=Esfingolípidos; a2=Glicerofosfolípidos; a3=Eicosanoides; a4=Derivados del isopreno; a5=Ceras
+b1=Ceramida; b2=Gangliósidos; b3=Plasmalógenos; b4=Cardiolipina; b5=Factor activador de plaquetas; b6=Leucotrienos; b7=Prostaglandinas; b8=Dolicoles; b9=Fosfatidilinositol
+c1=Ácido siálico; c2=20 carbonos; c3=CDP-diacilglicerol; c4=Ésteres de alcoholes; c5=Éter vinílico
+d1=Inflamación y fiebre; d2=Transporte de glúcidos; d3=Mitocondria
+a1>b1 incluyen la 2; a1>b2 incluyen los 3,24; b2>c1 contienen 4; a2>b3 incluyen los 3; a2>b4 incluyen la 3
+a2>b5 incluyen el 10; a2>b9 incluyen el 16; b9>c3 se forma con 8; b3>c5 tienen un 17; b4>d3 es típica de la 18
+a3>b6 incluyen los 11; b6>c2 tienen 11; a3>b7 incluyen las 26; b7>d1 provocan 12; a4>b8 incluyen los 15; b8>d2 sirven al 6
+a5>c4 contienen 1
+T Fosfolipasas|Dónde corta|Qué libera
+r A1|Posición C1|Ácido graso|25
+r A2|Posición C2|Ácido graso y lisofosfolípido|9,25
+r C|Antes del fosfato|Diacilglicerol|26
+r D|Después del fosfato|Ácido fosfatídico|26
+
+@bioquimica-12|Enzima o proteína|Actúa sobre|Regulador|Contexto
+a1=Hexoquinasa; a2=Glucoquinasa; a3=Fosfofructoquinasa-1; a4=Piruvato quinasa; a5=Lactato deshidrogenasa; a6=GLUT3; a7=Fructoquinasa
+b1=Glucosa; b2=Fructosa-6-fosfato; b3=Fosfoenolpiruvato; b4=Piruvato; b5=Fructosa
+c1=Fructosa-2,6-bisfosfato; c2=Glucemia baja; c3=ATP
+d1=Hígado; d2=Fermentación; d3=NAD+; d4=Cerebro
+a1>b1 fosforila la 1; a2>b1 fosforila la 2; a2>d1 actúa en el 19; a3>b2 fosforila la 4; a3>c1 se activa con 4
+a4>b3 actúa sobre el 3; a4>c3 forma 3,14; a4>c2 se inhibe en el hígado con 5; a5>b4 reduce el 28; b4>d2 se consume en la 28; d2>d3 regenera 8
+a6>b1 transporta 9; a6>d4 predomina en el 9; a7>b5 fosforila la 22; b5>c3 en el hígado agota el 10
+T Pasos irreversibles|Reacción|Control
+r Hexoquinasa|Glucosa a glucosa-6-fosfato|La inhibe su producto|1,2,18
+r Fosfofructoquinasa-1|Fosforila fructosa-6-fosfato|La activa fructosa-2,6-bisfosfato|2,4
+r Piruvato quinasa|Forma ATP y piruvato|Glucemia baja la inhibe en el hígado|2,3,5
+
+@bioquimica-13|Precursor o señal|Actúa sobre|Paso|Resultado
+a1=Lactato; a2=Alanina; a3=Glicerol; a4=Acetil-CoA; a5=Glucagón; a6=Insulina; a7=Biotina
+b1=Piruvato; b2=Dihidroxiacetona fosfato; b3=Piruvato carboxilasa; b4=Piruvato deshidrogenasa; b5=PEPCK
+c1=Oxalacetato; c2=Fosfoenolpiruvato; c3=Gluconeogénesis
+d1=Glucosa; d2=Hígado; d3=Corteza renal
+a1>c3 es precursor de la 1; a2>c3 es precursor de la 1; a3>b2 entra como 21; a3>c3 es precursor de la 1; a4>b3 activa la 3
+a4>b4 inhibe la 4; a5>b5 aumenta la 9; a6>b5 reprime la 10; a7>b3 es coenzima de la 6,12; b1>c1 se carboxila a 12
+b3>c1 produce 12; b5>c2 produce 13; c3>d1 sintetiza 7; c3>d2 ocurre en el 7; c3>d3 en el ayuno ocurre en la 15
+T Enzimas propias|Reacción|Cofactor
+r Piruvato carboxilasa|Piruvato a oxalacetato|Biotina y ATP|5,6,12
+r PEPCK|Oxalacetato a fosfoenolpiruvato|GTP|13
+r Fructosa-1,6-bisfosfatasa|Retira un fosfato|-|14
+r Glucosa-6-fosfatasa|Retira un fosfato|-|14,16
+
+@bioquimica-14|Señal o enfermedad|Enzima|Acción|Consecuencia
+a1=Glucagón; a2=Adrenalina; a3=Insulina; a4=Von Gierke (tipo I); a5=Pompe (tipo II); a6=McArdle (tipo V); a7=Glucogenina
+b1=Glucógeno fosforilasa; b2=Glucógeno sintasa; b3=Glucosa-6-fosfatasa; b4=α-glucosidasa ácida; b5=Fosforilasa muscular; b6=Fosfofructoquinasa-2
+c1=Degradación del glucógeno; c2=Síntesis de glucógeno; c3=Lisosoma
+d1=Hipoglucemia en ayunas; d2=Calambres; d3=Miocardiopatía
+a1>b1 en el hígado activa la 1,2; a2>b1 activa la 1,2; a1>b6 inactiva la 5; a3>b2 activa la 21; a3>c1 inhibe la 4
+b1>c1 cataliza la 1; b2>c2 cataliza la 6,14; a7>c2 es el cebador de la 6; a4>b3 carece de 7; a4>d1 produce 8
+a5>b4 carece de 10; b4>c3 actúa en el 23; a5>d3 puede causar 23; a6>b5 carece de 11; a6>d2 produce 25
+T Glucogenosis|Enzima|Signo
+r I, von Gierke|Glucosa-6-fosfatasa|Hipoglucemia en ayunas|7,8
+r II, Pompe|α-glucosidasa ácida|Miocardiopatía y debilidad|10,23
+r III, Cori|Desramificante|-|24
+r V, McArdle|Fosforilasa muscular|Intolerancia al ejercicio|11,25
+r VI, Hers|Fosforilasa hepática|-|25
+
+@bioquimica-15|Ruta o enfermedad|Enzima o fase|Producto o efecto|Consecuencia
+a1=Vía de las pentosas; a2=Déficit de G6PD; a3=Galactosemia
+b1=Fase oxidativa; b2=Fase no oxidativa; b3=Glucosa-6-fosfato deshidrogenasa; b4=Galactosa-1-fosfato uridiltransferasa; b5=Aldosa reductasa; b6=Citosol
+c1=NADPH; c2=Ribosa-5-fosfato; c3=Gliceraldehído-3-fosfato; c4=Galactitol; c5=Proteína mal plegada
+d1=Glutatión reducido; d2=Nucleótidos; d3=Glucólisis; d4=Cataratas; d5=Anemia hemolítica
+a1>b1 comienza con la 2; a1>b2 termina con la 2; a1>b6 ocurre en el 1; b1>b3 está limitada por la 3; b1>c1 produce 2,11
+c1>d1 regenera el 18; b2>c2 forma 13; c2>d2 es precursora de 2; b2>c3 devuelve 5,15; c3>d3 es común a la 5
+a2>c5 se debe a una 7; a2>d5 causa 6; a3>b4 se debe a la falta de 8; b5>c4 produce 27; c4>d4 causa 9
+a3>c4 acumula 9
+T Dos déficits enzimáticos|Enzima|Signo
+r Favismo o déficit de G6PD|Glucosa-6-fosfato deshidrogenasa|Hemólisis|6,22
+r Galactosemia clásica|Galactosa-1-fosfato uridiltransferasa|Ictericia y cataratas|8,9,26
+
+@bioquimica-16|Sistema|Participante|Producto o paso|Control
+a1=Piruvato deshidrogenasa; a2=Ciclo de Krebs; a3=α-cetoglutarato deshidrogenasa
+b1=Piruvato; b2=Pirofosfato de tiamina; b3=Lipoato; b4=Isocitrato; b5=Succinato; b6=Glúcidos, lípidos y proteínas
+c1=Acetil-CoA; c2=α-cetoglutarato; c3=FADH2; c4=GTP; c5=CO2
+d1=ATP alto; d2=NADH
+a1>b1 descarboxila el 1; b1>c1 se convierte en 1; a1>b2 necesita 4; a3>b2 necesita 4; a1>b3 necesita 4
+a3>b3 necesita 4; a2>b6 oxida 5; b4>c2 por un paso alostérico da 8; b5>c3 al oxidarse genera 14,17; a2>b4 incluye el 14
+a2>b5 incluye el 14; a2>c4 genera 9; c1>c5 en el ciclo se oxida a 9; a1>d1 se inhibe con 3; a2>d2 se inhibe con 7
+T Balance por vuelta|Cantidad|Quién lo forma
+r NADH|3|Tres deshidrogenasas con NAD+|6,18
+r FADH2|1|Succinato deshidrogenasa|6,17,18
+r GTP|1|Succinil-CoA sintetasa|16,18
+r CO2|2|Isocitrato y α-cetoglutarato deshidrogenasas|15,18
+
+@bioquimica-17|Agente o donador|Lugar de acción|Función|Efecto
+a1=NADH; a2=Succinato deshidrogenasa; a3=Acil-CoA deshidrogenasa; a4=Antimicina A; a5=Cianuro; a6=Oligomicina; a7=2,4-dinitrofenol; a8=Termogenina
+b1=Complejo I; b2=Complejo II; b3=Ubiquinona; b4=Complejo III; b5=Citocromo c; b6=Complejo IV; b7=ATP sintasa
+c1=Transportador móvil; c2=Gradiente de protones; c3=Síntesis de ATP
+d1=Más consumo de O2; d2=Calor
+a1>b1 cede electrones al 12; a2>b2 forma el 4; a3>b3 cede electrones a la 5; b3>c1 es un 1; b5>c1 es un 1
+a4>b4 bloquea el 6; a5>b6 inhibe el 7; a6>b7 bloquea la 25; a7>c2 disipa el 8; a7>d1 provoca 8
+b1>c2 contribuye al 13; b4>c2 contribuye al 13; b6>c2 contribuye al 13; c2>c3 impulsa la 17; b7>c3 cataliza la 16; a8>d2 produce 27
+T Rendimiento por glucosa|ATP
+r Glucólisis|5 o 7|10,19
+r 2 piruvatos a acetil-CoA|5|10
+r 2 acetil-CoA en el ciclo|20|10
+r Total|30 o 32|10
+
+@bioquimica-18|Elemento|Proceso|Producto|Destino o fallo
+a1=Carnitina; a2=Ácidos grasos pares; a3=Ácidos grasos impares; a4=Cadena muy larga; a5=Malonil-CoA; a6=Hígado
+b1=Carnitina aciltransferasa I; b2=β-oxidación mitocondrial; b3=Peroxisoma; b4=Cetogénesis
+c1=Acetil-CoA; c2=Propionil-CoA; c3=Acetoacetato; c4=β-hidroxibutirato; c5=Acilcarnitina
+d1=Succinil-CoA; d2=Cerebro en el ayuno; d3=Adrenoleucodistrofia; d4=Corazón y músculo
+a1>b2 es imprescindible para la 2; b1>c5 forma 3; a5>b1 inhibe la 15; a2>b2 se degradan por 1,19; b2>c1 libera 1
+a3>c2 producen 4; c2>d1 con B12 pasa a 4,22; a4>b3 se acorta en el 21; a4>d3 se acumula en la 6; a6>b4 realiza la 10
+c1>c3 en exceso da 9,25; b4>c3 produce 9; b4>c4 produce 9; c3>d2 alimenta al 12; c4>d4 alimenta a 11
+T Balance del palmitato|Cantidad
+r Vueltas|7|19
+r Acetil-CoA|8|19
+r NADH|7|19
+r FADH2|7|19
+r ATP netos|106|20
+
+@bioquimica-19|Señal o sustrato|Enzima o punto|Producto|Efecto
+a1=Citrato; a2=Glucagón; a3=Insulina; a4=Glucosa; a5=Biotina; a6=Corticoides
+b1=Acetil-CoA carboxilasa; b2=Ácido graso sintasa; b3=Lipasa sensible a hormonas; b4=Dihidroxiacetona fosfato
+c1=Malonil-CoA; c2=Palmitato; c3=Ácidos grasos libres; c4=Glicerol-3-fosfato
+d1=β-oxidación; d2=Triacilglicéridos; d3=Albúmina
+a1>b1 activa la 3; a5>b1 es coenzima de la 2; a3>b1 activa la 19; a2>b1 inhibe la 20; b1>c1 produce 4
+c1>d1 inhibe la 4; b2>c2 produce 15,18; c1>c2 aporta carbonos al 13; a2>b3 activa la 8; a6>b3 favorecen la 9
+b3>c3 libera 6,27; b3>d2 degrada los 6; c3>d3 viajan unidos a la 27; a4>b4 origina la 10; b4>c4 se reduce a 10; c4>d2 sirve para formar 10
+T Síntesis y oxidación|Síntesis|β-oxidación
+r Lugar|Citosol|Mitocondria|1,21
+r Coenzimas|Consume NADPH|Genera NADH y FADH2|21
+r Portador|ACP|Coenzima A|16
+
+@bioquimica-20|Punto de partida|Enzima o paso|Producto|Uso o efecto
+a1=Acetil-CoA; a2=Colesterol; a3=Estatinas; a4=Ácido bempedoico; a5=Testosterona
+b1=HMG-CoA; b2=HMG-CoA reductasa; b3=ATP citrato liasa; b4=Aromatasa; b5=7α-hidroxilasa
+c1=Mevalonato; c2=Cuerpos cetónicos; c3=Ácidos biliares; c4=Glucocorticoides; c5=Estradiol; c6=Pregnenolona
+d1=Citosol; d2=Mitocondria; d3=Eliminación del colesterol; d4=Progesterona
+a1>b1 origina 9; b1>c2 en la mitocondria da 5; b1>c1 en el citosol da 5,9; b2>c1 produce 2,9; c1>d1 se forma en el 11
+c2>d2 se forman en la 5; a2>b2 en exceso inhibe la 3; a3>b2 inhiben la 4,17; a4>b3 inhibe la 18; a2>c3 se transforma en 6
+b5>c3 limita la síntesis de 22; c3>d3 son la vía de 6; a2>c4 es precursor de 7; a2>c6 se convierte en 25; c6>d4 es precursora de 25,29
+b4>c5 produce 27; a5>c5 es precursora del 8
+T Fármacos|Diana|Efecto
+r Estatinas|HMG-CoA reductasa|Más receptores de LDL|4,17
+r Ácido bempedoico|ATP citrato liasa|Frena un paso anterior|18
+r Ezetimiba|NPC1L1|Menos absorción intestinal|19
+r Resinas|Ácidos biliares|Gastan colesterol|20
+
+@bioquimica-21|Lipoproteína o déficit|Apolipoproteína|Enzima o receptor|Resultado
+a1=Quilomicrones; a2=VLDL; a3=LDL; a4=HDL; a5=Lipoproteína(a)
+b1=Apo B-48; b2=Apo B-100; b3=Apo A-I; b4=Apo C-II; b5=Apo E; b6=Apo(a)
+c1=Lipoproteína lipasa; c2=LCAT; c3=Receptor de LDL; c4=Receptores hepáticos; c5=Plasminógeno
+d1=Hiperquilomicronemia (tipo I); d2=Fenotipo IIa; d3=Banda alfa
+a1>b1 contienen 7; a2>b2 contienen 12; a3>b2 contienen 12; a4>b3 contienen 14; a5>b6 contiene 21
+b2>c3 se une al 19; b3>c2 activa la 4; b4>c1 activa la 3; b4>d1 si falta causa 2; b5>c4 se une a 6
+b6>c5 se parece al 5; c1>d1 si falta causa 1; c3>d2 si muta causa el 10; a4>d3 migran en la 9
+T Fenotipos de Fredrickson|Partícula elevada|Causa
+r I|Quilomicrones|Déficit de lipasa o de apo C-II|1,2,22
+r IIa|LDL|Receptor de LDL|10,22
+r III|Remanentes|Apo E2/E2|23
+r IV|VLDL|-|23
+r V|VLDL y quilomicrones|-|23
+
+@bioquimica-22|Situación o señal|Actúa sobre|Ruta|Resultado
+a1=Comida rica en glúcidos; a2=Ayuno prolongado; a3=AMPK; a4=Etanol
+b1=Insulina; b2=Hígado; b3=Tejido adiposo; b4=Acetil-CoA carboxilasa; b5=Exceso de NADH
+c1=Glucólisis; c2=Síntesis de glucógeno; c3=Gluconeogénesis; c4=Cetogénesis; c5=Lipogénesis; c6=Degradación de proteínas
+d1=pH sanguíneo bajo; d2=Lactato alto; d3=Triacilglicéridos
+a1>b1 aumenta la 1; b1>c1 estimula la 1; b1>c2 estimula la 1; b1>c5 estimula la 2; b1>c6 inhibe la 3
+a2>c3 activa la 5; a2>c4 activa la 6; c4>d1 tiende a causar 6; b2>c4 realiza la 19; b3>d3 almacena 4
+a3>b4 fosforila la 7; a3>c5 inhibe la 7,8; b4>c5 limita la 7; a4>b5 genera 28; b5>d2 causa 29; a4>d2 causa 9,10
+T Etapas del ayuno|Fuente principal
+r Primeras horas|Glucogenólisis hepática|16
+r Hacia un día|Gluconeogénesis|17
+r Varios días|Cuerpos cetónicos y ácidos grasos|5,6,18
+
+@bioquimica-23|Hormona o señal|Origen o receptor|Mensajero|Efecto
+a1=Insulina; a2=Adrenalina; a3=Citocinas; a4=Melatonina; a5=Calcitonina; a6=Progesterona; a7=Tiroglobulina
+b1=Receptor tirosina quinasa; b2=Tirosina; b3=Triptófano; b4=Hormona peptídica; b5=Hormona esteroidea; b6=Proteína Gsα con GTP; b7=Vía JAK-STAT
+c1=Adenilato ciclasa; c2=AMPc; c3=Autofosforilación; c4=Glándula pineal; c5=Médula suprarrenal
+d1=Proteína quinasa A; d2=T3 y T4
+a1>b1 se une a un 6; b1>c3 responde con 7; a2>b2 procede de la 3; a2>c5 se produce en la 3; a2>c2 aumenta el 10
+b6>c1 activa la 8; c1>c2 produce 20,22; c2>d1 activa la 9; a3>b7 señalizan por la 12; a4>b3 procede del 4
+a4>c4 se produce en la 4; a5>b4 es una 2; a6>b5 es una 1; a7>d2 al hidrolizarse libera 5
+T Tipos de receptor|Ligando|Señal
+r Tirosina quinasa|Insulina|Autofosforilación en tirosinas|6,7
+r Asociado a Gs|Adrenalina|AMPc y proteína quinasa A|8,9,10
+r Asociado a JAK|Citocinas|STAT|12,26
+r Guanilato ciclasa|Péptido natriurético auricular|GMPc|27
+r Intracelular|Esteroides|Regula genes|28
+
+@bioquimica-24|Enzima|Localización o sustrato|Producto o señal|Si falta
+a1=Carbamoil-fosfato sintetasa I; a2=Ornitina transcarbamilasa; a3=Argininosuccinato sintetasa; a4=Argininosuccinasa; a5=Arginasa
+b1=Mitocondria; b2=Citosol; b3=N-acetilglutamato; b4=Aspartato; b5=Ornitina
+c1=Citrulina; c2=Fumarato; c3=Urea; c4=Ciclo de Krebs
+d1=Hiperamonemia; d2=Ácido orótico alto; d3=Citrulina muy alta
+a1>b1 está en la 28; a1>b3 se activa con 3; a2>b1 está en la 6; a3>b2 está en el 6; a4>b2 está en el 6
+a5>b2 está en el 6; a2>c1 forma 15; b5>c1 se convierte en 15; a3>b4 incorpora el 16; b4>c3 dona nitrógeno a la 5
+a4>c2 libera 16; c2>c4 enlaza con el 8; a5>c3 produce 17; a2>d1 si falta causa 11; a2>d2 si falta causa 11; a3>d3 si falta causa 10,22
+T Hiperamonemia neonatal|Citrulina|Otro dato
+r Ornitina transcarbamilasa|Baja|Ácido orótico alto|11,20
+r Carbamoil-fosfato sintetasa I|Baja|Ácido orótico normal o bajo|21
+r Argininosuccinato sintetasa|Muy alta|Sin argininosuccinato|10,22
+
+@bioquimica-25|Enfermedad o grupo|Defecto|Metabolito|Signo
+a1=Fenilcetonuria; a2=Alcaptonuria; a3=Albinismo; a4=Homocistinuria; a5=Cistinuria; a6=Iminoglicinuria; a7=Acidemia metilmalónica; a8=Aminoácidos cetogénicos
+b1=Fenilalanina hidroxilasa; b2=Homogentisato 1,2-dioxigenasa; b3=Tirosinasa; b4=Cistationina β-sintasa; b5=Transporte de aminoácidos; b6=Vitamina B12
+c1=Tirosina; c2=Melanina; c3=Glicina y prolina; c4=Leucina y lisina; c5=Acetil-CoA
+d1=Orina que se oscurece; d2=Litiasis; d3=Luxación del cristalino
+a1>b1 se debe a la falta de 5; a1>c1 cursa con poca 6; a2>b2 se debe a la falta de 7; a2>d1 produce 24; a3>b3 se debe a la falta de 8
+b3>c2 permite formar 26; a4>b4 se debe a la falta de 10; a4>d3 produce 27; a5>b5 es un defecto del 12; a5>d2 produce 31
+a6>b5 es un defecto del 13; a6>c3 afecta a 13; a7>b6 puede deberse a falta de 11; a8>c4 incluyen 2; c4>c5 se degradan a 1
+T Aminoacidopatías|Defecto|Tipo
+r Fenilcetonuria|Fenilalanina hidroxilasa|Enzima|5
+r Alcaptonuria|Homogentisato 1,2-dioxigenasa|Enzima|7
+r Homocistinuria|Cistationina β-sintasa|Enzima|10,33
+r Cistinuria|Cistina y aminoácidos básicos|Transporte|12,31
+r Iminoglicinuria|Glicina, prolina e hidroxiprolina|Transporte|13
+
+@bioquimica-26|Grupo|Enfermedad|Enzima que falta|Se acumula o rasgo
+a1=Esfingolipidosis; a2=Mucopolisacaridosis
+b1=Fabry; b2=Gaucher; b3=Krabbe; b4=Tay-Sachs; b5=Hurler; b6=Sanfilippo; b7=Sly
+c1=α-galactosidasa; c2=Glucocerebrosidasa; c3=Galactosilceramidasa; c4=Hexosaminidasa A; c5=α-L-iduronidasa; c6=β-glucuronidasa
+d1=Glucosilceramida; d2=Galactosilceramida; d3=Gangliósido GM2; d4=Heparán sulfato; d5=Globotriaosilceramida
+a1>b1 incluyen la de 2,23; a1>b2 incluyen la de 4; a1>b3 incluyen la de 5,6; a1>b4 incluyen la de 7; a2>b5 incluyen el síndrome de 10
+a2>b6 incluyen el síndrome de 12; a2>b7 incluyen el síndrome de 28; b1>c1 se debe a la falta de 2; b2>c2 se debe a la falta de 3; b3>c3 se debe a la falta de 6,21
+b4>c4 se debe a la falta de 18; b5>c5 se debe a la falta de 25; b7>c6 se debe a la falta de 28; b1>d5 acumula 23; b2>d1 acumula 3
+b3>d2 acumula 5; b4>d3 acumula 7; b6>d4 acumula 27; b5>d4 acumula 25
+T Rasgos que distinguen|Herencia|Pista
+r Fabry|Ligada al X|Angioqueratomas y fallo renal|15,23
+r Hunter|Ligada al X|Sin opacidad corneal|15,26
+r Gaucher|Autosómica recesiva|Macrófagos cargados|3
+r Tay-Sachs|Autosómica recesiva|Mancha rojo cereza|15,18
+
+@bioquimica-27|Enzima o sustrato|Enfermedad o reacción|Producto|Fármaco o efecto
+a1=HGPRT; a2=Adenosina desaminasa; a3=Xantina oxidasa; a4=PRPP
+b1=Síndrome de Lesch-Nyhan; b2=Inmunodeficiencia combinada grave; b3=Gota; b4=Adenosina; b5=Hipoxantina; b6=Síntesis de novo
+c1=Inosina; c2=Ácido úrico; c3=IMP; c4=DesoxiATP
+d1=Alopurinol; d2=Autolesiones; d3=Linfocitos
+a1>b1 si falta causa el 1; b1>d2 cursa con 19; a1>b5 recupera la 13; b5>c3 se recicla a 13; b5>c2 se degrada a 5,16
+a2>b2 si falta causa la 7; a2>b4 desamina la 6; b4>c1 se desamina a 6; b2>c4 cursa con exceso de 20; c4>d3 frena a los 20
+a3>c2 produce 5; a3>d1 se inhibe con 23; a4>b3 en exceso causa 3; a4>b6 inicia la 9; b6>c3 llega al 9; b3>d1 se trata con 23
+T Déficit enzimático|Enfermedad|Dato
+r HGPRT|Lesch-Nyhan|Ligado al X; hiperuricemia|1,19
+r Adenosina desaminasa|Inmunodeficiencia combinada grave|Sube el desoxiATP|7,20
+
+@bioquimica-28|Molécula|Diana o proceso|Resultado|Dato
+a1=Aspartato; a2=Orotato; a3=Metotrexato; a4=Tetrahidrouridina; a5=Timina; a6=ARN de transferencia; a7=Fluorouracilo
+b1=Síntesis de pirimidinas; b2=UMP; b3=Dihidrofolato reductasa; b4=Citidina desaminasa; b5=Timidilato sintasa; b6=Extremo 3′
+c1=Tetrahidrofolato; c2=Citarabina; c3=dTMP; c4=Triplete CCA; c5=Aciduria orótica
+d1=Grupo metilo; d2=ADN polimerasa; d3=Aminoácido
+a1>b1 es necesario para la 1; a2>b2 es precursor del 2; b1>c5 si falla causa 3; a2>c5 se acumula en la 12; a3>b3 inhibe la 5
+b3>c1 regenera el 17; a4>b4 inhibe la 6; b4>c2 inactiva la 6; c2>d2 inhibe la 18; a7>b5 inhibe la 16
+b5>c3 produce 16; a5>d1 tiene un 4; a6>b6 une el aminoácido por el 23; b6>c4 termina en el 7; c4>d3 une el 23
+T Antimetabolitos y fármacos|Enzima inhibida
+r Metotrexato|Dihidrofolato reductasa|5,17
+r Fluorouracilo|Timidilato sintasa|16
+r Citarabina|ADN polimerasa|18
+r Tetrahidrouridina|Citidina desaminasa|6
+r Hidroxiurea|Ribonucleótido reductasa|15
+r Leflunomida|Dihidroorotato deshidrogenasa|11

@@ -1,0 +1,2266 @@
+{
+ "asig": "fisiopatologia",
+ "temas": [
+  {
+   "id": "fisiopatologia-01",
+   "nombre": "Insuficiencia cardíaca, valvulopatías y arritmias",
+   "resumen": "Cómo responde el corazón a las sobrecargas de presión y de volumen, y qué arritmias aparecen. El FIR pregunta los mecanismos de compensación, las insuficiencias valvulares y el cor pulmonale.",
+   "hechos": [
+    {
+     "texto": "La insuficiencia aórtica produce hipertrofia excéntrica y dilatación reguladora del ventrículo izquierdo.",
+     "preguntas": [
+      "2009-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia mitral sobrecarga de volumen tanto la aurícula como el ventrículo izquierdos.",
+     "preguntas": [
+      "2014-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen de sangre pendular o regurgitada es un índice de la gravedad de una insuficiencia valvular.",
+     "preguntas": [
+      "2013-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cor pulmonale es la sobrecarga del ventrículo derecho secundaria a la hipertensión pulmonar por enfermedad pulmonar; puede llegar a insuficiencia cardíaca derecha.",
+     "preguntas": [
+      "2016-076",
+      "2021-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El edema pulmonar cardiogénico se debe a la elevación de la presión hidrostática del capilar pulmonar.",
+     "preguntas": [
+      "2013-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxemia con crepitantes bilaterales en una crisis hipertensiva indica edema agudo de pulmón; el síntoma esperable es la ortopnea.",
+     "preguntas": [
+      "2026-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia cardíaca, la angiotensina II es vasoconstrictora: aumenta la poscarga y la presión arterial.",
+     "preguntas": [
+      "2026-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las extrasístoles se originan en un foco ectópico que se adelanta al nodo sinusal.",
+     "preguntas": [
+      "2011-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrilación ventricular es la arritmia que más a menudo desencadena la muerte súbita en la isquemia cardíaca aguda.",
+     "preguntas": [
+      "2014-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tetralogía de Fallot reúne comunicación interventricular, hipertrofia ventricular derecha, estenosis de la arteria pulmonar y cabalgamiento de la aorta.",
+     "preguntas": [
+      "2019-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sobrecargas e hipertrofia",
+     "puntos": [
+      "Sobrecarga de presión (estenosis aórtica, hipertensión): hipertrofia concéntrica, con pared gruesa y cavidad normal o pequeña.",
+      "Sobrecarga de volumen (insuficiencias valvulares): hipertrofia excéntrica, con cavidad dilatada.",
+      "La hipertrofia concéntrica reduce la distensibilidad y dificulta el llenado.",
+      "Trampa FIR: estenosis es presión; insuficiencia es volumen."
+     ]
+    },
+    {
+     "titulo": "Compensación de la insuficiencia cardíaca",
+     "puntos": [
+      "Sistema simpático: sube la frecuencia, la contractilidad y la vasoconstricción.",
+      "Sistema renina-angiotensina-aldosterona: retiene sodio y agua y aumenta la poscarga.",
+      "Hormona antidiurética: retiene agua, eleva la precarga y favorece los edemas.",
+      "Péptidos natriuréticos (ANP y BNP): se oponen con vasodilatación y natriuresis; el BNP y el NT-proBNP sirven para el diagnóstico.",
+      "Mantenidos en el tiempo, los mecanismos de compensación empeoran el corazón (remodelado)."
+     ]
+    },
+    {
+     "titulo": "Izquierda frente a derecha",
+     "puntos": [
+      "Izquierda: congestión pulmonar con disnea, ortopnea, disnea paroxística nocturna y crepitantes.",
+      "Derecha: congestión sistémica con edemas en los tobillos, ingurgitación yugular, hepatomegalia y ascitis.",
+      "La causa más frecuente de insuficiencia derecha es la insuficiencia izquierda.",
+      "Fracción de eyección reducida: 40 % o menos; conservada: 50 % o más."
+     ]
+    },
+    {
+     "titulo": "Valvulopatías",
+     "puntos": [
+      "Estenosis aórtica: angina, síncope y disnea de esfuerzo.",
+      "Insuficiencia aórtica: presión diferencial amplia y pulso saltón.",
+      "Estenosis mitral: crece la aurícula izquierda, con riesgo de fibrilación auricular y embolia; el ventrículo izquierdo no se sobrecarga.",
+      "Insuficiencia mitral: la sangre vuelve a la aurícula en cada sístole."
+     ]
+    },
+    {
+     "titulo": "Arritmias y cardiopatías congénitas",
+     "puntos": [
+      "Mecanismos: automatismo anormal, actividad desencadenada y reentrada.",
+      "Fibrilación auricular: ritmo irregular sin ondas P; riesgo de ictus embólico.",
+      "Fibrilación ventricular: sin gasto cardíaco; se trata con desfibrilación inmediata.",
+      "La tetralogía de Fallot es cianótica, porque la sangre pasa de derecha a izquierda."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué valvulopatía da hipertrofia excéntrica del ventrículo izquierdo con dilatación reguladora?",
+     "r": "La insuficiencia aórtica."
+    },
+    {
+     "p": "¿Qué cavidades sobrecarga la insuficiencia mitral?",
+     "r": "Aurícula y ventrículo izquierdos."
+    },
+    {
+     "p": "¿Qué ventrículo sufre en el cor pulmonale?",
+     "r": "El derecho."
+    },
+    {
+     "p": "¿Qué arritmia causa más muertes súbitas en la isquemia aguda?",
+     "r": "La fibrilación ventricular."
+    },
+    {
+     "p": "¿Qué efecto tiene la angiotensina II sobre la poscarga?",
+     "r": "La aumenta."
+    },
+    {
+     "p": "¿Qué síntoma acompaña al edema agudo de pulmón?",
+     "r": "La ortopnea."
+    },
+    {
+     "p": "¿De dónde sale una extrasístole?",
+     "r": "De un foco ectópico que se adelanta al nodo sinusal."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-02",
+   "nombre": "Aterosclerosis, hipertensión arterial, isquemia y shock",
+   "resumen": "Disfunción endotelial, consecuencias de la hipertensión, isquemia aguda y clasificación hemodinámica del shock. Los tipos de shock son la pregunta más rentable.",
+   "hechos": [
+    {
+     "texto": "En las primeras fases de la enfermedad cardiovascular está disminuido el óxido nítrico en el endotelio vascular.",
+     "preguntas": [
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aterosclerosis es la causa más frecuente de la reducción del flujo coronario en la cardiopatía isquémica.",
+     "preguntas": [
+      "2021-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hipercolesterolemia familiar las estatinas son eficaces porque aumentan la actividad del receptor de LDL.",
+     "preguntas": [
+      "2011-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión arterial causa hipertrofia ventricular, accidente cerebrovascular y arteriosclerosis; la osteoporosis no es consecuencia suya.",
+     "preguntas": [
+      "2020-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parálisis de una extremidad inferior indica un síndrome de isquemia aguda completa.",
+     "preguntas": [
+      "2010-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock anafiláctico es distributivo.",
+     "preguntas": [
+      "2017-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el shock hipovolémico el gasto cardíaco está disminuido y las resistencias vasculares están elevadas.",
+     "preguntas": [
+      "2026-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el shock séptico refractario puede usarse vasopresina, por su acción agonista del receptor V1.",
+     "preguntas": [
+      "2023-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El monóxido de carbono produce una hipoxia anémica, porque reduce la capacidad de la hemoglobina para transportar oxígeno.",
+     "preguntas": [
+      "2009-047"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aterosclerosis",
+     "puntos": [
+      "Empieza con disfunción endotelial: menos óxido nítrico y más endotelina, moléculas de adhesión y permeabilidad.",
+      "Las LDL oxidadas entran en la íntima; los macrófagos las captan y se vuelven células espumosas.",
+      "La célula muscular lisa migra y forma la cápsula fibrosa.",
+      "La rotura de una placa vulnerable causa trombosis y síndrome coronario agudo."
+     ]
+    },
+    {
+     "titulo": "Hipercolesterolemia familiar",
+     "puntos": [
+      "Herencia autosómica dominante; la causa más frecuente es la mutación del receptor de LDL.",
+      "También la causan mutaciones de APOB y ganancia de función de PCSK9.",
+      "Signos: xantomas tendinosos, arco corneal y enfermedad coronaria prematura.",
+      "La forma homocigota responde poco a las estatinas porque faltan receptores funcionales."
+     ]
+    },
+    {
+     "titulo": "Hipertensión arterial",
+     "puntos": [
+      "Más del 90 % es primaria o esencial.",
+      "Causas secundarias: enfermedad renal, estenosis de la arteria renal, hiperaldosteronismo, feocromocitoma, síndrome de Cushing y apnea del sueño.",
+      "Órganos diana: corazón, cerebro, riñón, retina y vasos."
+     ]
+    },
+    {
+     "titulo": "Isquemia arterial aguda de una extremidad",
+     "puntos": [
+      "Causas: embolia (a menudo por fibrilación auricular) o trombosis sobre una placa.",
+      "Signos clásicos: dolor, palidez, ausencia de pulso, parestesias, parálisis y frialdad.",
+      "La parálisis y la anestesia indican gravedad y urgencia.",
+      "Trampa FIR: edema, varices y pigmentación del tobillo son de insuficiencia venosa, no arterial."
+     ]
+    },
+    {
+     "titulo": "Tipos de shock",
+     "puntos": [
+      "Hipovolémico: gasto bajo, presión venosa central baja y resistencias altas.",
+      "Cardiogénico: gasto bajo, presión venosa central alta y resistencias altas.",
+      "Obstructivo: taponamiento, embolia pulmonar masiva o neumotórax a tensión; el gasto es bajo.",
+      "Distributivo (séptico, anafiláctico y neurogénico): resistencias bajas.",
+      "En todos hay hipoperfusión, que eleva el lactato."
+     ]
+    },
+    {
+     "titulo": "Tipos de hipoxia",
+     "puntos": [
+      "Hipoxémica: baja la presión arterial de oxígeno.",
+      "Anémica: anemia o monóxido de carbono; la presión arterial de oxígeno es normal.",
+      "Circulatoria: bajo flujo, como en el shock.",
+      "Histotóxica: la célula no usa el oxígeno, como con el cianuro."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía europea de hipertensión de 2024 mantiene el diagnóstico en 140/90 mmHg, crea la categoría de presión arterial elevada (120-139/70-89 mmHg) y fija un objetivo sistólico de 120-129 mmHg en la mayoría de los tratados.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión",
+     "url": "https://academic.oup.com/eurheartj/article/45/44/4682/7823549",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué mediador endotelial falta en la enfermedad cardiovascular inicial?",
+     "r": "El óxido nítrico."
+    },
+    {
+     "p": "¿Qué tipo de shock es el anafiláctico?",
+     "r": "Distributivo."
+    },
+    {
+     "p": "¿Cómo están gasto y resistencias en el shock hipovolémico?",
+     "r": "Gasto bajo y resistencias altas."
+    },
+    {
+     "p": "¿Qué receptor explica el uso de vasopresina en el shock séptico?",
+     "r": "El V1."
+    },
+    {
+     "p": "¿Qué signo indica isquemia aguda completa de una pierna?",
+     "r": "La parálisis."
+    },
+    {
+     "p": "¿Qué tipo de hipoxia produce el monóxido de carbono?",
+     "r": "Anémica."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-03",
+   "nombre": "Enfermedades obstructivas de la vía aérea",
+   "resumen": "Asma, EPOC, fibrosis quística y tríada de Samter. El FIR repite el rasgo que define el enfisema y el de la bronquitis crónica.",
+   "hechos": [
+    {
+     "texto": "El enfisema pulmonar se caracteriza por la destrucción de las paredes alveolares.",
+     "preguntas": [
+      "2011-096",
+      "2013-072",
+      "2018-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la bronquitis crónica son características la inflamación y la hipersecreción mucosa de las vías respiratorias.",
+     "preguntas": [
+      "2015-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad pulmonar obstructiva crónica (EPOC) se caracteriza por una obstrucción progresiva y en gran medida irreversible del flujo aéreo.",
+     "preguntas": [
+      "2020-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la EPOC la obstrucción del flujo aéreo es crónica y persistente, no brusca ni aguda.",
+     "preguntas": [
+      "2019-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ataque agudo de asma puede aparecer acidosis respiratoria.",
+     "preguntas": [
+      "2009-212"
+     ],
+     "nota": "Discutible: al principio del ataque lo habitual es la alcalosis respiratoria por hiperventilación; la acidosis indica gravedad y agotamiento."
+    },
+    {
+     "texto": "En la fibrosis quística el cloro del sudor está aumentado desde el nacimiento y durante toda la vida.",
+     "preguntas": [
+      "2010-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tríada de Samter asocia intolerancia a la aspirina y otros antiinflamatorios no esteroideos, pólipos nasales y asma.",
+     "preguntas": [
+      "2024-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrón obstructivo",
+     "puntos": [
+      "La relación entre FEV1 y capacidad vital forzada está disminuida.",
+      "El criterio habitual de EPOC es un FEV1/FVC menor de 0,7 tras broncodilatador.",
+      "Hay atrapamiento de aire: aumentan el volumen residual y la capacidad pulmonar total en el enfisema.",
+      "La dificultad domina en la espiración."
+     ]
+    },
+    {
+     "titulo": "EPOC",
+     "puntos": [
+      "Causa principal: tabaco; también humos de biomasa y contaminantes.",
+      "Predominan neutrófilos, macrófagos y linfocitos T CD8+.",
+      "Bronquitis crónica: tos y expectoración al menos 3 meses al año durante 2 años seguidos.",
+      "En fases avanzadas causa hipertensión pulmonar y cor pulmonale."
+     ]
+    },
+    {
+     "titulo": "Enfisema",
+     "puntos": [
+      "Desequilibrio entre proteasas (elastasa) y antiproteasas.",
+      "Tabaco: enfisema centroacinar. Déficit de alfa-1-antitripsina: enfisema panacinar.",
+      "Se pierden elasticidad y superficie de intercambio.",
+      "Trampa FIR: el factor de riesgo es el déficit, no el exceso, de alfa-1-antitripsina."
+     ]
+    },
+    {
+     "titulo": "Asma",
+     "puntos": [
+      "Obstrucción variable y reversible, con hiperreactividad bronquial.",
+      "Inflamación de tipo 2 en muchos pacientes: IL-4, IL-5, IL-13, IgE y eosinófilos.",
+      "En la crisis, una pCO2 normal o alta es signo de alarma, porque debería estar baja.",
+      "Tríada de Samter: al inhibir la COX-1 aumenta la producción de cisteinil-leucotrienos."
+     ]
+    },
+    {
+     "titulo": "Fibrosis quística",
+     "puntos": [
+      "Herencia autosómica recesiva; gen CFTR, un canal de cloruro. Mutación más frecuente: F508del.",
+      "En la glándula sudorípara no se reabsorbe cloruro: sudor salado, con cloro de 60 mmol/l o más.",
+      "En pulmón y páncreas las secreciones son espesas: infecciones por Pseudomonas e insuficiencia pancreática."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Alyftrek, combinación de vanzacaftor, tezacaftor y deutivacaftor, está autorizada en la UE desde junio de 2025 para la fibrosis quística desde los 6 años con al menos una mutación de CFTR que no sea de clase I.",
+     "fuente": "EMA 2025 · Alyftrek, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alyftrek",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué se destruye en el enfisema?",
+     "r": "Las paredes alveolares."
+    },
+    {
+     "p": "¿Qué define la bronquitis crónica?",
+     "r": "Inflamación e hipersecreción mucosa."
+    },
+    {
+     "p": "¿Es reversible la obstrucción de la EPOC?",
+     "r": "En gran medida, no."
+    },
+    {
+     "p": "¿Qué ion está elevado en el sudor en la fibrosis quística?",
+     "r": "El cloro."
+    },
+    {
+     "p": "¿Qué completa la tríada de Samter con la intolerancia a la aspirina y los pólipos?",
+     "r": "El asma."
+    },
+    {
+     "p": "¿Qué trastorno ácido-base da un asma grave?",
+     "r": "Acidosis respiratoria."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-04",
+   "nombre": "Patología restrictiva, pleura y circulación pulmonar",
+   "resumen": "Atelectasia, fibrosis, derrame, neumotórax, hipertensión pulmonar y tromboembolismo. Las definiciones (dónde está el aire, qué colapsa, qué presión sube) son lo que se pregunta.",
+   "hechos": [
+    {
+     "texto": "La atelectasia es una alteración restrictiva de la ventilación caracterizada por el colapso de los alveolos.",
+     "preguntas": [
+      "2018-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La compresión de los alveolos pulmonares puede causar atelectasia.",
+     "preguntas": [
+      "2016-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La deficiencia o la disfunción del surfactante causa atelectasia.",
+     "preguntas": [
+      "2011-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumotórax se produce por la entrada de aire en el espacio pleural.",
+     "preguntas": [
+      "2015-077",
+      "2017-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de la presión hidrostática capilar pleural produce derrame pleural.",
+     "preguntas": [
+      "2010-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión pulmonar puede deberse a la elevación de la presión en la aurícula izquierda.",
+     "preguntas": [
+      "2011-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasoconstricción de las arteriolas de la circulación pulmonar produce hipertensión pulmonar.",
+     "preguntas": [
+      "2014-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enfisema, tromboembolismo pulmonar e insuficiencia cardíaca favorecen la hipertensión pulmonar; la hipertensión arterial sistémica no tiene un papel importante.",
+     "preguntas": [
+      "2020-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrosis pulmonar idiopática carece de un tratamiento farmacológico curativo.",
+     "preguntas": [
+      "2023-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el tromboembolismo pulmonar agudo la relación ventilación-perfusión se altera con efecto espacio muerto: hay zonas ventiladas sin perfusión.",
+     "preguntas": [
+      "2026-074"
+     ],
+     "nota": "Muy discutible: el espacio muerto define la lesión, pero la hipoxemia se atribuye sobre todo a zonas con ventilación-perfusión baja por redistribución del flujo."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrón restrictivo",
+     "puntos": [
+      "Baja la capacidad pulmonar total; la relación FEV1/FVC es normal o alta.",
+      "Causas pulmonares: fibrosis, atelectasia y resección.",
+      "Causas extrapulmonares: derrame, cifoescoliosis, obesidad y enfermedad neuromuscular."
+     ]
+    },
+    {
+     "titulo": "Atelectasia y surfactante",
+     "puntos": [
+      "Tipos: por obstrucción (tapón mucoso), por compresión (derrame o neumotórax) y por falta de surfactante.",
+      "El surfactante lo producen los neumocitos de tipo II y reduce la tensión superficial.",
+      "Su falta en el prematuro causa el síndrome de dificultad respiratoria neonatal.",
+      "Los corticoides a la madre aceleran la maduración pulmonar del feto."
+     ]
+    },
+    {
+     "titulo": "Pleura",
+     "puntos": [
+      "Trasudado: más presión hidrostática o menos presión oncótica (insuficiencia cardíaca, cirrosis y síndrome nefrótico).",
+      "Exudado: más permeabilidad o peor drenaje linfático (infección o tumor).",
+      "Los criterios de Light separan ambos con proteínas y LDH.",
+      "Neumotórax a tensión: el aire entra y no sale; es una urgencia que causa shock obstructivo."
+     ]
+    },
+    {
+     "titulo": "Hipertensión pulmonar",
+     "puntos": [
+      "Definición hemodinámica: presión arterial pulmonar media mayor de 20 mmHg.",
+      "Cinco grupos: arterial, por cardiopatía izquierda, por enfermedad pulmonar o hipoxia, tromboembólica crónica y multifactorial.",
+      "La hipoxia alveolar contrae las arteriolas pulmonares, al contrario que en la circulación sistémica.",
+      "Trampa FIR: no confundir hipertensión sistémica con presión alta en la aurícula izquierda; la segunda sí la causa."
+     ]
+    },
+    {
+     "titulo": "Tromboembolismo pulmonar",
+     "puntos": [
+      "Origen habitual: trombosis venosa profunda de las piernas.",
+      "Tríada de Virchow: estasis, lesión endotelial e hipercoagulabilidad.",
+      "Típico: disnea brusca, dolor pleurítico y taquicardia, con hipoxemia e hipocapnia.",
+      "Un dímero D normal ayuda a descartarlo si la probabilidad clínica no es alta."
+     ]
+    },
+    {
+     "titulo": "Fibrosis pulmonar idiopática",
+     "puntos": [
+      "Es restrictiva y afecta sobre todo a mayores de 60 años.",
+      "Clínica: disnea progresiva, tos seca, crepitantes y acropaquias.",
+      "Pirfenidona y nintedanib frenan la pérdida de función, pero no curan."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Winrevair (sotatercept) está autorizado en la UE desde agosto de 2024 para la hipertensión arterial pulmonar en adultos de clase funcional II a IV, junto con otros tratamientos.",
+     "fuente": "EMA 2024 · Winrevair, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair",
+     "anio": 2024
+    },
+    {
+     "texto": "El CHMP recomendó en mayo de 2026 autorizar nerandomilast (Jascayd), inhibidor de la fosfodiesterasa 4, para la fibrosis pulmonar idiopática y la fibrosis pulmonar progresiva.",
+     "fuente": "EMA 2026 · Opinión positiva sobre Jascayd",
+     "url": "https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-jascayd_en.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué ocurre en la atelectasia?",
+     "r": "Se colapsan los alveolos."
+    },
+    {
+     "p": "¿Dónde entra el aire en el neumotórax?",
+     "r": "En el espacio pleural."
+    },
+    {
+     "p": "¿Qué falta de sustancia produce atelectasia?",
+     "r": "La del surfactante."
+    },
+    {
+     "p": "¿Qué presión del corazón izquierdo causa hipertensión pulmonar?",
+     "r": "La de la aurícula izquierda."
+    },
+    {
+     "p": "¿Hay fármacos que curen la fibrosis pulmonar idiopática?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué efecto define la embolia pulmonar en la relación ventilación-perfusión?",
+     "r": "El efecto espacio muerto."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-05",
+   "nombre": "Síndromes renales, insuficiencia renal y litiasis",
+   "resumen": "Síndrome nefrótico frente a nefrítico, enfermedad renal crónica, nefritis intersticial y cálculos. La comparación nefrótico-nefrítico es la pregunta clásica.",
+   "hechos": [
+    {
+     "texto": "La proteinuria del síndrome nefrótico se debe a la lesión de la barrera eléctrica o mecánica de la filtración glomerular.",
+     "preguntas": [
+      "2010-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome nefrótico cursa con edema.",
+     "preguntas": [
+      "2011-091"
+     ],
+     "nota": "La retención de sodio, otra de las opciones, también forma parte del cuadro."
+    },
+    {
+     "texto": "En el síndrome nefrótico hay proteinuria, edema e hiperlipidemia, pero no poliuria.",
+     "preguntas": [
+      "2017-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome glomerulonefrítico agudo se caracteriza por oliguria, hematuria y proteinuria.",
+     "preguntas": [
+      "2013-073",
+      "2014-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia renal crónica produce anemia, edema y retención de toxinas urémicas; la glucosuria no es una manifestación propia.",
+     "preguntas": [
+      "2019-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las primeras fases de la enfermedad renal crónica hay hiperfiltración por adaptación a la pérdida de nefronas.",
+     "preguntas": [
+      "2025-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cálculos de fosfato amónico y magnésico son típicos de orinas alcalinas por infecciones urinarias.",
+     "preguntas": [
+      "2023-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una caída rápida del filtrado con leucocituria, hematuria y nitritos negativos, días después de iniciar omeprazol, orienta a nefritis intersticial aguda.",
+     "preguntas": [
+      "2023-148"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome nefrótico",
+     "puntos": [
+      "Proteinuria mayor de 3,5 g en 24 horas, hipoalbuminemia, edema e hiperlipidemia.",
+      "Riesgo de trombosis (se pierde antitrombina) y de infecciones (se pierden inmunoglobulinas).",
+      "Causas: cambios mínimos (la más típica en niños), nefropatía membranosa, glomeruloesclerosis focal y diabetes.",
+      "La célula lesionada suele ser el podocito."
+     ]
+    },
+    {
+     "titulo": "Síndrome nefrítico",
+     "puntos": [
+      "Hematuria con cilindros hemáticos, oliguria, hipertensión, edema y proteinuria no nefrótica.",
+      "Mecanismo: inflamación glomerular que reduce el filtrado.",
+      "Causas: glomerulonefritis postestreptocócica, nefropatía IgA, lupus y vasculitis.",
+      "Trampa FIR: hematuria y oliguria son del nefrítico; proteinuria masiva y lípidos altos, del nefrótico."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia renal aguda",
+     "puntos": [
+      "Prerrenal: baja perfusión; sodio urinario bajo y orina concentrada.",
+      "Parenquimatosa: necrosis tubular, nefritis intersticial o glomerulonefritis.",
+      "Posrenal: obstrucción.",
+      "Nefritis intersticial por fármacos: inhibidores de la bomba de protones, betalactámicos y antiinflamatorios no esteroideos."
+     ]
+    },
+    {
+     "titulo": "Enfermedad renal crónica",
+     "puntos": [
+      "Definición: filtrado menor de 60 ml/min/1,73 m2 o daño renal durante más de 3 meses.",
+      "Anemia por falta de eritropoyetina; no se busca normalizar la hemoglobina con estimulantes, por riesgo cardiovascular.",
+      "El FGF-23 sube pronto y aumenta la excreción renal de fosfato, no su reabsorción.",
+      "Falta calcitriol: hipocalcemia, hiperparatiroidismo secundario y osteodistrofia."
+     ]
+    },
+    {
+     "titulo": "Litiasis",
+     "puntos": [
+      "La mayoría de los cálculos son de sales de calcio, sobre todo oxalato.",
+      "El citrato urinario protege; la hipocitraturia favorece los cálculos.",
+      "Ácido úrico: precipita en orina ácida; por eso se alcaliniza la orina para prevenirlo.",
+      "Estruvita: gérmenes con ureasa, como Proteus."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía KDIGO 2024 recomienda estimar el filtrado combinando creatinina y cistatina C cuando esta se pueda medir, y extiende los inhibidores de SGLT2 a la enfermedad renal crónica con o sin diabetes.",
+     "fuente": "KDIGO 2024 · Guía de enfermedad renal crónica",
+     "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué se lesiona para que aparezca proteinuria nefrótica?",
+     "r": "La barrera de filtración glomerular."
+    },
+    {
+     "p": "¿Hay poliuria en el síndrome nefrótico?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué tríada define el síndrome glomerulonefrítico agudo?",
+     "r": "Oliguria, hematuria y proteinuria."
+    },
+    {
+     "p": "¿Qué ocurre con la filtración por nefrona al inicio de la enfermedad renal crónica?",
+     "r": "Hay hiperfiltración."
+    },
+    {
+     "p": "¿Qué cálculos se forman en orina alcalina infectada?",
+     "r": "Los de fosfato amónico y magnésico."
+    },
+    {
+     "p": "¿Es la glucosuria propia de la insuficiencia renal crónica?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-06",
+   "nombre": "Agua, electrolitos y equilibrio ácido-base",
+   "resumen": "Poliurias, trastornos del sodio y del potasio, tubulopatías y acidosis metabólica. SIADH, Liddle, Gitelman y el hiato aniónico son los puntos que caen.",
+   "hechos": [
+    {
+     "texto": "El exceso de glucosa en el túbulo proximal causa poliuria osmótica.",
+     "preguntas": [
+      "2009-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de secreción inadecuada de hormona antidiurética (SIADH) se caracteriza por hiponatremia.",
+     "preguntas": [
+      "2015-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Addison cursa con hiponatremia.",
+     "preguntas": [
+      "2014-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia renal aguda se produce hiperpotasemia.",
+     "preguntas": [
+      "2022-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Gitelman altera el cotransportador sodio-cloruro del túbulo distal: llega más sodio y agua al túbulo colector, se activa el eje renina-angiotensina-aldosterona y hay alcalosis hipopotasémica.",
+     "preguntas": [
+      "2019-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Liddle cursa con hipertensión, hipopotasemia y alcalosis metabólica, no acidosis.",
+     "preguntas": [
+      "2024-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acidosis tubular renal causa acidosis metabólica con hiato aniónico normal.",
+     "preguntas": [
+      "2026-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la quimioterapia de un tumor hematológico con mucha carga, el síndrome de lisis tumoral produce hiperfosfatemia.",
+     "preguntas": [
+      "2023-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Poliurias",
+     "puntos": [
+      "Osmótica: glucosa, manitol o urea que arrastran agua; la orina no es muy diluida.",
+      "Acuosa: diabetes insípida central (falta ADH) o nefrogénica (el riñón no responde, como con el litio).",
+      "La diabetes insípida da orina diluida y tendencia a la hipernatremia.",
+      "Trampa FIR: poliuria con densidad urinaria alta es diabetes mellitus; con densidad baja, diabetes insípida."
+     ]
+    },
+    {
+     "titulo": "Sodio",
+     "puntos": [
+      "SIADH: hiponatremia con volumen normal, osmolalidad plasmática baja y orina concentrada con sodio alto (más de 30-40 mmol/l).",
+      "Causas de SIADH: carcinoma microcítico de pulmón, enfermedades del sistema nervioso y fármacos como ISRS o carbamazepina.",
+      "Addison: falta aldosterona; se pierde sodio y se retiene potasio.",
+      "Corregir demasiado deprisa una hiponatremia crónica puede causar desmielinización osmótica."
+     ]
+    },
+    {
+     "titulo": "Potasio",
+     "puntos": [
+      "Hipopotasemia: vómitos, diuréticos, hiperaldosteronismo e insulina.",
+      "Hiperpotasemia: insuficiencia renal, IECA, ahorradores de potasio, acidosis y lisis celular.",
+      "La hiperpotasemia da ondas T picudas y puede parar el corazón."
+     ]
+    },
+    {
+     "titulo": "Tubulopatías hereditarias",
+     "puntos": [
+      "Bartter: asa de Henle; se comporta como la furosemida, con calcio urinario alto.",
+      "Gitelman: túbulo distal; se comporta como una tiazida, con magnesio bajo en sangre y calcio urinario bajo.",
+      "Liddle: canal epitelial de sodio (ENaC) hiperactivo; aldosterona y renina bajas; responde a amilorida, no a espironolactona.",
+      "Bartter y Gitelman no dan hipertensión; Liddle sí."
+     ]
+    },
+    {
+     "titulo": "Ácido-base",
+     "puntos": [
+      "Hiato aniónico = sodio − (cloruro + bicarbonato); normal, alrededor de 12 mmol/l según el laboratorio.",
+      "Hiato alto: cetoacidosis, acidosis láctica, insuficiencia renal avanzada y tóxicos como metanol o etilenglicol.",
+      "Hiato normal (hiperclorémica): diarrea y acidosis tubular renal.",
+      "En la acidosis metabólica baja el bicarbonato y el pulmón compensa bajando la pCO2."
+     ]
+    },
+    {
+     "titulo": "Lisis tumoral",
+     "puntos": [
+      "Suben potasio, fósforo y ácido úrico, y baja el calcio, que precipita con el fosfato.",
+      "Puede causar fracaso renal agudo y arritmias.",
+      "Prevención: hidratación y alopurinol o rasburicasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué causa la poliuria osmótica de la diabetes?",
+     "r": "El exceso de glucosa en el túbulo proximal."
+    },
+    {
+     "p": "¿Qué trastorno del sodio define el SIADH?",
+     "r": "La hiponatremia."
+    },
+    {
+     "p": "¿Qué ocurre con el potasio en la insuficiencia renal aguda?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Qué trastorno ácido-base da el síndrome de Liddle?",
+     "r": "Alcalosis metabólica."
+    },
+    {
+     "p": "¿Qué cotransportador falla en el síndrome de Gitelman?",
+     "r": "El de sodio-cloruro del túbulo distal."
+    },
+    {
+     "p": "¿Cómo es el hiato aniónico en la acidosis tubular renal?",
+     "r": "Normal."
+    },
+    {
+     "p": "¿Qué le pasa al fósforo en la lisis tumoral?",
+     "r": "Aumenta."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-07",
+   "nombre": "Suprarrenales, tiroides, hipófisis y gónadas",
+   "resumen": "Exceso y defecto hormonal, con la lógica de los ejes hormonales. Cushing, Addison y la interpretación de TSH y T4 concentran las preguntas.",
+   "hechos": [
+    {
+     "texto": "En la enfermedad de Addison las suprarrenales no sintetizan cantidades adecuadas de hormonas; la ACTH está elevada y la aldosterona, disminuida.",
+     "preguntas": [
+      "2009-211",
+      "2022-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Cushing hay un incremento de la liberación de glucocorticoides.",
+     "preguntas": [
+      "2018-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Cushing cursa con neutrofilia, linfopenia, eosinopenia y alcalosis metabólica.",
+     "preguntas": [
+      "2010-084",
+      "2010-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipertensión, nódulo suprarrenal y cociente aldosterona/renina elevado indican hiperaldosteronismo primario, que causa alcalosis metabólica.",
+     "preguntas": [
+      "2026-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de 21-hidroxilasa produce hiperplasia suprarrenal, con cortisol y mineralocorticoides bajos y 17-cetosteroides urinarios elevados.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El feocromocitoma se desarrolla en la médula suprarrenal.",
+     "preguntas": [
+      "2018-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hormonas tiroideas altas con TSH y captación de yodo radiactivo bajas indican una tirotoxicosis no hipertiroidea.",
+     "preguntas": [
+      "2015-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hipotiroidismo subclínico la TSH está aumentada y la T4 es normal.",
+     "preguntas": [
+      "2020-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El exceso de hormona del crecimiento después de la pubertad produce acromegalia.",
+     "preguntas": [
+      "2018-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Kallmann está afectado el olfato.",
+     "preguntas": [
+      "2018-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipoestrogenismo pospuberal causa esterilidad, osteoporosis y más riesgo cardiovascular; la amenorrea que produce es secundaria, no primaria.",
+     "preguntas": [
+      "2017-067"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cushing y Addison",
+     "puntos": [
+      "Causa más frecuente de Cushing: corticoides administrados como tratamiento.",
+      "Enfermedad de Cushing: adenoma hipofisario productor de ACTH.",
+      "Cushing: hiperglucemia, atrofia muscular, estrías, hipertensión e hipopotasemia.",
+      "Addison: hipotensión, hiponatremia, hiperpotasemia e hiperpigmentación por la ACTH alta.",
+      "Insuficiencia secundaria (hipofisaria): ACTH baja, aldosterona conservada y sin hiperpigmentación."
+     ]
+    },
+    {
+     "titulo": "Aldosterona y catecolaminas",
+     "puntos": [
+      "Hiperaldosteronismo primario: retiene sodio y agua y pierde potasio e hidrogeniones; la renina está baja.",
+      "Causas: hiperplasia bilateral y adenoma (síndrome de Conn).",
+      "Feocromocitoma: cefalea, sudoración y palpitaciones en crisis; se buscan metanefrinas.",
+      "Antes de operarlo se da bloqueo alfa y después beta, nunca al revés."
+     ]
+    },
+    {
+     "titulo": "Hiperplasia suprarrenal congénita",
+     "puntos": [
+      "El déficit de 21-hidroxilasa es la causa de la gran mayoría de los casos.",
+      "Al faltar cortisol sube la ACTH y los precursores se desvían a andrógenos.",
+      "Marcador: 17-hidroxiprogesterona elevada.",
+      "Forma clásica: virilización de las niñas y crisis de pérdida de sal."
+     ]
+    },
+    {
+     "titulo": "Tiroides",
+     "puntos": [
+      "Hipotiroidismo primario: TSH alta y T4 baja. Central: T4 baja con TSH baja o inapropiadamente normal.",
+      "Hipertiroidismo primario: TSH baja y T4 alta. Subclínico: TSH baja y T4 normal.",
+      "Captación alta: Graves y nódulos tóxicos. Captación baja: tiroiditis o toma de hormona tiroidea.",
+      "Trampa FIR: tirotoxicosis es exceso de hormona; hipertiroidismo es exceso de producción por el tiroides."
+     ]
+    },
+    {
+     "titulo": "Hipófisis y gónadas",
+     "puntos": [
+      "Exceso de hormona del crecimiento: gigantismo antes de cerrar las epífisis y acromegalia después; el IGF-1 sirve de cribado.",
+      "Kallmann: hipogonadismo por falta de GnRH con anosmia, por un fallo en la migración de neuronas.",
+      "Prolactinoma: el adenoma hipofisario funcionante más frecuente; se trata con agonistas dopaminérgicos.",
+      "Amenorrea primaria: nunca hubo menstruación; secundaria: desaparece después."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de 2025 de la Endocrine Society sugiere cribar el hiperaldosteronismo primario en todas las personas con hipertensión, midiendo aldosterona y renina.",
+     "fuente": "Endocrine Society 2025 · Guía de hiperaldosteronismo primario",
+     "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+     "anio": 2025
+    },
+    {
+     "texto": "La FDA aprobó en diciembre de 2024 crinecerfont, añadido a los glucocorticoides, para controlar los andrógenos en la hiperplasia suprarrenal congénita clásica desde los 4 años.",
+     "fuente": "FDA 2024 · Nuevo tratamiento de la hiperplasia suprarrenal congénita",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-treatment-congenital-adrenal-hyperplasia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo están ACTH y aldosterona en Addison?",
+     "r": "ACTH alta y aldosterona baja."
+    },
+    {
+     "p": "¿Qué trastorno ácido-base aparece en Cushing?",
+     "r": "Alcalosis metabólica."
+    },
+    {
+     "p": "¿Dónde se origina el feocromocitoma?",
+     "r": "En la médula suprarrenal."
+    },
+    {
+     "p": "¿Qué perfil tiene el hipotiroidismo subclínico?",
+     "r": "TSH alta con T4 normal."
+    },
+    {
+     "p": "¿Qué da la hormona del crecimiento en exceso tras la pubertad?",
+     "r": "Acromegalia."
+    },
+    {
+     "p": "¿Qué sentido falla en el síndrome de Kallmann?",
+     "r": "El olfato."
+    },
+    {
+     "p": "¿Cómo están los 17-cetosteroides en el déficit de 21-hidroxilasa?",
+     "r": "Elevados."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-08",
+   "nombre": "Diabetes, calcio, hueso y enfermedades metabólicas",
+   "resumen": "Diabetes y sus descompensaciones, trastornos del calcio y del hueso, y depósitos de cobre, hierro, urato y lípidos. Hay que distinguir bien cetoacidosis de estado hiperosmolar.",
+   "hechos": [
+    {
+     "texto": "La diabetes mellitus de tipo 1 es de aparición brusca.",
+     "preguntas": [
+      "2020-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes mellitus de tipo 2 se ha clasificado como independiente de la insulina.",
+     "preguntas": [
+      "2017-155"
+     ],
+     "nota": "Terminología abandonada: muchos pacientes con diabetes de tipo 2 acaban necesitando insulina."
+    },
+    {
+     "texto": "El coma hiperosmolar no cetósico es propio de la diabetes de tipo 2; en la de tipo 1 la complicación aguda característica es la cetoacidosis.",
+     "preguntas": [
+      "2021-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la diabetes de tipo 2 no es esperable la combinación de hiperosmolaridad, acidosis metabólica y cuerpos cetónicos elevados.",
+     "preguntas": [
+      "2023-077"
+     ],
+     "nota": "Discutible: la paciente toma dapagliflozina, y los inhibidores de SGLT2 pueden causar cetoacidosis, incluso con glucemia poco elevada."
+    },
+    {
+     "texto": "Calcio y PTH elevados con fósforo bajo indican hiperparatiroidismo primario.",
+     "preguntas": [
+      "2025-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hiperparatiroidismo primario, el cáncer y el exceso de vitamina D causan hipercalcemia; la pancreatitis aguda, no.",
+     "preguntas": [
+      "2021-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipocalcemia del hipoparatiroidismo desencadena tetania.",
+     "preguntas": [
+      "2012-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad ósea de Paget están exaltadas la actividad osteoblástica y la osteoclástica.",
+     "preguntas": [
+      "2009-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gota es consecuencia de un exceso de ácido úrico.",
+     "preguntas": [
+      "2012-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Wilson se caracteriza por la acumulación de cobre; un signo frecuente son los anillos de Kayser-Fleischer.",
+     "preguntas": [
+      "2013-133",
+      "2018-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La porfiria cutánea tardía puede dar un cuadro similar al de la hemocromatosis.",
+     "preguntas": [
+      "2025-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esfingomielinasa ácida recombinante es útil en la enfermedad de Niemann-Pick.",
+     "preguntas": [
+      "2025-130"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diabetes: diferencias",
+     "puntos": [
+      "Tipo 1: destrucción autoinmune de las células beta, péptido C bajo y necesidad de insulina desde el inicio.",
+      "Tipo 2: resistencia a la insulina con fallo progresivo de la célula beta; ligada a la obesidad.",
+      "La asociación con HLA-DR3 y DR4 es de la tipo 1.",
+      "Criterios: glucemia en ayunas de 126 mg/dl o más, o HbA1c del 6,5 % o más."
+     ]
+    },
+    {
+     "titulo": "Descompensaciones agudas",
+     "puntos": [
+      "Cetoacidosis: glucemia alta, cetonas y acidosis con hiato aniónico elevado.",
+      "El exceso de NADH desvía el acetoacetato a beta-hidroxibutirato, que las tiras de orina no detectan.",
+      "Hiperosmolar: glucemia muy alta (más de 600 mg/dl) y deshidratación grave, sin cetosis importante porque queda algo de insulina.",
+      "Una infección puede desencadenar ambas."
+     ]
+    },
+    {
+     "titulo": "Calcio y paratiroides",
+     "puntos": [
+      "Hiperparatiroidismo primario: calcio alto, fósforo bajo y PTH alta; la causa habitual es un adenoma.",
+      "Secundario a enfermedad renal: calcio bajo o normal, fósforo alto y PTH alta.",
+      "Hipercalcemia tumoral: PTH suprimida; a menudo hay PTHrP.",
+      "Hipocalcemia: tetania, parestesias y signos de Chvostek y Trousseau.",
+      "Trampa FIR: la pancreatitis aguda baja el calcio, que se deposita como jabones; la hipercalcemia puede ser su causa."
+     ]
+    },
+    {
+     "titulo": "Hueso y urato",
+     "puntos": [
+      "Paget: hueso desorganizado, con fosfatasa alcalina alta y calcio normal; se trata con bisfosfonatos.",
+      "Osteoporosis: poca masa ósea con mineralización normal. Osteomalacia: mala mineralización.",
+      "Gota: cristales de urato monosódico con birrefringencia negativa.",
+      "La mayoría de las hiperuricemias se deben a menor excreción renal."
+     ]
+    },
+    {
+     "titulo": "Depósitos de metales y lípidos",
+     "puntos": [
+      "Wilson: gen ATP7B, autosómica recesiva; ceruloplasmina baja; afecta a hígado y sistema nervioso.",
+      "Hemocromatosis: gen HFE (mutación C282Y); ferritina y saturación de transferrina altas.",
+      "En la hemocromatosis la flebotomía sigue siendo el tratamiento de elección.",
+      "Niemann-Pick A y B: falta esfingomielinasa ácida; la olipudasa alfa la sustituye en las manifestaciones fuera del sistema nervioso central.",
+      "Hurler: falta alfa-L-iduronidasa (mucopolisacaridosis)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Yorvipath (palopegteriparatida), hormona paratiroidea de acción prolongada, está autorizado en la UE desde noviembre de 2023 para adultos con hipoparatiroidismo crónico.",
+     "fuente": "EMA 2023 · Yorvipath, ficha EPAR",
+     "url": "https://www.ema.europa.eu/es/medicines/human/EPAR/yorvipath",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo empieza la diabetes de tipo 1?",
+     "r": "De forma brusca."
+    },
+    {
+     "p": "¿En qué tipo de diabetes es típico el coma hiperosmolar?",
+     "r": "En la de tipo 2."
+    },
+    {
+     "p": "¿Qué indican calcio alto, PTH alta y fósforo bajo?",
+     "r": "Hiperparatiroidismo primario."
+    },
+    {
+     "p": "¿Qué provoca la hipocalcemia del hipoparatiroidismo?",
+     "r": "Tetania."
+    },
+    {
+     "p": "¿Qué metal se acumula en la enfermedad de Wilson?",
+     "r": "El cobre."
+    },
+    {
+     "p": "¿Qué células óseas están hiperactivas en Paget?",
+     "r": "Osteoblastos y osteoclastos."
+    },
+    {
+     "p": "¿Qué enzima se administra en Niemann-Pick?",
+     "r": "Esfingomielinasa ácida recombinante."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-09",
+   "nombre": "Tubo digestivo",
+   "resumen": "Acalasia, úlcera, malabsorción, diarrea, hemorragia digestiva y enfermedad inflamatoria intestinal. Se repiten la gastrina en el gastrinoma y las diferencias entre Crohn y colitis ulcerosa.",
+   "hechos": [
+    {
+     "texto": "La acalasia es un trastorno del esfínter esofágico inferior con actividad peristáltica reducida.",
+     "preguntas": [
+      "2020-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Zollinger-Ellison se desarrolla úlcera gastrointestinal.",
+     "preguntas": [
+      "2016-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Helicobacter pylori, los antiinflamatorios no esteroideos y el gastrinoma intervienen en la úlcera péptica; la diverticulitis, no.",
+     "preguntas": [
+      "2019-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gastritis atrófica de tipo A no cursa con exceso de ácido clorhídrico, a diferencia del síndrome de Zollinger-Ellison, el antro excluido y la hiperplasia de células G.",
+     "preguntas": [
+      "2019-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad celíaca hay una lesión global de la mucosa intestinal, que causa malabsorción.",
+     "preguntas": [
+      "2018-073",
+      "2019-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diarrea osmótica se debe a la retención de sustancias no absorbibles en la luz intestinal.",
+     "preguntas": [
+      "2017-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hematoquecia puede aparecer en hemorragias digestivas altas y bajas, pero es más frecuente en las bajas.",
+     "preguntas": [
+      "2023-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Crohn puede presentarse como enfermedad perianal, con fístulas o abscesos.",
+     "preguntas": [
+      "2015-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un brote grave de colitis ulcerosa puede causar una anemia que requiera transfusión.",
+     "preguntas": [
+      "2024-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción intestinal por estenosis es una complicación típica de la enfermedad de Crohn, no la causa más frecuente de ingreso en la colitis ulcerosa.",
+     "preguntas": [
+      "2025-076"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esófago",
+     "puntos": [
+      "Acalasia: el esfínter inferior no se relaja por pérdida de neuronas inhibidoras del plexo mientérico.",
+      "Clínica: disfagia para sólidos y líquidos; imagen radiológica en pico de pájaro.",
+      "Reflujo: el esfínter inferior está incompetente; puede causar esófago de Barrett."
+     ]
+    },
+    {
+     "titulo": "Gastrina y ácido",
+     "puntos": [
+      "Zollinger-Ellison: tumor productor de gastrina, con mucho ácido, úlceras múltiples y diarrea.",
+      "Gastritis atrófica autoinmune (tipo A): destruye las células parietales; falta ácido y la gastrina sube por falta de freno.",
+      "Al faltar factor intrínseco aparece anemia perniciosa por déficit de vitamina B12.",
+      "Trampa FIR: gastrina alta no siempre significa ácido alto."
+     ]
+    },
+    {
+     "titulo": "Diarrea y malabsorción",
+     "puntos": [
+      "Osmótica: mejora con el ayuno y tiene hiato osmótico fecal alto; ejemplo, el déficit de lactasa.",
+      "Secretora: persiste con el ayuno; ejemplo, el cólera.",
+      "Celíaca: respuesta al gluten en personas con HLA-DQ2 o DQ8; atrofia de vellosidades y anticuerpos antitransglutaminasa IgA.",
+      "Maldigestión: faltan enzimas o bilis. Malabsorción: falla la mucosa."
+     ]
+    },
+    {
+     "titulo": "Hemorragia digestiva",
+     "puntos": [
+      "Alta: por encima del ángulo de Treitz; hematemesis y melenas.",
+      "Baja: hematoquecia; una hemorragia alta muy rápida también puede darla.",
+      "La urea sanguínea sube en la alta, por absorción de la sangre digerida.",
+      "Respuesta esperable: taquicardia e hipotensión."
+     ]
+    },
+    {
+     "titulo": "Crohn frente a colitis ulcerosa",
+     "puntos": [
+      "Crohn: de boca a ano, a saltos, transmural, con granulomas, fístulas y estenosis.",
+      "Colitis ulcerosa: recto y colon, continua, solo mucosa, con diarrea con sangre.",
+      "La calprotectina y la lactoferrina fecales sirven para el seguimiento.",
+      "Complicaciones de la colitis ulcerosa: megacolon tóxico, hemorragia y cáncer colorrectal.",
+      "El tabaco empeora la enfermedad de Crohn."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué esfínter falla en la acalasia?",
+     "r": "El esofágico inferior."
+    },
+    {
+     "p": "¿Qué lesión produce el síndrome de Zollinger-Ellison?",
+     "r": "Úlcera gastrointestinal."
+    },
+    {
+     "p": "¿Hay hiperclorhidria en la gastritis atrófica de tipo A?",
+     "r": "No."
+    },
+    {
+     "p": "¿Por qué hay malabsorción en la celiaquía?",
+     "r": "Por lesión global de la mucosa intestinal."
+    },
+    {
+     "p": "¿Qué causa la diarrea osmótica?",
+     "r": "Sustancias no absorbibles en la luz intestinal."
+    },
+    {
+     "p": "¿En qué enfermedad inflamatoria son típicas las fístulas perianales?",
+     "r": "En la enfermedad de Crohn."
+    },
+    {
+     "p": "¿La hematoquecia es exclusiva de la hemorragia baja?",
+     "r": "No, aunque es más frecuente en ella."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-10",
+   "nombre": "Hígado, vía biliar y páncreas",
+   "resumen": "Ictericia y tipos de hiperbilirrubinemia, colestasis, ascitis y pancreatitis. Clasificar Gilbert, Crigler-Najjar y Dubin-Johnson es pregunta segura.",
+   "hechos": [
+    {
+     "texto": "El síndrome de Gilbert cursa con ictericia por hiperbilirrubinemia predominantemente no conjugada.",
+     "preguntas": [
+      "2015-062",
+      "2017-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Crigler-Najjar, tipos I y II, cursa con hiperbilirrubinemia no conjugada.",
+     "preguntas": [
+      "2018-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Dubin-Johnson cursa con ictericia.",
+     "preguntas": [
+      "2014-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la coledocolitiasis la ictericia se debe a un trastorno en la conducción de la bilirrubina hacia el duodeno.",
+     "preguntas": [
+      "2014-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colestasis es la detención del flujo biliar que impide, total o parcialmente, la llegada de bilis al duodeno.",
+     "preguntas": [
+      "2017-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hipertensión portal, la retención renal de sodio y agua contribuye a la ascitis.",
+     "preguntas": [
+      "2013-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La litiasis biliar es la causa más frecuente de pancreatitis aguda.",
+     "preguntas": [
+      "2018-070",
+      "2021-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la pancreatitis aguda la tripsina activada activa a otras enzimas y causa la autodigestión del páncreas.",
+     "preguntas": [
+      "2012-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la pancreatitis aguda, a diferencia de la crónica, están elevadas la amilasa y la lipasa.",
+     "preguntas": [
+      "2011-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la pancreatitis crónica la maldigestión se debe al déficit de lipasa pancreática.",
+     "preguntas": [
+      "2026-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colangitis biliar primaria cursa con prurito, marcadores de colestasis elevados y anticuerpos antimitocondriales; los inhibidores de SGLT2 no son su tratamiento.",
+     "preguntas": [
+      "2025-078"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Metabolismo de la bilirrubina",
+     "puntos": [
+      "La hemoglobina de los hematíes viejos da bilirrubina no conjugada, insoluble, que viaja unida a albúmina.",
+      "El hepatocito la conjuga con ácido glucurónico mediante la UGT1A1.",
+      "La conjugada pasa a la bilis por el transportador MRP2.",
+      "Solo la conjugada aparece en la orina (coluria)."
+     ]
+    },
+    {
+     "titulo": "Ictericias",
+     "puntos": [
+      "Prehepática: hemólisis; sube la no conjugada.",
+      "Gilbert: UGT1A1 reducida; benigno, aparece con ayuno o estrés.",
+      "Crigler-Najjar: falta total (tipo I) o parcial (tipo II) de UGT1A1; el tipo I puede dar kernícterus.",
+      "Dubin-Johnson (defecto de MRP2) y Rotor: sube la conjugada.",
+      "Trampa FIR: Gilbert y Crigler-Najjar, no conjugada; Dubin-Johnson y Rotor, conjugada."
+     ]
+    },
+    {
+     "titulo": "Colestasis",
+     "puntos": [
+      "Extrahepática: cálculo o tumor. Intrahepática: fármacos, colangitis biliar primaria o embarazo.",
+      "Suben la fosfatasa alcalina y la GGT; hay prurito, coluria y acolia.",
+      "Falta bilis para absorber grasas y vitaminas A, D, E y K.",
+      "Colangitis biliar primaria: destrucción autoinmune de conductillos en mujeres de mediana edad; el tratamiento inicial es el ácido ursodesoxicólico."
+     ]
+    },
+    {
+     "titulo": "Cirrosis e hipertensión portal",
+     "puntos": [
+      "Consecuencias: varices esofágicas, esplenomegalia, ascitis y encefalopatía.",
+      "La vasodilatación esplácnica reduce el volumen eficaz y activa aldosterona y ADH.",
+      "La hipoalbuminemia reduce la presión oncótica y agrava la ascitis.",
+      "La espironolactona es el diurético de base en la ascitis cirrótica."
+     ]
+    },
+    {
+     "titulo": "Pancreatitis",
+     "puntos": [
+      "Aguda: litiasis biliar y alcohol son las dos primeras causas; también hipertrigliceridemia, hipercalcemia y fármacos.",
+      "La lipasa es más específica que la amilasa.",
+      "Crónica: el alcohol es la causa principal; fibrosis, dolor, esteatorrea y diabetes.",
+      "En la crónica avanzada las enzimas séricas pueden ser normales.",
+      "La maldigestión se trata con enzimas pancreáticas orales."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Iqirvo (elafibranor) tiene autorización condicional en la UE desde septiembre de 2024 para la colangitis biliar primaria, junto al ácido ursodesoxicólico si la respuesta es insuficiente, o solo si no se tolera.",
+     "fuente": "EMA 2024 · Iqirvo, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/Iqirvo",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué bilirrubina sube en el síndrome de Gilbert?",
+     "r": "La no conjugada."
+    },
+    {
+     "p": "¿Qué bilirrubina sube en el síndrome de Crigler-Najjar?",
+     "r": "La no conjugada."
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de pancreatitis aguda?",
+     "r": "La litiasis biliar."
+    },
+    {
+     "p": "¿Qué enzima inicia la autodigestión pancreática?",
+     "r": "La tripsina."
+    },
+    {
+     "p": "¿Qué enzima falta en la maldigestión de la pancreatitis crónica?",
+     "r": "La lipasa pancreática."
+    },
+    {
+     "p": "¿Qué anticuerpos aparecen en la colangitis biliar primaria?",
+     "r": "Los antimitocondriales."
+    },
+    {
+     "p": "¿Qué es la colestasis?",
+     "r": "La detención del flujo biliar."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-11",
+   "nombre": "Trastornos del movimiento, vías motoras y nervio periférico",
+   "resumen": "Parkinson, Huntington, síndromes piramidal, cerebeloso y de segunda motoneurona, neuropatías y placa motora. La enfermedad de Parkinson es, con diferencia, lo más repetido.",
+   "hechos": [
+    {
+     "texto": "La marcha festinante, la micrografía, el temblor y la rigidez caracterizan la enfermedad de Parkinson.",
+     "preguntas": [
+      "2009-046",
+      "2013-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Parkinson se debe a la degeneración de las neuronas dopaminérgicas de la sustancia negra (sistema nigroestriado).",
+     "preguntas": [
+      "2012-041",
+      "2017-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de Parkinson está disminuida la dopamina.",
+     "preguntas": [
+      "2019-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Parkinson cursa con temblor, rigidez y bradicinesia; la pérdida de audición no es un rasgo suyo.",
+     "preguntas": [
+      "2020-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Huntington es una enfermedad neurodegenerativa por lesión de los ganglios basales.",
+     "preguntas": [
+      "2009-048",
+      "2012-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome piramidal cursa con espasticidad, hemiparesia e hiperreflexia.",
+     "preguntas": [
+      "2011-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la sección medular, la fase de automatismo o actividad refleja excesiva cursa con un síndrome piramidal.",
+     "preguntas": [
+      "2017-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de segunda motoneurona combina fuerza disminuida, hipotonía e hiporreflexia.",
+     "preguntas": [
+      "2026-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ataxia es una alteración de la coordinación motora.",
+     "preguntas": [
+      "2021-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neuropatía de la difteria se debe a la lesión aislada de la vaina de mielina.",
+     "preguntas": [
+      "2010-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasculitis de los vasa nervorum produce una multineuropatía.",
+     "preguntas": [
+      "2016-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la miastenia grave está disminuida la transmisión en la unión mioneuronal.",
+     "preguntas": [
+      "2022-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia muscular de Becker afecta al músculo esquelético.",
+     "preguntas": [
+      "2015-060"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enfermedad de Parkinson",
+     "puntos": [
+      "Lesión: sustancia negra compacta, con cuerpos de Lewy de alfa-sinucleína.",
+      "Signos motores: bradicinesia, temblor de reposo, rigidez en rueda dentada e inestabilidad postural.",
+      "Signos no motores: hiposmia, estreñimiento y trastorno de conducta del sueño REM.",
+      "Hay un exceso relativo de acetilcolina en el estriado.",
+      "Los antipsicóticos y la metoclopramida pueden causar parkinsonismo."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Huntington",
+     "puntos": [
+      "Autosómica dominante por expansión de tripletes CAG en el gen de la huntingtina (cromosoma 4).",
+      "Degeneran el caudado y el putamen, con pérdida de neuronas GABAérgicas.",
+      "Corea, deterioro cognitivo y alteraciones psiquiátricas.",
+      "Trampa FIR: Parkinson es hipocinético; Huntington y balismo son hipercinéticos."
+     ]
+    },
+    {
+     "titulo": "Primera y segunda motoneurona",
+     "puntos": [
+      "Primera (piramidal): espasticidad, hiperreflexia y signo de Babinski.",
+      "Segunda (periférica): hipotonía, hiporreflexia, atrofia y fasciculaciones.",
+      "La esclerosis lateral amiotrófica lesiona ambas.",
+      "Sección medular: primero hay shock medular con parálisis flácida y arreflexia; semanas después, automatismo."
+     ]
+    },
+    {
+     "titulo": "Cerebelo",
+     "puntos": [
+      "Ataxia, dismetría, disdiadococinesia, nistagmo, temblor intencional e hipotonía.",
+      "No hay parálisis: falla la coordinación, no la fuerza.",
+      "Causas: alcohol, ictus, esclerosis múltiple y ataxias hereditarias."
+     ]
+    },
+    {
+     "titulo": "Nervio, placa y músculo",
+     "puntos": [
+      "Desmielinizante: difteria y síndrome de Guillain-Barré; la conducción es lenta.",
+      "Axonal: alcohol y la mayoría de las neuropatías tóxicas; la diabetes da una polineuropatía distal simétrica.",
+      "Multineuropatía: varios nervios separados, típica de las vasculitis.",
+      "Miastenia grave: anticuerpos contra el receptor nicotínico postsináptico; la debilidad empeora con el ejercicio.",
+      "Distrofias de Duchenne (falta distrofina) y Becker (distrofina anómala, más leve): ligadas al cromosoma X."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué estructura degenera en la enfermedad de Parkinson?",
+     "r": "La sustancia negra."
+    },
+    {
+     "p": "¿Qué neurotransmisor falta en la enfermedad de Parkinson?",
+     "r": "La dopamina."
+    },
+    {
+     "p": "¿Qué estructuras se lesionan en la enfermedad de Huntington?",
+     "r": "Los ganglios basales."
+    },
+    {
+     "p": "¿Cómo están los reflejos en el síndrome piramidal?",
+     "r": "Aumentados."
+    },
+    {
+     "p": "¿Cómo están los reflejos en el síndrome de segunda motoneurona?",
+     "r": "Disminuidos."
+    },
+    {
+     "p": "¿Qué falla en la miastenia grave?",
+     "r": "La transmisión en la unión mioneuronal."
+    },
+    {
+     "p": "¿Qué lesiona la difteria en el nervio?",
+     "r": "La vaina de mielina."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-12",
+   "nombre": "Ictus, demencias y enfermedades del ojo",
+   "resumen": "Isquemia cerebral, Alzheimer, encefalopatía de Wernicke, glaucoma y degeneración macular. En los últimos años cae con preguntas de detalle.",
+   "hechos": [
+    {
+     "texto": "La aterosclerosis y los procesos tromboembólicos locales son el principal factor de la patología cerebrovascular isquémica.",
+     "preguntas": [
+      "2019-076"
+     ],
+     "nota": "Discutible: la hipertensión arterial, otra de las opciones, se considera el principal factor de riesgo modificable del ictus."
+    },
+    {
+     "texto": "El accidente isquémico transitorio puede dar amaurosis fugax, una pérdida transitoria de la visión.",
+     "preguntas": [
+      "2023-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alelo ε4 del gen de la apolipoproteína E es un factor de riesgo importante de la enfermedad de Alzheimer.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemodiálisis intermitente es un factor de riesgo de encefalopatía de Wernicke.",
+     "preguntas": [
+      "2024-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un glaucoma agudo es, con mayor probabilidad, de ángulo estrecho.",
+     "preguntas": [
+      "2024-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de crecimiento endotelial vascular (VEGF) tiene un papel central en la degeneración macular asociada a la edad de tipo exudativo o húmedo.",
+     "preguntas": [
+      "2023-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antiangiogénicos intravítreos, como faricimab, están indicados en la degeneración macular exudativa, pero no en la seca.",
+     "preguntas": [
+      "2025-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ictus y accidente isquémico transitorio",
+     "puntos": [
+      "La mayoría de los ictus son isquémicos; el resto, hemorrágicos.",
+      "Causas isquémicas: aterotrombosis, cardioembolia (fibrilación auricular) y enfermedad de pequeño vaso.",
+      "Accidente isquémico transitorio: síntomas neurológicos breves sin infarto en la neuroimagen; avisa de un ictus próximo.",
+      "Amaurosis fugax: émbolo de la carótida a la arteria retiniana del mismo lado.",
+      "Tras un episodio no cardioembólico de alto riesgo se usa doble antiagregación corta, no triple."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Alzheimer",
+     "puntos": [
+      "Placas extracelulares de beta-amiloide y ovillos intracelulares de tau hiperfosforilada.",
+      "Las secretasas beta y gamma cortan la proteína precursora y liberan beta-amiloide.",
+      "Formas familiares precoces: genes APP, PSEN1 y PSEN2.",
+      "Hay déficit colinérgico por pérdida de neuronas del núcleo basal de Meynert.",
+      "Trampa FIR: el error de corte es del precursor del amiloide; tau se altera por fosforilación."
+     ]
+    },
+    {
+     "titulo": "Wernicke y Korsakoff",
+     "puntos": [
+      "Falta de tiamina (vitamina B1): alcoholismo, desnutrición, vómitos, cirugía bariátrica y diálisis.",
+      "Tríada de Wernicke: confusión, ataxia y alteraciones oculares.",
+      "Korsakoff es la fase crónica, con amnesia y confabulación.",
+      "La tiamina se da antes o a la vez que la glucosa, nunca después."
+     ]
+    },
+    {
+     "titulo": "Glaucoma",
+     "puntos": [
+      "Neuropatía óptica con pérdida progresiva del campo visual; puede haberla con presión intraocular normal.",
+      "La presión sube sobre todo por mal drenaje del humor acuoso, no por el vítreo.",
+      "Ángulo abierto: crónico, silencioso y el más frecuente.",
+      "Ángulo estrecho agudo: dolor, ojo rojo, halos y pupila en midriasis media; lo precipitan los anticolinérgicos.",
+      "Los análogos de prostaglandinas se aplican una vez al día."
+     ]
+    },
+    {
+     "titulo": "Degeneración macular asociada a la edad",
+     "puntos": [
+      "Afecta a la visión central en personas mayores.",
+      "Seca: drusas y atrofia; es la más frecuente y avanza despacio.",
+      "Húmeda: neovasos coroideos que exudan y sangran; pérdida rápida.",
+      "La fóvea contiene solo conos, no bastones.",
+      "Faricimab bloquea a la vez VEGF-A y angiopoyetina 2."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Leqembi (lecanemab), anticuerpo contra el beta-amiloide, está autorizado en la UE desde abril de 2025 para la enfermedad de Alzheimer inicial en personas con una o ninguna copia de ApoE4 y amiloide confirmado.",
+     "fuente": "EMA 2025 · Leqembi, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la amaurosis fugax?",
+     "r": "Una pérdida transitoria de la visión."
+    },
+    {
+     "p": "¿Qué alelo aumenta el riesgo de Alzheimer?",
+     "r": "El ε4 de la apolipoproteína E."
+    },
+    {
+     "p": "¿Qué tipo de glaucoma suele ser el agudo?",
+     "r": "El de ángulo estrecho."
+    },
+    {
+     "p": "¿Qué factor domina en la degeneración macular húmeda?",
+     "r": "El VEGF."
+    },
+    {
+     "p": "¿Sirve faricimab en la degeneración macular seca?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué tratamiento renal favorece la encefalopatía de Wernicke?",
+     "r": "La hemodiálisis intermitente."
+    }
+   ]
+  },
+  {
+   "id": "fisiopatologia-13",
+   "nombre": "Hematología, hemostasia e inflamación sistémica",
+   "resumen": "Anemia ferropénica, hemoglobinuria paroxística nocturna, trombofilia, síndrome de HELLP, fiebre, caquexia y artritis reumatoide. Preguntas sueltas, casi siempre sobre la causa.",
+   "hechos": [
+    {
+     "texto": "La causa más frecuente de anemia ferropénica en el adulto en nuestro medio es la pérdida crónica de pequeñas cantidades de sangre.",
+     "preguntas": [
+      "2026-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aclorhidria, úlcera gastroduodenal y crecimiento pueden causar anemia ferropénica; el metotrexato, no.",
+     "preguntas": [
+      "2021-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hemoglobinuria paroxística nocturna falta el anclaje de glicosilfosfatidilinositol y el hematíe es más sensible a la lisis por complemento.",
+     "preguntas": [
+      "2011-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor V de Leiden es resistente a la inactivación por el complejo proteína C activada/proteína S.",
+     "preguntas": [
+      "2022-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de antitrombina III no causa hemorragia; sí pueden causarla el déficit de vitamina K, la hepatopatía y la trombocitopenia.",
+     "preguntas": [
+      "2017-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de HELLP se debe a una disfunción endotelial.",
+     "preguntas": [
+      "2024-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prostaglandina E2 es el mediador que actúa sobre el centro termorregulador hipotalámico y produce la fiebre.",
+     "preguntas": [
+      "2018-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de necrosis tumoral α contribuye a la caquexia de infecciones crónicas y tumores.",
+     "preguntas": [
+      "2022-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La etiología del linfoma de Hodgkin es desconocida.",
+     "preguntas": [
+      "2026-061"
+     ],
+     "nota": "Hay asociación con el virus de Epstein-Barr en una parte de los casos, pero no explica todos."
+    },
+    {
+     "texto": "Se puede diagnosticar una artritis reumatoide aunque el factor reumatoide sea negativo.",
+     "preguntas": [
+      "2024-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anemia ferropénica",
+     "puntos": [
+      "Microcítica e hipocrómica; ferritina baja y capacidad de fijación de hierro alta.",
+      "En la mujer fértil la causa habitual es la menstruación; en el varón y tras la menopausia hay que descartar sangrado digestivo.",
+      "El ácido gástrico facilita la absorción del hierro no hemo; la aclorhidria la reduce.",
+      "Metotrexato inhibe la dihidrofolato reductasa: anemia megaloblástica, no ferropénica."
+     ]
+    },
+    {
+     "titulo": "Hemoglobinuria paroxística nocturna",
+     "puntos": [
+      "Mutación adquirida del gen PIGA en una célula madre hematopoyética.",
+      "Faltan CD55 y CD59, que protegen del complemento.",
+      "Hemólisis intravascular, trombosis y citopenias.",
+      "Eculizumab y ravulizumab bloquean C5; aumentan el riesgo de infección por meningococo."
+     ]
+    },
+    {
+     "titulo": "Hemorragia y trombosis",
+     "puntos": [
+      "Vitamina K: factores II, VII, IX y X y proteínas C y S.",
+      "Trombofilias: factor V de Leiden, mutación de la protrombina y déficit de antitrombina, proteína C o proteína S.",
+      "Factor V de Leiden: herencia autosómica dominante; es la trombofilia hereditaria más frecuente en población europea y aumenta sobre todo la trombosis venosa.",
+      "Trampa FIR: faltar un anticoagulante natural produce trombosis, no hemorragia."
+     ]
+    },
+    {
+     "titulo": "Síndrome de HELLP",
+     "puntos": [
+      "Siglas en inglés: hemólisis, enzimas hepáticas elevadas y plaquetas bajas.",
+      "Es una complicación grave relacionada con la preeclampsia.",
+      "El hígado se afecta de forma característica.",
+      "El tratamiento definitivo es terminar la gestación."
+     ]
+    },
+    {
+     "titulo": "Inflamación sistémica",
+     "puntos": [
+      "Los pirógenos endógenos (IL-1, IL-6 y TNF) inducen COX-2 y prostaglandina E2 en el hipotálamo.",
+      "Los antitérmicos reducen la síntesis de prostaglandina E2.",
+      "El TNF-α y otras citocinas causan anorexia, lipólisis y pérdida de músculo."
+     ]
+    },
+    {
+     "titulo": "Artritis reumatoide y linfoma de Hodgkin",
+     "puntos": [
+      "Artritis reumatoide: simétrica, de pequeñas articulaciones de manos y pies, con sinovitis y pannus.",
+      "Citocinas principales: TNF e IL-6. Las sacroilíacas se afectan en la espondilitis, no aquí.",
+      "Los fármacos modificadores deben empezar pronto, porque el daño articular no se revierte.",
+      "Hodgkin: célula de Reed-Sternberg, derivada del linfocito B, con CD15 y CD30 en la forma clásica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Fabhalta (iptacopán), inhibidor oral del factor B del complemento, está autorizado en la UE desde mayo de 2024 para adultos con hemoglobinuria paroxística nocturna y anemia hemolítica.",
+     "fuente": "EMA 2024 · Fabhalta, ficha EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Causa más frecuente de ferropenia en el adulto?",
+     "r": "La pérdida crónica de pequeñas cantidades de sangre."
+    },
+    {
+     "p": "¿A qué es resistente el factor V de Leiden?",
+     "r": "A la inactivación por la proteína C activada."
+    },
+    {
+     "p": "¿Qué provoca el déficit de antitrombina III?",
+     "r": "Trombosis, no hemorragia."
+    },
+    {
+     "p": "¿Qué prostaglandina causa la fiebre?",
+     "r": "La prostaglandina E2."
+    },
+    {
+     "p": "¿Qué citocina contribuye a la caquexia?",
+     "r": "El TNF-α."
+    },
+    {
+     "p": "¿Qué le ocurre al hematíe en la hemoglobinuria paroxística nocturna?",
+     "r": "Es más sensible al complemento."
+    },
+    {
+     "p": "¿Excluye la artritis reumatoide un factor reumatoide negativo?",
+     "r": "No."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-044": "fisiopatologia-01",
+  "2009-045": "fisiopatologia-06",
+  "2009-046": "fisiopatologia-11",
+  "2009-047": "fisiopatologia-02",
+  "2009-048": "fisiopatologia-11",
+  "2009-049": "fisiopatologia-08",
+  "2009-211": "fisiopatologia-07",
+  "2009-212": "fisiopatologia-03",
+  "2010-084": "fisiopatologia-07",
+  "2010-085": "fisiopatologia-11",
+  "2010-086": "fisiopatologia-04",
+  "2010-090": "fisiopatologia-05",
+  "2010-172": "fisiopatologia-03",
+  "2010-252": "fisiopatologia-02",
+  "2010-256": "fisiopatologia-07",
+  "2011-086": "fisiopatologia-13",
+  "2011-089": "fisiopatologia-04",
+  "2011-090": "fisiopatologia-11",
+  "2011-091": "fisiopatologia-05",
+  "2011-094": "fisiopatologia-10",
+  "2011-095": "fisiopatologia-01",
+  "2011-096": "fisiopatologia-03",
+  "2011-153": "fisiopatologia-02",
+  "2011-157": "fisiopatologia-10",
+  "2011-258": "fisiopatologia-04",
+  "2012-038": "fisiopatologia-08",
+  "2012-040": "fisiopatologia-09",
+  "2012-041": "fisiopatologia-11",
+  "2012-043": "fisiopatologia-11",
+  "2012-044": "fisiopatologia-10",
+  "2012-176": "fisiopatologia-11",
+  "2012-204": "fisiopatologia-08",
+  "2013-072": "fisiopatologia-03",
+  "2013-073": "fisiopatologia-05",
+  "2013-074": "fisiopatologia-10",
+  "2013-075": "fisiopatologia-01",
+  "2013-076": "fisiopatologia-11",
+  "2013-133": "fisiopatologia-08",
+  "2013-153": "fisiopatologia-06",
+  "2013-226": "fisiopatologia-01",
+  "2014-068": "fisiopatologia-10",
+  "2014-070": "fisiopatologia-01",
+  "2014-071": "fisiopatologia-01",
+  "2014-072": "fisiopatologia-06",
+  "2014-073": "fisiopatologia-05",
+  "2014-074": "fisiopatologia-04",
+  "2014-078": "fisiopatologia-10",
+  "2015-060": "fisiopatologia-11",
+  "2015-062": "fisiopatologia-10",
+  "2015-074": "fisiopatologia-09",
+  "2015-075": "fisiopatologia-07",
+  "2015-076": "fisiopatologia-07",
+  "2015-077": "fisiopatologia-04",
+  "2015-079": "fisiopatologia-03",
+  "2015-161": "fisiopatologia-06",
+  "2015-226": "fisiopatologia-05",
+  "2015-227": "fisiopatologia-06",
+  "2016-076": "fisiopatologia-01",
+  "2016-077": "fisiopatologia-04",
+  "2016-080": "fisiopatologia-12",
+  "2016-081": "fisiopatologia-09",
+  "2016-082": "fisiopatologia-11",
+  "2017-060": "fisiopatologia-13",
+  "2017-063": "fisiopatologia-11",
+  "2017-064": "fisiopatologia-10",
+  "2017-065": "fisiopatologia-11",
+  "2017-066": "fisiopatologia-04",
+  "2017-067": "fisiopatologia-07",
+  "2017-068": "fisiopatologia-09",
+  "2017-069": "fisiopatologia-02",
+  "2017-070": "fisiopatologia-05",
+  "2017-150": "fisiopatologia-10",
+  "2017-155": "fisiopatologia-08",
+  "2018-067": "fisiopatologia-07",
+  "2018-068": "fisiopatologia-04",
+  "2018-069": "fisiopatologia-07",
+  "2018-070": "fisiopatologia-10",
+  "2018-071": "fisiopatologia-03",
+  "2018-072": "fisiopatologia-07",
+  "2018-073": "fisiopatologia-09",
+  "2018-074": "fisiopatologia-07",
+  "2018-079": "fisiopatologia-10",
+  "2018-155": "fisiopatologia-08",
+  "2018-229": "fisiopatologia-13",
+  "2019-050": "fisiopatologia-06",
+  "2019-051": "fisiopatologia-01",
+  "2019-069": "fisiopatologia-09",
+  "2019-070": "fisiopatologia-05",
+  "2019-071": "fisiopatologia-09",
+  "2019-074": "fisiopatologia-03",
+  "2019-075": "fisiopatologia-09",
+  "2019-076": "fisiopatologia-12",
+  "2019-230": "fisiopatologia-11",
+  "2020-050": "fisiopatologia-03",
+  "2020-057": "fisiopatologia-05",
+  "2020-059": "fisiopatologia-02",
+  "2020-060": "fisiopatologia-04",
+  "2020-061": "fisiopatologia-11",
+  "2020-062": "fisiopatologia-09",
+  "2020-127": "fisiopatologia-07",
+  "2020-181": "fisiopatologia-08",
+  "2021-056": "fisiopatologia-13",
+  "2021-058": "fisiopatologia-02",
+  "2021-059": "fisiopatologia-11",
+  "2021-060": "fisiopatologia-01",
+  "2021-062": "fisiopatologia-10",
+  "2021-123": "fisiopatologia-08",
+  "2021-125": "fisiopatologia-08",
+  "2022-067": "fisiopatologia-07",
+  "2022-068": "fisiopatologia-11",
+  "2022-076": "fisiopatologia-13",
+  "2022-077": "fisiopatologia-07",
+  "2022-078": "fisiopatologia-13",
+  "2022-146": "fisiopatologia-06",
+  "2023-068": "fisiopatologia-12",
+  "2023-069": "fisiopatologia-02",
+  "2023-071": "fisiopatologia-12",
+  "2023-073": "fisiopatologia-05",
+  "2023-074": "fisiopatologia-04",
+  "2023-077": "fisiopatologia-08",
+  "2023-078": "fisiopatologia-09",
+  "2023-148": "fisiopatologia-05",
+  "2023-149": "fisiopatologia-06",
+  "2024-066": "fisiopatologia-13",
+  "2024-067": "fisiopatologia-02",
+  "2024-072": "fisiopatologia-06",
+  "2024-074": "fisiopatologia-12",
+  "2024-077": "fisiopatologia-12",
+  "2024-078": "fisiopatologia-09",
+  "2024-079": "fisiopatologia-03",
+  "2024-201": "fisiopatologia-13",
+  "2025-072": "fisiopatologia-12",
+  "2025-073": "fisiopatologia-05",
+  "2025-076": "fisiopatologia-09",
+  "2025-077": "fisiopatologia-12",
+  "2025-078": "fisiopatologia-10",
+  "2025-124": "fisiopatologia-08",
+  "2025-130": "fisiopatologia-08",
+  "2025-201": "fisiopatologia-08",
+  "2026-061": "fisiopatologia-13",
+  "2026-065": "fisiopatologia-13",
+  "2026-067": "fisiopatologia-11",
+  "2026-068": "fisiopatologia-07",
+  "2026-069": "fisiopatologia-01",
+  "2026-070": "fisiopatologia-01",
+  "2026-071": "fisiopatologia-06",
+  "2026-072": "fisiopatologia-10",
+  "2026-073": "fisiopatologia-02",
+  "2026-074": "fisiopatologia-04"
+ }
+}

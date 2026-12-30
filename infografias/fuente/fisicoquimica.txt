@@ -1,0 +1,152 @@
+@fisicoquimica-01|Magnitud|Condición del proceso|Resultado|Consecuencia
+a1=Energía interna U; a2=Calor Q; a3=Trabajo W; a4=Entalpía H; a5=Primer principio
+b1=Volumen constante; b2=Gas ideal isotérmico; b3=Presión exterior constante; b4=Presión constante; b5=Elemento en su forma estable; b6=Expansión adiabática
+c1=ΔU igual a Qv; c2=ΔU igual a cero; c3=W igual a −Pext ΔV; c4=ΔH igual a Qp; c5=Entalpía de formación cero; c6=ΔU igual a W
+d1=Trabajo de expansión nulo; d2=Q igual a −W; d3=Signo negativo al expandirse; d4=H2 (g) a 25 °C y 1 atm; d5=El gas se enfría
+a5>a1 relaciona Q y W con 2; a5>a2 cuenta como energía al 1,2; a5>a3 cuenta como energía al 1,2; a1>b1 cambia por calor a 3; a1>b2 no varía en un 6; a3>b3 se calcula fácil a 7; a4>b4 mide el calor a 20; a4>b5 toma como referencia el 8
+b1>c1 hace 3; b2>c2 hace 6,24; b3>c3 hace 7; b4>c4 hace 20; b5>c5 tiene 8; b6>c6 hace 25; c1>d1 se debe a un 3,18; c2>d2 implica 24; c3>d3 lleva 7,15; c5>d4 es la del 9; c6>d5 explica que 25; a1>b6 baja en una 25
+T Función de estado o no|¿Función de estado?|Dato clave
+r Energía interna|Sí|Energía total del sistema|4,12
+r Entalpía|Sí|H como suma de U y PV|12,19
+r Calor|No|Depende de la trayectoria|5
+r Trabajo|No|Depende de la trayectoria|5
+
+@fisicoquimica-02|Principio o magnitud|Sistema o proceso|Criterio|Conclusión
+a1=Segundo principio; a2=Entropía S; a3=Energía de Gibbs G; a4=Tercer principio; a5=Energía de Helmholtz A
+b1=Universo; b2=Sistema aislado; b3=T y P constantes; b4=Cero absoluto; b5=Vaporización; b6=T y V constantes; b7=Cristal perfecto a 0 K
+c1=Proceso irreversible; c2=S máxima; c3=ΔG negativa; c4=G mínima; c5=ΔS positiva; c6=A mínima; c7=Entropía cero
+d1=Proceso espontáneo; d2=Equilibrio; d3=Entropías absolutas
+a1>b1 describe la entropía del 1; a2>b2 decide el equilibrio de un 4; a2>b5 aumenta en la 6; a3>b3 es el criterio a 8; a4>b4 hace inalcanzable el 10; a4>b7 fija la entropía del 29; a5>b6 es el criterio a 27
+b1>c1 gana entropía en todo 2; b2>c2 tiende a 4; b3>c3 exige para avanzar 7; b3>c4 lleva a 8,26; b5>c5 tiene 6; b6>c6 lleva a 27; b7>c7 tiene 29; c2>d2 marca el 4; c3>d1 indica 7; c4>d2 marca el 8,26; c6>d2 marca el 27; c7>d3 permite definir 29,30
+T Criterio de equilibrio|Magnitud|En el equilibrio
+r Sistema aislado|Entropía|Es máxima|4,25
+r T y P constantes|Energía de Gibbs|Es mínima|8,26
+r T y V constantes|Energía de Helmholtz|Es mínima|27
+
+@fisicoquimica-03|Perturbación o sistema|Condición|Efecto|Resultado
+a1=Subir la temperatura; a2=Bajar la temperatura; a3=Gas inerte; a4=Catalizador; a5=Tampón
+b1=Reacción exotérmica; b2=Reacción endotérmica; b3=P constante; b4=V constante; b5=Henderson-Hasselbalch; b6=pKa ± 1 del pH deseado
+c1=K menor; c2=K mayor; c3=Presiones parciales menores; c4=K sin cambios; c5=pH del tampón; c6=Buena capacidad reguladora
+d1=Más reactivos; d2=Más productos; d3=Hacia más moles de gas; d4=Mismo equilibrio, más rápido
+a1>b1 desfavorece una 2; a1>b2 favorece una 4; a2>b1 favorece una 3; a3>b3 desplaza el equilibrio a 5; a3>b4 no tiene efecto a 19; a4>c4 deja 1,18; a4>d4 lleva al 18; a5>b5 se calcula con 6; a5>b6 funciona mejor con 7
+b1>c1 al calentar tiene 2; b2>c2 al calentar tiene 13; b3>c3 da con gas inerte 20; b4>c4 mantiene 1,19; b5>c5 calcula el 6; b6>c6 asegura 7; c1>d1 supone 13; c2>d2 supone 4,13; c3>d3 desplaza 5,20
+T Qué cambia K y qué desplaza|¿Cambia K?|¿Desplaza?
+r Temperatura|Sí|Sí|1,2,4
+r Compresión de gases|No|Hacia menos moles de gas|1,17
+r Catalizador|No|No|1,18
+r Gas inerte a P constante|No|Hacia más moles de gas|1,20
+r Gas inerte a V constante|No|No|1,19
+
+@fisicoquimica-04|Diagrama o equilibrio|Punto o línea|Qué ocurre|Dato o aplicación
+a1=Diagrama de fases del agua; a2=Regla de las fases; a3=Potencial químico; a4=Vapor y aire húmedo
+b1=Punto triple; b2=Punto crítico; b3=Curva sólido-líquido; b4=Etanol-agua con su vapor; b5=Ebullición; b6=Fracción de sequedad; b7=Humedad absoluta; b8=Recta de la fase gaseosa
+c1=Tres fases en equilibrio; c2=Líquido y vapor iguales; c3=Pendiente negativa; c4=Dos grados de libertad; c5=Presión de vapor igual a exterior; c6=Peso de vapor en la mezcla; c7=Vapor entre aire seco; c8=Mayor pendiente
+d1=273,16 K y 611 Pa; d2=El hielo flota; d3=Destilación a vacío; d4=Sublimación a menor presión
+a1>b1 contiene el 3; a1>b2 contiene el 18; a1>b3 contiene la 5; a2>b4 se aplica a 1; a2>b1 da cero libertad al 2,15; a3>b8 da al representarse la 8; a3>b5 se iguala en la 7; a4>b6 se mide con la 12; a4>b7 se mide con la 13
+b1>c1 reúne 2; b2>c2 hace 19; b3>c3 tiene 5; b4>c4 tiene 1; b5>c5 exige una 9; b6>c6 es la fracción del 12; b7>c7 es el cociente 13; b8>c8 tiene la 8; c1>d1 solo se dan a 3; c1>d4 limitan por arriba la 4; c3>d2 tiene la misma causa que 20; c5>d3 es la base de la 10,30
+T Conceptos de vapor|Definición
+r Calor latente|Cambia la fase sin subir la temperatura|11,32
+r Calor sensible|Cambia la temperatura|32
+r Fracción de sequedad|Peso de vapor en mezcla con agua líquida|12
+r Humedad absoluta|Peso de vapor entre peso de aire seco|13
+
+@fisicoquimica-05|Sistema|Ley o punto|Magnitud|Consecuencia
+a1=Disolución ideal; a2=Gas en un líquido; a3=Etanol-agua; a4=Dos sólidos que funden; a5=Soluto en dos fases
+b1=Ley de Raoult; b2=Ley de Henry; b3=Azeótropo; b4=Punto eutéctico; b5=Coeficiente de reparto; b6=Octanol-agua
+c1=Fracción molar por presión pura; c2=Constante de Henry alta; c3=Vapor de igual composición; c4=Líquido más ambos sólidos; c5=Cociente de concentraciones; c6=log P positivo; c7=Volumen de mezcla cero
+d1=Vapor rico en el más volátil; d2=Solubilidad baja; d3=No separable por destilación; d4=Debajo, todo sólido; d5=Lipofilia
+a1>b1 cumple la 1,13; a1>c7 tiene un 4; a1>d1 da un 2; a2>b2 sigue la 6,16; a3>b3 forma un 7; a4>b4 tienen un 8; a5>b5 se describe con el 10; b5>b6 en fármacos se mide en 11
+b1>c1 multiplica 1; b2>c2 cuantifica con 6; b3>c3 da un 21; b4>c4 reúne 8; b5>c5 es un 10; b6>c6 puede dar un 30; c2>d2 significa 6; c3>d3 lo hace 7,21; c4>d4 deja 9; c6>d5 indica 30
+T Mezclas que conviene no confundir|Equilibrio|Rasgo
+r Azeótropo|Líquido-vapor|Líquido y vapor de igual composición|7,21
+r Eutéctico|Sólido-líquido|Funde a menos temperatura que los puros|8,24
+r Disolución ideal|Líquido-vapor|Volumen y entalpía de mezcla cero|4,14
+
+@fisicoquimica-06|Causa|Propiedad|De qué depende|Ejemplo o efecto
+a1=Soluto no volátil; a2=Menor potencial del disolvente; a3=Electrolito fuerte; a4=Número de partículas
+b1=Presión de vapor; b2=Ascenso ebulloscópico; b3=Descenso crioscópico; b4=Presión osmótica; b5=Factor i de Van’t Hoff
+c1=Naturaleza del disolvente; c2=Constante crioscópica; c3=Concentración y temperatura; c4=Número de iones; c5=Masa molecular del soluto; c6=Medio hipertónico
+d1=Glicerol; d2=Na2SO4; d3=Hematíe deshidratado; d4=Entalpía de fusión
+a1>a2 produce un 1; a1>b1 disminuye la 3; a2>b2 explica el 1,20; a2>b3 explica el 1,20; a4>b2 determina el 2; a4>b4 determina la 2; a3>b5 se corrige con el 11
+b2>c1 depende de la 5; b3>c2 se calcula con la 17; b3>c5 a igual masa depende de la 8; b4>c3 depende de 9; b4>c6 si es alta define un 13; b5>c4 tiende al 11; c2>d4 depende de la 7; c5>d1 baja da ventaja al 8; c4>d2 vale 3 en 24; c6>d3 da un 13
+T Factor i límite|Iones o partículas|Frente a glucosa
+r Glucosa|1|Igual|24
+r NaCl|2|El doble|24
+r Na2SO4|3|El triple|12,24
+r AlCl3|4|El cuádruple|24
+
+@fisicoquimica-07|Concepto|Magnitud o fenómeno|Depende de|Consecuencia
+a1=Ion en un campo eléctrico; a2=Ion que no atraviesa membrana; a3=Disolución real; a4=Reacción redox
+b1=Número de transporte; b2=Movilidad iónica; b3=Efecto Donnan; b4=Actividad; b5=Coeficiente de actividad; b6=Célula galvánica; b7=Célula electrolítica
+c1=Fracción de corriente; c2=Electroforesis; c3=Reparto desigual de iones; c4=Raíz de la fuerza iónica; c5=Carga del ion; c6=Reacción espontánea; c7=Corriente externa
+d1=Purificar proteínas; d2=Diferencia de potencial; d3=Ca2+ se desvía más que Ag+; d4=ΔG negativa
+a1>b1 tiene un 1; a1>b2 tiene una 17; a2>b3 provoca el 2; a3>b4 se describe con la 5; b4>b5 se obtiene con el 9; a4>b6 espontánea, ocurre en una 4; a4>b7 forzada, ocurre en una 25
+b1>c1 es la 1; b2>c2 es la base de la 3; b3>c3 es un 2,21; b5>c4 varía con la 6; b5>c5 varía con la 7,8; b6>c6 funciona por una 4; b7>c7 consume 25; c2>d1 sirve para 3; c3>d2 crea una 22; c5>d3 explica que 8; c6>d4 tiene 25
+T Fenómenos electrocinéticos|Qué se mueve|Qué lo causa
+r Electroforesis|Partículas cargadas|Campo eléctrico|23
+r Electroósmosis|El líquido|Campo eléctrico|23
+r Potencial de sedimentación|Partículas cargadas|Sedimentación|24
+r Potencial de flujo|El líquido|El flujo del líquido|24
+
+@fisicoquimica-08|Orden o concepto|Velocidad o definición|Representación lineal|Semivida
+a1=Orden cero; a2=Orden uno; a3=Orden dos; a4=Reacción elemental; a5=Reacción compleja
+b1=Velocidad constante; b2=Fracción constante por tiempo; b3=Constante de velocidad; b4=Molecularidad; b5=Intermedios; b6=Vías paralelas
+c1=[A] frente a t; c2=ln [A] frente a t; c3=1/[A] frente a t; c4=Unidades según el orden; c5=Estado estacionario; c6=Suma de constantes; c7=Moléculas que se encuentran
+d1=Proporcional a [A]0; d2=Independiente de [A]0; d3=Inversa de [A]0
+a1>b1 tiene 1; a1>c1 da una recta de 2; a1>d1 tiene semivida 3; a2>b2 pierde una 16; a2>c2 da una recta de 15; a2>d2 tiene semivida 4,5; a3>c3 da una recta de 19; a3>d3 tiene semivida 6; a4>b4 tiene 9; a5>b5 puede tener 10; a5>b6 puede tener 27; b1>c1 equivale a una recta de 1,2
+b3>c4 tiene 7; a4>b3 tiene su 7; b4>c7 cuenta las 9; b5>c5 alcanzan el 10; b6>c6 se tratan con la 27
+T Órdenes de reacción|Unidades de k|Semivida
+r Orden cero|Concentración/tiempo|[A]0/(2k)|3,11
+r Orden uno|Inversa de tiempo|0,693/k|15,17
+r Orden dos|Inversa de concentración por tiempo|1/(k[A]0)|6,19,20
+
+@fisicoquimica-09|Factor|Ecuación o parámetro|Relación|Efecto o uso
+a1=Temperatura; a2=Constante dieléctrica; a3=Fuerza iónica; a4=Catalizador
+b1=Ecuación de Arrhenius; b2=Energía de activación; b3=Factor preexponencial A; b4=Iones de signo opuesto; b5=Iones de igual signo; b6=Brønsted-Bjerrum
+c1=ln k frente a 1/T; c2=Mismas unidades que k; c3=k muy sensible a T; c4=Más rápidos si ε es baja; c5=Más lentos si ε es baja; c6=log k frente a √I
+d1=Pendiente −Ea/R; d2=Estabilidad de fármacos; d3=Semivida a la mitad si k dobla
+a1>b1 entra en la 1; a1>d3 al subir 10 grados puede dar 5; a2>b4 influye en 7; a2>b5 influye en 22; a3>b6 entra en la 25; a4>b2 rebaja la 16; b1>b2 contiene la 1; b1>b3 contiene el 1,14; b1>c1 en forma lineal es 2; b1>d2 sirve para estimar la 6
+b2>c3 alta hace que sea 3; b3>c2 tiene las 14; b4>c4 son 7; b5>c5 son 22; b6>c6 en forma lineal es 8,25; c1>d1 tiene 9
+T Reacciones entre iones|Bajar la constante dieléctrica|Subir la fuerza iónica
+r Signo opuesto|Acelera|Frena|7,22,27
+r Igual signo|Frena|Acelera|22,26
+r Un reactivo sin carga|-|Apenas influye|28
+
+@fisicoquimica-10|Tema|Fenómeno|Condición|Resultado
+a1=Tensioactivo; a2=Tensioactivo iónico; a3=Dispersión; a4=Adsorción en sólidos; a5=Tensioactivo no iónico
+b1=Tensión superficial; b2=Micelas; b3=Conductividad molar; b4=Punto de Krafft; b5=Estabilización estérica; b6=Estabilización electrostática; b7=Isoterma de Langmuir; b8=Punto de enturbiamiento
+c1=Concentración micelar crítica; c2=Paso de iones a micelas; c3=Medios acuosos y no acuosos; c4=Sensible a electrolitos; c5=Monocapa
+d1=Descenso de energía libre; d2=Más solubilización
+a1>b1 disminuye la 1,2; a1>b2 forma 5; a2>b3 al micelizar pierde 3; a2>b4 tiene un 4; a3>b5 se protege por 7; a3>b6 se protege por 23; a4>b7 se describe con la 26; a5>b8 tiene un 21
+b1>c1 deja de bajar en la 13; b2>c1 aparecen sobre la 5; b3>c1 cae sobre la 3; b4>c2 marca el 4; b5>c3 funciona en 7; b6>c4 es 23; b7>c5 supone una 26; b2>d1 se forman por 6; b2>d2 dan 14
+T Al superar la CMC|Cambio
+r Tensión superficial|Casi constante|13
+r Conductividad molar|Disminuye|3
+r Dispersión de luz|Aumenta|14
+r Solubilización|Aumenta|14
+
+@fisicoquimica-11|Fenómeno|Ley o magnitud|Factor|Efecto
+a1=Sedimentación; a2=Flujo de un líquido; a3=Difusión; a4=Disolución de un sólido; a5=Polímero disuelto
+b1=Ecuación de Stokes; b2=Viscosidad; b3=Coeficiente de difusión; b4=Primera ley de Fick; b5=Noyes-Whitney; b6=Viscosidad intrínseca
+c1=Diferencia de densidades; c2=Fuerzas intermoleculares; c3=Radio hidrodinámico; c4=Gradiente de concentración; c5=Superficie del sólido; c6=Dilución infinita; c7=Fluido newtoniano
+d1=Más velocidad si aumenta; d2=Más lento si aumenta; d3=Constante en el estacionario; d4=Independiente del gradiente
+a1>b1 sigue la 1; a2>b2 encuentra 14; a3>b3 se mide con el 5; a3>b4 sigue la 22; a4>b5 sigue la 26; a4>b2 se frena con la 9; a5>b6 tiene una 4
+b1>c1 depende de la 1; b2>c2 depende de las 2; b2>c7 es constante en un 3; b3>c3 depende del 6; b4>c4 depende del 22; b5>c5 depende de la 26; b6>c6 se extrapola a 4; c1>d1 en Stokes da 1; c5>d1 al disolver da 27; c3>d2 al difundir da 6,7; c4>d3 es 8; c7>d4 tiene viscosidad 3
+T Proporcionalidades|Directa con|Inversa con
+r Velocidad de Stokes|Cuadrado del diámetro y densidades|Viscosidad|1,10
+r Coeficiente de difusión|Temperatura|Viscosidad y radio|6,23
+r Caudal de Poiseuille|Cuarta potencia del radio|Viscosidad y longitud|17
+r Velocidad de disolución|Superficie|Espesor de la capa|26,28
+
+@fisicoquimica-12|Radiación o emisión|Rasgo|Transición o magnitud|Dato clave
+a1=Onda electromagnética; a2=Infrarrojo; a3=Fosforescencia; a4=Fluorescencia; a5=Ultravioleta y visible
+b1=Frecuencia; b2=Longitud de onda; b3=Mayor que la visible; b4=Cambio de espín; b5=Mismo espín; b6=Electrones de valencia
+c1=Fija en cualquier medio; c2=Cambia con el medio; c3=Vibración molecular; c4=Emisión lenta; c5=Emisión en nanosegundos; c6=Número cuántico ν
+d1=Constante de fuerza k; d2=Masa reducida; d3=Energía del punto cero
+a1>b1 tiene una 1; a1>b2 tiene una 2; a2>b3 tiene longitud de onda 3; a2>c3 provoca 16; a3>b4 implica un 4; a4>b5 mantiene el 19; a5>b6 excita los 15
+b1>c1 permanece 1; b2>c2 es la que 2; b4>c4 causa una 20; b5>c5 permite una 19; c3>c6 se cuantifica con el 5; c3>d1 depende de la 6; c3>d2 depende de la 5,25; c3>d3 conserva siempre la 24
+T Regiones del espectro|Qué excita
+r Ultravioleta y visible|Electrones de valencia|15
+r Infrarrojo|Vibraciones|16
+r Microondas|Rotaciones|17
+r Radiofrecuencia|Espín nuclear en campo magnético|18

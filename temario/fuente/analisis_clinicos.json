@@ -1,0 +1,3120 @@
+{
+ "asig": "analisis_clinicos",
+ "temas": [
+  {
+   "id": "analisis_clinicos-01",
+   "nombre": "Fase preanalítica, interferencias y calidad analítica",
+   "resumen": "Reúne lo que puede falsear un resultado antes de medirlo o mientras se mide: toma, tubo, aditivo, conservación, hemólisis y agotamiento del sustrato. El FIR pregunta sobre todo qué magnitud se altera con la hemólisis, qué es el índice sérico y qué aditivo exige cada muestra.",
+   "hechos": [
+    {
+     "texto": "El índice sérico mide hemoglobina, bilirrubina y lípidos en la muestra: es un indicador de su calidad (hemólisis, ictericia, lipemia) y avisa de si los resultados son válidos.",
+     "preguntas": [
+      "2015-159",
+      "2023-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agotamiento del sustrato da resultados falsamente bajos en sueros con actividad enzimática muy elevada; se corrige diluyendo la muestra y repitiendo la medida.",
+     "preguntas": [
+      "2009-206",
+      "2015-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemólisis eleva falsamente la LDH porque esta enzima está muy concentrada en el citoplasma del eritrocito.",
+     "preguntas": [
+      "2014-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potasio es una de las magnitudes que más se altera incluso con hemólisis mínima, porque su concentración intraeritrocitaria es muy superior a la del plasma.",
+     "preguntas": [
+      "2011-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bilirrubina se degrada con la luz: si una muestra pasa de 12 a 8 mg/dL en unas horas, la causa más razonable es que ha estado expuesta a la luz.",
+     "preguntas": [
+      "2016-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En coagulación, la hemólisis sesga los resultados porque las moléculas citoplasmáticas y de membrana liberadas activan la coagulación y las plaquetas, con activación temprana o consumo de factores.",
+     "preguntas": [
+      "2023-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para medir lactato en plasma hace falta, además del anticoagulante, fluoruro sódico, que inhibe la glucólisis de las células sanguíneas.",
+     "preguntas": [
+      "2024-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las catecolaminas en orina se estabilizan añadiendo ácido clorhídrico al recipiente de recogida.",
+     "preguntas": [
+      "2026-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas séricas son el grupo más afectado por los cambios de postura durante la toma: al ponerse de pie sale agua del espacio vascular y las moléculas grandes se concentran.",
+     "preguntas": [
+      "2024-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de individualidad bioquímica indica si los valores de referencia poblacionales de un biomarcador son útiles: compara su variabilidad biológica intraindividual con la interindividual.",
+     "preguntas": [
+      "2024-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ejercicio intenso eleva creatina cinasa, lactato deshidrogenasa y leucocitos; de las magnitudes propuestas, la alanina aminotransferasa es la que no se modifica.",
+     "preguntas": [
+      "2022-144"
+     ],
+     "nota": "Un ejercicio muscular extremo puede elevar algo también la ALT, porque el músculo contiene pequeñas cantidades."
+    },
+    {
+     "texto": "El déficit de yodo causa hipotiroidismo y bocio. Los elementos traza se miden por absorción atómica; para hierro, zinc y manganeso hay que evitar muestras hemolizadas. El déficit de zinc produce alteraciones inmunitarias, lesiones cutáneas y alopecia.",
+     "preguntas": [
+      "2022-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases del proceso analítico",
+     "puntos": [
+      "Fase preanalítica: petición, preparación del paciente, toma, transporte, centrifugación y conservación. Concentra la mayoría de los errores del laboratorio.",
+      "Fase analítica: calibración, medida y control de calidad interno y externo.",
+      "Fase posanalítica: validación, informe e interpretación.",
+      "Los errores preanalíticos no los detecta el control de calidad interno, que solo vigila la medida."
+     ]
+    },
+    {
+     "titulo": "Tubos y aditivos",
+     "puntos": [
+      "Citrato sódico: quela calcio de forma reversible; coagulación. La proporción sangre-citrato es 9 a 1 y el tubo mal llenado invalida la prueba.",
+      "EDTA: quela calcio con fuerza y conserva la morfología; hemograma. Contamina con potasio y baja el calcio si se arrastra a otro tubo.",
+      "Heparina: potencia la antitrombina; bioquímica en plasma y gasometría.",
+      "Fluoruro sódico: inhibe la enolasa; glucosa y lactato.",
+      "Orden habitual de extracción: hemocultivos, citrato, suero, heparina, EDTA y fluoruro."
+     ]
+    },
+    {
+     "titulo": "Hemólisis, ictericia y lipemia",
+     "puntos": [
+      "La hemólisis suma lo que el hematíe contiene en exceso: potasio, LDH, AST, magnesio, fosfato y hierro.",
+      "También interfiere por la absorción de luz de la hemoglobina y, en coagulación, por activación de plaquetas y factores.",
+      "La causa más frecuente de hemólisis es una toma de muestra defectuosa: aguja fina, aspiración fuerte o agitación.",
+      "La lipemia dispersa la luz y altera los métodos ópticos; la bilirrubina interfiere por solapamiento espectral.",
+      "Trampa FIR: el índice sérico habla de la muestra, no de la anemia ni de las proteínas del paciente."
+     ]
+    },
+    {
+     "titulo": "Conservación de la muestra",
+     "puntos": [
+      "Bilirrubina: proteger de la luz.",
+      "Gasometría arterial: jeringa con heparina, sin burbujas y análisis rápido; el metabolismo celular consume O2, produce CO2 y baja el pH.",
+      "Glucosa sin inhibidor: disminuye por glucólisis si no se separan pronto las células.",
+      "Lactato sin inhibidor: aumenta por glucólisis, al revés que la glucosa."
+     ]
+    },
+    {
+     "titulo": "Medida de actividad enzimática",
+     "puntos": [
+      "Se trabaja con exceso de sustrato para que la velocidad dependa solo de la cantidad de enzima (cinética de orden cero).",
+      "Si la enzima es muy abundante, el sustrato se consume antes de la lectura y la velocidad medida cae.",
+      "Trampa FIR: el error es por defecto, no por exceso, y la solución es diluir."
+     ]
+    },
+    {
+     "titulo": "Variabilidad biológica",
+     "puntos": [
+      "El índice de individualidad es el cociente entre la variación intraindividual y la interindividual.",
+      "Índice bajo: cada persona se mueve en un margen estrecho propio y conviene comparar con sus resultados previos.",
+      "Índice alto: el intervalo de referencia poblacional resulta útil.",
+      "La postura, el ejercicio, el ayuno, la hora y el torniquete prolongado son fuentes de variación evitables."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tres interferentes mide el índice sérico?",
+     "r": "Hemoglobina, bilirrubina y lípidos"
+    },
+    {
+     "p": "¿Qué error produce el agotamiento del sustrato?",
+     "r": "Un resultado falsamente bajo si la actividad enzimática es muy alta"
+    },
+    {
+     "p": "¿Qué ion se altera de forma importante con hemólisis mínima?",
+     "r": "El potasio"
+    },
+    {
+     "p": "¿Qué aditivo exige la medida de lactato?",
+     "r": "Fluoruro sódico"
+    },
+    {
+     "p": "¿Con qué se estabilizan las catecolaminas en orina?",
+     "r": "Con ácido clorhídrico"
+    },
+    {
+     "p": "¿De qué hay que proteger la muestra para bilirrubina?",
+     "r": "De la luz"
+    },
+    {
+     "p": "¿Qué índice dice si sirven los valores de referencia poblacionales?",
+     "r": "El índice de individualidad bioquímica"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-02",
+   "nombre": "Proteínas plasmáticas, proteinograma y reactantes de fase aguda",
+   "resumen": "Abarca la medida de proteínas, las bandas del proteinograma y los cambios de la inflamación. El FIR pide situar cada proteína en su banda, reconocer patrones y separar reactantes de fase aguda positivos y negativos.",
+   "hechos": [
+    {
+     "texto": "El método de Kjeldahl, que mide el nitrógeno proteico, es el de referencia para proteínas totales; el de Biuret es el de uso habitual en el laboratorio.",
+     "preguntas": [
+      "2010-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La haptoglobina migra en la zona alfa-2 de la electroforesis; la transferrina y C3 lo hacen en la zona beta y la IgA, entre beta y gamma.",
+     "preguntas": [
+      "2020-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albúmina es un reactante de fase aguda negativo: su concentración baja en la inflamación, mientras suben fibrinógeno y haptoglobina.",
+     "preguntas": [
+      "2016-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la inflamación aguda la transferrina baja; haptoglobina, proteína C reactiva y alfa-1-antitripsina aumentan.",
+     "preguntas": [
+      "2016-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La beta-2-microglobulina no es una proteína de fase aguda; la ceruloplasmina, la proteína C reactiva y la haptoglobina sí lo son.",
+     "preguntas": [
+      "2018-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el shock séptico suben la proteína C reactiva y la procalcitonina y bajan la prealbúmina y la transferrina; una procalcitonina disminuida no es lo esperable.",
+     "preguntas": [
+      "2024-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prealbúmina (transtirretina) no suele verse en el proteinograma del suero, por su baja concentración.",
+     "preguntas": [
+      "2022-208"
+     ],
+     "nota": "La proteína transportadora de retinol, otra opción, tampoco forma banda propia por su baja concentración; la respuesta oficial es la prealbúmina."
+    },
+    {
+     "texto": "Un proteinograma con la zona gamma muy disminuida indica hipogammaglobulinemia y orienta a inmunodeficiencia.",
+     "preguntas": [
+      "2023-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desaparición de la banda alfa-1 en el proteinograma sugiere déficit de alfa-1-antitripsina, que es su componente mayoritario.",
+     "preguntas": [
+      "2024-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la macroglobulinemia de Waldenström está elevada la fracción gamma, por el componente monoclonal IgM.",
+     "preguntas": [
+      "2009-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el mieloma múltiple se eleva la fracción gamma del proteinograma, por la inmunoglobulina monoclonal.",
+     "preguntas": [
+      "2013-158"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bandas del proteinograma",
+     "puntos": [
+      "Se separan por carga a pH alcalino; la albúmina es la banda más anódica y abundante.",
+      "Alfa-1: sobre todo alfa-1-antitripsina.",
+      "Alfa-2: haptoglobina, alfa-2-macroglobulina y ceruloplasmina.",
+      "Beta: transferrina, C3 y beta-lipoproteínas.",
+      "Gamma: inmunoglobulinas; la IgG predomina."
+     ]
+    },
+    {
+     "titulo": "Patrones que hay que reconocer",
+     "puntos": [
+      "Inflamación aguda: albúmina baja con alfa-1 y alfa-2 altas.",
+      "Síndrome nefrótico: albúmina y gamma bajas con alfa-2 alta, porque la alfa-2-macroglobulina es demasiado grande para perderse por la orina.",
+      "Cirrosis: albúmina baja y puente beta-gamma por aumento policlonal, sobre todo de IgA.",
+      "Gammapatía monoclonal: pico estrecho y alto, casi siempre en gamma o beta.",
+      "Hemólisis intravascular: alfa-2 disminuida por consumo de haptoglobina."
+     ]
+    },
+    {
+     "titulo": "Reactantes de fase aguda",
+     "puntos": [
+      "Se sintetizan en el hígado bajo el estímulo de citocinas, sobre todo la interleucina 6.",
+      "Positivos: proteína C reactiva, amiloide A sérico, fibrinógeno, haptoglobina, alfa-1-antitripsina, ceruloplasmina y ferritina.",
+      "Negativos: albúmina, prealbúmina, transferrina y proteína transportadora de retinol.",
+      "Trampa FIR: la proteína C reactiva sube; la proteína C a secas es un anticoagulante natural."
+     ]
+    },
+    {
+     "titulo": "Marcadores de infección",
+     "puntos": [
+      "La proteína C reactiva sube en horas y es sensible, pero poco específica de infección.",
+      "La procalcitonina aumenta sobre todo en infección bacteriana sistémica y ayuda a decidir cuándo retirar antibióticos.",
+      "Una procalcitonina baja va en contra de sepsis bacteriana, sin excluirla por sí sola."
+     ]
+    },
+    {
+     "titulo": "Métodos de medida",
+     "puntos": [
+      "Kjeldahl: digestión ácida y medida del nitrógeno; exacto y lento, sirve de referencia.",
+      "Biuret: el Cu2+ forma un complejo violeta con los enlaces peptídicos en medio alcalino.",
+      "Lowry: más sensible que Biuret; combina cobre y reactivo de Folin.",
+      "Verde o púrpura de bromocresol: colorantes que se unen a la albúmina.",
+      "La inmunofijación identifica el tipo de cadena pesada y ligera de un pico monoclonal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el método de referencia para proteínas totales?",
+     "r": "Kjeldahl"
+    },
+    {
+     "p": "¿En qué banda migra la haptoglobina?",
+     "r": "En alfa-2"
+    },
+    {
+     "p": "Cita tres reactantes de fase aguda negativos",
+     "r": "Albúmina, prealbúmina y transferrina"
+    },
+    {
+     "p": "¿Qué sugiere la ausencia de la banda alfa-1?",
+     "r": "Déficit de alfa-1-antitripsina"
+    },
+    {
+     "p": "¿Qué indica una zona gamma muy disminuida?",
+     "r": "Hipogammaglobulinemia, orienta a inmunodeficiencia"
+    },
+    {
+     "p": "¿Qué fracción se eleva en Waldenström y en mieloma?",
+     "r": "La gamma"
+    },
+    {
+     "p": "¿Es la beta-2-microglobulina un reactante de fase aguda?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-03",
+   "nombre": "Función renal, orina y líquido sinovial",
+   "resumen": "Trata la estimación del filtrado glomerular, los tipos de proteinuria, la tira reactiva, los cristales urinarios y el líquido sinovial de la gota. Lo más repetido es distinguir proteinuria glomerular de tubular y saber en qué pH aparece cada cristal.",
+   "hechos": [
+    {
+     "texto": "En la proteinuria tubular se pierden proteínas de bajo peso molecular y no albúmina de forma característica; la albúmina sí aparece en la proteinuria glomerular, selectiva o no, y en la nefropatía diabética.",
+     "preguntas": [
+      "2009-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La beta-2-microglobulina en orina es un buen marcador de proteinuria tubular: se filtra libremente y el túbulo proximal sano la reabsorbe casi por completo.",
+     "preguntas": [
+      "2010-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La beta-2-microglobulina se encuentra en la superficie de todas las células nucleadas, como cadena ligera de las moléculas HLA de clase I.",
+     "preguntas": [
+      "2014-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microalbuminuria predice nefropatía diabética: detecta el daño glomerular antes de la proteinuria manifiesta.",
+     "preguntas": [
+      "2015-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cistatina C, inhibidor de cisteín-proteasas, se filtra en el glomérulo y se reabsorbe y cataboliza en el túbulo proximal, sin volver a la sangre. No depende de la masa muscular y se eleva cuando cae el filtrado.",
+     "preguntas": [
+      "2019-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Cockcroft-Gault estima la filtración glomerular (aclaramiento de creatinina) a partir de edad, peso, sexo y creatinina sérica.",
+     "preguntas": [
+      "2026-207"
+     ],
+     "nota": "Para clasificar la enfermedad renal crónica hoy se usan ecuaciones como CKD-EPI; Cockcroft-Gault se conserva para el ajuste de dosis de algunos fármacos."
+    },
+    {
+     "texto": "Una prueba de nitritos positiva en orina sugiere infección urinaria por bacterias que reducen nitratos a nitritos.",
+     "preguntas": [
+      "2010-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nitritos y esterasa leucocitaria claramente positivos en la tira reactiva indican infección del tracto urinario.",
+     "preguntas": [
+      "2023-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cristales de ácido úrico se forman en orina ácida, con pH entre 5 y 5,5.",
+     "preguntas": [
+      "2011-190",
+      "2013-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fosfatos amorfos no aparecen en orina ácida, sino alcalina; en orina ácida pueden verse uratos amorfos, ácido úrico, oxalato cálcico y colesterol.",
+     "preguntas": [
+      "2012-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El líquido sinovial de la gota suele contener cristales de urato.",
+     "preguntas": [
+      "2015-160"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Marcadores del filtrado glomerular",
+     "puntos": [
+      "La creatinina procede del músculo, se filtra y además se secreta algo en el túbulo, por lo que su aclaramiento sobrestima el filtrado.",
+      "La creatinina sérica puede ser normal con el filtrado ya reducido, sobre todo en ancianos y personas con poca masa muscular.",
+      "Cistatina C: producida por todas las células nucleadas a ritmo constante; la alteran el tiroides, los corticoides y la inflamación.",
+      "Inulina: sustancia exógena de referencia, porque se filtra y ni se secreta ni se reabsorbe."
+     ]
+    },
+    {
+     "titulo": "Cockcroft-Gault",
+     "puntos": [
+      "Aclaramiento en mL/min = (140 − edad) × peso en kg / (72 × creatinina en mg/dL).",
+      "En mujeres se multiplica por 0,85.",
+      "Trampa FIR: Westgard son reglas de control de calidad, Winter calcula la pCO2 esperada en acidosis metabólica y FindRisk estima riesgo de diabetes."
+     ]
+    },
+    {
+     "titulo": "Tipos de proteinuria",
+     "puntos": [
+      "Glomerular selectiva: se pierde sobre todo albúmina.",
+      "Glomerular no selectiva: pasan también proteínas grandes, como inmunoglobulinas.",
+      "Tubular: beta-2-microglobulina, alfa-1-microglobulina y proteína transportadora de retinol.",
+      "Por sobrecarga: proteína de Bence-Jones, hemoglobina o mioglobina.",
+      "La tira reactiva detecta sobre todo albúmina y puede no ver las cadenas ligeras."
+     ]
+    },
+    {
+     "titulo": "Albuminuria",
+     "puntos": [
+      "Se expresa como cociente albúmina/creatinina en una muestra de orina.",
+      "Categoría moderadamente aumentada: 30-300 mg/g, la antigua microalbuminuria.",
+      "Hay que confirmarla en varias muestras: fiebre, ejercicio e infección la elevan de forma pasajera."
+     ]
+    },
+    {
+     "titulo": "Sedimento y cristales",
+     "puntos": [
+      "Orina ácida: ácido úrico, uratos amorfos, cistina.",
+      "Orina alcalina: fosfato triple (estruvita), en forma de tapa de ataúd, y fosfatos amorfos.",
+      "Oxalato cálcico: octaedros en sobre de carta; abundan en la intoxicación por etilenglicol.",
+      "Los cristales de ácido úrico son birrefringentes con luz polarizada."
+     ]
+    },
+    {
+     "titulo": "Líquido sinovial",
+     "puntos": [
+      "Gota: cristales de urato monosódico en aguja, con birrefringencia negativa intensa.",
+      "Condrocalcinosis: pirofosfato cálcico, romboidal y con birrefringencia positiva débil.",
+      "El recuento celular y el cultivo separan la artritis séptica de la microcristalina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía KDIGO 2024 recomienda, cuando se dispone de cistatina C, clasificar el filtrado con la ecuación combinada de creatinina y cistatina C, más exacta que la de un solo marcador.",
+     "fuente": "KDIGO 2024 · Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué proteína urinaria marca la proteinuria tubular?",
+     "r": "La beta-2-microglobulina"
+    },
+    {
+     "p": "¿Qué predice la microalbuminuria?",
+     "r": "La nefropatía diabética"
+    },
+    {
+     "p": "¿A qué pH cristaliza el ácido úrico?",
+     "r": "A pH ácido, entre 5 y 5,5"
+    },
+    {
+     "p": "¿En qué orina aparecen los fosfatos amorfos?",
+     "r": "En orina alcalina"
+    },
+    {
+     "p": "¿Qué sugieren los nitritos positivos?",
+     "r": "Infección urinaria"
+    },
+    {
+     "p": "¿Qué ventaja tiene la cistatina C sobre la creatinina?",
+     "r": "No depende de la masa muscular"
+    },
+    {
+     "p": "¿Qué cristales se ven en el líquido sinovial de la gota?",
+     "r": "Urato monosódico"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-04",
+   "nombre": "Medio interno: osmolaridad, electrolitos y hiato aniónico",
+   "resumen": "Resume cómo se evalúan el agua, los iones y el equilibrio ácido-base en el laboratorio. El FIR pregunta qué entra en el cálculo de la osmolaridad y del hiato aniónico y cómo se comporta la osmolalidad urinaria.",
+   "hechos": [
+    {
+     "texto": "El sodio es el parámetro que más pesa en el cálculo de la osmolaridad plasmática; también entran la glucosa y la urea, pero no la creatinina, la hemoglobina ni las proteínas.",
+     "preguntas": [
+      "2020-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hiato aniónico representa el conjunto de aniones que no se determinan de manera directa.",
+     "preguntas": [
+      "2012-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hiato aniónico se calcula con sodio, cloruro y bicarbonato; el lactato no entra en la fórmula, aunque su acumulación lo aumenta.",
+     "preguntas": [
+      "2021-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la secreción inadecuada de hormona antidiurética la orina tiene mayor osmolalidad que el plasma; en potomanía y diabetes insípida está diluida.",
+     "preguntas": [
+      "2026-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para valorar el equilibrio hidroelectrolítico interesan osmolalidad, electrolitos, renina y aldosterona; la calcitonina no tiene interés directo.",
+     "preguntas": [
+      "2012-195"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Osmolaridad plasmática",
+     "puntos": [
+      "Fórmula habitual: 2 × sodio + glucosa/18 + urea/6, con sodio en mmol/L y glucosa y urea en mg/dL.",
+      "Valores normales aproximados: 275-295 mOsm/kg.",
+      "Se mide con osmómetro por descenso crioscópico.",
+      "Hiato osmolal: diferencia entre la medida y la calculada; sube con metanol, etanol y etilenglicol."
+     ]
+    },
+    {
+     "titulo": "Hiato aniónico",
+     "puntos": [
+      "Fórmula: sodio − (cloruro + bicarbonato).",
+      "Valor normal aproximado sin potasio: 8-12 mmol/L, según el método.",
+      "Los aniones no medidos son sobre todo albúmina, fosfato, sulfato y ácidos orgánicos.",
+      "La hipoalbuminemia lo baja y puede ocultar un hiato aumentado."
+     ]
+    },
+    {
+     "titulo": "Acidosis metabólica según el hiato",
+     "puntos": [
+      "Hiato alto: cetoacidosis, acidosis láctica, insuficiencia renal avanzada, metanol, etilenglicol y salicilatos.",
+      "Hiato normal, con cloro alto: diarrea y acidosis tubular renal.",
+      "Trampa FIR: el lactato aumenta el hiato, pero no se resta en su cálculo."
+     ]
+    },
+    {
+     "titulo": "Hormona antidiurética y osmolalidad urinaria",
+     "puntos": [
+      "La hormona antidiurética abre acuaporinas 2 en el túbulo colector y concentra la orina.",
+      "Secreción inadecuada: hiponatremia hipotónica con orina no diluida y sodio urinario conservado, en paciente euvolémico.",
+      "Diabetes insípida central: falta de hormona; responde a desmopresina.",
+      "Diabetes insípida nefrogénica: el riñón no responde; el litio es una causa clásica.",
+      "Insuficiencia renal crónica: isostenuria, con osmolalidad urinaria próxima a la del plasma."
+     ]
+    },
+    {
+     "titulo": "Gasometría",
+     "puntos": [
+      "Se usa sangre arterial heparinizada, en anaerobiosis y sin demora.",
+      "Si se retrasa, las células siguen consumiendo O2 y produciendo CO2 y ácido láctico: baja el pH y sube la pCO2.",
+      "Una burbuja de aire eleva la pO2 de una muestra hipoxémica y baja la pCO2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ion domina la osmolaridad plasmática?",
+     "r": "El sodio"
+    },
+    {
+     "p": "¿Qué mide el hiato aniónico?",
+     "r": "Los aniones no determinados directamente"
+    },
+    {
+     "p": "¿Con qué tres iones se calcula el hiato aniónico?",
+     "r": "Sodio, cloruro y bicarbonato"
+    },
+    {
+     "p": "¿Cómo es la orina en la secreción inadecuada de ADH?",
+     "r": "Más concentrada que el plasma"
+    },
+    {
+     "p": "¿Tiene interés la calcitonina en el equilibrio hidroelectrolítico?",
+     "r": "No tiene interés directo"
+    },
+    {
+     "p": "¿Cómo es la orina en la potomanía?",
+     "r": "Diluida"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-05",
+   "nombre": "Glucosa, lípidos, hormonas y hueso",
+   "resumen": "Reúne las pruebas del metabolismo hidrocarbonado y lipídico, del tiroides, la paratiroides, la suprarrenal y el remodelado óseo. El FIR insiste en la limitación de la TSH, en las alternativas a la HbA1c y en separar marcadores de formación y de resorción ósea.",
+   "hechos": [
+    {
+     "texto": "Una glucemia posprandial de 175 mg/dL en una persona asintomática no indica diabetes; sí la indican glucemias en ayunas repetidas de 126 mg/dL o más, cifras muy altas con clínica o las complicaciones agudas hiperglucémicas.",
+     "preguntas": [
+      "2011-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de la hexoquinasa es el de referencia para medir glucosa.",
+     "preguntas": [
+      "2012-219"
+     ],
+     "nota": "Como procedimiento de rango superior se usa hoy la dilución isotópica con espectrometría de masas; la hexoquinasa es la referencia de laboratorio."
+    },
+    {
+     "texto": "El péptido C se libera de forma equimolecular con la insulina y no lo modifica la insulina exógena, por lo que refleja la secreción pancreática propia.",
+     "preguntas": [
+      "2019-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay anemia hemolítica o transfusiones, la HbA1c no es fiable y la diabetes se controla mejor con fructosamina.",
+     "preguntas": [
+      "2025-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fórmula de Friedewald infraestima el colesterol-LDL cuando los triglicéridos están aumentados.",
+     "preguntas": [
+      "2013-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colesterol no-HDL engloba el de quilomicrones, VLDL, IDL y LDL.",
+     "preguntas": [
+      "2023-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TSH como única prueba inicial no detecta el hipotiroidismo secundario.",
+     "preguntas": [
+      "2010-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hipotiroidismo secundario la TSH está disminuida, junto con T4 libre baja, porque falla la hipófisis.",
+     "preguntas": [
+      "2016-161"
+     ],
+     "nota": "En la práctica la TSH puede ser también normal o algo alta con escasa actividad biológica; lo que cuenta es que es inadecuada para la T4 baja."
+    },
+    {
+     "texto": "Ante sospecha de síndrome de Cushing se determina cortisol libre en orina.",
+     "preguntas": [
+      "2011-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hiperparatiroidismo primario aumentan a la vez el calcio y la parathormona.",
+     "preguntas": [
+      "2013-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad ósea de Paget aumenta de forma significativa la fosfatasa alcalina plasmática.",
+     "preguntas": [
+      "2011-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfatasa alcalina es un marcador de formación ósea; los telopéptidos del colágeno tipo I lo son de resorción.",
+     "preguntas": [
+      "2012-194",
+      "2026-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osteoporosis no eleva la fosfatasa alcalina; sí lo hacen el crecimiento, la enfermedad de Paget y el embarazo.",
+     "preguntas": [
+      "2019-162"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico de diabetes",
+     "puntos": [
+      "Glucosa en ayunas de 126 mg/dL o más.",
+      "Glucosa a las 2 horas de una sobrecarga de 75 g de 200 mg/dL o más.",
+      "HbA1c de 6,5 % o más.",
+      "Glucemia al azar de 200 mg/dL o más con síntomas típicos.",
+      "Sin hiperglucemia inequívoca hacen falta dos resultados alterados."
+     ]
+    },
+    {
+     "titulo": "Seguimiento de la diabetes",
+     "puntos": [
+      "La HbA1c refleja la glucemia media de unos 2-3 meses, lo que vive el hematíe.",
+      "Todo lo que acorta la vida del hematíe la baja falsamente; la ferropenia puede elevarla.",
+      "La fructosamina mide proteínas glicadas, sobre todo albúmina, y refleja 2-3 semanas. Falla si la albúmina está muy baja.",
+      "Péptido C bajo con insulina alta e hipoglucemia sugiere insulina exógena."
+     ]
+    },
+    {
+     "titulo": "Lípidos",
+     "puntos": [
+      "Friedewald en mg/dL: LDL = colesterol total − HDL − triglicéridos/5. En mmol/L se divide entre 2,2.",
+      "No debe usarse con triglicéridos por encima de 400 mg/dL (4,5 mmol/L) ni con quilomicrones.",
+      "Colesterol no-HDL = colesterol total − HDL; no exige ayuno y reúne todas las partículas con apolipoproteína B."
+     ]
+    },
+    {
+     "titulo": "Tiroides y suprarrenal",
+     "puntos": [
+      "Hipotiroidismo primario: TSH alta y T4 libre baja. Subclínico: TSH alta y T4 libre normal.",
+      "Hipertiroidismo primario: TSH suprimida y T4 libre alta.",
+      "Hipotiroidismo secundario o central: T4 libre baja sin la subida esperable de TSH.",
+      "Cribado de Cushing: cortisol libre en orina de 24 horas, cortisol salival nocturno o supresión con 1 mg de dexametasona."
+     ]
+    },
+    {
+     "titulo": "Calcio y remodelado óseo",
+     "puntos": [
+      "Hiperparatiroidismo primario: calcio y parathormona altos con fosfato bajo o normal-bajo.",
+      "Hiperparatiroidismo secundario: parathormona alta con calcio bajo o normal.",
+      "Hipercalcemia tumoral: calcio alto con parathormona suprimida.",
+      "Formación: fosfatasa alcalina ósea, osteocalcina y propéptido P1NP. Resorción: telopéptidos CTX y NTX, piridinolinas e hidroxiprolina.",
+      "Trampa FIR: la osteocalcina es de formación, aunque acompañe a los de resorción entre las opciones."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización ESC/EAS de 2025 aconseja medir la lipoproteína (a) al menos una vez en la vida y tratar los valores superiores a 50 mg/dL (105 nmol/L) como factor que aumenta el riesgo cardiovascular.",
+     "fuente": "ESC/EAS 2025 · Focused Update of the Guidelines for the management of dyslipidaemias",
+     "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/dyslipidaemias/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide la secreción propia de insulina en un paciente tratado con insulina?",
+     "r": "El péptido C"
+    },
+    {
+     "p": "¿Qué parámetro sustituye a la HbA1c si hay hemólisis?",
+     "r": "La fructosamina"
+    },
+    {
+     "p": "¿Qué le pasa al LDL de Friedewald con triglicéridos altos?",
+     "r": "Se infraestima"
+    },
+    {
+     "p": "¿Qué hipotiroidismo se escapa si solo se pide TSH?",
+     "r": "El secundario"
+    },
+    {
+     "p": "¿Qué se pide ante sospecha de Cushing?",
+     "r": "Cortisol libre en orina"
+    },
+    {
+     "p": "¿Cómo están calcio y PTH en el hiperparatiroidismo primario?",
+     "r": "Ambos elevados"
+    },
+    {
+     "p": "Cita un marcador de resorción ósea",
+     "r": "Telopéptidos del colágeno tipo I"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-06",
+   "nombre": "Enzimas séricas, hígado, bilirrubina y páncreas",
+   "resumen": "Explica qué órgano señala cada enzima y cómo distinguir ictericia prehepática, hepatocelular y colestásica con bilirrubina y urobilinógeno. También abarca la LDH y las enzimas pancreáticas.",
+   "hechos": [
+    {
+     "texto": "En la hepatitis aguda de cualquier origen aumentan siempre las dos transaminasas, ALT y AST.",
+     "preguntas": [
+      "2011-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ictericia hepatocelular la ALT sube mucho (más de 10 veces el límite superior) y la GGT solo ligeramente (menos de 5 veces); en la colestásica predominan GGT y fosfatasa alcalina.",
+     "preguntas": [
+      "2014-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción delta de la bilirrubina, o biliproteína, es bilirrubina unida a la albúmina.",
+     "preguntas": [
+      "2024-145"
+     ],
+     "nota": "La respuesta oficial la llama no conjugada, pero la bilirrubina delta es bilirrubina conjugada unida de forma covalente a la albúmina."
+    },
+    {
+     "texto": "Bilirrubina negativa con urobilinógeno positivo en orina sugiere ictericia prehepática.",
+     "preguntas": [
+      "2025-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción del colédoco por una masa pancreática cursa con hiperbilirrubinemia directa y ausencia de urobilinógeno en la orina.",
+     "preguntas": [
+      "2026-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Gilbert cursa con hiperbilirrubinemia no conjugada.",
+     "preguntas": [
+      "2026-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trombopenia moderada, hipofibrinogenemia con coagulopatía y haptoglobina baja sugieren hepatopatía avanzada: el hígado sintetiza menos y el bazo retiene plaquetas.",
+     "preguntas": [
+      "2018-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad de la LDH puede medirse con la reacción directa (lactato a piruvato) o con la inversa (piruvato a lactato).",
+     "preguntas": [
+      "2011-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemólisis eleva la LDH plasmática, una enzima muy poco específica y con cinco isoenzimas.",
+     "preguntas": [
+      "2017-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para diagnosticar pancreatitis aguda se determinan lipasa y/o amilasa pancreática.",
+     "preguntas": [
+      "2018-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amilasa y lipasa se filtran en el glomérulo; la lipasa se reabsorbe en el túbulo y la amilasa se excreta por la orina.",
+     "preguntas": [
+      "2016-159"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enzimas hepáticas",
+     "puntos": [
+      "ALT: citosólica, la más específica del hígado.",
+      "AST: citosólica y mitocondrial; está también en miocardio, músculo y hematíes.",
+      "Fosfatasa alcalina y GGT: suben en colestasis. La GGT confirma que la fosfatasa alcalina elevada es hepatobiliar y no ósea.",
+      "Un cociente AST/ALT mayor de 2 orienta a hepatopatía alcohólica.",
+      "La función sintética se valora con albúmina, tiempo de protrombina y fibrinógeno, no con transaminasas."
+     ]
+    },
+    {
+     "titulo": "Metabolismo de la bilirrubina",
+     "puntos": [
+      "El hemo se degrada a biliverdina y después a bilirrubina no conjugada, insoluble, que viaja unida a la albúmina sin enlace covalente.",
+      "El hepatocito la conjuga con ácido glucurónico mediante la UGT1A1 y la excreta a la bilis.",
+      "Las bacterias intestinales la reducen a urobilinógeno; parte se reabsorbe y sale por la orina.",
+      "La fracción delta persiste más tiempo en sangre porque sigue la vida de la albúmina."
+     ]
+    },
+    {
+     "titulo": "Tipos de ictericia",
+     "puntos": [
+      "Prehepática: bilirrubina indirecta alta, sin coluria y con urobilinógeno urinario alto.",
+      "Hepatocelular: bilirrubina mixta, coluria y transaminasas muy altas.",
+      "Poshepática u obstructiva: bilirrubina directa alta, coluria, acolia y urobilinógeno ausente.",
+      "Trampa FIR: la bilirrubina no conjugada no se filtra; bilirrubina en orina significa siempre fracción conjugada."
+     ]
+    },
+    {
+     "titulo": "Defectos hereditarios de la bilirrubina",
+     "puntos": [
+      "Gilbert: actividad reducida de la UGT1A1; bilirrubina indirecta algo alta con ayuno o estrés, benigno.",
+      "Crigler-Najjar: déficit grave de UGT1A1, con riesgo de kernícterus en el tipo I.",
+      "Dubin-Johnson y Rotor: hiperbilirrubinemia conjugada."
+     ]
+    },
+    {
+     "titulo": "LDH",
+     "puntos": [
+      "Es un tetrámero de subunidades H y M, con cinco isoenzimas.",
+      "LDH-1 y LDH-2 abundan en corazón y hematíes; LDH-4 y LDH-5, en hígado y músculo.",
+      "Sube en hemólisis, anemia megaloblástica, linfomas, necrosis tisular y daño hepático."
+     ]
+    },
+    {
+     "titulo": "Páncreas",
+     "puntos": [
+      "La lipasa es más específica y permanece elevada más tiempo que la amilasa.",
+      "El diagnóstico suele exigir una elevación de al menos 3 veces el límite superior, con clínica o imagen compatibles.",
+      "Macroamilasemia: la amilasa unida a inmunoglobulinas no se filtra; está alta en suero y baja o normal en orina, sin enfermedad pancreática."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzimas suben siempre en la hepatitis aguda?",
+     "r": "ALT y AST"
+    },
+    {
+     "p": "¿Qué patrón urinario da la ictericia prehepática?",
+     "r": "Bilirrubina negativa y urobilinógeno positivo"
+    },
+    {
+     "p": "¿Qué patrón da la obstrucción del colédoco?",
+     "r": "Bilirrubina directa alta y urobilinógeno urinario ausente"
+    },
+    {
+     "p": "¿Qué bilirrubina se eleva en el síndrome de Gilbert?",
+     "r": "La no conjugada"
+    },
+    {
+     "p": "¿Qué enzimas se piden en la pancreatitis aguda?",
+     "r": "Lipasa y amilasa pancreática"
+    },
+    {
+     "p": "¿Cuál se reabsorbe en el túbulo, amilasa o lipasa?",
+     "r": "La lipasa"
+    },
+    {
+     "p": "¿A qué proteína se une la bilirrubina delta?",
+     "r": "A la albúmina"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-07",
+   "nombre": "Marcadores cardíacos",
+   "resumen": "Trata los marcadores de necrosis miocárdica y los péptidos natriuréticos. El FIR pregunta cuál sube antes, cuál es el más usado y cuál diagnostica la insuficiencia cardíaca.",
+   "hechos": [
+    {
+     "texto": "Las troponinas cardíacas son el parámetro bioquímico más utilizado para diagnosticar el infarto agudo de miocardio.",
+     "preguntas": [
+      "2021-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mioglobina es el marcador que se eleva en primer lugar tras un infarto agudo de miocardio, antes que LDH y transaminasas.",
+     "preguntas": [
+      "2011-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isoenzima MB de la creatina quinasa es más específica del miocardio que la LDH, la AST o la troponina C.",
+     "preguntas": [
+      "2026-141"
+     ],
+     "nota": "Hoy el marcador de elección es la troponina cardíaca I o T. En la pregunta solo figuraba la troponina C, que no es específica del corazón."
+    },
+    {
+     "texto": "El NT-proBNP, fragmento N-terminal de la prohormona del péptido natriurético cerebral, se usa para diagnosticar la insuficiencia cardíaca aguda descompensada.",
+     "preguntas": [
+      "2013-151"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Troponinas",
+     "puntos": [
+      "El complejo tiene tres subunidades: T se une a la tropomiosina, I inhibe la interacción actina-miosina y C une calcio.",
+      "Las isoformas cardíacas de T e I son propias del miocardio; la C del corazón es la misma que la del músculo lento.",
+      "Las técnicas de alta sensibilidad miden concentraciones en la mayoría de personas sanas y acortan el tiempo para confirmar o descartar.",
+      "Trampa FIR: si solo se ofrece troponina C, no es la respuesta para especificidad cardíaca."
+     ]
+    },
+    {
+     "titulo": "Criterio de infarto",
+     "puntos": [
+      "Exige un valor de troponina por encima del percentil 99 de la población de referencia, con ascenso o descenso en determinaciones seriadas.",
+      "Debe acompañarse de datos de isquemia: síntomas, cambios en el electrocardiograma o imagen.",
+      "La troponina elevada sin isquemia indica daño miocárdico: miocarditis, sepsis, embolia pulmonar o insuficiencia renal."
+     ]
+    },
+    {
+     "titulo": "Cronología de los marcadores",
+     "puntos": [
+      "Mioglobina: sube a las 1-3 horas y se normaliza en un día; es sensible y precoz, pero también está en el músculo esquelético.",
+      "CK-MB: sube a las 3-6 horas y se normaliza en 2-3 días; sirve para detectar reinfarto.",
+      "Troponinas: suben a las 3-6 horas con técnicas convencionales y siguen altas entre una y dos semanas.",
+      "LDH: es la más tardía y hoy no se usa con este fin."
+     ]
+    },
+    {
+     "titulo": "Isoenzimas de la creatina quinasa",
+     "puntos": [
+      "CK-MM: músculo esquelético; es la mayoritaria en el suero normal.",
+      "CK-MB: miocardio, con una pequeña proporción en el músculo esquelético.",
+      "CK-BB: cerebro y músculo liso; no es marcador de infarto."
+     ]
+    },
+    {
+     "titulo": "Péptidos natriuréticos",
+     "puntos": [
+      "El miocito ventricular distendido libera proBNP, que se escinde en BNP activo y NT-proBNP inactivo.",
+      "El NT-proBNP tiene semivida más larga y se elimina sobre todo por el riñón: sube con la edad y la insuficiencia renal.",
+      "Un valor bajo tiene gran valor para descartar insuficiencia cardíaca.",
+      "Con sacubitrilo se prefiere NT-proBNP, porque el BNP es sustrato de la neprilisina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué marcador sube primero en el infarto?",
+     "r": "La mioglobina"
+    },
+    {
+     "p": "¿Qué parámetro se usa más para diagnosticar el infarto?",
+     "r": "Las troponinas"
+    },
+    {
+     "p": "¿Qué isoenzima de la CK es la más específica del miocardio?",
+     "r": "La CK-MB"
+    },
+    {
+     "p": "¿Para qué se usa el NT-proBNP?",
+     "r": "Para diagnosticar insuficiencia cardíaca"
+    },
+    {
+     "p": "¿Qué troponinas son específicas del corazón?",
+     "r": "Las isoformas cardíacas de T e I"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-08",
+   "nombre": "Líquido cefalorraquídeo y marcadores neurológicos",
+   "resumen": "Abarca la barrera hematoencefálica, las bandas oligoclonales, la xantocromía y los marcadores de demencia y priones. Se repite el cociente de albúmina y el patrón bioquímico de las meningitis.",
+   "hechos": [
+    {
+     "texto": "La permeabilidad de la barrera hematoencefálica se evalúa con el cociente entre la albúmina del líquido cefalorraquídeo y la del suero.",
+     "preguntas": [
+      "2024-144",
+      "2026-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bandas oligoclonales de IgG presentes en el líquido cefalorraquídeo y ausentes en el suero son el hallazgo de laboratorio que más información aporta ante una sospecha de esclerosis múltiple.",
+     "preguntas": [
+      "2009-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para distinguir la enfermedad de Creutzfeldt-Jakob de la esclerosis múltiple, la combinación más útil es la proteína 14-3-3 y las bandas oligoclonales de IgG.",
+     "preguntas": [
+      "2025-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspecto xantocrómico del líquido cefalorraquídeo se debe a la presencia de bilirrubina.",
+     "preguntas": [
+      "2016-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa baja en líquido cefalorraquídeo orienta a meningitis bacteriana, no vírica; el lactato elevado también apunta a origen bacteriano.",
+     "preguntas": [
+      "2019-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemorragia subaracnoidea produce xantocromía, y las proteínas tau y tau fosforilada se emplean como marcadores de demencia.",
+     "preguntas": [
+      "2019-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Barrera hematoencefálica",
+     "puntos": [
+      "La albúmina se sintetiza solo en el hígado: si aumenta en el líquido cefalorraquídeo, ha pasado desde la sangre.",
+      "El cociente de albúmina aumenta con la edad y con la barrera dañada.",
+      "Trampa FIR: el cociente de albúmina mide permeabilidad; el índice de IgG mide síntesis intratecal.",
+      "Los criterios de Light clasifican derrames pleurales en trasudado y exudado, no sirven aquí."
+     ]
+    },
+    {
+     "titulo": "Síntesis intratecal de IgG",
+     "puntos": [
+      "Índice de IgG: cociente de IgG (líquido/suero) dividido por el cociente de albúmina (líquido/suero).",
+      "La técnica de referencia para las bandas es el isoelectroenfoque seguido de inmunodetección de IgG.",
+      "Siempre se comparan líquido y suero en paralelo: bandas iguales en ambos indican origen sistémico.",
+      "Las bandas no son exclusivas de la esclerosis múltiple: aparecen en infecciones y otras enfermedades inflamatorias."
+     ]
+    },
+    {
+     "titulo": "Meningitis",
+     "puntos": [
+      "Bacteriana: predominio de neutrófilos, proteínas altas, glucosa baja y lactato alto.",
+      "Vírica: predominio de linfocitos, proteínas normales o algo altas y glucosa normal.",
+      "Tuberculosa: linfocitos, proteínas altas, glucosa baja y adenosina desaminasa elevada.",
+      "La glucosa se interpreta comparándola con la glucemia: lo normal es un cociente cercano a 0,6."
+     ]
+    },
+    {
+     "titulo": "Xantocromía",
+     "puntos": [
+      "Es el color amarillento del sobrenadante tras centrifugar.",
+      "Procede de la degradación de la hemoglobina de hematíes que llevan horas en el espacio subaracnoideo.",
+      "Una punción traumática reciente da sobrenadante claro.",
+      "También aparece con ictericia intensa o proteínas muy elevadas."
+     ]
+    },
+    {
+     "titulo": "Neurodegeneración",
+     "puntos": [
+      "Alzheimer: beta-amiloide 1-42 baja, con tau total y tau fosforilada altas en el líquido cefalorraquídeo.",
+      "Creutzfeldt-Jakob: proteína 14-3-3 positiva y tau total muy alta; la técnica RT-QuIC detecta la proteína priónica mal plegada.",
+      "Parkinson y demencia con cuerpos de Lewy: relación con la alfa-sinucleína."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La revisión de 2024 de los criterios de McDonald incorpora el índice de cadenas ligeras libres kappa en líquido cefalorraquídeo como alternativa a las bandas oligoclonales.",
+     "fuente": "Lancet Neurology 2025 · Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40975101",
+     "anio": 2025
+    },
+    {
+     "texto": "La FDA autorizó en 2025 la primera prueba en sangre de ayuda al diagnóstico de Alzheimer: el cociente plasmático entre pTau217 y beta-amiloide 1-42, para adultos de 55 años o más con síntomas. No sirve como cribado ni como prueba única.",
+     "fuente": "FDA 2025 · FDA Clears First Blood Test Used in Diagnosing Alzheimer’s Disease",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se evalúa la permeabilidad de la barrera hematoencefálica?",
+     "r": "Con el cociente de albúmina entre líquido cefalorraquídeo y suero"
+    },
+    {
+     "p": "¿Qué hallazgo del líquido apoya la esclerosis múltiple?",
+     "r": "Bandas oligoclonales de IgG ausentes en suero"
+    },
+    {
+     "p": "¿A qué se debe la xantocromía?",
+     "r": "A la bilirrubina"
+    },
+    {
+     "p": "¿Qué meningitis baja la glucosa del líquido?",
+     "r": "La bacteriana"
+    },
+    {
+     "p": "¿Qué proteína orienta a Creutzfeldt-Jakob?",
+     "r": "La 14-3-3"
+    },
+    {
+     "p": "¿Qué significa un lactato alto en el líquido?",
+     "r": "Meningitis de origen bacteriano"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-09",
+   "nombre": "Marcadores tumorales",
+   "resumen": "Asocia cada marcador con su tumor y con su uso real: casi siempre seguimiento, rara vez cribado. El FIR repite CEA en cáncer colorrectal, alfa-fetoproteína en hepatocarcinoma y PSA en próstata.",
+   "hechos": [
+    {
+     "texto": "El antígeno prostático específico (PSA) es el marcador más utilizado en el diagnóstico y seguimiento del cáncer de próstata.",
+     "preguntas": [
+      "2011-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhibidores de la 5-alfa-reductasa reducen el PSA y pueden dar falsos negativos si se aplican los intervalos de referencia generales.",
+     "preguntas": [
+      "2024-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El antígeno carcinoembrionario (CEA) es el marcador sérico de elección para el pronóstico y el seguimiento del cáncer colorrectal, no para el cribado poblacional ni para el diagnóstico.",
+     "preguntas": [
+      "2024-148",
+      "2026-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La elevación del CEA es el primer signo de recidiva del cáncer colorrectal entre los marcadores tumorales.",
+     "preguntas": [
+      "2013-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alfa-fetoproteína se usa en el diagnóstico, la monitorización y el seguimiento del carcinoma hepatocelular.",
+     "preguntas": [
+      "2012-223",
+      "2026-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alfa-fetoproteína es el marcador del cribado de defectos del tubo neural en el segundo trimestre del embarazo.",
+     "preguntas": [
+      "2016-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CA 125 se asocia al cáncer de ovario, no al melanoma; CA 72.4, al carcinoma gástrico; AFP, al hepatocarcinoma, y PSA, a la próstata.",
+     "preguntas": [
+      "2019-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sangre oculta en heces es útil ante la sospecha de carcinoma de colon.",
+     "preguntas": [
+      "2014-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el cáncer de mama luminal A metastásico tratado con palbociclib se siguen los neutrófilos, por su toxicidad, y CA 15-3 y CA 27.29, por la eficacia.",
+     "preguntas": [
+      "2025-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Principios generales",
+     "puntos": [
+      "Un marcador tumoral ideal sería específico, sensible y proporcional a la masa tumoral; ninguno lo cumple del todo.",
+      "Su mejor uso es seguir la respuesta y detectar recidivas, comparando valores del mismo paciente y del mismo método.",
+      "Un valor normal no excluye cáncer y uno alto puede deberse a enfermedad benigna.",
+      "La tendencia en el tiempo informa más que un dato aislado."
+     ]
+    },
+    {
+     "titulo": "Próstata",
+     "puntos": [
+      "El PSA es una serina proteasa específica del órgano, no del cáncer: sube también en hiperplasia benigna, prostatitis y manipulación.",
+      "Una proporción baja de PSA libre respecto al total aumenta la sospecha de cáncer.",
+      "Finasterida y dutasterida reducen el PSA aproximadamente a la mitad tras unos meses.",
+      "Las metástasis óseas son osteoblásticas y elevan la fosfatasa alcalina."
+     ]
+    },
+    {
+     "titulo": "Aparato digestivo",
+     "puntos": [
+      "CEA: sube también en fumadores y en enfermedad hepática o inflamatoria intestinal.",
+      "CA 19-9: páncreas y vía biliar; aumenta también con colestasis benigna.",
+      "AFP: hepatocarcinoma y tumores germinales no seminomatosos.",
+      "CA 72.4: carcinoma gástrico.",
+      "Trampa FIR: la calprotectina fecal marca inflamación intestinal, no es marcador tumoral."
+     ]
+    },
+    {
+     "titulo": "Mama, ovario y otros",
+     "puntos": [
+      "CA 15-3 y CA 27.29: derivan de la mucina MUC1; seguimiento del cáncer de mama avanzado.",
+      "CA 125: ovario epitelial; sube además en endometriosis, embarazo y derrames.",
+      "Beta-hCG: coriocarcinoma y tumores germinales.",
+      "Calcitonina: carcinoma medular de tiroides. Tiroglobulina: seguimiento del carcinoma diferenciado de tiroides.",
+      "S100 y LDH: melanoma. Enolasa neuronal específica: carcinoma microcítico y neuroblastoma."
+     ]
+    },
+    {
+     "titulo": "Cribados que no usan marcador sérico",
+     "puntos": [
+      "Cáncer colorrectal: sangre oculta en heces por método inmunoquímico, con colonoscopia si es positiva.",
+      "El método inmunoquímico detecta globina humana y no exige dieta previa; el del guayaco depende de la actividad peroxidasa.",
+      "La AFP materna alta sugiere defecto abierto del tubo neural y se completa con ecografía."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el papel principal del CEA?",
+     "r": "Seguimiento del cáncer colorrectal"
+    },
+    {
+     "p": "¿Qué marcador se asocia al hepatocarcinoma?",
+     "r": "La alfa-fetoproteína"
+    },
+    {
+     "p": "¿Qué fármacos bajan el PSA y dan falsos negativos?",
+     "r": "Los inhibidores de la 5-alfa-reductasa"
+    },
+    {
+     "p": "¿A qué tumor se asocia CA 125?",
+     "r": "Al de ovario"
+    },
+    {
+     "p": "¿Qué marcadores siguen el cáncer de mama metastásico?",
+     "r": "CA 15-3 y CA 27.29"
+    },
+    {
+     "p": "¿Qué marcador criba defectos del tubo neural?",
+     "r": "La alfa-fetoproteína"
+    },
+    {
+     "p": "¿Qué se busca con la sangre oculta en heces?",
+     "r": "Carcinoma de colon"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-10",
+   "nombre": "Hematopoyesis, hemograma e índices eritrocitarios",
+   "resumen": "Ordena las etapas de maduración de las tres series y las magnitudes del hemograma. Lo que más cae son las secuencias de precursores y las definiciones de VCM, HCM y CCMH.",
+   "hechos": [
+    {
+     "texto": "La serie roja madura así: proeritroblasto, eritroblasto basófilo, eritroblasto policromático, eritroblasto ortocromático, reticulocito y hematíe.",
+     "preguntas": [
+      "2011-084",
+      "2024-053",
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reticulocito es la célula precursora inmediata del hematíe: ya no tiene núcleo, pero conserva ARN.",
+     "preguntas": [
+      "2017-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El recuento de reticulocitos evalúa la actividad eritropoyética de la médula ósea.",
+     "preguntas": [
+      "2016-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En condiciones fisiológicas, la vida media del hematíe es de 120 días.",
+     "preguntas": [
+      "2024-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie granulocítica madura en este orden: mieloblasto, promielocito, mielocito, metamielocito, cayado y segmentado.",
+     "preguntas": [
+      "2023-060",
+      "2022-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mielocito es la última célula de la granulopoyesis con capacidad mitótica; desde el metamielocito solo hay maduración.",
+     "preguntas": [
+      "2009-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrófilos son los leucocitos más abundantes en la sangre del adulto sano.",
+     "preguntas": [
+      "2017-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las plaquetas derivan de la unidad formadora de colonias megacariocíticas (CFU-Meg).",
+     "preguntas": [
+      "2024-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobina corpuscular media (HCM) es el cociente entre la concentración de hemoglobina y la de eritrocitos, y no al revés.",
+     "preguntas": [
+      "2019-067",
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VCM es el cociente entre hematocrito y eritrocitos; la CCMH es el cociente entre hemoglobina y hematocrito y también puede obtenerse a partir de HCM y VCM.",
+     "preguntas": [
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embarazo baja la concentración de hemoglobina por aumento del volumen plasmático, sin que falte masa eritrocitaria en la misma medida.",
+     "preguntas": [
+      "2019-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 1,3 × 10^9/L leucocitos y 12 % de neutrófilos hay unos 0,16 × 10^9/L neutrófilos: neutropenia grave, aunque el porcentaje de linfocitos parezca alto.",
+     "preguntas": [
+      "2011-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Eritropoyesis",
+     "puntos": [
+      "La eritropoyetina, producida sobre todo por el riñón ante la hipoxia, es su principal regulador.",
+      "Al madurar disminuyen el tamaño y la basofilia y aumenta la hemoglobina.",
+      "El eritroblasto ortocromático expulsa el núcleo y pasa a reticulocito.",
+      "El reticulocito termina de madurar en la sangre en 1-2 días.",
+      "Los hematíes viejos los retiran los macrófagos, sobre todo en el bazo."
+     ]
+    },
+    {
+     "titulo": "Granulopoyesis y trombopoyesis",
+     "puntos": [
+      "Granulación primaria o azurófila: aparece en el promielocito. Granulación secundaria: aparece en el mielocito.",
+      "El metamielocito tiene núcleo arriñonado; el cayado, en banda.",
+      "El factor estimulante de colonias de granulocitos (G-CSF) acelera la serie neutrófila.",
+      "La trombopoyetina regula el megacariocito, que madura por endomitosis y es poliploide."
+     ]
+    },
+    {
+     "titulo": "Índices eritrocitarios",
+     "puntos": [
+      "VCM normal: 80-100 fL; separa anemias microcíticas, normocíticas y macrocíticas.",
+      "HCM normal: 27-33 pg por hematíe. Baja en hipocromía.",
+      "CCMH normal: 32-36 g/dL. Sube en esferocitosis y, de forma falsa, con crioaglutininas o lipemia.",
+      "La ADE (amplitud de distribución eritrocitaria) mide la anisocitosis.",
+      "Trampa FIR: comprobar siempre qué va arriba y qué va abajo en el cociente."
+     ]
+    },
+    {
+     "titulo": "Reticulocitos",
+     "puntos": [
+      "Se tiñen con azul de metileno nuevo o azul de cresilo brillante, que precipitan el ARN.",
+      "Valor normal aproximado: 0,5-2 %.",
+      "Reticulocitos corregidos = porcentaje × hematocrito / 45.",
+      "Altos: hemólisis o hemorragia. Bajos: fallo medular o falta de hierro, B12 o folato."
+     ]
+    },
+    {
+     "titulo": "Fórmula leucocitaria",
+     "puntos": [
+      "Orden habitual en el adulto: neutrófilos, linfocitos, monocitos, eosinófilos y basófilos.",
+      "Hay que calcular siempre las cifras absolutas: leucocitos totales × porcentaje.",
+      "Neutropenia: menos de 1,5 × 10^9/L; grave, menos de 0,5 × 10^9/L, con riesgo de infección.",
+      "En los primeros años de vida predominan los linfocitos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué célula sigue al proeritroblasto?",
+     "r": "El eritroblasto basófilo"
+    },
+    {
+     "p": "¿Qué célula está entre el eritroblasto policromático y el reticulocito?",
+     "r": "El eritroblasto ortocromático"
+    },
+    {
+     "p": "¿Cuál es la última célula granulocítica que se divide?",
+     "r": "El mielocito"
+    },
+    {
+     "p": "¿Qué evalúan los reticulocitos?",
+     "r": "La actividad eritropoyética"
+    },
+    {
+     "p": "¿Cómo se calcula la HCM?",
+     "r": "Hemoglobina dividida por número de eritrocitos"
+    },
+    {
+     "p": "¿Cuánto vive un hematíe?",
+     "r": "Unos 120 días"
+    },
+    {
+     "p": "¿Por qué baja la hemoglobina en el embarazo?",
+     "r": "Por aumento del volumen plasmático"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-11",
+   "nombre": "Morfología de hematíes y leucocitos",
+   "resumen": "Es el vocabulario del frotis: formas del hematíe, inclusiones y anomalías de los leucocitos. El FIR pide emparejar nombre, aspecto y significado, con mezclas entre serie roja y serie blanca.",
+   "hechos": [
+    {
+     "texto": "Los cuerpos de Heinz son inclusiones eritrocitarias de hemoglobina desnaturalizada y precipitada.",
+     "preguntas": [
+      "2009-029",
+      "2011-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dacriocitos son hematíes con forma de lágrima.",
+     "preguntas": [
+      "2009-035",
+      "2020-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los equinocitos son hematíes espiculados, con espículas cortas y repartidas de forma regular.",
+     "preguntas": [
+      "2017-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los acantocitos tienen espículas alargadas e irregulares, repartidas de forma asimétrica, y aparecen en hepatopatía grave.",
+     "preguntas": [
+      "2023-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la xerocitosis hereditaria predominan los estomatocitos.",
+     "preguntas": [
+      "2013-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuerpos de Döhle no son inclusiones eritrocitarias, sino de los neutrófilos; los cuerpos de Heinz, los de Pappenheimer y los anillos de Cabot sí pertenecen al hematíe.",
+     "preguntas": [
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los bastones de Auer no pertenecen a la serie roja, sino a los blastos mieloides; esquistocitos, drepanocitos y cuerpos de Howell-Jolly sí son de la serie roja.",
+     "preguntas": [
+      "2017-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrófilos con núcleo bilobulado o «en anteojos» son propios de la anomalía de Pelger-Huët.",
+     "preguntas": [
+      "2010-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los pleocariocitos son granulocitos de tamaño aumentado e hipersegmentados.",
+     "preguntas": [
+      "2024-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuerpos de Russell son inclusiones propias de las células plasmáticas.",
+     "preguntas": [
+      "2015-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células de Mott son células plasmáticas llenas de inclusiones de inmunoglobulina que les dan aspecto de mórula.",
+     "preguntas": [
+      "2025-062"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Formas del hematíe",
+     "puntos": [
+      "Esquistocito: fragmento; microangiopatía o prótesis valvular.",
+      "Drepanocito: forma de hoz; hemoglobina S.",
+      "Esferocito: sin palidez central; esferocitosis hereditaria e inmune.",
+      "Dianocito: centro coloreado; talasemia, hepatopatía y esplenectomía.",
+      "Dacriocito: lágrima; mielofibrosis.",
+      "Estomatocito: palidez central en hendidura; estomatocitosis hereditarias, alcohol."
+     ]
+    },
+    {
+     "titulo": "Equinocito frente a acantocito",
+     "puntos": [
+      "Equinocito o crenocito: espículas cortas, numerosas y regulares; uremia o artefacto de conservación.",
+      "Acantocito: pocas espículas, largas e irregulares; hepatopatía grave y abetalipoproteinemia.",
+      "Trampa FIR: la palabra clave es regular frente a irregular."
+     ]
+    },
+    {
+     "titulo": "Inclusiones del hematíe",
+     "puntos": [
+      "Howell-Jolly: restos de ADN nuclear; bazo ausente o no funcionante.",
+      "Heinz: hemoglobina precipitada; déficit de G6PDH y oxidantes. Solo se ven con tinción supravital.",
+      "Pappenheimer: gránulos de hierro.",
+      "Punteado basófilo: agregados de ribosomas; intoxicación por plomo y talasemia.",
+      "Anillos de Cabot: restos del huso mitótico; diseritropoyesis."
+     ]
+    },
+    {
+     "titulo": "Alteraciones de los granulocitos",
+     "puntos": [
+      "Pelger-Huët: hiposegmentación hereditaria. La forma adquirida, seudo-Pelger, sugiere síndrome mielodisplásico.",
+      "Hipersegmentación: déficit de B12 o folato.",
+      "Cuerpos de Döhle: restos de retículo endoplásmico rugoso; infección, embarazo y anomalía de May-Hegglin.",
+      "Chediak-Higashi: gránulos gigantes. Alder-Reilly: granulación gruesa en mucopolisacaridosis.",
+      "Bastones de Auer: gránulos primarios fusionados; mieloblasto y promielocito leucémico."
+     ]
+    },
+    {
+     "titulo": "Células plasmáticas",
+     "puntos": [
+      "Producen inmunoglobulinas; su retículo endoplásmico rugoso les da citoplasma basófilo.",
+      "Núcleo excéntrico con cromatina en rueda de carro y halo perinuclear.",
+      "Cuerpos de Russell: inmunoglobulina acumulada en el retículo.",
+      "Célula de Mott: muchas inclusiones de ese tipo juntas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué están hechos los cuerpos de Heinz?",
+     "r": "De hemoglobina desnaturalizada"
+    },
+    {
+     "p": "¿Qué forma tiene un dacriocito?",
+     "r": "De lágrima"
+    },
+    {
+     "p": "¿Qué diferencia a un acantocito de un equinocito?",
+     "r": "Espículas largas e irregulares frente a cortas y regulares"
+    },
+    {
+     "p": "¿En qué célula están los cuerpos de Döhle?",
+     "r": "En el neutrófilo"
+    },
+    {
+     "p": "¿Qué anomalía da neutrófilos «en anteojos»?",
+     "r": "La de Pelger-Huët"
+    },
+    {
+     "p": "¿Qué es una célula de Mott?",
+     "r": "Una célula plasmática llena de inclusiones de inmunoglobulina"
+    },
+    {
+     "p": "¿Qué es un pleocariocito?",
+     "r": "Un granulocito grande e hipersegmentado"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-12",
+   "nombre": "Anemias no hemolíticas, hierro y talasemias",
+   "resumen": "Diferencia ferropenia, anemia inflamatoria, talasemia menor y anemia perniciosa con hemograma y perfil férrico. La trampa habitual es la transferrina: sube en la ferropenia y baja en la inflamación.",
+   "hechos": [
+    {
+     "texto": "El aumento de transferrina con saturación disminuida es propio de la anemia por déficit de hierro.",
+     "preguntas": [
+      "2014-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anemia de las enfermedades crónicas el hierro queda bloqueado en los macrófagos.",
+     "preguntas": [
+      "2010-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sideremia y transferrina bajas con ferritina alta en un paciente con enfermedad inflamatoria activa indican anemia inflamatoria crónica.",
+     "preguntas": [
+      "2011-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una anemia normocítica normocrómica obliga a pensar en enfermedad crónica, como la artritis reumatoide.",
+     "preguntas": [
+      "2012-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hemocromatosis la transferrina sérica está disminuida, mientras que la saturación está muy aumentada.",
+     "preguntas": [
+      "2025-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La talasemia menor cursa con hematíes altos, hemoglobina normal o casi normal y VCM bajo.",
+     "preguntas": [
+      "2023-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una microcitosis leve con ferritina normal y aumento de HbA2, con HbF normal, orienta a beta-talasemia menor.",
+     "preguntas": [
+      "2014-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para descartar anemia perniciosa se mide la vitamina B12.",
+     "preguntas": [
+      "2010-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Blackfan-Diamond es una eritroblastopenia congénita.",
+     "preguntas": [
+      "2009-031"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Metabolismo del hierro",
+     "puntos": [
+      "Se absorbe en el duodeno en forma ferrosa (Fe2+) y viaja en sangre como Fe3+ unido a la transferrina.",
+      "La ferritina es la forma de depósito; la sérica refleja las reservas, pero sube en la inflamación.",
+      "La hepcidina, de origen hepático, degrada la ferroportina y frena la absorción y la salida de hierro del macrófago.",
+      "La interleucina 6 aumenta la hepcidina: así se produce el bloqueo de la anemia inflamatoria."
+     ]
+    },
+    {
+     "titulo": "Ferropenia frente a inflamación",
+     "puntos": [
+      "Ferropenia: ferritina baja, transferrina alta, saturación baja, receptor soluble de transferrina alto.",
+      "Inflamatoria: ferritina normal o alta, transferrina baja, saturación baja o normal, receptor soluble normal.",
+      "La sideremia está baja en las dos y no las distingue.",
+      "Trampa FIR: la transferrina migra en la zona beta del proteinograma."
+     ]
+    },
+    {
+     "titulo": "Microcitosis: ferropenia o talasemia",
+     "puntos": [
+      "Talasemia menor: muchos hematíes pequeños y ADE normal o poco alta.",
+      "Ferropenia: hematíes disminuidos y ADE alta.",
+      "Índice de Mentzer (VCM/hematíes): menor de 13 orienta a talasemia; mayor de 13, a ferropenia.",
+      "La beta-talasemia menor eleva la HbA2 por encima del 3,5 %; la alfa-talasemia menor no.",
+      "Un déficit de hierro asociado puede enmascarar la subida de HbA2."
+     ]
+    },
+    {
+     "titulo": "Anemias megaloblásticas",
+     "puntos": [
+      "Se deben a síntesis defectuosa de ADN por falta de B12 o folato; VCM alto y neutrófilos hipersegmentados.",
+      "Anemia perniciosa: gastritis atrófica autoinmune con falta de factor intrínseco.",
+      "El ácido metilmalónico sube en el déficit de B12, no en el de folato; la homocisteína sube en ambos.",
+      "Dar folato sin corregir la B12 puede dejar avanzar el daño neurológico."
+     ]
+    },
+    {
+     "titulo": "Fallo medular y sobrecarga",
+     "puntos": [
+      "Blackfan-Diamond: aplasia pura de serie roja congénita, ligada a proteínas ribosómicas.",
+      "Anemia aplásica: pancitopenia con médula grasa y reticulocitos bajos.",
+      "Anemia sideroblástica: sideroblastos en anillo por mal uso del hierro mitocondrial.",
+      "Hemocromatosis hereditaria: saturación de transferrina y ferritina altas; mutación C282Y del gen HFE."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo está la transferrina en la ferropenia?",
+     "r": "Alta, con saturación baja"
+    },
+    {
+     "p": "¿Dónde queda retenido el hierro en la anemia inflamatoria?",
+     "r": "En los macrófagos"
+    },
+    {
+     "p": "¿Qué hemoglobina sube en la beta-talasemia menor?",
+     "r": "La HbA2"
+    },
+    {
+     "p": "¿Cómo es el hemograma de la talasemia menor?",
+     "r": "Hematíes altos con VCM bajo"
+    },
+    {
+     "p": "¿Qué se mide para descartar anemia perniciosa?",
+     "r": "La vitamina B12"
+    },
+    {
+     "p": "¿Qué es la enfermedad de Blackfan-Diamond?",
+     "r": "Una eritroblastopenia congénita"
+    },
+    {
+     "p": "¿Cómo está la transferrina en la hemocromatosis?",
+     "r": "Disminuida, con saturación alta"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-13",
+   "nombre": "Anemias hemolíticas y hemoglobinas anómalas",
+   "resumen": "Describe el patrón analítico de la hemólisis y sus causas hereditarias y adquiridas. La haptoglobina baja es el dato más repetido, seguida de la clasificación corpuscular o extracorpuscular.",
+   "hechos": [
+    {
+     "texto": "La haptoglobina es el mejor marcador de hemólisis entre las proteínas séricas: está disminuida, porque se consume al unirse a la hemoglobina libre.",
+     "preguntas": [
+      "2012-222",
+      "2015-162",
+      "2010-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia hemolítica eleva la bilirrubina no conjugada, no la conjugada; también suben LDH y reticulocitos y baja la haptoglobina.",
+     "preguntas": [
+      "2018-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ictericia hemolítica no aumenta la bilirrubina en orina, porque la fracción no conjugada no se filtra.",
+     "preguntas": [
+      "2023-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobinuria paroxística nocturna es una anemia hemolítica corpuscular adquirida.",
+     "preguntas": [
+      "2015-067",
+      "2024-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de glucosa-6-fosfato deshidrogenasa se hereda ligado al cromosoma X.",
+     "preguntas": [
+      "2016-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa-6-fosfato deshidrogenasa (G6PDH) es la enzima que se mide ante una anemia hemolítica inducida por fármacos.",
+     "preguntas": [
+      "2018-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LDH y potasio elevados con haptoglobina baja indican hemólisis, como la del déficit de piruvato quinasa.",
+     "preguntas": [
+      "2023-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobinopatía S produce la anemia de células falciformes.",
+     "preguntas": [
+      "2009-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las anemias hemolíticas autoinmunes el frotis muestra policromasia, esferocitos, esquistocitos y, a veces, algún eritroblasto.",
+     "preguntas": [
+      "2024-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las crioaglutininas agrupan los hematíes: el contador da un recuento falsamente bajo, macrocitosis e índices de hemoglobina muy altos, con hematíes normales en el frotis.",
+     "preguntas": [
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una intoxicación por compuestos oxidantes conviene medir la metahemoglobina.",
+     "preguntas": [
+      "2024-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrón de la hemólisis",
+     "puntos": [
+      "Aumentan reticulocitos, LDH, bilirrubina indirecta y urobilinógeno.",
+      "Disminuye la haptoglobina; el complejo haptoglobina-hemoglobina lo retira el sistema macrofágico.",
+      "Intravascular: hemoglobina plasmática alta, hemoglobinuria y hemosiderinuria.",
+      "Extravascular: destrucción en bazo e hígado, con esplenomegalia y esferocitos.",
+      "La hepatopatía también baja la haptoglobina y la inflamación la sube: hay que interpretarla en conjunto."
+     ]
+    },
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Corpusculares hereditarias: membrana (esferocitosis), enzimas (G6PDH, piruvato quinasa) y hemoglobina (falciforme, talasemias).",
+      "Corpuscular adquirida: hemoglobinuria paroxística nocturna.",
+      "Extracorpusculares, casi siempre adquiridas: inmunes, microangiopáticas, infecciosas, tóxicas y mecánicas.",
+      "Trampa FIR: la hemoglobinuria paroxística nocturna es la excepción, corpuscular pero adquirida."
+     ]
+    },
+    {
+     "titulo": "Déficits enzimáticos",
+     "puntos": [
+      "G6PDH: falta NADPH y el glutatión no se regenera; crisis por habas, infección, primaquina, dapsona o rasburicasa.",
+      "En plena crisis de G6PDH la medida puede salir normal, porque los hematíes jóvenes tienen más enzima.",
+      "Piruvato quinasa: herencia autosómica recesiva; falla la glucólisis y falta ATP."
+     ]
+    },
+    {
+     "titulo": "Hemoglobinuria paroxística nocturna",
+     "puntos": [
+      "Mutación somática del gen PIGA en una célula madre: faltan las proteínas ancladas por GPI, como CD55 y CD59.",
+      "Sin ellas, el complemento lisa los hematíes.",
+      "Se diagnostica por citometría de flujo; el test de Ham es histórico.",
+      "La trombosis venosa es una causa principal de muerte."
+     ]
+    },
+    {
+     "titulo": "Hemoglobinas anómalas",
+     "puntos": [
+      "Hemoglobina S: valina en lugar de ácido glutámico en la posición 6 de la cadena beta; polimeriza sin oxígeno.",
+      "Metahemoglobina: hierro en forma férrica (Fe3+), que no transporta oxígeno; sangre de color chocolate.",
+      "Causan metahemoglobinemia nitritos, dapsona, benzocaína y anilinas; se trata con azul de metileno, contraindicado en el déficit de G6PDH.",
+      "Carboxihemoglobina: hemoglobina unida a monóxido de carbono."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Fabhalta (iptacopán), inhibidor oral del factor B del complemento, es la primera monoterapia oral autorizada en la UE para adultos con hemoglobinuria paroxística nocturna y anemia hemolítica.",
+     "fuente": "EMA 2024 · Fabhalta (iptacopan)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta",
+     "anio": 2024
+    },
+    {
+     "texto": "Pyrukynd (mitapivat), activador de la piruvato quinasa ya autorizado en el déficit de esta enzima, recibió en octubre de 2025 la opinión favorable del CHMP para la anemia asociada a alfa o beta-talasemia en adultos.",
+     "fuente": "EMA 2025 · Pyrukynd, opinion on variation to marketing authorisation",
+     "url": "https://www.ema.europa.eu/en/medicines/human/variation/pyrukynd",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo está la haptoglobina en la hemólisis?",
+     "r": "Disminuida"
+    },
+    {
+     "p": "¿Qué bilirrubina sube en la hemólisis?",
+     "r": "La no conjugada"
+    },
+    {
+     "p": "¿Qué anemia hemolítica corpuscular es adquirida?",
+     "r": "La hemoglobinuria paroxística nocturna"
+    },
+    {
+     "p": "¿Cómo se hereda el déficit de G6PDH?",
+     "r": "Ligado al cromosoma X"
+    },
+    {
+     "p": "¿Qué error causan las crioaglutininas en el contador?",
+     "r": "Recuento bajo de hematíes con macrocitosis falsa"
+    },
+    {
+     "p": "¿Qué se mide en la intoxicación por oxidantes?",
+     "r": "La metahemoglobina"
+    },
+    {
+     "p": "¿Qué hemoglobina causa la anemia falciforme?",
+     "r": "La hemoglobina S"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-14",
+   "nombre": "Inmunohematología: grupos sanguíneos y prueba de Coombs",
+   "resumen": "Trata los sistemas ABO y Rh, la compatibilidad transfusional y las dos pruebas de Coombs. El FIR pregunta quién dona a quién y cuándo se pide Coombs directo o indirecto.",
+   "hechos": [
+    {
+     "texto": "El sistema ABO es el más importante en la transfusión de sangre y en el trasplante de órganos sólidos.",
+     "preguntas": [
+      "2026-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona de grupo AB no tiene anticuerpos anti-A ni anti-B en el suero; por eso es el receptor universal de hematíes en el sistema ABO.",
+     "preguntas": [
+      "2021-054",
+      "2022-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hematíes de un donante AB Rh negativo pueden transfundirse sin incompatibilidad a un receptor AB Rh positivo; los grupos A, B y 0 tienen anticuerpos contra ellos.",
+     "preguntas": [
+      "2017-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Coombs directa es una reacción de aglutinación que detecta anticuerpos unidos a los eritrocitos.",
+     "preguntas": [
+      "2012-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Coombs directo es la prueba clave en la anemia hemolítica adquirida de origen inmune.",
+     "preguntas": [
+      "2022-062",
+      "2025-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anemia hemolítica autoinmune por anticuerpos calientes, la prueba de elección es el test de Coombs.",
+     "preguntas": [
+      "2015-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una embarazada Rh negativa con un hijo previo Rh positivo, la sensibilización se descarta con el Coombs indirecto, que busca anticuerpos anti-D libres en el suero.",
+     "preguntas": [
+      "2017-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema ABO",
+     "puntos": [
+      "Los antígenos A y B son azúcares que se añaden al antígeno H de la membrana.",
+      "Grupo A: antígeno A y anti-B. Grupo B: antígeno B y anti-A.",
+      "Grupo AB: ambos antígenos y ningún anticuerpo. Grupo 0: ningún antígeno y ambos anticuerpos.",
+      "Los anticuerpos son naturales, sobre todo IgM, y activan el complemento: la transfusión incompatible causa hemólisis intravascular aguda."
+     ]
+    },
+    {
+     "titulo": "Quién dona a quién",
+     "puntos": [
+      "Hematíes: 0 negativo es el donante universal y AB positivo, el receptor universal.",
+      "Plasma: al revés; el de grupo AB sirve para todos porque no lleva anticuerpos.",
+      "Un receptor Rh negativo no debe recibir hematíes Rh positivos, sobre todo si es mujer en edad fértil.",
+      "Trampa FIR: donante y receptor universal cambian según se hable de hematíes o de plasma."
+     ]
+    },
+    {
+     "titulo": "Sistema Rh",
+     "puntos": [
+      "El antígeno D define el Rh positivo y es muy inmunógeno.",
+      "Los anti-D no son naturales: aparecen tras transfusión o embarazo y son IgG.",
+      "La IgG atraviesa la placenta y causa la enfermedad hemolítica del recién nacido, sobre todo desde el segundo embarazo.",
+      "La inmunoglobulina anti-D, hacia la semana 28 y tras el parto de un hijo Rh positivo, evita la sensibilización."
+     ]
+    },
+    {
+     "titulo": "Coombs directo e indirecto",
+     "puntos": [
+      "El reactivo es antiglobulina humana, que une hematíes recubiertos de IgG o de complemento.",
+      "Directo: se hace sobre los hematíes del paciente. Positivo en hemólisis autoinmune, por fármacos, postransfusional y en el recién nacido afectado.",
+      "Indirecto: se hace sobre el suero, enfrentado a hematíes conocidos. Sirve para cribado de anticuerpos irregulares, pruebas cruzadas y control del embarazo.",
+      "Trampa FIR: en el recién nacido, el Coombs directo se hace con su sangre, no con la de la madre."
+     ]
+    },
+    {
+     "titulo": "Anemia hemolítica autoinmune",
+     "puntos": [
+      "Anticuerpos calientes: IgG, activos a 37 °C, hemólisis extravascular con esferocitos; corticoides como primera línea.",
+      "Anticuerpos fríos: IgM con C3d en el Coombs; se asocian a Mycoplasma pneumoniae, virus de Epstein-Barr y linfomas.",
+      "Hemoglobinuria paroxística a frigore: IgG bifásica de Donath-Landsteiner."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué detecta el Coombs directo?",
+     "r": "Anticuerpos unidos a los hematíes"
+    },
+    {
+     "p": "¿Qué detecta el Coombs indirecto?",
+     "r": "Anticuerpos libres en el suero"
+    },
+    {
+     "p": "¿Cuál es el receptor universal de hematíes en el sistema ABO?",
+     "r": "El grupo AB"
+    },
+    {
+     "p": "¿Qué anticuerpos tiene el suero del grupo AB?",
+     "r": "Ni anti-A ni anti-B"
+    },
+    {
+     "p": "¿Qué prueba se pide en la embarazada Rh negativa?",
+     "r": "El Coombs indirecto"
+    },
+    {
+     "p": "¿Qué sistema es el más importante en transfusión?",
+     "r": "El ABO"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-15",
+   "nombre": "Plaquetas y hemostasia primaria",
+   "resumen": "Explica la adhesión y agregación plaquetarias, el factor de von Willebrand y las trombocitopenias. Lo más preguntado es Bernard-Soulier, la púrpura trombótica con ADAMTS-13 y los esquistocitos en el frotis.",
+   "hechos": [
+    {
+     "texto": "Las plaquetas se forman por fragmentación del citoplasma del megacariocito; carecen de núcleo, pero sí tienen gránulos.",
+     "preguntas": [
+      "2019-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de von Willebrand permite la adhesión de las plaquetas al colágeno subendotelial; si falta, falla la hemostasia primaria.",
+     "preguntas": [
+      "2019-060",
+      "2009-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de von Willebrand también protege al factor VIII: su déficit acorta la vida media de este y afecta a la hemostasia secundaria.",
+     "preguntas": [
+      "2011-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de von Willebrand es una enfermedad hemorrágica.",
+     "preguntas": [
+      "2010-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Bernard-Soulier se debe al déficit de un receptor de adhesión plaquetaria y disminuye la adhesión al subendotelio.",
+     "preguntas": [
+      "2009-173",
+      "2011-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de protrombina no evalúa la hemostasia primaria; sí lo hacen la agregación plaquetaria y las pruebas de Duke, Ivy y Rumpel-Leede.",
+     "preguntas": [
+      "2010-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de la metaloproteasa ADAMTS-13 causa la púrpura trombótica trombocitopénica.",
+     "preguntas": [
+      "2010-081",
+      "2012-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La púrpura trombótica trombocitopénica sí cursa con anemia hemolítica, con esquistocitos, trombocitopenia, fiebre y afectación neurológica y renal.",
+     "preguntas": [
+      "2019-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante trombocitopenia con deterioro neurológico hay que buscar primero esquistocitos (hematíes fragmentados) en el frotis.",
+     "preguntas": [
+      "2022-061",
+      "2025-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trombocitopenia aislada con coagulación normal, megacariocitos aumentados o autoanticuerpos plaquetarios indica trombocitopenia inmune primaria (enfermedad de Werlof).",
+     "preguntas": [
+      "2014-065",
+      "2014-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una caída de plaquetas hacia el séptimo día de heparina no fraccionada sugiere trombocitopenia inducida por heparina, por anticuerpos contra el complejo heparina-factor 4 plaquetario.",
+     "preguntas": [
+      "2016-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemofilia no causa trombocitopenia; sí la causan hiperesplenismo, sepsis y aplasia medular.",
+     "preguntas": [
+      "2020-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los macrotrombocitos con volumen plaquetar medio alto hacen sospechar la trombocitopenia asociada al gen MYH9.",
+     "preguntas": [
+      "2023-066",
+      "2025-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más habitual del satelitismo plaquetar es el anticoagulante EDTA.",
+     "preguntas": [
+      "2025-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de la hemostasia primaria",
+     "puntos": [
+      "Vasoconstricción refleja del vaso dañado.",
+      "Adhesión: el colágeno se une al factor de von Willebrand y este a la glucoproteína Ib-IX-V.",
+      "Activación y secreción: ADP, tromboxano A2 y serotonina.",
+      "Agregación: el fibrinógeno une plaquetas a través de la glucoproteína IIb/IIIa."
+     ]
+    },
+    {
+     "titulo": "Trombopatías hereditarias",
+     "puntos": [
+      "Bernard-Soulier: falta GPIb-IX-V; plaquetas gigantes, trombocitopenia y ausencia de aglutinación con ristocetina que no se corrige con plasma.",
+      "Glanzmann: falta GPIIb/IIIa; recuento normal y sin agregación con ADP, colágeno ni adrenalina, pero sí respuesta a ristocetina.",
+      "Trampa FIR: Bernard-Soulier es adhesión y Glanzmann es agregación."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de von Willebrand",
+     "puntos": [
+      "Es la diátesis hemorrágica hereditaria más frecuente; sangrado de mucosas.",
+      "Tipo 1: déficit parcial. Tipo 2: defecto de calidad. Tipo 3: ausencia casi total.",
+      "Puede alargar el TTPA por el descenso del factor VIII; el tiempo de protrombina es normal.",
+      "Desmopresina en el tipo 1; concentrados con factor de von Willebrand en los graves."
+     ]
+    },
+    {
+     "titulo": "Microangiopatías trombóticas",
+     "puntos": [
+      "Sin ADAMTS-13 los multímeros gigantes de von Willebrand forman microtrombos de plaquetas que rompen los hematíes.",
+      "Forma adquirida: autoanticuerpos frente a ADAMTS-13; es una urgencia y se trata con recambio plasmático, corticoides y caplacizumab.",
+      "En la púrpura trombótica la coagulación suele ser normal; en la coagulación intravascular diseminada se consumen factores.",
+      "Síndrome hemolítico urémico: predomina el daño renal; la forma típica se debe a la toxina Shiga."
+     ]
+    },
+    {
+     "titulo": "Trombocitopenia inmune y por heparina",
+     "puntos": [
+      "La trombocitopenia inmune es un diagnóstico de exclusión; en niños suele seguir a una infección vírica y resolverse sola.",
+      "La inducida por heparina aparece a los 5-10 días y, aunque bajan las plaquetas, es un estado protrombótico.",
+      "Se retira toda heparina y se da un anticoagulante alternativo, como argatrobán o fondaparinux."
+     ]
+    },
+    {
+     "titulo": "Seudotrombocitopenia y tamaño plaquetario",
+     "puntos": [
+      "El EDTA puede agrupar plaquetas o pegarlas alrededor de los neutrófilos: recuento falsamente bajo sin sangrado.",
+      "Se comprueba en el frotis y repitiendo el recuento en tubo de citrato.",
+      "MYH9: trombocitopenia hereditaria con plaquetas gigantes e inclusiones de tipo Döhle; incluye la anomalía de May-Hegglin."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Adzynma (ADAMTS13 recombinante) está autorizado en la UE, en circunstancias excepcionales, como terapia de sustitución enzimática en la púrpura trombótica trombocitopénica congénita, a cualquier edad.",
+     "fuente": "EMA 2024 · Adzynma (rADAMTS13)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué proteína une la plaqueta al colágeno?",
+     "r": "El factor de von Willebrand"
+    },
+    {
+     "p": "¿Qué falla en Bernard-Soulier?",
+     "r": "La adhesión plaquetaria al subendotelio"
+    },
+    {
+     "p": "¿Qué enzima falta en la púrpura trombótica trombocitopénica?",
+     "r": "ADAMTS-13"
+    },
+    {
+     "p": "¿Qué se busca en el frotis si hay trombopenia y clínica neurológica?",
+     "r": "Esquistocitos"
+    },
+    {
+     "p": "¿Contra qué van los anticuerpos en la trombocitopenia por heparina?",
+     "r": "Contra el complejo heparina-factor 4 plaquetario"
+    },
+    {
+     "p": "¿Qué factor protege el von Willebrand?",
+     "r": "El factor VIII"
+    },
+    {
+     "p": "¿Qué anticoagulante causa satelitismo plaquetar?",
+     "r": "El EDTA"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-16",
+   "nombre": "Coagulación, hemofilias y trombofilia",
+   "resumen": "Recorre los factores y las vías de la coagulación, las pruebas que las exploran, las hemofilias y los estados trombofílicos. Se repiten el cálculo del INR, los nombres de los factores y el factor V Leiden.",
+   "hechos": [
+    {
+     "texto": "El tiempo de protrombina explora la vía extrínseca de la coagulación.",
+     "preguntas": [
+      "2026-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tiempo de protrombina alargado con TTPA normal indica déficit de factor VII.",
+     "preguntas": [
+      "2009-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "INR = (tiempo de protrombina del paciente / tiempo control)^ISI. Con ISI de 1, 22 s frente a 11 s dan un INR de 2; con control de 12 s e INR de 2, el paciente tarda 24 s.",
+     "preguntas": [
+      "2019-066",
+      "2016-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía intrínseca empieza con la activación del factor XII por contacto; el factor tisular con el factor VII inicia la vía extrínseca.",
+     "preguntas": [
+      "2020-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nombres de los factores: X es el de Stuart, XII el de Hageman, IV el calcio, II la protrombina y VII el acelerador de la conversión de la protrombina sérica (SPCA).",
+     "preguntas": [
+      "2021-050",
+      "2025-051",
+      "2019-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fibrinógeno es el factor I; está en el plasma y no en el suero, porque la trombina lo convierte en fibrina al coagular.",
+     "preguntas": [
+      "2020-055",
+      "2019-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heparina de bajo peso molecular se controla con los niveles de anti-factor Xa, por ejemplo en insuficiencia renal.",
+     "preguntas": [
+      "2009-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mutación factor V Leiden es un estado trombofílico congénito por alteración de la proteína, no por su carencia.",
+     "preguntas": [
+      "2012-032",
+      "2016-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticonceptivos orales reducen los niveles de antitrombina.",
+     "preguntas": [
+      "2009-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una mujer con abortos de repetición interesa estudiar el anticoagulante lúpico.",
+     "preguntas": [
+      "2014-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un dímero D normal permite descartar trombosis; su aumento en la coagulopatía de consumo indica fibrinólisis aumentada.",
+     "preguntas": [
+      "2022-066",
+      "2015-071"
+     ],
+     "nota": "El dímero D normal solo excluye trombosis cuando la probabilidad clínica es baja o intermedia."
+    },
+    {
+     "texto": "En la hemofilia A la hemartrosis es la manifestación clínica más frecuente.",
+     "preguntas": [
+      "2013-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desmopresina eleva de forma transitoria el factor VIII y el factor de von Willebrand, no el factor IX, por lo que no sirve en la hemofilia B.",
+     "preguntas": [
+      "2025-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las hemofilias A, B y C son déficits de los factores VIII, IX y XI; emicizumab es un anticuerpo biespecífico que une los factores IXa y X.",
+     "preguntas": [
+      "2025-144"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías y pruebas",
+     "puntos": [
+      "Extrínseca: factor tisular y factor VII; tiempo de protrombina.",
+      "Intrínseca: factores XII, XI, IX y VIII; TTPA.",
+      "Común: factores X, V, II y fibrinógeno; alarga ambas pruebas.",
+      "Tiempo de trombina: paso de fibrinógeno a fibrina; se alarga con heparina, hipofibrinogenemia o dabigatrán.",
+      "Tiempo de reptilasa: como el de trombina, pero la heparina no lo altera."
+     ]
+    },
+    {
+     "titulo": "Factores dependientes de vitamina K",
+     "puntos": [
+      "Son II, VII, IX y X, además de las proteínas C y S.",
+      "La vitamina K permite la gammacarboxilación que les hace unir calcio.",
+      "El factor VII tiene la semivida más corta: su descenso alarga primero el tiempo de protrombina.",
+      "La proteína C también cae pronto: riesgo de necrosis cutánea al iniciar antagonistas de la vitamina K sin heparina."
+     ]
+    },
+    {
+     "titulo": "Control de anticoagulantes",
+     "puntos": [
+      "Antagonistas de la vitamina K: INR, con objetivo habitual de 2-3.",
+      "Heparina no fraccionada: TTPA o anti-Xa.",
+      "Heparina de bajo peso molecular: no suele necesitar control; si se precisa, anti-Xa.",
+      "El ISI mide la sensibilidad de la tromboplastina respecto al patrón internacional."
+     ]
+    },
+    {
+     "titulo": "Hemofilias",
+     "puntos": [
+      "A y B: herencia recesiva ligada al X; TTPA alargado con tiempo de protrombina, tiempo de hemorragia y plaquetas normales.",
+      "Gravedad: grave con menos del 1 % de factor, moderada del 1 al 5 % y leve por encima del 5 %.",
+      "Sangrado profundo en articulaciones y músculos, no purpúrico.",
+      "Los inhibidores son anticuerpos contra el factor administrado; se tratan con agentes puente o emicizumab en la hemofilia A.",
+      "Hemofilia C: herencia autosómica, sangrado variable."
+     ]
+    },
+    {
+     "titulo": "Trombofilias",
+     "puntos": [
+      "Factor V Leiden: resistencia a la proteína C activada; es la hereditaria más frecuente en población europea.",
+      "Mutación G20210A de la protrombina: aumenta su concentración.",
+      "Déficits de antitrombina, proteína C o proteína S: por carencia, menos frecuentes y más graves.",
+      "Síndrome antifosfolípido: adquirido; anticoagulante lúpico, anticardiolipina y anti-beta-2-glucoproteína I. Alarga el TTPA en el tubo y causa trombosis en el paciente."
+     ]
+    },
+    {
+     "titulo": "Fibrinólisis y coagulación intravascular diseminada",
+     "puntos": [
+      "El t-PA convierte plasminógeno en plasmina; lo frenan PAI-1 y alfa-2-antiplasmina.",
+      "El dímero D procede solo de fibrina ya estabilizada por el factor XIII.",
+      "Coagulación intravascular diseminada: plaquetas y fibrinógeno bajos, tiempos alargados y dímero D alto.",
+      "El dímero D es sensible y poco específico: sube con la edad, embarazo, cirugía, infección y cáncer."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Hympavzi (marstacimab), anticuerpo contra el inhibidor de la vía del factor tisular (TFPI), está autorizado en la UE como profilaxis subcutánea semanal en hemofilia A y B desde los 12 años.",
+     "fuente": "EMA · Hympavzi (marstacimab)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hympavzi",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué vía explora el tiempo de protrombina?",
+     "r": "La extrínseca"
+    },
+    {
+     "p": "¿Qué déficit alarga solo el tiempo de protrombina?",
+     "r": "El de factor VII"
+    },
+    {
+     "p": "¿Qué factor es el de Stuart?",
+     "r": "El factor X"
+    },
+    {
+     "p": "¿Con qué se controla la heparina de bajo peso molecular?",
+     "r": "Con anti-factor Xa"
+    },
+    {
+     "p": "¿Qué trombofilia es una alteración y no una carencia?",
+     "r": "El factor V Leiden"
+    },
+    {
+     "p": "¿Qué factores eleva la desmopresina?",
+     "r": "El VIII y el de von Willebrand"
+    },
+    {
+     "p": "¿Dónde no hay fibrinógeno, en plasma o en suero?",
+     "r": "En el suero"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-17",
+   "nombre": "Neoplasias mieloides y leucemias agudas",
+   "resumen": "Abarca las neoplasias mieloproliferativas crónicas, la leucemia promielocítica y el diagnóstico y pronóstico de las leucemias agudas. Se repite el papel de la eritropoyetina en la policitemia vera.",
+   "hechos": [
+    {
+     "texto": "La policitemia vera es un síndrome mieloproliferativo crónico, igual que la leucemia mieloide crónica, la trombocitemia esencial y la mielofibrosis primaria; la anemia sideroblástica no lo es.",
+     "preguntas": [
+      "2012-031",
+      "2010-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para estudiar una poliglobulia es necesario medir la eritropoyetina.",
+     "preguntas": [
+      "2009-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la policitemia vera la eritropoyetina no está elevada, sino baja; hay aumento de la masa eritrocitaria, esplenomegalia y trombocitosis, con saturación de oxígeno normal.",
+     "preguntas": [
+      "2011-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mielofibrosis primaria avanzada produce reacción leucoeritroblástica: precursores mieloides, eritroblastos y dacriocitos en sangre.",
+     "preguntas": [
+      "2018-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucemia promielocítica aguda clásica (M3), con t(15;17)(q22;q12), cursa típicamente con leucopenia.",
+     "preguntas": [
+      "2022-064",
+      "2024-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El medulograma es la prueba más importante para diagnosticar una leucemia aguda.",
+     "preguntas": [
+      "2014-064"
+     ],
+     "nota": "Las clasificaciones de 2022 exigen además inmunofenotipo, citogenética y estudio molecular; algunas alteraciones genéticas bastan con un porcentaje menor de blastos."
+    },
+    {
+     "texto": "La t(9;22) es un factor de mal pronóstico en la leucemia linfoblástica aguda; la edad de 1 a 9 años y la hiperdiploidía son favorables.",
+     "preguntas": [
+      "2015-073"
+     ],
+     "nota": "Los inhibidores de la tirosina quinasa han mejorado mucho el pronóstico de estos pacientes."
+    },
+    {
+     "texto": "La leucemia eosinofílica crónica no especificada puede transformarse en leucemia aguda.",
+     "preguntas": [
+      "2025-061"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neoplasias mieloproliferativas",
+     "puntos": [
+      "Leucemia mieloide crónica: BCR::ABL1 por la t(9;22), cromosoma Filadelfia; leucocitosis con toda la serie granulocítica y basofilia.",
+      "Policitemia vera: mutación de JAK2 en más del 95 % de los casos.",
+      "Trombocitemia esencial y mielofibrosis primaria: mutaciones de JAK2, CALR o MPL.",
+      "Todas pueden evolucionar a mielofibrosis o a leucemia aguda."
+     ]
+    },
+    {
+     "titulo": "Poliglobulia",
+     "puntos": [
+      "Primaria: eritropoyetina baja y JAK2 mutado; prurito al contacto con el agua y trombosis.",
+      "Secundaria: eritropoyetina alta por hipoxia, tabaco, altitud o tumores productores.",
+      "Relativa: masa eritrocitaria normal con plasma disminuido, como en la deshidratación.",
+      "Tratamiento de la policitemia vera: sangrías para hematocrito menor del 45 %, ácido acetilsalicílico y citorreductores si hay riesgo alto."
+     ]
+    },
+    {
+     "titulo": "Mielofibrosis",
+     "puntos": [
+      "La fibrosis medular desplaza la hematopoyesis al bazo y al hígado: esplenomegalia masiva.",
+      "El aspirado suele ser seco y obliga a biopsia.",
+      "Trampa FIR: dacriocitos más eritroblastos y mielocitos en sangre apuntan a mielofibrosis.",
+      "Ruxolitinib, inhibidor de JAK1 y JAK2, reduce el bazo y los síntomas."
+     ]
+    },
+    {
+     "titulo": "Leucemia promielocítica aguda",
+     "puntos": [
+      "La t(15;17) crea la fusión PML::RARA, que bloquea la maduración en promielocito.",
+      "Promielocitos con gránulos gruesos y bastones de Auer en haces.",
+      "Alto riesgo de coagulación intravascular diseminada: es una urgencia.",
+      "Se trata con ácido holo-trans-retinoico (ATRA) y trióxido de arsénico; vigilar el síndrome de diferenciación."
+     ]
+    },
+    {
+     "titulo": "Leucemias agudas en general",
+     "puntos": [
+      "Criterio clásico: 20 % de blastos o más en médula o sangre.",
+      "Mieloide: mieloperoxidasa positiva y bastones de Auer. Linfoide: TdT positiva.",
+      "La linfoblástica es el cáncer infantil más frecuente; la mieloide predomina en adultos.",
+      "Factores adversos en la linfoblástica: edad fuera de 1-9 años, leucocitosis muy alta, BCR::ABL1, hipodiploidía y enfermedad residual persistente."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo está la eritropoyetina en la policitemia vera?",
+     "r": "Baja"
+    },
+    {
+     "p": "¿Qué enfermedad da reacción leucoeritroblástica con dacriocitos?",
+     "r": "La mielofibrosis primaria"
+    },
+    {
+     "p": "¿Qué translocación define la leucemia promielocítica?",
+     "r": "La t(15;17)"
+    },
+    {
+     "p": "¿Cómo están los leucocitos en la M3 clásica?",
+     "r": "Disminuidos"
+    },
+    {
+     "p": "¿Qué translocación empeora el pronóstico de la leucemia linfoblástica?",
+     "r": "La t(9;22)"
+    },
+    {
+     "p": "¿Qué prueba es clave para diagnosticar una leucemia aguda?",
+     "r": "El medulograma"
+    },
+    {
+     "p": "¿A qué evoluciona la leucemia eosinofílica crónica?",
+     "r": "A leucemia aguda"
+    }
+   ]
+  },
+  {
+   "id": "analisis_clinicos-18",
+   "nombre": "Neoplasias linfoides y gammapatías monoclonales",
+   "resumen": "Agrupa la leucemia linfática crónica, la tricoleucemia y el mieloma múltiple. El FIR describe un caso con frotis y proteinograma y pide el diagnóstico.",
+   "hechos": [
+    {
+     "texto": "Las sombras de Gumprecht, linfocitos rotos al extender la sangre, son características de la leucemia linfática crónica.",
+     "preguntas": [
+      "2012-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Linfocitosis con numerosas sombras de Gumprecht en una persona mayor, con hemoglobina y plaquetas normales, sugiere leucemia linfática crónica.",
+     "preguntas": [
+      "2016-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la leucemia linfática crónica abundan los linfocitos pequeños con cromatina en grumos, «en caparazón de tortuga».",
+     "preguntas": [
+      "2023-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tricoleucemia clásica es una neoplasia de linfocitos B maduros, propia de adultos, que cursa con monocitopenia.",
+     "preguntas": [
+      "2023-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante dolores óseos, anemia, insuficiencia renal y proteínas totales altas, la prueba de elección es el proteinograma.",
+     "preguntas": [
+      "2009-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mieloma múltiple se caracteriza por un componente monoclonal en suero, en orina o en ambos.",
+     "preguntas": [
+      "2013-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pico monoclonal, anemia, lesiones óseas y renales y hematíes «en pilas de moneda» indican mieloma múltiple.",
+     "preguntas": [
+      "2017-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el mieloma múltiple hay hipercalcemia, no hipocalcemia, además de anemia, hiperproteinemia y proteinuria de Bence-Jones.",
+     "preguntas": [
+      "2022-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leucemia linfática crónica",
+     "puntos": [
+      "Exige al menos 5 × 10^9/L linfocitos B monoclonales durante 3 meses.",
+      "Fenotipo típico: CD19, CD5 y CD23 positivos, con CD20 e inmunoglobulina de superficie débiles.",
+      "Complicaciones: hipogammaglobulinemia, infecciones, anemia hemolítica autoinmune y transformación de Richter.",
+      "Mal pronóstico: deleción 17p o mutación de TP53, e IGHV sin mutar.",
+      "Tratamiento actual: inhibidores de BTK y venetoclax con anti-CD20; si es asintomática, vigilancia."
+     ]
+    },
+    {
+     "titulo": "Tricoleucemia",
+     "puntos": [
+      "Linfocitos con prolongaciones finas, citoplasma pálido y núcleo ovalado.",
+      "Pancitopenia con monocitopenia, esplenomegalia y aspirado seco.",
+      "Mutación BRAF V600E en casi todos los casos clásicos.",
+      "Marcadores: CD11c, CD25, CD103 y CD123. Responde a cladribina."
+     ]
+    },
+    {
+     "titulo": "Mieloma múltiple",
+     "puntos": [
+      "Criterios CRAB: calcio alto, insuficiencia renal, anemia y lesiones óseas.",
+      "Al menos 10 % de plasmáticas clonales en médula, o plasmocitoma, con daño orgánico o biomarcadores de malignidad.",
+      "La hiperproteinemia apila los hematíes (rouleaux) y acelera la velocidad de sedimentación.",
+      "La beta-2-microglobulina y la albúmina definen el estadio internacional.",
+      "Trampa FIR: la gammagrafía ósea puede ser negativa, porque las lesiones son líticas."
+     ]
+    },
+    {
+     "titulo": "Estudio de la gammapatía",
+     "puntos": [
+      "Proteinograma: detecta y cuantifica el pico.",
+      "Inmunofijación: identifica la cadena pesada y la ligera.",
+      "Cadenas ligeras libres en suero: útiles en mieloma de cadenas ligeras y no secretor.",
+      "La proteína de Bence-Jones son cadenas ligeras en orina; la tira reactiva puede no detectarla."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico diferencial",
+     "puntos": [
+      "Gammapatía de significado incierto: componente menor de 30 g/L, menos del 10 % de plasmáticas y sin daño orgánico.",
+      "Mieloma quiescente: supera esos límites, sin daño orgánico.",
+      "Macroglobulinemia de Waldenström: IgM, linfoma linfoplasmocítico, hiperviscosidad y mutación MYD88 L265P.",
+      "Linfoma de Hodgkin: célula de Reed-Sternberg."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué son las sombras de Gumprecht?",
+     "r": "Linfocitos rotos, típicos de la leucemia linfática crónica"
+    },
+    {
+     "p": "¿Cómo es la cromatina en la leucemia linfática crónica?",
+     "r": "En grumos, «en caparazón de tortuga»"
+    },
+    {
+     "p": "¿Qué citopenia es típica de la tricoleucemia?",
+     "r": "La monocitopenia"
+    },
+    {
+     "p": "¿Cómo está el calcio en el mieloma?",
+     "r": "Elevado"
+    },
+    {
+     "p": "¿Qué prueba se pide primero ante sospecha de mieloma?",
+     "r": "El proteinograma"
+    },
+    {
+     "p": "¿Qué disposición de hematíes da el mieloma?",
+     "r": "En pilas de moneda"
+    },
+    {
+     "p": "¿Qué define al mieloma en suero u orina?",
+     "r": "El componente monoclonal"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-029": "analisis_clinicos-11",
+  "2009-031": "analisis_clinicos-12",
+  "2009-032": "analisis_clinicos-18",
+  "2009-033": "analisis_clinicos-13",
+  "2009-034": "analisis_clinicos-16",
+  "2009-035": "analisis_clinicos-11",
+  "2009-036": "analisis_clinicos-10",
+  "2009-173": "analisis_clinicos-15",
+  "2009-206": "analisis_clinicos-01",
+  "2009-207": "analisis_clinicos-03",
+  "2009-209": "analisis_clinicos-16",
+  "2009-213": "analisis_clinicos-08",
+  "2009-214": "analisis_clinicos-02",
+  "2009-215": "analisis_clinicos-17",
+  "2009-216": "analisis_clinicos-16",
+  "2009-260": "analisis_clinicos-15",
+  "2010-064": "analisis_clinicos-15",
+  "2010-076": "analisis_clinicos-11",
+  "2010-078": "analisis_clinicos-12",
+  "2010-079": "analisis_clinicos-15",
+  "2010-080": "analisis_clinicos-13",
+  "2010-081": "analisis_clinicos-15",
+  "2010-083": "analisis_clinicos-17",
+  "2010-089": "analisis_clinicos-03",
+  "2010-167": "analisis_clinicos-06",
+  "2010-168": "analisis_clinicos-02",
+  "2010-169": "analisis_clinicos-05",
+  "2010-173": "analisis_clinicos-12",
+  "2010-174": "analisis_clinicos-07",
+  "2010-175": "analisis_clinicos-02",
+  "2010-176": "analisis_clinicos-03",
+  "2011-080": "analisis_clinicos-17",
+  "2011-081": "analisis_clinicos-16",
+  "2011-082": "analisis_clinicos-11",
+  "2011-084": "analisis_clinicos-10",
+  "2011-085": "analisis_clinicos-12",
+  "2011-087": "analisis_clinicos-10",
+  "2011-151": "analisis_clinicos-05",
+  "2011-154": "analisis_clinicos-06",
+  "2011-155": "analisis_clinicos-15",
+  "2011-156": "analisis_clinicos-15",
+  "2011-183": "analisis_clinicos-01",
+  "2011-184": "analisis_clinicos-05",
+  "2011-185": "analisis_clinicos-05",
+  "2011-186": "analisis_clinicos-09",
+  "2011-188": "analisis_clinicos-07",
+  "2011-190": "analisis_clinicos-03",
+  "2011-191": "analisis_clinicos-06",
+  "2012-031": "analisis_clinicos-17",
+  "2012-032": "analisis_clinicos-16",
+  "2012-033": "analisis_clinicos-10",
+  "2012-034": "analisis_clinicos-18",
+  "2012-035": "analisis_clinicos-14",
+  "2012-036": "analisis_clinicos-15",
+  "2012-037": "analisis_clinicos-12",
+  "2012-159": "analisis_clinicos-10",
+  "2012-194": "analisis_clinicos-05",
+  "2012-195": "analisis_clinicos-04",
+  "2012-196": "analisis_clinicos-04",
+  "2012-212": "analisis_clinicos-09",
+  "2012-214": "analisis_clinicos-09",
+  "2012-216": "analisis_clinicos-12",
+  "2012-217": "analisis_clinicos-03",
+  "2012-219": "analisis_clinicos-05",
+  "2012-220": "analisis_clinicos-01",
+  "2012-221": "analisis_clinicos-02",
+  "2012-222": "analisis_clinicos-13",
+  "2012-223": "analisis_clinicos-09",
+  "2012-224": "analisis_clinicos-07",
+  "2012-225": "analisis_clinicos-04",
+  "2013-064": "analisis_clinicos-18",
+  "2013-065": "analisis_clinicos-11",
+  "2013-068": "analisis_clinicos-16",
+  "2013-150": "analisis_clinicos-05",
+  "2013-151": "analisis_clinicos-07",
+  "2013-152": "analisis_clinicos-03",
+  "2013-155": "analisis_clinicos-09",
+  "2013-156": "analisis_clinicos-05",
+  "2013-158": "analisis_clinicos-02",
+  "2014-063": "analisis_clinicos-12",
+  "2014-064": "analisis_clinicos-17",
+  "2014-065": "analisis_clinicos-15",
+  "2014-066": "analisis_clinicos-16",
+  "2014-067": "analisis_clinicos-15",
+  "2014-148": "analisis_clinicos-03",
+  "2014-150": "analisis_clinicos-02",
+  "2014-151": "analisis_clinicos-01",
+  "2014-153": "analisis_clinicos-06",
+  "2014-154": "analisis_clinicos-09",
+  "2014-156": "analisis_clinicos-12",
+  "2015-067": "analisis_clinicos-13",
+  "2015-068": "analisis_clinicos-11",
+  "2015-070": "analisis_clinicos-14",
+  "2015-071": "analisis_clinicos-16",
+  "2015-073": "analisis_clinicos-17",
+  "2015-157": "analisis_clinicos-01",
+  "2015-158": "analisis_clinicos-03",
+  "2015-159": "analisis_clinicos-01",
+  "2015-160": "analisis_clinicos-03",
+  "2015-162": "analisis_clinicos-13",
+  "2016-070": "analisis_clinicos-10",
+  "2016-071": "analisis_clinicos-18",
+  "2016-072": "analisis_clinicos-16",
+  "2016-073": "analisis_clinicos-16",
+  "2016-074": "analisis_clinicos-13",
+  "2016-075": "analisis_clinicos-15",
+  "2016-078": "analisis_clinicos-02",
+  "2016-154": "analisis_clinicos-02",
+  "2016-155": "analisis_clinicos-01",
+  "2016-156": "analisis_clinicos-06",
+  "2016-159": "analisis_clinicos-06",
+  "2016-160": "analisis_clinicos-08",
+  "2016-161": "analisis_clinicos-05",
+  "2016-162": "analisis_clinicos-09",
+  "2017-046": "analisis_clinicos-14",
+  "2017-054": "analisis_clinicos-11",
+  "2017-055": "analisis_clinicos-10",
+  "2017-056": "analisis_clinicos-10",
+  "2017-057": "analisis_clinicos-14",
+  "2017-058": "analisis_clinicos-11",
+  "2017-062": "analisis_clinicos-18",
+  "2017-151": "analisis_clinicos-06",
+  "2018-062": "analisis_clinicos-17",
+  "2018-063": "analisis_clinicos-06",
+  "2018-066": "analisis_clinicos-13",
+  "2018-076": "analisis_clinicos-13",
+  "2018-156": "analisis_clinicos-06",
+  "2018-162": "analisis_clinicos-02",
+  "2019-060": "analisis_clinicos-15",
+  "2019-064": "analisis_clinicos-10",
+  "2019-065": "analisis_clinicos-16",
+  "2019-066": "analisis_clinicos-16",
+  "2019-067": "analisis_clinicos-10",
+  "2019-068": "analisis_clinicos-15",
+  "2019-158": "analisis_clinicos-05",
+  "2019-159": "analisis_clinicos-03",
+  "2019-160": "analisis_clinicos-09",
+  "2019-161": "analisis_clinicos-08",
+  "2019-162": "analisis_clinicos-05",
+  "2019-229": "analisis_clinicos-15",
+  "2020-052": "analisis_clinicos-16",
+  "2020-053": "analisis_clinicos-15",
+  "2020-055": "analisis_clinicos-16",
+  "2020-056": "analisis_clinicos-11",
+  "2020-123": "analisis_clinicos-04",
+  "2020-124": "analisis_clinicos-02",
+  "2021-050": "analisis_clinicos-16",
+  "2021-052": "analisis_clinicos-11",
+  "2021-054": "analisis_clinicos-14",
+  "2021-055": "analisis_clinicos-10",
+  "2021-057": "analisis_clinicos-07",
+  "2021-124": "analisis_clinicos-04",
+  "2022-060": "analisis_clinicos-10",
+  "2022-061": "analisis_clinicos-15",
+  "2022-062": "analisis_clinicos-14",
+  "2022-063": "analisis_clinicos-14",
+  "2022-064": "analisis_clinicos-17",
+  "2022-065": "analisis_clinicos-18",
+  "2022-066": "analisis_clinicos-16",
+  "2022-144": "analisis_clinicos-01",
+  "2022-145": "analisis_clinicos-01",
+  "2022-208": "analisis_clinicos-02",
+  "2023-060": "analisis_clinicos-10",
+  "2023-061": "analisis_clinicos-12",
+  "2023-062": "analisis_clinicos-18",
+  "2023-063": "analisis_clinicos-11",
+  "2023-064": "analisis_clinicos-01",
+  "2023-065": "analisis_clinicos-18",
+  "2023-066": "analisis_clinicos-15",
+  "2023-142": "analisis_clinicos-13",
+  "2023-143": "analisis_clinicos-02",
+  "2023-144": "analisis_clinicos-01",
+  "2023-145": "analisis_clinicos-05",
+  "2023-146": "analisis_clinicos-13",
+  "2023-147": "analisis_clinicos-03",
+  "2024-053": "analisis_clinicos-10",
+  "2024-058": "analisis_clinicos-10",
+  "2024-060": "analisis_clinicos-11",
+  "2024-061": "analisis_clinicos-13",
+  "2024-062": "analisis_clinicos-13",
+  "2024-063": "analisis_clinicos-10",
+  "2024-064": "analisis_clinicos-17",
+  "2024-065": "analisis_clinicos-13",
+  "2024-142": "analisis_clinicos-01",
+  "2024-143": "analisis_clinicos-01",
+  "2024-144": "analisis_clinicos-08",
+  "2024-145": "analisis_clinicos-06",
+  "2024-146": "analisis_clinicos-01",
+  "2024-147": "analisis_clinicos-02",
+  "2024-148": "analisis_clinicos-09",
+  "2024-149": "analisis_clinicos-02",
+  "2024-150": "analisis_clinicos-09",
+  "2024-170": "analisis_clinicos-13",
+  "2025-051": "analisis_clinicos-16",
+  "2025-054": "analisis_clinicos-10",
+  "2025-060": "analisis_clinicos-15",
+  "2025-061": "analisis_clinicos-17",
+  "2025-062": "analisis_clinicos-11",
+  "2025-063": "analisis_clinicos-14",
+  "2025-064": "analisis_clinicos-15",
+  "2025-065": "analisis_clinicos-15",
+  "2025-143": "analisis_clinicos-05",
+  "2025-144": "analisis_clinicos-16",
+  "2025-145": "analisis_clinicos-09",
+  "2025-147": "analisis_clinicos-08",
+  "2025-149": "analisis_clinicos-12",
+  "2025-150": "analisis_clinicos-06",
+  "2026-064": "analisis_clinicos-14",
+  "2026-066": "analisis_clinicos-16",
+  "2026-075": "analisis_clinicos-06",
+  "2026-139": "analisis_clinicos-09",
+  "2026-140": "analisis_clinicos-06",
+  "2026-141": "analisis_clinicos-07",
+  "2026-143": "analisis_clinicos-05",
+  "2026-144": "analisis_clinicos-04",
+  "2026-145": "analisis_clinicos-09",
+  "2026-146": "analisis_clinicos-01",
+  "2026-147": "analisis_clinicos-08",
+  "2026-207": "analisis_clinicos-03"
+ }
+}

@@ -1,0 +1,3792 @@
+{
+ "asig": "microbiologia",
+ "temas": [
+  {
+   "id": "microbiologia-01",
+   "nombre": "Estructura bacteriana y genética",
+   "resumen": "Pared celular, endotoxina, endospora, reservas y transferencia de genes. El FIR vuelve una y otra vez al lipopolisacárido de los gramnegativos y a las partes de la endospora.",
+   "hechos": [
+    {
+     "texto": "La tinción de Gram separa las bacterias por la distinta composición de su pared celular.",
+     "preguntas": [
+      "2017-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lipopolisacárido, o endotoxina, se localiza en la membrana externa de las bacterias gramnegativas.",
+     "preguntas": [
+      "2010-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lipopolisacárido es el responsable del choque séptico en las infecciones sistémicas por bacterias gramnegativas.",
+     "preguntas": [
+      "2014-019",
+      "2010-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transpeptidación es la etapa de la síntesis del peptidoglicano en la que se unen sus cadenas mediante puentes interpeptídicos.",
+     "preguntas": [
+      "2014-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido dipicolínico es un compuesto característico de las endosporas bacterianas.",
+     "preguntas": [
+      "2015-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El exosporio es la capa delgada más externa de la endospora.",
+     "preguntas": [
+      "2013-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El poli-beta-hidroxibutirato es un polímero de reserva de carbono que algunas bacterias acumulan en el citoplasma.",
+     "preguntas": [
+      "2013-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Algunas exotoxinas bacterianas, una vez inactivadas como toxoides, se emplean como vacunas.",
+     "preguntas": [
+      "2015-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conversión fágica requiere que un fago lisogenice la bacteria, que adquiere así nuevas propiedades.",
+     "preguntas": [
+      "2015-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principal mecanismo de transferencia de plásmidos entre bacterias es la conjugación.",
+     "preguntas": [
+      "2019-148"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pared de grampositivos y gramnegativos",
+     "puntos": [
+      "Los grampositivos tienen un peptidoglicano grueso con ácidos teicoicos y carecen de membrana externa.",
+      "Los gramnegativos tienen un peptidoglicano fino, espacio periplásmico y membrana externa con lipopolisacárido y porinas.",
+      "El peptidoglicano alterna N-acetilglucosamina y N-acetilmurámico, y las cadenas se entrecruzan por péptidos.",
+      "En la tinción de Gram, los grampositivos retienen el cristal violeta con yodo tras el alcohol y quedan violetas; los gramnegativos toman la safranina y quedan rosados."
+     ]
+    },
+    {
+     "titulo": "Síntesis del peptidoglicano y antibióticos",
+     "puntos": [
+      "Fosfomicina inhibe la fase citoplasmática, al bloquear la síntesis de N-acetilmurámico.",
+      "La transglucosilación alarga la cadena de azúcares y la transpeptidación la entrecruza.",
+      "Los betalactámicos inhiben las transpeptidasas, llamadas proteínas fijadoras de penicilina (PBP).",
+      "La vancomicina se une al extremo D-alanil-D-alanina del precursor e impide su incorporación."
+     ]
+    },
+    {
+     "titulo": "Endotoxina frente a exotoxina",
+     "puntos": [
+      "La endotoxina es un lipopolisacárido; su parte tóxica es el lípido A. Es termoestable, poco inmunógena y no da toxoide.",
+      "Las exotoxinas son proteínas, producidas por grampositivos y gramnegativos, muy inmunógenas y en su mayoría termolábiles.",
+      "El toxoide conserva la capacidad inmunógena sin la toxicidad: así son las vacunas de difteria y tétanos.",
+      "Trampa FIR: la endotoxina está en la membrana externa, no en la interna ni en la cápsula."
+     ]
+    },
+    {
+     "titulo": "Endospora",
+     "puntos": [
+      "De dentro afuera: núcleo, córtex, cubiertas proteicas y, en algunas especies, exosporio.",
+      "El núcleo está muy deshidratado y contiene dipicolinato cálcico, que contribuye a la resistencia al calor.",
+      "La forman sobre todo Bacillus y Clostridium; es una forma de resistencia, no de reproducción."
+     ]
+    },
+    {
+     "titulo": "Transferencia genética",
+     "puntos": [
+      "Transformación: captación de ADN libre del medio.",
+      "Transducción: paso de ADN bacteriano mediante un bacteriófago.",
+      "Conjugación: contacto entre células, habitualmente con un pilus sexual y un plásmido conjugativo.",
+      "Ejemplos de toxinas ligadas a un fago: la diftérica, la botulínica C y D, la eritrogénica y la colérica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde está el lipopolisacárido?",
+     "r": "En la membrana externa de los gramnegativos."
+    },
+    {
+     "p": "¿Qué une la transpeptidación?",
+     "r": "Las cadenas de peptidoglicano, mediante puentes interpeptídicos."
+    },
+    {
+     "p": "¿Qué ácido es característico de la endospora?",
+     "r": "El ácido dipicolínico."
+    },
+    {
+     "p": "¿Cuál es la capa más externa de la endospora?",
+     "r": "El exosporio."
+    },
+    {
+     "p": "¿Para qué sirve el poli-beta-hidroxibutirato?",
+     "r": "Como reserva de carbono."
+    },
+    {
+     "p": "¿Cómo pasan sobre todo los plásmidos entre bacterias?",
+     "r": "Por conjugación."
+    },
+    {
+     "p": "¿Qué es la conversión fágica?",
+     "r": "La adquisición de propiedades nuevas por un fago integrado."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-02",
+   "nombre": "Nutrición, crecimiento y medios de cultivo",
+   "resumen": "Cómo se nutren y crecen los microorganismos y cómo se cultivan. Se preguntan definiciones: axénico, auxótrofo, colonia, sideróforo, serotipia y biorremediación.",
+   "hechos": [
+    {
+     "texto": "Un cultivo axénico contiene un solo tipo de microorganismo.",
+     "preguntas": [
+      "2009-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un auxótrofo es un mutante nutricional que necesita un factor de crecimiento determinado.",
+     "preguntas": [
+      "2009-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una colonia es una población visible que deriva de una sola célula.",
+     "preguntas": [
+      "2014-023"
+     ],
+     "nota": "En la práctica también puede proceder de un pequeño agregado; por eso se cuentan unidades formadoras de colonias."
+    },
+    {
+     "texto": "En un medio líquido no renovado, la velocidad específica de crecimiento y el tiempo de generación guardan una relación inversa.",
+     "preguntas": [
+      "2014-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difusión facilitada introduce nutrientes con proteínas transportadoras y sin gasto de energía.",
+     "preguntas": [
+      "2016-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El zinc es un micronutriente o elemento traza para los microorganismos.",
+     "preguntas": [
+      "2016-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sideróforos son quelantes que solubilizan el hierro y lo transportan al interior de la célula.",
+     "preguntas": [
+      "2013-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enterobacterias crecen en los medios de cultivo generales, a diferencia de micoplasmas, espiroquetas, clamidias y rickettsias.",
+     "preguntas": [
+      "2009-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agar MacConkey es selectivo y diferencial para bacilos gramnegativos.",
+     "preguntas": [
+      "2017-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tioglicolato sódico se añade a los medios como agente reductor, lo que favorece a los anaerobios.",
+     "preguntas": [
+      "2011-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serotipia clasifica microorganismos detectando antígenos con anticuerpos monoclonales o policlonales.",
+     "preguntas": [
+      "2013-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biorremediación usa microorganismos para transformar contaminantes ambientales en productos no tóxicos.",
+     "preguntas": [
+      "2014-013"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nutrición",
+     "puntos": [
+      "Macronutrientes: carbono, nitrógeno, fósforo, azufre, oxígeno e hidrógeno, además de potasio, magnesio, calcio y hierro.",
+      "Elementos traza: zinc, manganeso, cobalto, molibdeno, níquel y cobre, que suelen actuar como cofactores enzimáticos.",
+      "El prototrofo sintetiza todo lo que necesita a partir del medio mínimo de su especie; el auxótrofo, no."
+     ]
+    },
+    {
+     "titulo": "Transporte de nutrientes",
+     "puntos": [
+      "Difusión simple: a favor de gradiente y sin transportador.",
+      "Difusión facilitada: a favor de gradiente y con transportador, sin gasto de energía.",
+      "Transporte activo: contra gradiente y con gasto de energía.",
+      "Translocación de grupo: el soluto se modifica al entrar, como en el sistema fosfotransferasa de azúcares."
+     ]
+    },
+    {
+     "titulo": "Curva de crecimiento",
+     "puntos": [
+      "Las fases en un cultivo cerrado son latencia, exponencial, estacionaria y muerte.",
+      "En la fase exponencial, μ = ln 2 / g, donde μ es la velocidad específica y g, el tiempo de generación.",
+      "En el quimiostato se renueva el medio y puede mantenerse un crecimiento constante."
+     ]
+    },
+    {
+     "titulo": "Tipos de medios",
+     "puntos": [
+      "Selectivo: inhibe a los microorganismos que no interesan. Diferencial: distingue colonias por una reacción visible.",
+      "En el MacConkey, las sales biliares y el cristal violeta inhiben a los grampositivos, y la lactosa con rojo neutro diferencia a los fermentadores.",
+      "Enriquecido: lleva sangre u otros factores para bacterias exigentes.",
+      "Trampa FIR: clamidias y rickettsias son intracelulares y necesitan cultivos celulares."
+     ]
+    },
+    {
+     "titulo": "Relación con el oxígeno",
+     "puntos": [
+      "Aerobio estricto: necesita oxígeno. Anaerobio estricto: muere o no crece en su presencia.",
+      "Anaerobio facultativo: crece con y sin oxígeno, como las enterobacterias.",
+      "Microaerófilo: necesita oxígeno a baja concentración, como Campylobacter."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un cultivo axénico?",
+     "r": "El que contiene un solo tipo de microorganismo."
+    },
+    {
+     "p": "¿Qué es un auxótrofo?",
+     "r": "Un mutante que necesita un factor de crecimiento."
+    },
+    {
+     "p": "¿Qué hace un sideróforo?",
+     "r": "Quela hierro y lo lleva al interior de la célula."
+    },
+    {
+     "p": "¿Qué relación hay entre μ y el tiempo de generación?",
+     "r": "Inversa."
+    },
+    {
+     "p": "¿Para qué sirve el tioglicolato en un medio?",
+     "r": "Como agente reductor."
+    },
+    {
+     "p": "¿Para qué es selectivo el agar MacConkey?",
+     "r": "Para bacilos gramnegativos."
+    },
+    {
+     "p": "¿En qué se basa la serotipia?",
+     "r": "En detectar antígenos con anticuerpos."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-03",
+   "nombre": "Esterilización, pirógenos, agua y vacunas",
+   "resumen": "Control de los microorganismos y de sus productos en la farmacia y en la salud pública. Se preguntan el valor Z, el óxido de etileno, los ensayos de pirógenos y la composición de algunas vacunas.",
+   "hechos": [
+    {
+     "texto": "El valor Z es el aumento de temperatura que reduce a la décima parte el tiempo de reducción decimal D; se toma Z = 10 ºC, valor hallado para Bacillus stearothermophilus.",
+     "preguntas": [
+      "2009-256"
+     ],
+     "nota": "La especie se llama hoy Geobacillus stearothermophilus."
+    },
+    {
+     "texto": "El óxido de etileno se usa para esterilizar objetos sensibles al calor.",
+     "preguntas": [
+      "2011-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antisépticos se aplican sobre tejidos vivos.",
+     "preguntas": [
+      "2015-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo de endotoxinas bacterianas detecta la posible contaminación de formulaciones farmacéuticas con pirógenos.",
+     "preguntas": [
+      "2022-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de activación de monocitos (MAT) detecta in vitro pirógenos en preparados de administración parenteral.",
+     "preguntas": [
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridium perfringens es un parámetro microbiológico legal para calificar un agua como apta para el consumo humano.",
+     "preguntas": [
+      "2016-022"
+     ],
+     "nota": "La norma vigente es el Real Decreto 3/2023, que lo mantiene, incluidas las esporas, con 0 UFC en 100 ml."
+    },
+    {
+     "texto": "La vacuna DTP inmuniza frente a difteria, tétanos y tosferina.",
+     "preguntas": [
+      "2016-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna de la fiebre amarilla contiene virus atenuados.",
+     "preguntas": [
+      "2023-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos de control microbiano",
+     "puntos": [
+      "Esterilizar es eliminar toda forma viable, incluidas las esporas; desinfectar no garantiza eliminar las esporas.",
+      "El desinfectante se aplica sobre objetos y superficies; el antiséptico, sobre tejidos vivos.",
+      "La pasteurización reduce la carga microbiana y elimina patógenos, pero no esteriliza.",
+      "Trampa FIR: en el autoclave mata el calor húmedo; la presión solo permite alcanzar la temperatura."
+     ]
+    },
+    {
+     "titulo": "Métodos de esterilización",
+     "puntos": [
+      "Calor húmedo: la condición de referencia en autoclave es 121 ºC durante 15 minutos.",
+      "Calor seco: para vidrio, grasas y polvos termorresistentes; a temperaturas altas también despirogeniza.",
+      "Óxido de etileno: gas alquilante, tóxico e inflamable, que necesita humedad y una aireación posterior.",
+      "Filtración por 0,22 µm: para líquidos termosensibles. La radiación ultravioleta penetra poco y solo sirve para superficies y aire."
+     ]
+    },
+    {
+     "titulo": "Valores D, Z y F",
+     "puntos": [
+      "D es el tiempo necesario para reducir la población al 10 %, es decir, un ciclo logarítmico, a una temperatura dada.",
+      "Con Z = 10 ºC, subir 10 ºC divide D entre 10.",
+      "F0 es el tiempo equivalente a 121 ºC, calculado con Z = 10 ºC."
+     ]
+    },
+    {
+     "titulo": "Pirógenos y endotoxinas",
+     "puntos": [
+      "La endotoxina de los gramnegativos es el pirógeno más frecuente e importante en los inyectables.",
+      "El ensayo clásico de endotoxinas usa lisado de amebocitos de Limulus (LAL); existe la alternativa con factor C recombinante.",
+      "El MAT detecta pirógenos endotóxicos y no endotóxicos, porque mide la respuesta de monocitos humanos.",
+      "La filtración esterilizante no elimina las endotoxinas; la despirogenización por calor seco, sí."
+     ]
+    },
+    {
+     "titulo": "Agua y vacunas",
+     "puntos": [
+      "El Real Decreto 3/2023 fija 0 en 100 ml para Escherichia coli, enterococo intestinal y Clostridium perfringens, y 100 UFC por litro para Legionella.",
+      "Vacunas atenuadas: triple vírica, varicela, fiebre amarilla, BCG y rotavirus. En general se contraindican en el embarazo y en la inmunodepresión grave.",
+      "La vacuna de la hepatitis B y la del papilomavirus son recombinantes de proteínas; la de la rabia es inactivada."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Farmacopea Europea suprime el ensayo de pirógenos en conejo: el capítulo 5.1.13, Pirogenicidad, se aplica desde el 1 de julio de 2025 y pide elegir un ensayo in vitro adecuado, como el MAT, según el riesgo.",
+     "fuente": "EDQM 2024 · European Pharmacopoeia bids adieu to rabbit pyrogen test",
+     "url": "https://www.edqm.eu/en/w/european-pharmacopoeia-bids-adieu-to-rabbit-pyrogen-test-in-its-monographs",
+     "anio": 2024
+    },
+    {
+     "texto": "El Real Decreto 3/2023 sustituye los criterios anteriores del agua de consumo e incorpora Legionella entre los parámetros microbiológicos, con un valor de 100 UFC por litro.",
+     "fuente": "BOE 2023 · Real Decreto 3/2023, de 10 de enero",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide el valor Z?",
+     "r": "El aumento de temperatura que divide D entre 10."
+    },
+    {
+     "p": "¿Para qué se usa el óxido de etileno?",
+     "r": "Para esterilizar objetos sensibles al calor."
+    },
+    {
+     "p": "¿Dónde se aplica un antiséptico?",
+     "r": "Sobre tejidos vivos."
+    },
+    {
+     "p": "¿Qué detecta el test de activación de monocitos?",
+     "r": "Pirógenos, in vitro, en preparados parenterales."
+    },
+    {
+     "p": "¿Qué clostridio sirve de indicador en el agua de consumo?",
+     "r": "Clostridium perfringens."
+    },
+    {
+     "p": "¿Frente a qué protege la DTP?",
+     "r": "Difteria, tétanos y tosferina."
+    },
+    {
+     "p": "¿De qué tipo es la vacuna de la fiebre amarilla?",
+     "r": "De virus atenuados."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-04",
+   "nombre": "Antibiograma y mecanismos de resistencia",
+   "resumen": "Métodos para medir la sensibilidad a los antibióticos y mecanismos por los que las bacterias resisten. Se repiten las betalactamasas y las mutaciones de la girasa.",
+   "hechos": [
+    {
+     "texto": "El Epsilon test es un método de difusión en agar con una tira que lleva un gradiente de antibiótico.",
+     "preguntas": [
+      "2009-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Kirby-Bauer es el antibiograma por difusión con discos en agar.",
+     "preguntas": [
+      "2012-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Kirby-Bauer es cualitativo; la microdilución, la macrodilución y la tira de gradiente son cuantitativas, porque dan la CMI.",
+     "preguntas": [
+      "2024-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración mínima bactericida se determina a partir de una dilución en caldo.",
+     "preguntas": [
+      "2010-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las quinolonas tienen como diana la ADN girasa.",
+     "preguntas": [
+      "2014-016"
+     ],
+     "nota": "También inhiben la topoisomerasa IV, diana principal en muchos grampositivos."
+    },
+    {
+     "texto": "La resistencia a quinolonas se debe sobre todo a mutaciones cromosómicas en los genes de la ADN girasa, como gyrA, y de la topoisomerasa IV.",
+     "preguntas": [
+      "2021-017",
+      "2022-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principal mecanismo de resistencia de las enterobacterias a penicilinas, cefalosporinas y carbapenemas es la producción de betalactamasas.",
+     "preguntas": [
+      "2018-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los gramnegativos, la resistencia a cefalosporinas se debe principalmente a las betalactamasas.",
+     "preguntas": [
+      "2021-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Serratia tiene como mecanismo intrínseco una betalactamasa cromosómica inducible de clase C, AmpC.",
+     "preguntas": [
+      "2025-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EDTA inhibe las carbapenemasas VIM, de clase B, porque quela el zinc que necesitan.",
+     "preguntas": [
+      "2025-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Métodos de sensibilidad",
+     "puntos": [
+      "La concentración mínima inhibitoria (CMI) es la menor concentración que impide el crecimiento visible.",
+      "La concentración mínima bactericida (CMB) es la que elimina al menos el 99,9 % del inóculo; exige subcultivar los tubos o pocillos sin crecimiento.",
+      "El método de referencia para la CMI es la microdilución en caldo.",
+      "En la difusión con discos se mide el halo y se clasifica con los puntos de corte de EUCAST o CLSI."
+     ]
+    },
+    {
+     "titulo": "Dianas de los antibióticos",
+     "puntos": [
+      "Pared: betalactámicos, glucopéptidos y fosfomicina.",
+      "Subunidad 30S: tetraciclinas, que impiden la entrada del aminoacil-ARNt en el sitio A, y aminoglucósidos.",
+      "Subunidad 50S: macrólidos, lincosamidas, cloranfenicol y linezolid.",
+      "Ácidos nucleicos: quinolonas en la girasa y la topoisomerasa IV, y rifampicina en la ARN polimerasa."
+     ]
+    },
+    {
+     "titulo": "Clasificación de Ambler de las betalactamasas",
+     "puntos": [
+      "Clase A: serina; incluye TEM, SHV, CTX-M y KPC. El ácido clavulánico inhibe muchas de ellas.",
+      "Clase B: metalobetalactamasas dependientes de zinc, como VIM, IMP y NDM; no hidrolizan el aztreonam.",
+      "Clase C: AmpC, resistentes al ácido clavulánico.",
+      "Clase D: oxacilinasas, como OXA-48."
+     ]
+    },
+    {
+     "titulo": "Otros mecanismos de resistencia",
+     "puntos": [
+      "Modificación de la diana: PBP2a por el gen mecA en Staphylococcus aureus, o metilación del ARN ribosómico por genes erm.",
+      "Pérdida de porinas, como OprD en Pseudomonas aeruginosa, que afecta al imipenem.",
+      "Bombas de expulsión, que suelen afectar a varias familias a la vez.",
+      "Trampa FIR: el gen mecA es de estafilococos, no de enterobacterias."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS actualizó en mayo de 2024 su lista de patógenos bacterianos prioritarios: en el grupo crítico están Acinetobacter baumannii resistente a carbapenemas, los Enterobacterales resistentes a carbapenemas o a cefalosporinas de tercera generación y Mycobacterium tuberculosis resistente a rifampicina.",
+     "fuente": "OMS 2024 · WHO Bacterial Priority Pathogens List",
+     "url": "https://www.who.int/news/item/17-05-2024-who-updates-list-of-drug-resistant-bacteria-most-threatening-to-human-health",
+     "anio": 2024
+    },
+    {
+     "texto": "La UE autorizó en abril de 2024 aztreonam-avibactam (Emblaveo) para infecciones por gramnegativos aerobios en adultos con opciones de tratamiento limitadas.",
+     "fuente": "EMA 2024 · Emblaveo",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/emblaveo",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿En qué se basa el Epsilon test?",
+     "r": "En la difusión en agar desde una tira con gradiente."
+    },
+    {
+     "p": "¿Qué método de sensibilidad no es cuantitativo?",
+     "r": "El de Kirby-Bauer."
+    },
+    {
+     "p": "¿Qué técnica permite obtener la CMB?",
+     "r": "La dilución en caldo."
+    },
+    {
+     "p": "¿Cuál es la diana de las quinolonas?",
+     "r": "La ADN girasa."
+    },
+    {
+     "p": "¿Qué gen muta con más frecuencia en la resistencia a quinolonas?",
+     "r": "El gen gyrA."
+    },
+    {
+     "p": "¿Qué betalactamasa intrínseca tiene Serratia?",
+     "r": "AmpC, de clase C, cromosómica e inducible."
+    },
+    {
+     "p": "¿Qué compuesto inhibe las carbapenemasas VIM?",
+     "r": "El EDTA."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-05",
+   "nombre": "Staphylococcus",
+   "resumen": "Cocos grampositivos en racimos, catalasa positivos. Lo que más cae es la coagulasa para reconocer S. aureus, la proteína A y S. saprophyticus en la infección urinaria.",
+   "hechos": [
+    {
+     "texto": "La catalasa diferencia los estafilococos, positivos, de los estreptococos, negativos.",
+     "preguntas": [
+      "2011-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estafilococos coagulasa negativos dan positiva la prueba de la catalasa.",
+     "preguntas": [
+      "2011-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coagulasa diferencia Staphylococcus aureus, positivo, de S. epidermidis y de la mayoría de las demás especies.",
+     "preguntas": [
+      "2009-014",
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cocos grampositivos en racimos, con colonias beta-hemolíticas, catalasa y coagulasa positivas, corresponden a Staphylococcus aureus.",
+     "preguntas": [
+      "2025-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína A está en la pared de Staphylococcus aureus y se une a la región Fc de las IgG.",
+     "preguntas": [
+      "2009-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al unirse a la región Fc de las inmunoglobulinas, la proteína A permite a S. aureus evadir el sistema inmunitario.",
+     "preguntas": [
+      "2012-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxina TSST-1 del síndrome del choque tóxico es un superantígeno.",
+     "preguntas": [
+      "2020-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucocidina de Panton-Valentine es una citotoxina ligada a cuadros cutáneos graves y a SARM comunitario; no causa intoxicación alimentaria.",
+     "preguntas": [
+      "2022-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Staphylococcus saprophyticus causa infección urinaria en mujeres jóvenes.",
+     "preguntas": [
+      "2015-021",
+      "2022-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un coco grampositivo del urocultivo, catalasa positivo, coagulasa negativo y resistente a novobiocina es Staphylococcus saprophyticus.",
+     "preguntas": [
+      "2012-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Staphylococcus aureus es el principal causante de los orzuelos.",
+     "preguntas": [
+      "2026-030"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Identificación paso a paso",
+     "puntos": [
+      "Coco grampositivo con catalasa positiva: estafilococo. Con catalasa negativa: estreptococo o enterococo.",
+      "Coagulasa positiva: S. aureus en la clínica habitual; también lo son algunas especies de origen animal.",
+      "Coagulasa negativa y sensible a novobiocina: S. epidermidis. Resistente a novobiocina: S. saprophyticus.",
+      "El agar manitol salado (Chapman) es selectivo por su sal, y S. aureus fermenta el manitol."
+     ]
+    },
+    {
+     "titulo": "Toxinas de Staphylococcus aureus",
+     "puntos": [
+      "Enterotoxinas termoestables: intoxicación alimentaria de incubación corta, con vómitos.",
+      "Exfoliatinas: síndrome de la piel escaldada e impétigo ampolloso.",
+      "TSST-1: choque tóxico, por activación masiva e inespecífica de linfocitos T.",
+      "Panton-Valentine: destruye leucocitos; se asocia a forunculosis y a neumonía necrosante."
+     ]
+    },
+    {
+     "titulo": "Infecciones que produce S. aureus",
+     "puntos": [
+      "Piel y partes blandas: forúnculos, abscesos, impétigo y orzuelos.",
+      "Invasivas: bacteriemia, endocarditis, osteomielitis y artritis séptica.",
+      "La bacteriemia por S. aureus obliga a buscar focos y a repetir hemocultivos."
+     ]
+    },
+    {
+     "titulo": "Coagulasa negativos",
+     "puntos": [
+      "S. epidermidis coloniza catéteres y prótesis gracias a la biopelícula.",
+      "S. saprophyticus es resistente de forma natural a novobiocina y a fosfomicina.",
+      "S. lugdunensis puede causar endocarditis agresiva, parecida a la de S. aureus."
+     ]
+    },
+    {
+     "titulo": "Resistencia y tratamiento",
+     "puntos": [
+      "El SARM produce PBP2a, codificada por el gen mecA, y resiste casi todos los betalactámicos, salvo cefalosporinas como ceftarolina.",
+      "La resistencia a la penicilina se debe a una penicilinasa y es muy frecuente.",
+      "Las cepas sensibles a meticilina se tratan con cloxacilina o cefazolina; el SARM, con vancomicina, daptomicina o linezolid, según el foco.",
+      "Trampa FIR: la daptomicina no sirve en la neumonía porque el surfactante la inactiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué prueba separa estafilococos de estreptococos?",
+     "r": "La catalasa."
+    },
+    {
+     "p": "¿Qué prueba identifica S. aureus frente a S. epidermidis?",
+     "r": "La coagulasa."
+    },
+    {
+     "p": "¿A qué se une la proteína A?",
+     "r": "A la región Fc de las IgG."
+    },
+    {
+     "p": "¿Qué toxina de S. aureus es un superantígeno?",
+     "r": "La TSST-1."
+    },
+    {
+     "p": "¿Qué estafilococo causa cistitis en mujeres jóvenes?",
+     "r": "Staphylococcus saprophyticus."
+    },
+    {
+     "p": "¿Cómo es S. saprophyticus frente a novobiocina?",
+     "r": "Resistente."
+    },
+    {
+     "p": "¿Qué bacteria causa la mayoría de los orzuelos?",
+     "r": "Staphylococcus aureus."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-06",
+   "nombre": "Streptococcus pyogenes y Streptococcus agalactiae",
+   "resumen": "Estreptococos beta-hemolíticos de los grupos A y B. El grupo A se pregunta por la faringitis, la escarlatina y la glomerulonefritis; el grupo B, por la prueba de CAMP y la prevención en la gestante.",
+   "hechos": [
+    {
+     "texto": "Streptococcus pyogenes es el agente bacteriano más frecuente de la faringitis.",
+     "preguntas": [
+      "2021-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pyogenes forma colonias beta-hemolíticas en agar sangre.",
+     "preguntas": [
+      "2011-029",
+      "2020-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pyogenes se identifica por su sensibilidad a la bacitracina y por la detección de antígenos.",
+     "preguntas": [
+      "2009-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Colonias alfa-hemolíticas y no hemolíticas variadas en un frotis faríngeo corresponden a la microbiota normal.",
+     "preguntas": [
+      "2013-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cepas de Streptococcus pyogenes productoras de toxina eritrogénica causan la escarlatina.",
+     "preguntas": [
+      "2015-019",
+      "2019-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escarlatina es una enfermedad mediada por toxina.",
+     "preguntas": [
+      "2025-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pyogenes puede causar glomerulonefritis.",
+     "preguntas": [
+      "2009-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor CAMP es una proteína extracelular que potencia la hemólisis de la beta-lisina de Staphylococcus aureus en agar sangre.",
+     "preguntas": [
+      "2010-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus agalactiae y Listeria monocytogenes son CAMP positivos.",
+     "preguntas": [
+      "2020-028",
+      "2025-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus agalactiae debe buscarse en las embarazadas como prevención de la infección perinatal.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección neonatal por Streptococcus agalactiae se previene con penicilina intraparto a las gestantes portadoras.",
+     "preguntas": [
+      "2018-021"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de los estreptococos",
+     "puntos": [
+      "Alfa-hemólisis: parcial, con halo verdoso, como en neumococo y grupo viridans.",
+      "Beta-hemólisis: completa, como en S. pyogenes y S. agalactiae. Gamma: sin hemólisis.",
+      "Los grupos de Lancefield se basan en el carbohidrato C de la pared: A en S. pyogenes y B en S. agalactiae.",
+      "Todos son cocos grampositivos en cadenas y catalasa negativos."
+     ]
+    },
+    {
+     "titulo": "Virulencia de Streptococcus pyogenes",
+     "puntos": [
+      "La proteína M es el principal factor de virulencia, por su acción antifagocítica.",
+      "Las estreptolisinas O y S causan la hemólisis; la O induce anticuerpos ASLO.",
+      "La toxina eritrogénica, o pirógena, actúa como superantígeno y la codifica un bacteriófago."
+     ]
+    },
+    {
+     "titulo": "Enfermedades por Streptococcus pyogenes",
+     "puntos": [
+      "Supurativas: faringoamigdalitis, impétigo, erisipela, celulitis y fascitis necrosante.",
+      "No supurativas: fiebre reumática, solo tras faringitis, y glomerulonefritis, tras faringitis o infección cutánea.",
+      "Sigue siendo sensible a la penicilina, que es el tratamiento de elección.",
+      "Trampa FIR: la penicilina previene la fiebre reumática; no está claro que evite la glomerulonefritis."
+     ]
+    },
+    {
+     "titulo": "Streptococcus agalactiae",
+     "puntos": [
+      "Coloniza el tubo digestivo y la vagina, y causa sepsis, neumonía y meningitis neonatales.",
+      "Se identifica por hidrólisis del hipurato, CAMP positivo y resistencia a la bacitracina.",
+      "El cribado se hace con una muestra vaginal y rectal al final del embarazo, hacia las semanas 35-37.",
+      "Trampa FIR: tratar en el primer trimestre no sirve, porque la mujer vuelve a colonizarse."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico de la faringitis",
+     "puntos": [
+      "El test rápido antigénico es muy específico; si es negativo en un niño, puede confirmarse con cultivo.",
+      "El cultivo se hace en agar sangre y se busca la beta-hemólisis.",
+      "El título de ASLO refleja una infección previa; no diagnostica la faringitis aguda."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué bacteria causa más faringitis?",
+     "r": "Streptococcus pyogenes."
+    },
+    {
+     "p": "¿Qué hemólisis produce S. pyogenes?",
+     "r": "Beta-hemólisis."
+    },
+    {
+     "p": "¿A qué antibiótico de disco es sensible S. pyogenes?",
+     "r": "A la bacitracina."
+    },
+    {
+     "p": "¿Qué toxina causa la escarlatina?",
+     "r": "La eritrogénica de Streptococcus pyogenes."
+    },
+    {
+     "p": "¿Qué estreptococo es CAMP positivo?",
+     "r": "Streptococcus agalactiae."
+    },
+    {
+     "p": "¿Cómo se previene la infección neonatal por el grupo B?",
+     "r": "Con penicilina intraparto a las portadoras."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-07",
+   "nombre": "Neumococo y enterococos",
+   "resumen": "Streptococcus pneumoniae y la resistencia de los enterococos a los glucopéptidos. Del neumococo se pregunta la identificación: alfa-hemólisis, optoquina y solubilidad en bilis.",
+   "hechos": [
+    {
+     "texto": "Streptococcus pneumoniae es alfa-hemolítico, sensible a la optoquina y soluble en bilis.",
+     "preguntas": [
+      "2022-025",
+      "2024-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diplococos grampositivos con abundantes polimorfonucleares en el esputo de un paciente con neumonía orientan a Streptococcus pneumoniae.",
+     "preguntas": [
+      "2012-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Colonias mucosas, alfa-hemolíticas, catalasa negativas y sensibles a la optoquina en un líquido cefalorraquídeo corresponden a Streptococcus pneumoniae, que no crece en MacConkey.",
+     "preguntas": [
+      "2024-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colina es un componente propio de la pared del neumococo y participa en la activación de su lisis.",
+     "preguntas": [
+      "2013-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumococo crece mal con mucha glucosa porque acumula ácido láctico hasta niveles tóxicos.",
+     "preguntas": [
+      "2026-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colistina no sirve para tratar la meningitis neumocócica, porque no es activa frente a grampositivos.",
+     "preguntas": [
+      "2021-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumococo causa neumonía, meningitis, bacteriemia y otitis, y la detección de su polisacárido C en orina ayuda a diagnosticar la neumonía en adultos.",
+     "preguntas": [
+      "2021-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enterococcus casseliflavus y Enterococcus gallinarum tienen resistencia intrínseca de bajo nivel a la vancomicina.",
+     "preguntas": [
+      "2023-028",
+      "2025-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fenotipo VanA confiere resistencia a vancomicina y teicoplanina; VanB y VanC, a vancomicina pero no a teicoplanina.",
+     "preguntas": [
+      "2025-031"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neumococo: identificación",
+     "puntos": [
+      "Es un diplococo grampositivo lanceolado, capsulado y catalasa negativo.",
+      "La optoquina y la bilis lo separan del grupo viridans, que también es alfa-hemolítico pero resiste ambas.",
+      "La reacción de Quellung hincha la cápsula con anticuerpos específicos y permite serotipar.",
+      "Trampa FIR: se conocen unos 100 serotipos capsulares; el 23 procede de la vacuna polisacárida de 23 serotipos."
+     ]
+    },
+    {
+     "titulo": "Neumococo: patogenia",
+     "puntos": [
+      "La cápsula polisacárida es su principal factor de virulencia, porque impide la fagocitosis.",
+      "La neumolisina daña las membranas y una IgA proteasa facilita la colonización.",
+      "La autolisina (amidasa) reconoce la colina de los ácidos teicoicos y degrada la pared.",
+      "La esplenectomía aumenta el riesgo de infección fulminante."
+     ]
+    },
+    {
+     "titulo": "Neumococo: tratamiento y vacunas",
+     "puntos": [
+      "La resistencia a betalactámicos se debe a cambios en las PBP, no a betalactamasas.",
+      "La meningitis se trata de forma empírica con cefotaxima o ceftriaxona más vancomicina.",
+      "Las vacunas conjugadas generan memoria y sirven en lactantes; la polisacárida simple no es eficaz en menores de 2 años."
+     ]
+    },
+    {
+     "titulo": "Enterococos",
+     "puntos": [
+      "Las especies principales son E. faecalis y E. faecium; esta última es la más resistente.",
+      "Crecen con bilis-esculina y con NaCl al 6,5 %, y son PYR positivos.",
+      "Son resistentes de forma natural a las cefalosporinas.",
+      "VanA y VanB se adquieren y cambian el extremo del precursor a D-Ala-D-Lac; VanC es intrínseco y usa D-Ala-D-Ser."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La UE autorizó en marzo de 2025 Capvaxive, vacuna neumocócica conjugada de 21 serotipos, para prevenir enfermedad invasiva y neumonía en personas de 18 años o más.",
+     "fuente": "EMA 2025 · Capvaxive",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/capvaxive",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué tres rasgos identifican al neumococo?",
+     "r": "Alfa-hemólisis, sensibilidad a optoquina y solubilidad en bilis."
+    },
+    {
+     "p": "¿Qué componente de la pared es propio del neumococo?",
+     "r": "La colina."
+    },
+    {
+     "p": "¿Por qué crece mal el neumococo con mucha glucosa?",
+     "r": "Porque acumula ácido láctico tóxico."
+    },
+    {
+     "p": "¿Por qué resiste el neumococo a los betalactámicos?",
+     "r": "Por cambios en sus PBP."
+    },
+    {
+     "p": "¿Qué enterococos resisten poco a la vancomicina de forma intrínseca?",
+     "r": "E. casseliflavus y E. gallinarum."
+    },
+    {
+     "p": "¿Qué fenotipo resiste vancomicina y teicoplanina?",
+     "r": "VanA."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-08",
+   "nombre": "Bacilos grampositivos: Listeria, Bacillus, Corynebacterium y actinomicetos",
+   "resumen": "Bacilos grampositivos distintos de los clostridios. Listeria monocytogenes y Nocardia concentran las preguntas.",
+   "hechos": [
+    {
+     "texto": "Listeria monocytogenes es un bacilo grampositivo.",
+     "preguntas": [
+      "2023-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Listeria monocytogenes puede causar meningitis en neonatos.",
+     "preguntas": [
+      "2011-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neonatos, ancianos y embarazadas tienen más riesgo de bacteriemia y meningoencefalitis por Listeria monocytogenes.",
+     "preguntas": [
+      "2021-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus agalactiae, Escherichia coli y Listeria monocytogenes son los agentes más frecuentes de la meningitis neonatal.",
+     "preguntas": [
+      "2014-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Listeria monocytogenes es beta-hemolítica en agar sangre de cordero.",
+     "preguntas": [
+      "2024-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Listeria monocytogenes crece en hemocultivos, es catalasa y CAMP positiva y resiste de forma intrínseca a la ceftriaxona.",
+     "preguntas": [
+      "2022-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nocardia se ve en el Gram como bacilos grampositivos ramificados.",
+     "preguntas": [
+      "2025-021",
+      "2020-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nocardia es parcialmente ácido-alcohol resistente.",
+     "preguntas": [
+      "2024-035",
+      "2020-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nocardia causa enfermedad pulmonar, cutánea o del sistema nervioso central, y las sulfamidas son de elección.",
+     "preguntas": [
+      "2020-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las colonias de Actinomyces israelii, agente de la actinomicosis cervicofacial, tienen aspecto de muela.",
+     "preguntas": [
+      "2026-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tinción de gránulos metacromáticos ayuda a diagnosticar las infecciones por Corynebacterium diphtheriae.",
+     "preguntas": [
+      "2014-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma emética de la intoxicación por Bacillus cereus cursa con náuseas, vómitos y espasmos abdominales.",
+     "preguntas": [
+      "2010-023"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Listeria monocytogenes",
+     "puntos": [
+      "Es intracelular facultativa, móvil a temperatura ambiente y capaz de crecer en la nevera y con altas concentraciones de sal.",
+      "Se transmite por alimentos: quesos de leche cruda, embutidos, patés y pescado ahumado.",
+      "En la embarazada puede dar un cuadro pseudogripal con aborto, parto prematuro o infección neonatal.",
+      "Se trata con ampicilina, a menudo con gentamicina; las cefalosporinas no son activas."
+     ]
+    },
+    {
+     "titulo": "Nocardia y Actinomyces",
+     "puntos": [
+      "Nocardia es aerobia, vive en el suelo y afecta sobre todo a inmunodeprimidos.",
+      "Actinomyces es anaerobio o microaerófilo, forma parte de la microbiota oral y no es ácido-alcohol resistente.",
+      "La actinomicosis produce abscesos, fístulas y gránulos de azufre, y se trata con penicilina prolongada.",
+      "Trampa FIR: Nocardia es grampositiva y aerobia; ambos son bacterias, no hongos."
+     ]
+    },
+    {
+     "titulo": "Bacillus",
+     "puntos": [
+      "B. cereus emético: toxina termoestable (cereulida), incubación corta, de 1 a 6 horas, típico del arroz recalentado.",
+      "B. cereus diarreico: enterotoxina termolábil, incubación de 6 horas o más.",
+      "Ambos cuadros se resuelven solos y no necesitan antibiótico.",
+      "B. anthracis causa el carbunco; su cápsula es de ácido poli-D-glutámico."
+     ]
+    },
+    {
+     "titulo": "Corynebacterium diphtheriae",
+     "puntos": [
+      "Se tiñe con azul de metileno o Albert para ver los gránulos metacromáticos.",
+      "La toxina diftérica inactiva el factor de elongación 2 y detiene la síntesis de proteínas.",
+      "Produce una pseudomembrana faríngea; la toxina daña miocardio y nervios.",
+      "Se trata con antitoxina cuanto antes, más penicilina o eritromicina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué forma y Gram tiene Listeria?",
+     "r": "Bacilo grampositivo."
+    },
+    {
+     "p": "¿Qué grupos tienen más riesgo de listeriosis?",
+     "r": "Neonatos, ancianos y embarazadas."
+    },
+    {
+     "p": "¿Qué cefalosporina no cubre Listeria?",
+     "r": "La ceftriaxona, ni las demás cefalosporinas."
+    },
+    {
+     "p": "¿Cómo se ve Nocardia en el Gram?",
+     "r": "Como bacilos grampositivos ramificados."
+    },
+    {
+     "p": "¿Qué antibióticos se eligen en la nocardiosis?",
+     "r": "Las sulfamidas."
+    },
+    {
+     "p": "¿Qué aspecto tienen las colonias de Actinomyces israelii?",
+     "r": "De muela."
+    },
+    {
+     "p": "¿Qué tres bacterias causan más meningitis neonatal?",
+     "r": "S. agalactiae, E. coli y Listeria."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-09",
+   "nombre": "Clostridium y Clostridioides",
+   "resumen": "Bacilos grampositivos anaerobios formadores de esporas. El FIR insiste en la diarrea por antibióticos de C. difficile, la gangrena gaseosa, el tétanos y el botulismo.",
+   "hechos": [
+    {
+     "texto": "La diarrea por Clostridioides difficile se relaciona con el uso previo de antibióticos, como la clindamicina.",
+     "preguntas": [
+      "2009-018",
+      "2011-018",
+      "2018-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridioides difficile es la principal causa bacteriana de diarrea asociada a antibióticos.",
+     "preguntas": [
+      "2017-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridioides difficile produce enterotoxina A y citotoxina B, responsables de la colitis seudomembranosa.",
+     "preguntas": [
+      "2015-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridioides difficile es un anaerobio obligado formador de esporas; su infección no se trata con vancomicina intravenosa, sino oral.",
+     "preguntas": [
+      "2024-026"
+     ],
+     "nota": "Las guías actuales prefieren la fidaxomicina; la vancomicina oral es la alternativa."
+    },
+    {
+     "texto": "El trasplante de microbiota fecal es eficaz en la infección recurrente por Clostridioides difficile.",
+     "preguntas": [
+      "2025-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridium perfringens causa la gangrena gaseosa.",
+     "preguntas": [
+      "2014-021",
+      "2020-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridium perfringens causa la enteritis necrótica o necrosante.",
+     "preguntas": [
+      "2010-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridium tetani es un bacilo grampositivo anaerobio estricto.",
+     "preguntas": [
+      "2018-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxina tetánica provoca parálisis espástica.",
+     "preguntas": [
+      "2010-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El opistótonos es un signo característico del tétanos.",
+     "preguntas": [
+      "2013-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tétanos neonatal se debe a la contaminación del cordón umbilical.",
+     "preguntas": [
+      "2012-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxina de Clostridium botulinum es una neurotoxina; esta especie causa botulismo, no gangrena gaseosa.",
+     "preguntas": [
+      "2026-028",
+      "2020-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clostridium tetani no se transmite por alimentos, a diferencia de C. botulinum, S. aureus y E. coli enterotoxigénico.",
+     "preguntas": [
+      "2026-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El impétigo lo causan S. pyogenes y S. aureus, no Clostridioides difficile.",
+     "preguntas": [
+      "2024-031"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clostridioides difficile",
+     "puntos": [
+      "Los antibióticos alteran la microbiota y permiten que las esporas ingeridas germinen en el colon.",
+      "Los más implicados son clindamicina, fluoroquinolonas y cefalosporinas de amplio espectro.",
+      "El diagnóstico combina la detección de glutamato deshidrogenasa y toxinas o una prueba molecular, solo en pacientes con diarrea.",
+      "El alcohol no destruye las esporas: hay que lavarse las manos con agua y jabón, y desinfectar con productos esporicidas."
+     ]
+    },
+    {
+     "titulo": "Clostridium perfringens",
+     "puntos": [
+      "Es inmóvil, capsulado y da doble zona de hemólisis en agar sangre.",
+      "Su toxina alfa es una lecitinasa (fosfolipasa C) que destruye membranas y causa mionecrosis.",
+      "También produce una intoxicación alimentaria leve, por carnes mal conservadas, con diarrea sin apenas fiebre.",
+      "La gangrena gaseosa exige desbridamiento urgente y penicilina con clindamicina."
+     ]
+    },
+    {
+     "titulo": "Tétanos y botulismo",
+     "puntos": [
+      "La toxina tetánica impide liberar glicina y GABA en las neuronas inhibidoras: aparece espasmo.",
+      "La toxina botulínica impide liberar acetilcolina en la placa motora: aparece parálisis flácida descendente.",
+      "El botulismo se adquiere por toxina en conservas, por heridas o por colonización intestinal del lactante, ligada a la miel.",
+      "Trampa FIR: tetánica, espástica; botulínica, flácida."
+     ]
+    },
+    {
+     "titulo": "Prevención",
+     "puntos": [
+      "El tétanos se previene con toxoide; la inmunoglobulina se añade en heridas de riesgo si la vacunación es incompleta o desconocida.",
+      "Vacunar a la embarazada protege al recién nacido del tétanos neonatal por paso de IgG.",
+      "La toxina botulínica es termolábil: hervir el alimento la destruye, pero no elimina las esporas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en abril de 2023 Vowst, el primer producto de microbiota fecal por vía oral, para prevenir recurrencias de la infección por C. difficile en adultos tras el tratamiento antibiótico.",
+     "fuente": "FDA 2023 · FDA Approves First Orally Administered Fecal Microbiota Product",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-orally-administered-fecal-microbiota-product-prevention-recurrence-clostridioides",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué desencadena la diarrea por C. difficile?",
+     "r": "El tratamiento previo con antibióticos."
+    },
+    {
+     "p": "¿Qué toxinas produce C. difficile?",
+     "r": "La enterotoxina A y la citotoxina B."
+    },
+    {
+     "p": "¿Por qué vía es útil la vancomicina en C. difficile?",
+     "r": "Por vía oral, no intravenosa."
+    },
+    {
+     "p": "¿Qué clostridio causa la gangrena gaseosa?",
+     "r": "Clostridium perfringens."
+    },
+    {
+     "p": "¿Qué parálisis produce la toxina tetánica?",
+     "r": "Espástica."
+    },
+    {
+     "p": "¿Cómo se adquiere el tétanos neonatal?",
+     "r": "Por contaminación del cordón umbilical."
+    },
+    {
+     "p": "¿De qué tipo es la toxina botulínica?",
+     "r": "Neurotoxina."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-10",
+   "nombre": "Neisseria",
+   "resumen": "Diplococos gramnegativos, oxidasa positivos: gonococo y meningococo. Se preguntan el Gram del exudado y del líquido cefalorraquídeo y los medios de cultivo.",
+   "hechos": [
+    {
+     "texto": "El medio de Thayer-Martin se usa para aislar Neisseria gonorrhoeae de muestras genitales.",
+     "preguntas": [
+      "2011-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diplococos gramnegativos dentro de polimorfonucleares en un exudado uretral orientan a Neisseria gonorrhoeae.",
+     "preguntas": [
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria gonorrhoeae es un patógeno exclusivamente humano.",
+     "preguntas": [
+      "2021-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La perihepatitis o síndrome de Fitz-Hugh-Curtis se asocia a la infección por Neisseria gonorrhoeae.",
+     "preguntas": [
+      "2026-021"
+     ],
+     "nota": "También se asocia a Chlamydia trachomatis, hoy la causa más citada, que no figuraba entre las opciones."
+    },
+    {
+     "texto": "Diplococos gramnegativos con muchos polimorfonucleares en el líquido cefalorraquídeo de un niño sugieren Neisseria meningitidis.",
+     "preguntas": [
+      "2015-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria meningitidis se asocia al síndrome de Waterhouse-Friderichsen.",
+     "preguntas": [
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria meningitidis crece en agar sangre, se transmite por gotas, puede contagiarse en el laboratorio y es sensible a cefotaxima.",
+     "preguntas": [
+      "2025-035"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencias entre gonococo y meningococo",
+     "puntos": [
+      "El meningococo oxida glucosa y maltosa; el gonococo, solo glucosa.",
+      "El meningococo tiene cápsula polisacárida; el gonococo carece de ella y varía sus pili para eludir la inmunidad.",
+      "El meningococo crece en agar sangre y chocolate; el gonococo es más exigente y necesita agar chocolate o medios selectivos.",
+      "Ambos son oxidasa y catalasa positivos."
+     ]
+    },
+    {
+     "titulo": "Gonococia",
+     "puntos": [
+      "En el varón suele dar uretritis purulenta; en la mujer, a menudo es asintomática y puede terminar en enfermedad inflamatoria pélvica.",
+      "El Gram es muy útil en la uretritis del varón con síntomas, y mucho menos sensible en el cuello uterino.",
+      "Las pruebas de amplificación de ácidos nucleicos son hoy las más sensibles; el cultivo sigue siendo necesario para el antibiograma.",
+      "La ceftriaxona intramuscular es la base del tratamiento."
+     ]
+    },
+    {
+     "titulo": "Enfermedad meningocócica",
+     "puntos": [
+      "Los serogrupos A, B, C, W, X e Y causan casi todos los casos; se han descrito 12.",
+      "La púrpura fulminante con hemorragia suprarrenal bilateral es el síndrome de Waterhouse-Friderichsen.",
+      "El déficit de los factores terminales del complemento (C5-C9) y la asplenia aumentan el riesgo.",
+      "La quimioprofilaxis de contactos se hace con rifampicina, ciprofloxacino o ceftriaxona."
+     ]
+    },
+    {
+     "titulo": "Medios de cultivo y trampas",
+     "puntos": [
+      "Thayer-Martin es agar chocolate con vancomicina, colistina y nistatina, para inhibir la microbiota acompañante.",
+      "Se incuba en atmósfera con un 5 % de CO2, aproximadamente.",
+      "Trampa FIR: Neisseria es gramnegativa; los diplococos grampositivos son neumococos.",
+      "Trampa FIR: Neisseria subflava es comensal de la orofaringe y rara vez invade."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en diciembre de 2025 dos tratamientos orales de la gonorrea urogenital no complicada: zoliflodacina (Nuzolvence) y gepotidacina (Blujepa), esta última reservada a quien tenga pocas alternativas.",
+     "fuente": "FDA 2025 · FDA Approves Two Oral Therapies to Treat Gonorrhea",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-two-oral-therapies-treat-gonorrhea",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué se aísla en el medio de Thayer-Martin?",
+     "r": "Neisseria gonorrhoeae."
+    },
+    {
+     "p": "¿Qué sugiere un diplococo gramnegativo intracelular en exudado uretral?",
+     "r": "Gonococia."
+    },
+    {
+     "p": "¿Qué sugieren diplococos gramnegativos en el LCR?",
+     "r": "Neisseria meningitidis."
+    },
+    {
+     "p": "¿Qué reservorio tiene el gonococo?",
+     "r": "Exclusivamente el ser humano."
+    },
+    {
+     "p": "¿Qué es el síndrome de Fitz-Hugh-Curtis?",
+     "r": "Una perihepatitis asociada a gonococo."
+    },
+    {
+     "p": "¿Qué bacteria causa el síndrome de Waterhouse-Friderichsen?",
+     "r": "Neisseria meningitidis."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-11",
+   "nombre": "Haemophilus, HACEK y Bordetella",
+   "resumen": "Cocobacilos gramnegativos exigentes. Lo más repetido es que Haemophilus influenzae necesita los factores V y X y crece en agar chocolate, no en MacConkey.",
+   "hechos": [
+    {
+     "texto": "Para aislar Haemophilus influenzae se siembra en agar chocolate.",
+     "preguntas": [
+      "2012-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Haemophilus influenzae necesita los factores V (NAD) y X (hemina) para crecer.",
+     "preguntas": [
+      "2024-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un cocobacilo gramnegativo oxidasa positivo que crece en agar chocolate, pero no en agar sangre ni en MacConkey, es probablemente Haemophilus influenzae.",
+     "preguntas": [
+      "2021-016",
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Haemophilus influenzae posee cápsula y tiene seis serotipos capsulares.",
+     "preguntas": [
+      "2016-026",
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mecanismo más frecuente de resistencia de H. influenzae a las penicilinas es la producción de betalactamasas.",
+     "preguntas": [
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Existe una vacuna eficaz frente a Haemophilus influenzae tipo b.",
+     "preguntas": [
+      "2017-023"
+     ],
+     "nota": "El enunciado lo llama serogrupo B; lo correcto es serotipo b."
+    },
+    {
+     "texto": "Achromobacter xylosoxidans no pertenece al grupo HACEK; Cardiobacterium hominis, Kingella kingae y Eikenella corrodens, sí.",
+     "preguntas": [
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kingella kingae causa artritis séptica en niños.",
+     "preguntas": [
+      "2019-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El medio habitual para diagnosticar la tosferina en muestras respiratorias es el de Bordet-Gengou.",
+     "preguntas": [
+      "2022-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bordetella pertussis produce toxina pertussis, toxina dermonecrótica y citotoxina traqueal.",
+     "preguntas": [
+      "2020-017"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Haemophilus influenzae",
+     "puntos": [
+      "El agar chocolate libera los factores V y X porque los hematíes se lisan con el calor.",
+      "El fenómeno de satelitismo consiste en que crece alrededor de estafilococos, que aportan factor V.",
+      "El tipo b, con cápsula de polirribosil ribitol fosfato, causaba meningitis, epiglotitis y artritis en niños no vacunados.",
+      "Las cepas no capsuladas causan otitis, sinusitis y reagudizaciones de la EPOC."
+     ]
+    },
+    {
+     "titulo": "Otras especies y grupo HACEK",
+     "puntos": [
+      "Haemophilus ducreyi causa el chancro blando, doloroso, a diferencia del sifilítico.",
+      "HACEK: Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella y Kingella.",
+      "Son bacterias de la microbiota orofaríngea que causan endocarditis de curso subagudo.",
+      "La ceftriaxona es el tratamiento habitual de la endocarditis por HACEK."
+     ]
+    },
+    {
+     "titulo": "Kingella y Eikenella",
+     "puntos": [
+      "Kingella kingae afecta sobre todo a niños menores de 4 años y crece mejor si el líquido articular se inocula en frascos de hemocultivo.",
+      "Eikenella corrodens aparece en heridas por mordedura humana o por golpear los dientes.",
+      "Trampa FIR: Pasteurella se asocia a mordeduras de animales; Eikenella, a las humanas."
+     ]
+    },
+    {
+     "titulo": "Bordetella pertussis",
+     "puntos": [
+      "Fases clínicas: catarral, paroxística y de convalecencia. Se contagia más en la catarral.",
+      "La toxina pertussis aumenta el AMP cíclico y produce una linfocitosis llamativa.",
+      "Hoy la PCR en muestra nasofaríngea es más sensible y rápida que el cultivo.",
+      "Se trata con macrólidos, y vacunar a la embarazada protege al lactante en los primeros meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué medio crece Haemophilus influenzae?",
+     "r": "En agar chocolate."
+    },
+    {
+     "p": "¿Qué factores necesita H. influenzae?",
+     "r": "Los factores V y X."
+    },
+    {
+     "p": "¿Crece H. influenzae en MacConkey?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué medio se usa para la tosferina?",
+     "r": "El de Bordet-Gengou."
+    },
+    {
+     "p": "¿Qué bacteria causa artritis séptica en niños pequeños?",
+     "r": "Kingella kingae."
+    },
+    {
+     "p": "¿Pertenece Achromobacter xylosoxidans al grupo HACEK?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué toxinas produce Bordetella pertussis?",
+     "r": "La toxina pertussis, la dermonecrótica y la citotoxina traqueal."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-12",
+   "nombre": "Enterobacterias e infección urinaria",
+   "resumen": "Bacilos gramnegativos fermentadores y su papel en la diarrea y la orina. Se preguntan los tipos patógenos de E. coli, las pruebas bioquímicas y la interpretación del urocultivo.",
+   "hechos": [
+    {
+     "texto": "El síndrome hemolítico urémico se relaciona con Escherichia coli enterohemorrágico, como el serotipo O157:H7.",
+     "preguntas": [
+      "2012-023",
+      "2018-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enterotoxinas termolábil (LT) y termoestable (ST) son propias de algunas cepas de Escherichia coli, las enterotoxigénicas.",
+     "preguntas": [
+      "2014-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Shigella sonnei es la especie de Shigella más frecuente en los países desarrollados.",
+     "preguntas": [
+      "2019-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Shigella dysenteriae es un patógeno humano estricto.",
+     "preguntas": [
+      "2023-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre tifoidea está causada por Salmonella serotipo Typhi.",
+     "preguntas": [
+      "2020-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Colonias incoloras, lactosa negativas, en agar MacConkey hacen sospechar Salmonella en un coprocultivo.",
+     "preguntas": [
+      "2010-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Citrobacter puede fermentar la lactosa; Salmonella, Shigella y Proteus no lo hacen.",
+     "preguntas": [
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hafnia alvei es una enterobacteria.",
+     "preguntas": [
+      "2023-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En agar Kligler, superficie ácida y fondo ácido indican fermentación de glucosa y lactosa.",
+     "preguntas": [
+      "2013-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Voges-Proskauer detecta la acetoína formada en la fermentación de la glucosa.",
+     "preguntas": [
+      "2014-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Escherichia coli es el principal agente de la infección urinaria en la población general.",
+     "preguntas": [
+      "2023-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La detección de nitritos en orina se relaciona con infección por enterobacterias, que reducen los nitratos.",
+     "preguntas": [
+      "2026-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un recuento significativo de un solo bacilo gramnegativo en orina de micción media indica infección urinaria.",
+     "preguntas": [
+      "2011-028"
+     ],
+     "nota": "El enunciado está dañado: si 150 colonias proceden de 1 µl, equivalen a 150.000 UFC/ml."
+    },
+    {
+     "texto": "Tres microorganismos distintos en proporciones similares en un urocultivo sugieren contaminación: hay que pedir otra muestra.",
+     "preguntas": [
+      "2012-024"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rasgos comunes de las enterobacterias",
+     "puntos": [
+      "Son bacilos gramnegativos, anaerobios facultativos, fermentan la glucosa, reducen nitratos a nitritos y son oxidasa negativos.",
+      "Fermentan la lactosa con rapidez Escherichia, Klebsiella y Enterobacter; Citrobacter es variable.",
+      "No la fermentan Salmonella, Shigella, Proteus, Morganella ni Yersinia.",
+      "Sus antígenos son O (lipopolisacárido), H (flagelar) y K (capsular)."
+     ]
+    },
+    {
+     "titulo": "Escherichia coli que causa diarrea",
+     "puntos": [
+      "Enterotoxigénico (ECET): diarrea del viajero, acuosa; LT aumenta el AMP cíclico y ST, el GMP cíclico.",
+      "Enterohemorrágico (ECEH): toxina Shiga, colitis hemorrágica y síndrome hemolítico urémico; los antibióticos no se recomiendan.",
+      "Enteropatógeno (ECEP): diarrea en lactantes, con borrado de microvellosidades.",
+      "Enteroinvasivo (ECEI): cuadro parecido a la shigelosis. Enteroagregativo (ECEA): diarrea persistente."
+     ]
+    },
+    {
+     "titulo": "Salmonella y Shigella",
+     "puntos": [
+      "Shigella es inmóvil, no produce H2S y tiene una dosis infectante muy baja.",
+      "Salmonella es móvil y casi siempre productora de H2S; las no tifoideas proceden de huevos, aves y otros animales.",
+      "Salmonella Typhi solo tiene reservorio humano y puede quedar en la vesícula biliar de portadores crónicos.",
+      "En la fiebre tifoidea, el hemocultivo es más rentable la primera semana."
+     ]
+    },
+    {
+     "titulo": "Pruebas bioquímicas",
+     "puntos": [
+      "Kligler contiene glucosa y lactosa: superficie alcalina y fondo ácido indica que solo fermenta glucosa.",
+      "El ennegrecimiento del medio indica producción de H2S; las grietas, producción de gas.",
+      "Rojo de metilo detecta fermentación ácida mixta y Voges-Proskauer, la vía del butanodiol.",
+      "E. coli es indol y rojo de metilo positivo, y Voges-Proskauer y citrato negativo."
+     ]
+    },
+    {
+     "titulo": "Urocultivo",
+     "puntos": [
+      "El criterio clásico de Kass es de 100.000 UFC/ml en orina de micción media; con síntomas se aceptan recuentos menores.",
+      "Los nitritos negativos no excluyen la infección: enterococos y S. saprophyticus no los producen.",
+      "Proteus mirabilis produce ureasa, alcaliniza la orina y favorece los cálculos de estruvita.",
+      "Trampa FIR: el cultivo polimicrobiano suele ser contaminación y obliga a repetir la muestra."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué E. coli causa el síndrome hemolítico urémico?",
+     "r": "El enterohemorrágico, como O157:H7."
+    },
+    {
+     "p": "¿Qué E. coli produce las toxinas LT y ST?",
+     "r": "El enterotoxigénico."
+    },
+    {
+     "p": "¿Qué Shigella predomina en países desarrollados?",
+     "r": "Shigella sonnei."
+    },
+    {
+     "p": "¿Cómo son las colonias de Salmonella en MacConkey?",
+     "r": "Incoloras, lactosa negativas."
+    },
+    {
+     "p": "¿Qué detecta Voges-Proskauer?",
+     "r": "Acetoína."
+    },
+    {
+     "p": "¿Qué indican los nitritos en orina?",
+     "r": "Infección por enterobacterias."
+    },
+    {
+     "p": "¿Qué hacer ante un urocultivo con tres microorganismos?",
+     "r": "Pedir otra muestra."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-13",
+   "nombre": "Vibrio, Campylobacter y Helicobacter",
+   "resumen": "Bacilos gramnegativos curvos del tubo digestivo. Se preguntan las heces en agua de arroz, el agar TCBS, la microaerofilia de Campylobacter y la ureasa de Helicobacter.",
+   "hechos": [
+    {
+     "texto": "Las heces en «agua de arroz», incoloras y con mucosidad, son características del cólera.",
+     "preguntas": [
+      "2009-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agar TCBS (tiosulfato, citrato, bilis y sacarosa) es selectivo y diferencial para Vibrio.",
+     "preguntas": [
+      "2018-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un brote de cólera, las heces se cultivan en agar TCBS.",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cepas de Vibrio parahaemolyticus Kanagawa positivas hemolizan los eritrocitos humanos en el medio de cultivo.",
+     "preguntas": [
+      "2012-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campylobacter jejuni necesita una atmósfera microaerófila para crecer.",
+     "preguntas": [
+      "2018-016",
+      "2023-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campylobacter jejuni es un bacilo gramnegativo curvo y es sensible en general a los macrólidos, que son de elección.",
+     "preguntas": [
+      "2023-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campylobacter causa diarrea asociada al consumo de carne de ave poco cocinada.",
+     "preguntas": [
+      "2024-022",
+      "2023-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba del aliento detecta la ureasa de Helicobacter pylori.",
+     "preguntas": [
+      "2010-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vibrio",
+     "puntos": [
+      "Son bacilos curvos, móviles, oxidasa positivos y ligados al agua.",
+      "Vibrio cholerae O1 y O139 son los serogrupos epidémicos; da colonias amarillas en TCBS porque fermenta la sacarosa.",
+      "Vibrio parahaemolyticus da colonias verdes en TCBS y se adquiere con marisco crudo.",
+      "Vibrio vulnificus causa sepsis y celulitis graves en personas con hepatopatía."
+     ]
+    },
+    {
+     "titulo": "Cólera",
+     "puntos": [
+      "La subunidad A de la toxina activa la adenilato ciclasa mediante ADP-ribosilación de la proteína Gs y eleva el AMP cíclico.",
+      "La subunidad B se une al gangliósido GM1 del enterocito.",
+      "La base del tratamiento es la rehidratación, oral o intravenosa; el antibiótico solo acorta el cuadro.",
+      "No hay invasión de la mucosa, por lo que no suele haber fiebre ni sangre en heces."
+     ]
+    },
+    {
+     "titulo": "Campylobacter jejuni",
+     "puntos": [
+      "Es oxidasa positivo, móvil y con forma de coma o de ala de gaviota.",
+      "Se aísla en medios selectivos con un 5-10 % de oxígeno, normalmente a 42 ºC.",
+      "Es una de las causas bacterianas más frecuentes de diarrea en Europa y un desencadenante conocido del síndrome de Guillain-Barré.",
+      "Trampa FIR: es una zoonosis, no un patógeno exclusivo humano, y es microaerófilo, no anaerobio."
+     ]
+    },
+    {
+     "titulo": "Helicobacter pylori",
+     "puntos": [
+      "La ureasa forma amoniaco, que neutraliza el ácido y le permite vivir en el moco gástrico.",
+      "En la prueba del aliento se ingiere urea marcada con carbono 13 y se mide el CO2 marcado en el aire espirado.",
+      "Se asocia a gastritis, úlcera péptica, adenocarcinoma gástrico y linfoma MALT.",
+      "Antes de la prueba hay que suspender el inhibidor de la bomba de protones unas dos semanas y los antibióticos, cuatro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enfermedad da heces en agua de arroz?",
+     "r": "El cólera."
+    },
+    {
+     "p": "¿Para qué género es selectivo el agar TCBS?",
+     "r": "Para Vibrio."
+    },
+    {
+     "p": "¿Qué atmósfera necesita Campylobacter?",
+     "r": "Microaerófila."
+    },
+    {
+     "p": "¿Qué alimento se asocia a Campylobacter?",
+     "r": "La carne de ave poco cocinada."
+    },
+    {
+     "p": "¿Qué enzima detecta la prueba del aliento?",
+     "r": "La ureasa de Helicobacter pylori."
+    },
+    {
+     "p": "¿Qué indica el fenómeno de Kanagawa?",
+     "r": "Que V. parahaemolyticus hemoliza eritrocitos humanos."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-14",
+   "nombre": "Pseudomonas, Acinetobacter y otros no fermentadores",
+   "resumen": "Bacilos gramnegativos que no fermentan la glucosa, oportunistas y a menudo multirresistentes. Pseudomonas aeruginosa es la protagonista: identificación y antibióticos activos.",
+   "hechos": [
+    {
+     "texto": "Pseudomonas aeruginosa es un bacilo gramnegativo aerobio, no anaerobio estricto.",
+     "preguntas": [
+      "2009-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pseudomonas aeruginosa se mueve por flagelos polares, es oxidasa positiva y puede crecer a 42 ºC.",
+     "preguntas": [
+      "2009-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un bacilo que crece en MacConkey, oxidasa positivo y con pigmento verde, es presuntivamente Pseudomonas aeruginosa.",
+     "preguntas": [
+      "2023-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema de expulsión MexA-MexB-OprM, que da resistencia a betalactámicos y otros antibióticos, se ha descrito en Pseudomonas aeruginosa.",
+     "preguntas": [
+      "2010-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ceftazidima es un antibiótico de elección frente a Pseudomonas aeruginosa.",
+     "preguntas": [
+      "2015-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El linezolid es inactivo frente a Pseudomonas aeruginosa; amikacina, ceftolozano-tazobactam y ceftazidima-avibactam pueden ser activos.",
+     "preguntas": [
+      "2025-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pseudomonas aeruginosa es el gramnegativo más ligado a la queratitis por lentes de contacto.",
+     "preguntas": [
+      "2026-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Acinetobacter baumannii es oxidasa negativo.",
+     "preguntas": [
+      "2020-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre ertapenem, ceftriaxona, daptomicina y sulbactam-durlobactam, este último es el más activo frente a Acinetobacter baumannii.",
+     "preguntas": [
+      "2025-032"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Identificación de Pseudomonas aeruginosa",
+     "puntos": [
+      "Produce piocianina, azul verdosa, y pioverdina, amarillo verdosa y fluorescente.",
+      "Las colonias huelen a fruta y no fermentan la lactosa.",
+      "Es ubicua en ambientes húmedos: agua, soluciones, equipos respiratorios y desagües.",
+      "Las cepas mucoides, con alginato, son típicas de la fibrosis quística."
+     ]
+    },
+    {
+     "titulo": "Infecciones por Pseudomonas aeruginosa",
+     "puntos": [
+      "Neumonía asociada a ventilación mecánica, infección urinaria por sonda y sepsis en neutropénicos.",
+      "Ectima gangrenoso, otitis externa maligna del diabético y foliculitis de piscina.",
+      "La exotoxina A inhibe el factor de elongación 2, igual que la toxina diftérica."
+     ]
+    },
+    {
+     "titulo": "Antibióticos con y sin actividad",
+     "puntos": [
+      "Betalactámicos activos: piperacilina-tazobactam, ceftazidima, cefepima, aztreonam, imipenem y meropenem.",
+      "Otros activos: ciprofloxacino, levofloxacino, aminoglucósidos y colistina.",
+      "Trampa FIR: ertapenem, ceftriaxona y cefotaxima no cubren Pseudomonas.",
+      "La pérdida de la porina OprD causa resistencia a imipenem; las bombas de expulsión afectan a varias familias."
+     ]
+    },
+    {
+     "titulo": "Acinetobacter y otros no fermentadores",
+     "puntos": [
+      "Acinetobacter baumannii es un cocobacilo inmóvil, sobrevive mucho tiempo en superficies y resiste carbapenemas sobre todo por oxacilinasas (OXA).",
+      "El sulbactam tiene actividad propia frente a Acinetobacter y el durlobactam lo protege de las betalactamasas.",
+      "Stenotrophomonas maltophilia es resistente de forma natural a carbapenemas y se trata con cotrimoxazol.",
+      "El complejo Burkholderia cepacia es oxidasa positivo y afecta a pacientes con fibrosis quística."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en mayo de 2023 sulbactam-durlobactam (Xacduro) para la neumonía hospitalaria y la asociada a ventilación por el complejo Acinetobacter baumannii-calcoaceticus en adultos.",
+     "fuente": "FDA 2023 · FDA Approves New Treatment for Pneumonia",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-treatment-pneumonia-caused-certain-difficult-treat-bacteria",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Es anaerobia estricta Pseudomonas aeruginosa?",
+     "r": "No, es aerobia."
+    },
+    {
+     "p": "¿Qué pigmento orienta a P. aeruginosa?",
+     "r": "Un pigmento verde."
+    },
+    {
+     "p": "¿Qué no fermentador es oxidasa negativo?",
+     "r": "Acinetobacter baumannii."
+    },
+    {
+     "p": "¿Qué cefalosporina se elige frente a P. aeruginosa?",
+     "r": "La ceftazidima."
+    },
+    {
+     "p": "¿Qué bomba de expulsión tiene P. aeruginosa?",
+     "r": "MexA-MexB-OprM."
+    },
+    {
+     "p": "¿Qué gramnegativo causa queratitis por lentillas?",
+     "r": "Pseudomonas aeruginosa."
+    },
+    {
+     "p": "¿Qué combinación es activa frente a A. baumannii?",
+     "r": "Sulbactam-durlobactam."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-15",
+   "nombre": "Legionella",
+   "resumen": "Bacilo gramnegativo del agua que causa neumonía y fiebre de Pontiac. Se pregunta casi todos los años: transmisión por aerosoles, antígeno en orina del serogrupo 1 y agar BCYE.",
+   "hechos": [
+    {
+     "texto": "La legionelosis se transmite por aerosoles de agua contaminada.",
+     "preguntas": [
+      "2013-022",
+      "2020-022",
+      "2021-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agar BCYE, con carbón activado y extracto de levadura, es el medio para aislar Legionella.",
+     "preguntas": [
+      "2017-227",
+      "2024-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por Legionella pneumophila se diagnostica con la detección en orina del antígeno del serogrupo 1.",
+     "preguntas": [
+      "2018-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Legionella pneumophila serogrupo 1, no el 2, causa la gran mayoría de los casos adquiridos en la comunidad.",
+     "preguntas": [
+      "2020-022",
+      "2021-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La detección del antígeno en orina tiene una especificidad superior al 95 %.",
+     "preguntas": [
+      "2020-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre de Pontiac es un cuadro leve que se cura solo, sin la mortalidad de la neumonía.",
+     "preguntas": [
+      "2021-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre de Pontiac no se asocia a enfermedad pulmonar de base.",
+     "preguntas": [
+      "2022-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección sintomática se presenta como fiebre de Pontiac o como enfermedad de los legionarios, y no son raras las infecciones asintomáticas.",
+     "preguntas": [
+      "2022-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Macrólidos y fluoroquinolonas son de elección; en la enfermedad grave del inmunodeprimido se usan levofloxacino o azitromicina.",
+     "preguntas": [
+      "2022-023",
+      "2020-022",
+      "2021-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Microbiología de Legionella",
+     "puntos": [
+      "Es un bacilo gramnegativo fino, aerobio, que se tiñe mal con el Gram en las muestras clínicas.",
+      "Necesita L-cisteína y sales de hierro, que aporta el medio BCYE.",
+      "Es intracelular facultativa: en el agua se multiplica dentro de amebas y en el pulmón, dentro de macrófagos alveolares.",
+      "Forma parte de las biopelículas de las instalaciones de agua."
+     ]
+    },
+    {
+     "titulo": "Transmisión y prevención",
+     "puntos": [
+      "Fuentes: torres de refrigeración, duchas, fuentes ornamentales, bañeras de hidromasaje y nebulizadores.",
+      "Prolifera sobre todo entre 20 y 45 ºC; por encima de 60 ºC muere con rapidez.",
+      "No se transmite de persona a persona de forma habitual ni por beber agua sin aspirarla.",
+      "En España, la prevención se regula por el Real Decreto 487/2022."
+     ]
+    },
+    {
+     "titulo": "Formas clínicas",
+     "puntos": [
+      "Enfermedad de los legionarios: neumonía grave, con incubación de 2 a 10 días, tos, confusión, diarrea e hiponatremia.",
+      "Fiebre de Pontiac: cuadro pseudogripal sin neumonía, con incubación de 1 a 2 días y ataque a gran parte de los expuestos.",
+      "Factores de riesgo de la neumonía: edad avanzada, tabaco, enfermedad pulmonar crónica e inmunodepresión."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "El antígeno urinario es rápido, pero en general solo detecta el serogrupo 1: un resultado negativo no descarta la enfermedad.",
+      "La PCR y el cultivo respiratorio detectan todas las especies; el cultivo permite además comparar con la cepa ambiental.",
+      "La serología es retrospectiva: exige demostrar un aumento de anticuerpos en dos sueros.",
+      "Trampa FIR: los betalactámicos no sirven, porque la bacteria es intracelular."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se transmite Legionella?",
+     "r": "Por aerosoles de agua contaminada."
+    },
+    {
+     "p": "¿En qué medio se cultiva Legionella?",
+     "r": "En agar BCYE."
+    },
+    {
+     "p": "¿Qué serogrupo predomina?",
+     "r": "El serogrupo 1 de L. pneumophila."
+    },
+    {
+     "p": "¿Qué prueba rápida diagnostica la legionelosis?",
+     "r": "El antígeno en orina."
+    },
+    {
+     "p": "¿Cómo evoluciona la fiebre de Pontiac?",
+     "r": "Es leve y se cura sola."
+    },
+    {
+     "p": "¿Qué antibióticos se eligen?",
+     "r": "Macrólidos o fluoroquinolonas."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-16",
+   "nombre": "Zoonosis bacterianas y bacterias transmitidas por vectores",
+   "resumen": "Brucella, Francisella, Yersinia pestis, Pasteurella, Bartonella, Coxiella, Rickettsia, Borrelia y otras. El FIR pide emparejar microorganismo, enfermedad, vector y cultivo.",
+   "hechos": [
+    {
+     "texto": "Pasteurella multocida se transmite por mordedura de animales; es un bacilo gramnegativo oxidasa positivo que no crece en MacConkey.",
+     "preguntas": [
+      "2009-021",
+      "2022-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptobacillus moniliformis se transmite por mordedura de rata.",
+     "preguntas": [
+      "2023-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La brucelosis es endémica en la cuenca mediterránea.",
+     "preguntas": [
+      "2021-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Yersinia pestis pasa de las ratas a las personas por la picadura de pulgas del género Xenopsylla.",
+     "preguntas": [
+      "2022-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Yersinia pestis muestra tinción bipolar, en forma de imperdible, con Giemsa.",
+     "preguntas": [
+      "2026-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Francisella tularensis es difícil de aislar: necesita medios con cisteína e incubación prolongada.",
+     "preguntas": [
+      "2023-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tularemia se diagnostica sobre todo por serología, no por cultivo ni frotis de las lesiones.",
+     "preguntas": [
+      "2022-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tularemia puede ser pulmonar, ulceroglandular u oculoganglionar; la enfermedad de Brill-Zinsser no es tularemia, sino la recaída del tifus epidémico.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre Q es una zoonosis que se adquiere por inhalación o, menos a menudo, por leche sin pasteurizar.",
+     "preguntas": [
+      "2017-026",
+      "2022-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La endocarditis por fiebre Q exige un tratamiento muy prolongado, de meses o años; 14 días de doxiciclina no bastan.",
+     "preguntas": [
+      "2022-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bartonella henselae se asocia a gatos y a sus pulgas; la mosca de la arena transmite B. bacilliformis y el piojo, B. quintana.",
+     "preguntas": [
+      "2023-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bartonella es una causa de endocarditis que no suele detectarse con los hemocultivos.",
+     "preguntas": [
+      "2024-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rickettsia conorii causa la fiebre botonosa mediterránea y la transmite la garrapata Rhipicephalus.",
+     "preguntas": [
+      "2022-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Borrelia burgdorferi se transmite en Europa por la garrapata Ixodes ricinus.",
+     "preguntas": [
+      "2018-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leptospirosis es una zoonosis.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Brucelosis",
+     "puntos": [
+      "Brucella melitensis, de cabras y ovejas, es la especie más frecuente en España.",
+      "Se adquiere por lácteos sin pasteurizar, contacto con animales o en el laboratorio.",
+      "Cursa con fiebre ondulante, sudoración, artralgias y sacroilitis.",
+      "Se trata al menos 6 semanas con doxiciclina y un segundo fármaco: rifampicina o un aminoglucósido al inicio."
+     ]
+    },
+    {
+     "titulo": "Tularemia y peste",
+     "puntos": [
+      "Francisella tularensis es un cocobacilo gramnegativo muy infeccioso; sus reservorios son lagomorfos y roedores.",
+      "La tularemia grave se trata con estreptomicina o gentamicina.",
+      "La peste bubónica incuba en 1 a 7 días y da adenopatías dolorosas, los bubones; la neumónica se contagia por gotas.",
+      "La peste se trata con aminoglucósidos, fluoroquinolonas o doxiciclina."
+     ]
+    },
+    {
+     "titulo": "Fiebre Q",
+     "puntos": [
+      "Coxiella burnetii es intracelular obligada y muy resistente en el ambiente; su reservorio es el ganado, sobre todo los productos del parto.",
+      "La forma aguda da fiebre, neumonía o hepatitis, y se trata con doxiciclina 14 días.",
+      "La endocarditis se trata con doxiciclina e hidroxicloroquina durante 18 meses o más.",
+      "Los anticuerpos de fase II predominan en la forma aguda y los de fase I, en la persistente."
+     ]
+    },
+    {
+     "titulo": "Parejas de enfermedad y vector",
+     "puntos": [
+      "Garrapatas: enfermedad de Lyme (Ixodes) y fiebre botonosa (Rhipicephalus).",
+      "Piojo del cuerpo: tifus epidémico (Rickettsia prowazekii) y fiebre de las trincheras (Bartonella quintana).",
+      "Pulgas: peste (Xenopsylla) y tifus murino (Rickettsia typhi).",
+      "Lutzomyia: enfermedad de Carrión, con fiebre de Oroya y verruga peruana, por Bartonella bacilliformis.",
+      "Trampa FIR: la fiebre Q no necesita vector."
+     ]
+    },
+    {
+     "titulo": "Leptospirosis y mordeduras",
+     "puntos": [
+      "Leptospira pasa a las personas por agua o suelo contaminados con orina de animales, sobre todo de roedores.",
+      "La forma grave o enfermedad de Weil da ictericia, insuficiencia renal y hemorragias.",
+      "Las mordeduras de gato y perro por Pasteurella se tratan con amoxicilina-clavulánico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué bacteria se asocia a la mordedura de gato o perro?",
+     "r": "Pasteurella multocida."
+    },
+    {
+     "p": "¿Qué pulga transmite la peste?",
+     "r": "Xenopsylla."
+    },
+    {
+     "p": "¿Qué necesita Francisella para crecer?",
+     "r": "Medios con cisteína e incubación prolongada."
+    },
+    {
+     "p": "¿Cómo se diagnostica sobre todo la tularemia?",
+     "r": "Por serología."
+    },
+    {
+     "p": "¿Qué transmite Ixodes ricinus?",
+     "r": "Borrelia burgdorferi, agente de la enfermedad de Lyme."
+    },
+    {
+     "p": "¿Qué rickettsia causa la fiebre botonosa mediterránea?",
+     "r": "Rickettsia conorii."
+    },
+    {
+     "p": "¿Qué bacteria transmite la rata al morder?",
+     "r": "Streptobacillus moniliformis."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-17",
+   "nombre": "Micobacterias",
+   "resumen": "Bacilos ácido-alcohol resistentes por los ácidos micólicos de su pared. Se preguntan el diagnóstico de la tuberculosis, la multirresistencia y las micobacterias no tuberculosas.",
+   "hechos": [
+    {
+     "texto": "Los ácidos micólicos se encuentran en la pared celular de Mycobacterium.",
+     "preguntas": [
+      "2012-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tinción de Ziehl-Neelsen tiñe micobacterias y otros microorganismos ácido-alcohol resistentes.",
+     "preguntas": [
+      "2025-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycobacterium tuberculosis crece con lentitud.",
+     "preguntas": [
+      "2017-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycobacterium tuberculosis da positiva la prueba de la niacina.",
+     "preguntas": [
+      "2023-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para diagnosticar la tuberculosis pulmonar se obtienen tres muestras respiratorias matinales en días consecutivos.",
+     "preguntas": [
+      "2021-022"
+     ],
+     "nota": "Es la pauta clásica del examen; hoy se da prioridad a las pruebas moleculares rápidas y algunas guías aceptan dos muestras."
+    },
+    {
+     "texto": "La tuberculosis multirresistente (MDR-TB) resiste al menos a isoniacida y rifampicina.",
+     "preguntas": [
+      "2025-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycobacterium leprae no crece en los medios de cultivo del laboratorio de micobacterias.",
+     "preguntas": [
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycobacterium leprae es el bacilo de Hansen, agente de la lepra.",
+     "preguntas": [
+      "2021-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycobacterium ulcerans causa la úlcera de Buruli.",
+     "preguntas": [
+      "2019-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Lady Windermere es la infección del lóbulo medio y la língula por el complejo Mycobacterium avium.",
+     "preguntas": [
+      "2020-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pared y tinción",
+     "puntos": [
+      "La pared rica en lípidos es hidrófoba, dificulta la tinción de Gram y da resistencia a desinfectantes y desecación.",
+      "En Ziehl-Neelsen, la fucsina fenicada tiñe de rojo y el azul de metileno es el contraste.",
+      "La auramina es un colorante fluorescente, más sensible para el cribado.",
+      "El factor cordón se asocia a la virulencia y a que los bacilos crezcan en cordones."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico de la tuberculosis",
+     "puntos": [
+      "El cultivo es la referencia: Löwenstein-Jensen, sólido, tarda de 3 a 8 semanas; los medios líquidos son más rápidos.",
+      "La PCR en tiempo real detecta a la vez el complejo tuberculoso y la resistencia a rifampicina.",
+      "La tuberculina se lee a las 48-72 horas, midiendo la induración y no el eritema.",
+      "Las pruebas IGRA miden el interferón gamma de los linfocitos T y no se alteran por la vacuna BCG."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y resistencia",
+     "puntos": [
+      "La pauta estándar dura 6 meses: isoniacida, rifampicina, pirazinamida y etambutol 2 meses, y después isoniacida y rifampicina 4 meses.",
+      "Mycobacterium bovis es resistente de forma natural a la pirazinamida.",
+      "La pre-XDR añade a la resistencia a rifampicina la resistencia a una fluoroquinolona; la XDR, además, a bedaquilina o linezolid.",
+      "La resistencia a rifampicina se debe a mutaciones en el gen rpoB."
+     ]
+    },
+    {
+     "titulo": "Micobacterias no tuberculosas",
+     "puntos": [
+      "Fotocromógenas, con pigmento tras la luz: M. kansasii y M. marinum. Escotocromógenas, con pigmento también en la oscuridad: M. scrofulaceum.",
+      "No cromógenas: complejo M. avium. De crecimiento rápido, en menos de 7 días: M. fortuitum, M. chelonae y M. abscessus.",
+      "M. marinum causa granulomas en personas en contacto con peceras o piscinas.",
+      "Trampa FIR: M. chelonae es de crecimiento rápido y M. kansasii es fotocromógena."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de la OMS de 2025 mantiene BPaLM (bedaquilina, pretomanid, linezolid y moxifloxacino) durante 6 meses para la tuberculosis multirresistente y añade otra pauta oral de 6 meses, BDLLfxC.",
+     "fuente": "OMS 2025 · Landmark changes in treatment of drug-resistant tuberculosis",
+     "url": "https://www.who.int/news/item/15-04-2025-who-announces-landmark-changes-in-treatment-of-drug-resistant-tuberculosis",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué lípidos caracterizan la pared de Mycobacterium?",
+     "r": "Los ácidos micólicos."
+    },
+    {
+     "p": "¿Para qué sirve la tinción de Ziehl-Neelsen?",
+     "r": "Para ver bacilos ácido-alcohol resistentes."
+    },
+    {
+     "p": "¿Qué define la MDR-TB?",
+     "r": "Resistencia al menos a isoniacida y rifampicina."
+    },
+    {
+     "p": "¿Qué micobacteria no crece en medios de cultivo?",
+     "r": "Mycobacterium leprae."
+    },
+    {
+     "p": "¿Qué causa la úlcera de Buruli?",
+     "r": "Mycobacterium ulcerans."
+    },
+    {
+     "p": "¿Qué causa el síndrome de Lady Windermere?",
+     "r": "El complejo Mycobacterium avium."
+    },
+    {
+     "p": "¿Qué prueba bioquímica da positiva M. tuberculosis?",
+     "r": "La niacina."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-18",
+   "nombre": "Mycoplasma, Chlamydia, sífilis y vaginosis",
+   "resumen": "Bacterias sin pared o intracelulares, espiroquetas y vaginosis bacteriana. Lo más preguntado es la falta de pared de Mycoplasma, el diagnóstico de la sífilis y las células clave.",
+   "hechos": [
+    {
+     "texto": "Mycoplasma se distingue de otras bacterias porque carece de pared celular.",
+     "preguntas": [
+      "2025-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycoplasma es resistente a la penicilina, y Mycoplasma pneumoniae no puede tratarse con ella.",
+     "preguntas": [
+      "2010-024",
+      "2024-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los micoplasmas se cultivan en medios con esteroles, que necesitan para su membrana citoplasmática.",
+     "preguntas": [
+      "2016-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las clamidias son intracelulares estrictas, solo crecen en cultivos celulares y no tienen una capa gruesa de peptidoglucano.",
+     "preguntas": [
+      "2026-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psitacosis está causada por clamidias.",
+     "preguntas": [
+      "2012-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Chlamydia trachomatis causa el linfogranuloma venéreo.",
+     "preguntas": [
+      "2026-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las espiroquetas se mueven mediante flagelos periplásmicos o endoflagelos.",
+     "preguntas": [
+      "2011-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis se diagnostica en el laboratorio por la detección de anticuerpos.",
+     "preguntas": [
+      "2012-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Treponema pallidum puede atravesar la placenta y causar sífilis congénita.",
+     "preguntas": [
+      "2016-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis es una infección de transmisión sexual por Treponema pallidum, puede afectar al sistema nervioso central y no se trata con colistina, sino con penicilina.",
+     "preguntas": [
+      "2024-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células clave (clue cells) son células de descamación vaginal cubiertas de bacterias.",
+     "preguntas": [
+      "2012-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presencia abundante de células clave en una muestra genital indica vaginosis bacteriana.",
+     "preguntas": [
+      "2013-024",
+      "2012-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mycoplasma y Ureaplasma",
+     "puntos": [
+      "Mycoplasma pneumoniae causa neumonía atípica en niños mayores y jóvenes, y puede inducir crioaglutininas.",
+      "No se ven con el Gram y resisten todos los antibióticos de pared.",
+      "Se tratan con macrólidos, tetraciclinas o fluoroquinolonas.",
+      "Mycoplasma genitalium causa uretritis y tiene una resistencia creciente a los macrólidos."
+     ]
+    },
+    {
+     "titulo": "Chlamydia",
+     "puntos": [
+      "El cuerpo elemental es la forma extracelular infectante; el cuerpo reticulado, la intracelular que se multiplica.",
+      "C. trachomatis A-C causa tracoma; D-K, infección genital y conjuntivitis neonatal; L1-L3, linfogranuloma venéreo.",
+      "C. psittaci procede de las aves y C. pneumoniae se transmite entre personas.",
+      "El diagnóstico se hace con pruebas de amplificación de ácidos nucleicos y se trata con doxiciclina o azitromicina."
+     ]
+    },
+    {
+     "titulo": "Sífilis",
+     "puntos": [
+      "Primaria: chancro indoloro. Secundaria: exantema que afecta a palmas y plantas. Terciaria: gomas, aortitis y neurosífilis.",
+      "Pruebas no treponémicas (RPR, VDRL): usan cardiolipina, sirven para seguir el tratamiento y pueden dar falsos positivos.",
+      "Pruebas treponémicas (TPHA, FTA-ABS, inmunoensayos): son específicas y suelen quedar positivas de por vida.",
+      "En la neurosífilis, el VDRL en el líquido cefalorraquídeo es muy específico, aunque poco sensible.",
+      "El tratamiento de elección es la penicilina G benzatina."
+     ]
+    },
+    {
+     "titulo": "Vaginosis bacteriana",
+     "puntos": [
+      "Disminuyen los lactobacilos y aumentan Gardnerella vaginalis y anaerobios.",
+      "Criterios de Amsel: flujo homogéneo, pH mayor de 4,5, olor a aminas con KOH y células clave; se exigen tres de cuatro.",
+      "El Gram puntuado (Nugent) es la referencia de laboratorio.",
+      "Se trata con metronidazol o clindamicina.",
+      "Trampa FIR: no es una vaginitis, porque apenas hay leucocitos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué le falta a Mycoplasma?",
+     "r": "La pared celular."
+    },
+    {
+     "p": "¿Qué debe llevar el medio para micoplasmas?",
+     "r": "Esteroles."
+    },
+    {
+     "p": "¿Qué bacteria causa el linfogranuloma venéreo?",
+     "r": "Chlamydia trachomatis."
+    },
+    {
+     "p": "¿Qué tipo de bacteria causa la psitacosis?",
+     "r": "Una clamidia."
+    },
+    {
+     "p": "¿Cómo se diagnostica la sífilis?",
+     "r": "Por detección de anticuerpos."
+    },
+    {
+     "p": "¿Qué indican las células clave?",
+     "r": "Vaginosis bacteriana."
+    },
+    {
+     "p": "¿Cómo se mueven las espiroquetas?",
+     "r": "Con endoflagelos."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-19",
+   "nombre": "Virus respiratorios y exantemáticos",
+   "resumen": "Coronavirus, gripe, virus respiratorio sincitial, parotiditis, sarampión, rubéola y parvovirus. El SARS-CoV-2 y la panencefalitis esclerosante subaguda se repiten.",
+   "hechos": [
+    {
+     "texto": "El SARS-CoV-2 es un virus con ARN y envuelto.",
+     "preguntas": [
+      "2021-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SARS-CoV-2 reconoce el receptor humano ACE2, la enzima convertidora de angiotensina 2.",
+     "preguntas": [
+      "2023-021",
+      "2024-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome respiratorio agudo grave (SARS) está causado por un coronavirus.",
+     "preguntas": [
+      "2010-013"
+     ],
+     "nota": "Coronavirus se citaba como género; hoy el SARS-CoV se clasifica en el género Betacoronavirus."
+    },
+    {
+     "texto": "El SARS se transmite por secreciones respiratorias.",
+     "preguntas": [
+      "2013-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los coronavirus del resfriado infectan las vías altas porque proliferan mejor a 33-35 ºC.",
+     "preguntas": [
+      "2013-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de la gripe tiene genoma de ARN segmentado, no de ADN de doble cadena.",
+     "preguntas": [
+      "2010-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de la gripe varía por mutaciones menores en cualquier tipo y por recombinaciones mayores, vistas solo en el tipo A.",
+     "preguntas": [
+      "2010-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus respiratorio sincitial es el principal causante de la bronquiolitis.",
+     "preguntas": [
+      "2019-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de la parotiditis es un paramixovirus de ARN monocatenario con nucleocápside helicoidal, no icosaédrica, y solo infecta al ser humano.",
+     "preguntas": [
+      "2023-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La panencefalitis esclerosante subaguda es una complicación tardía del sarampión.",
+     "preguntas": [
+      "2016-018",
+      "2019-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El parvovirus B19 causa el eritema infeccioso o quinta enfermedad.",
+     "preguntas": [
+      "2013-013",
+      "2025-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La embarazada no inmune a la rubéola debe evitar el contacto con posibles enfermos, porque no puede recibir la vacuna atenuada.",
+     "preguntas": [
+      "2013-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rubéola, citomegalovirus, Listeria y Treponema pallidum atraviesan la placenta; el virus de la hepatitis A no se transmite así.",
+     "preguntas": [
+      "2010-022"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coronavirus",
+     "puntos": [
+      "Tienen ARN monocatenario de sentido positivo, nucleocápside helicoidal y envoltura con la proteína S.",
+      "SARS-CoV y SARS-CoV-2 usan ACE2; el MERS-CoV usa la dipeptidil peptidasa 4.",
+      "Nirmatrelvir inhibe la proteasa principal del SARS-CoV-2 y remdesivir, su ARN polimerasa.",
+      "Trampa FIR: el SARS-CoV-2 no es bicatenario ni un ortomixovirus."
+     ]
+    },
+    {
+     "titulo": "Gripe",
+     "puntos": [
+      "Es un ortomixovirus de ARN de sentido negativo, con 8 segmentos en los tipos A y B.",
+      "La hemaglutinina une el ácido siálico y la neuraminidasa libera los viriones.",
+      "Deriva antigénica: cambios pequeños, epidemias anuales. Salto antigénico: reordenamiento de segmentos en el tipo A, riesgo de pandemia.",
+      "Los tipos A, B y C se definen por antígenos internos (nucleoproteína y proteína de matriz)."
+     ]
+    },
+    {
+     "titulo": "Paramixovirus y virus relacionados",
+     "puntos": [
+      "Sarampión: manchas de Koplik y exantema que empieza en la cara y desciende.",
+      "Parotiditis: puede complicarse con meningitis, orquitis y pancreatitis.",
+      "El virus respiratorio sincitial, hoy en la familia Pneumoviridae, afecta sobre todo a lactantes y ancianos.",
+      "La panencefalitis esclerosante aparece años después del sarampión, y la vacuna la previene."
+     ]
+    },
+    {
+     "titulo": "Parvovirus B19 y rubéola",
+     "puntos": [
+      "El parvovirus B19 tiene ADN monocatenario sin envoltura e infecta precursores eritroides.",
+      "Produce exantema en «mejillas abofeteadas», crisis aplásica en anemias hemolíticas e hidropesía fetal.",
+      "La rubéola congénita causa cataratas, sordera y cardiopatía, sobre todo si la infección es en el primer trimestre.",
+      "La mujer no inmune se vacuna después del parto."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La UE autorizó en agosto de 2024 mResvia, vacuna de ARN mensajero frente a la enfermedad de vías bajas por virus respiratorio sincitial en adultos.",
+     "fuente": "EMA 2024 · mResvia",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mresvia",
+     "anio": 2024
+    },
+    {
+     "texto": "Abrysvo, autorizada en la UE en agosto de 2023, se administra a embarazadas para proteger al lactante frente al virus respiratorio sincitial desde el nacimiento hasta los 6 meses.",
+     "fuente": "EMA 2023 · First RSV vaccine to protect infants up to 6 months of age and older adults",
+     "url": "https://www.ema.europa.eu/en/news/first-rsv-vaccine-protect-infants-6-months-age-and-older-adults",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué genoma tiene el SARS-CoV-2?",
+     "r": "ARN, en un virus envuelto."
+    },
+    {
+     "p": "¿Qué receptor usa el SARS-CoV-2?",
+     "r": "ACE2."
+    },
+    {
+     "p": "¿Qué virus causa la panencefalitis esclerosante subaguda?",
+     "r": "El del sarampión."
+    },
+    {
+     "p": "¿Qué virus causa la quinta enfermedad?",
+     "r": "El parvovirus B19."
+    },
+    {
+     "p": "¿Qué virus causa más bronquiolitis?",
+     "r": "El respiratorio sincitial."
+    },
+    {
+     "p": "¿Qué simetría tiene el virus de la parotiditis?",
+     "r": "Helicoidal."
+    },
+    {
+     "p": "¿Puede vacunarse de rubéola una embarazada?",
+     "r": "No, es una vacuna atenuada."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-20",
+   "nombre": "Hepatitis, herpes, VIH, rabia y otros virus",
+   "resumen": "Virus de transmisión y órganos diversos. Se preguntan los marcadores de hepatitis, la familia de los herpes, la profilaxis de la rabia y la fiebre de Crimea-Congo.",
+   "hechos": [
+    {
+     "texto": "El virus de la hepatitis A se transmite por vía fecal-oral.",
+     "preguntas": [
+      "2010-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de la hepatitis B usa en su ciclo una polimerasa con actividad transcriptasa inversa.",
+     "preguntas": [
+      "2014-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El único marcador que aparece en el vacunado frente a la hepatitis B es el anti-HBs.",
+     "preguntas": [
+      "2016-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia del tratamiento de la hepatitis C se comprueba con la carga viral.",
+     "preguntas": [
+      "2017-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de Epstein-Barr se relaciona con el linfoma de Burkitt y el carcinoma nasofaríngeo.",
+     "preguntas": [
+      "2015-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Epstein-Barr, citomegalovirus y varicela-zóster son herpesvirus; los enterovirus no lo son.",
+     "preguntas": [
+      "2025-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El material genético del VIH es ARN de cadena simple.",
+     "preguntas": [
+      "2015-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los serotipos 40 y 41 de adenovirus causan diarrea en lactantes.",
+     "preguntas": [
+      "2011-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El poliomavirus JC causa la leucoencefalopatía multifocal progresiva.",
+     "preguntas": [
+      "2017-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la mordedura, el virus de la rabia se replica primero en las células musculares.",
+     "preguntas": [
+      "2009-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una mordedura de riesgo en una persona no vacunada de rabia, se administran la vacuna y la inmunoglobulina antirrábica.",
+     "preguntas": [
+      "2014-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus de Crimea-Congo causa una fiebre hemorrágica.",
+     "preguntas": [
+      "2019-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las garrapatas son el vector de la enfermedad de Crimea-Congo.",
+     "preguntas": [
+      "2026-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hepatitis víricas",
+     "puntos": [
+      "A y E: transmisión fecal-oral, virus sin envoltura en heces y evolución casi siempre aguda.",
+      "B, C y D: vía parenteral, sexual o perinatal; pueden cronificarse. La D necesita al virus B.",
+      "La B es el único de los cinco virus con genoma de ADN, parcialmente bicatenario.",
+      "La C se cura en más del 95 % de los casos con antivirales de acción directa; no hay vacuna."
+     ]
+    },
+    {
+     "titulo": "Marcadores de hepatitis B",
+     "puntos": [
+      "HBsAg: infección actual; si persiste más de 6 meses, crónica.",
+      "Anti-HBs: inmunidad. Aislado, por vacuna; con anti-HBc, por infección pasada.",
+      "Anti-HBc IgM: infección aguda. HBeAg: replicación alta.",
+      "Trampa FIR: el vacunado nunca tiene anti-HBc, porque la vacuna solo contiene HBsAg."
+     ]
+    },
+    {
+     "titulo": "Herpesvirus y VIH",
+     "puntos": [
+      "Los herpesvirus tienen ADN bicatenario, cápside icosaédrica y envoltura, y quedan latentes.",
+      "Simple y varicela-zóster quedan latentes en neuronas; Epstein-Barr, en linfocitos B; citomegalovirus, en células mieloides.",
+      "El VIH es un retrovirus con dos copias de ARN monocatenario; infecta células CD4 con los correceptores CCR5 o CXCR4.",
+      "Los rotavirus, a diferencia del VIH, tienen ARN bicatenario segmentado."
+     ]
+    },
+    {
+     "titulo": "Rabia",
+     "puntos": [
+      "Es un rabdovirus de ARN en forma de bala; llega al sistema nervioso central por transporte axonal retrógrado.",
+      "Los cuerpos de Negri son inclusiones citoplasmáticas de las neuronas infectadas.",
+      "La profilaxis incluye lavar la herida a fondo, la vacuna y, si no hay vacunación previa, inmunoglobulina infiltrada en la herida.",
+      "Una vez aparecen los síntomas, es casi siempre mortal."
+     ]
+    },
+    {
+     "titulo": "Crimea-Congo y otros",
+     "puntos": [
+      "El virus de Crimea-Congo es un ARN virus transmitido por garrapatas Hyalomma, con casos autóctonos en España.",
+      "También se contagia por sangre o fluidos de animales o pacientes infectados.",
+      "El virus JC se reactiva en la inmunodepresión, como en el sida o con natalizumab.",
+      "Los adenovirus tienen ADN bicatenario sin envoltura; otros serotipos causan conjuntivitis y cistitis hemorrágica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA recomendó en julio de 2025 autorizar Yeytuo (lenacapavir), inyección subcutánea cada 6 meses, como profilaxis previa a la exposición al VIH en adultos y adolescentes de al menos 35 kg.",
+     "fuente": "EMA 2025 · New injection for easier prevention of HIV infection",
+     "url": "https://www.ema.europa.eu/en/news/new-injection-easier-prevention-hiv-infection-eu-worldwide",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se transmite la hepatitis A?",
+     "r": "Por vía fecal-oral."
+    },
+    {
+     "p": "¿Qué marcador tiene el vacunado de hepatitis B?",
+     "r": "Solo anti-HBs."
+    },
+    {
+     "p": "¿Cómo se comprueba la curación de la hepatitis C?",
+     "r": "Con la carga viral."
+    },
+    {
+     "p": "¿Dónde se replica primero el virus de la rabia?",
+     "r": "En las células musculares."
+    },
+    {
+     "p": "¿Qué se administra tras una mordedura de riesgo a un no vacunado?",
+     "r": "Vacuna e inmunoglobulina antirrábicas."
+    },
+    {
+     "p": "¿Qué transmite el virus de Crimea-Congo?",
+     "r": "Las garrapatas."
+    },
+    {
+     "p": "¿Qué virus causa la leucoencefalopatía multifocal progresiva?",
+     "r": "El poliomavirus JC."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-21",
+   "nombre": "Levaduras, Pneumocystis y diagnóstico micológico",
+   "resumen": "Candida, Cryptococcus, Malassezia y Pneumocystis, con las técnicas para detectarlos. El beta-D-glucano y las resistencias de Candida son las preguntas recientes.",
+   "hechos": [
+    {
+     "texto": "Candida krusei es resistente de forma intrínseca al fluconazol.",
+     "preguntas": [
+      "2017-018"
+     ],
+     "nota": "Su nombre actual es Pichia kudriavzevii."
+    },
+    {
+     "texto": "Candida auris presenta con frecuencia resistencia a equinocandinas, azoles y polienos.",
+     "preguntas": [
+      "2020-014"
+     ],
+     "nota": "Se ha propuesto llamarla Candidozyma auris. La resistencia al fluconazol es muy frecuente; la que afecta a los tres grupos es menos habitual."
+    },
+    {
+     "texto": "Una levadura capsulada en el líquido cefalorraquídeo teñido con tinta china indica Cryptococcus neoformans.",
+     "preguntas": [
+      "2011-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,3-beta-D-glucano en suero es útil en la candidiasis invasiva, la aspergilosis invasiva y la neumonía por Pneumocystis.",
+     "preguntas": [
+      "2019-027",
+      "2021-015",
+      "2024-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,3-beta-D-glucano no sirve para diagnosticar la criptococosis ni la mucormicosis.",
+     "preguntas": [
+      "2021-015",
+      "2024-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Malassezia furfur necesita lípidos: crece en medios habituales cubiertos con aceite de oliva.",
+     "preguntas": [
+      "2025-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pneumocystis jirovecii se diagnostica en lavado broncoalveolar mediante inmunofluorescencia directa.",
+     "preguntas": [
+      "2018-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El blanco de calcoflúor permite ver las hifas de los hongos filamentosos.",
+     "preguntas": [
+      "2015-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El auxonograma es una prueba de asimilación de azúcares para identificar microorganismos, sobre todo levaduras.",
+     "preguntas": [
+      "2009-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Candida",
+     "puntos": [
+      "Candida albicans forma tubo germinal en suero a 37 ºC y clamidosporas.",
+      "C. krusei resiste el fluconazol y C. glabrata tiene sensibilidad disminuida.",
+      "C. auris causa brotes hospitalarios, persiste en superficies y puede confundirse con otras especies si no se usa MALDI-TOF o secuenciación.",
+      "La candidemia se trata de inicio con una equinocandina y exige retirar el catéter cuando sea posible."
+     ]
+    },
+    {
+     "titulo": "Cryptococcus neoformans",
+     "puntos": [
+      "Procede de excrementos de paloma y se inhala; causa meningitis en el sida avanzado.",
+      "El antígeno capsular en suero y líquido cefalorraquídeo es más sensible que la tinta china.",
+      "Se trata con anfotericina B liposomal y flucitosina, y después con fluconazol.",
+      "Trampa FIR: es resistente de forma natural a las equinocandinas."
+     ]
+    },
+    {
+     "titulo": "Marcadores y tinciones",
+     "puntos": [
+      "El 1,3-beta-D-glucano es un componente de la pared de muchos hongos, por lo que no distingue la especie.",
+      "El galactomanano es propio sobre todo de Aspergillus.",
+      "El calcoflúor se une a la quitina y la celulosa, y se ve con luz ultravioleta.",
+      "La plata metenamina tiñe la pared fúngica y los quistes de Pneumocystis."
+     ]
+    },
+    {
+     "titulo": "Pneumocystis jirovecii",
+     "puntos": [
+      "Es un hongo sin ergosterol en la membrana, de ahí que no respondan ni anfotericina B ni azoles.",
+      "Causa neumonía en personas con VIH y menos de 200 linfocitos CD4 por µl, y en otros inmunodeprimidos.",
+      "Se trata y se previene con trimetoprim-sulfametoxazol.",
+      "No se cultiva en los medios habituales."
+     ]
+    },
+    {
+     "titulo": "Malassezia",
+     "puntos": [
+      "Es una levadura lipófila de la piel, causa de pitiriasis versicolor y relacionada con la dermatitis seborreica.",
+      "Puede causar fungemia en pacientes con nutrición parenteral rica en lípidos.",
+      "En el examen con KOH se ven levaduras e hifas cortas, la imagen de «espaguetis con albóndigas»."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La UE autorizó en diciembre de 2023 la rezafungina (Rezzayo), equinocandina intravenosa de administración semanal, para la candidiasis invasiva en adultos.",
+     "fuente": "EMA 2023 · Rezzayo",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezzayo",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué Candida resiste de forma intrínseca al fluconazol?",
+     "r": "Candida krusei."
+    },
+    {
+     "p": "¿Qué Candida resiste a menudo varias familias de antifúngicos?",
+     "r": "Candida auris."
+    },
+    {
+     "p": "¿Qué se busca con tinta china en el LCR?",
+     "r": "Cryptococcus neoformans capsulado."
+    },
+    {
+     "p": "¿En qué micosis no sube el beta-D-glucano?",
+     "r": "En mucormicosis y criptococosis."
+    },
+    {
+     "p": "¿Qué necesita Malassezia furfur para crecer?",
+     "r": "Lípidos, como aceite de oliva."
+    },
+    {
+     "p": "¿Qué muestra y técnica diagnostican Pneumocystis?",
+     "r": "Lavado broncoalveolar e inmunofluorescencia directa."
+    },
+    {
+     "p": "¿Qué es un auxonograma?",
+     "r": "Una prueba de asimilación de azúcares para levaduras."
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-22",
+   "nombre": "Hongos filamentosos, dermatofitos y dimórficos",
+   "resumen": "Mohos patógenos y micosis de piel, uñas y órganos. Se repiten la resistencia de Aspergillus terreus a la anfotericina B y la afinidad de los dermatofitos por la queratina.",
+   "hechos": [
+    {
+     "texto": "La tiña es una infección producida por hongos.",
+     "preguntas": [
+      "2010-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dermatofitos necesitan un tejido rico en queratina para infectar.",
+     "preguntas": [
+      "2024-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La onicomicosis es la infección de las uñas por hongos dermatofitos.",
+     "preguntas": [
+      "2015-015"
+     ],
+     "nota": "Los dermatofitos son la causa principal, pero también pueden causarla levaduras y otros mohos."
+    },
+    {
+     "texto": "Microsporum canis, Trichophyton rubrum y Epidermophyton floccosum son dermatofitos; Trichosporon asahii, no.",
+     "preguntas": [
+      "2021-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aspergillus terreus tiene resistencia primaria a la anfotericina B.",
+     "preguntas": [
+      "2018-019",
+      "2020-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aislamiento de Aspergillus fumigatus en un esputo se valora según los factores de riesgo del paciente.",
+     "preguntas": [
+      "2018-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El voriconazol es fungicida frente a Aspergillus.",
+     "preguntas": [
+      "2024-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los Mucorales causan infección sinusal, rino-órbito-cerebral, broncopulmonar, cutánea o diseminada.",
+     "preguntas": [
+      "2022-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las micosis sistémicas endémicas están causadas por hongos dimórficos.",
+     "preguntas": [
+      "2023-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fusarium causa onicomicosis, queratitis y fungemia; la diarrea crónica no es una manifestación propia.",
+     "preguntas": [
+      "2025-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dermatofitos",
+     "puntos": [
+      "Los géneros clásicos son Trichophyton, Microsporum y Epidermophyton.",
+      "Las tiñas se nombran por la zona: cabeza, cuerpo, ingle, pies o uñas.",
+      "El diagnóstico se hace con examen directo con KOH y cultivo en agar Sabouraud con cloranfenicol y cicloheximida.",
+      "Las formas extensas, de cuero cabelludo o de uñas suelen necesitar tratamiento oral, como terbinafina."
+     ]
+    },
+    {
+     "titulo": "Aspergillus",
+     "puntos": [
+      "Tiene hifas hialinas, tabicadas y ramificadas en ángulo agudo, de unos 45º.",
+      "Formas clínicas: aspergilosis broncopulmonar alérgica, aspergiloma, formas crónicas y aspergilosis invasiva del neutropénico.",
+      "El galactomanano en suero o lavado broncoalveolar apoya el diagnóstico de la forma invasiva.",
+      "La aspergilosis invasiva se trata con voriconazol o isavuconazol."
+     ]
+    },
+    {
+     "titulo": "Mucorales",
+     "puntos": [
+      "Rhizopus, Mucor y Lichtheimia tienen hifas anchas, casi sin tabiques y ramificadas en ángulo recto.",
+      "Predisponen la cetoacidosis diabética, la neutropenia y la sobrecarga de hierro tratada con deferoxamina.",
+      "Se tratan con cirugía urgente y anfotericina B liposomal.",
+      "Trampa FIR: el voriconazol no es activo y el beta-D-glucano no sirve para detectarlos."
+     ]
+    },
+    {
+     "titulo": "Hongos dimórficos",
+     "puntos": [
+      "Crecen como moho en el ambiente, a unos 25 ºC, y como levadura o esférula en el tejido, a 37 ºC.",
+      "Histoplasma, Blastomyces, Coccidioides, Paracoccidioides y Talaromyces marneffei causan las micosis endémicas.",
+      "Se adquieren por inhalación en zonas geográficas concretas y pueden afectar a personas sanas.",
+      "Sporothrix también es dimórfico, pero causa sobre todo una micosis subcutánea."
+     ]
+    },
+    {
+     "titulo": "Fusarium",
+     "puntos": [
+      "Es un moho hialino que puede crecer en hemocultivos, a diferencia de Aspergillus.",
+      "La queratitis se asocia a traumatismos con vegetales y a lentes de contacto.",
+      "En neutropénicos da fungemia y lesiones cutáneas necróticas, con mal pronóstico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tejido necesitan los dermatofitos?",
+     "r": "El rico en queratina."
+    },
+    {
+     "p": "¿Qué Aspergillus resiste la anfotericina B?",
+     "r": "Aspergillus terreus."
+    },
+    {
+     "p": "¿Es dermatofito Trichosporon asahii?",
+     "r": "No, es una levadura."
+    },
+    {
+     "p": "¿Qué hongos causan las micosis endémicas?",
+     "r": "Los dimórficos."
+    },
+    {
+     "p": "¿Cómo actúa el voriconazol sobre Aspergillus?",
+     "r": "Como fungicida."
+    },
+    {
+     "p": "¿Qué formas causan los Mucorales?",
+     "r": "Rino-órbito-cerebral, pulmonar, cutánea y diseminada."
+    },
+    {
+     "p": "¿Qué hacer con A. fumigatus en un esputo?",
+     "r": "Valorarlo según los factores de riesgo."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-013": "microbiologia-20",
+  "2009-014": "microbiologia-05",
+  "2009-015": "microbiologia-21",
+  "2009-016": "microbiologia-05",
+  "2009-017": "microbiologia-13",
+  "2009-018": "microbiologia-09",
+  "2009-019": "microbiologia-06",
+  "2009-021": "microbiologia-16",
+  "2009-022": "microbiologia-02",
+  "2009-023": "microbiologia-14",
+  "2009-024": "microbiologia-06",
+  "2009-026": "microbiologia-04",
+  "2009-027": "microbiologia-02",
+  "2009-028": "microbiologia-02",
+  "2009-256": "microbiologia-03",
+  "2010-013": "microbiologia-19",
+  "2010-014": "microbiologia-14",
+  "2010-015": "microbiologia-06",
+  "2010-016": "microbiologia-06",
+  "2010-017": "microbiologia-12",
+  "2010-018": "microbiologia-13",
+  "2010-019": "microbiologia-19",
+  "2010-020": "microbiologia-22",
+  "2010-021": "microbiologia-01",
+  "2010-022": "microbiologia-19",
+  "2010-023": "microbiologia-08",
+  "2010-024": "microbiologia-18",
+  "2010-025": "microbiologia-04",
+  "2010-026": "microbiologia-09",
+  "2010-027": "microbiologia-09",
+  "2010-028": "microbiologia-20",
+  "2010-158": "microbiologia-04",
+  "2011-014": "microbiologia-05",
+  "2011-015": "microbiologia-21",
+  "2011-016": "microbiologia-03",
+  "2011-017": "microbiologia-13",
+  "2011-018": "microbiologia-09",
+  "2011-019": "microbiologia-08",
+  "2011-020": "microbiologia-05",
+  "2011-023": "microbiologia-10",
+  "2011-024": "microbiologia-20",
+  "2011-026": "microbiologia-18",
+  "2011-027": "microbiologia-02",
+  "2011-028": "microbiologia-12",
+  "2011-029": "microbiologia-06",
+  "2011-030": "microbiologia-11",
+  "2011-047": "microbiologia-03",
+  "2012-012": "microbiologia-07",
+  "2012-013": "microbiologia-05",
+  "2012-015": "microbiologia-18",
+  "2012-016": "microbiologia-11",
+  "2012-017": "microbiologia-17",
+  "2012-018": "microbiologia-05",
+  "2012-019": "microbiologia-08",
+  "2012-020": "microbiologia-16",
+  "2012-021": "microbiologia-13",
+  "2012-022": "microbiologia-18",
+  "2012-023": "microbiologia-12",
+  "2012-024": "microbiologia-12",
+  "2012-025": "microbiologia-18",
+  "2012-026": "microbiologia-04",
+  "2012-252": "microbiologia-09",
+  "2013-012": "microbiologia-02",
+  "2013-013": "microbiologia-19",
+  "2013-014": "microbiologia-19",
+  "2013-015": "microbiologia-06",
+  "2013-016": "microbiologia-02",
+  "2013-017": "microbiologia-17",
+  "2013-018": "microbiologia-09",
+  "2013-019": "microbiologia-07",
+  "2013-020": "microbiologia-19",
+  "2013-021": "microbiologia-01",
+  "2013-022": "microbiologia-15",
+  "2013-023": "microbiologia-01",
+  "2013-024": "microbiologia-18",
+  "2013-146": "microbiologia-04",
+  "2013-227": "microbiologia-19",
+  "2013-235": "microbiologia-12",
+  "2014-013": "microbiologia-02",
+  "2014-014": "microbiologia-01",
+  "2014-016": "microbiologia-04",
+  "2014-017": "microbiologia-20",
+  "2014-018": "microbiologia-08",
+  "2014-019": "microbiologia-01",
+  "2014-020": "microbiologia-20",
+  "2014-021": "microbiologia-09",
+  "2014-022": "microbiologia-12",
+  "2014-023": "microbiologia-02",
+  "2014-024": "microbiologia-12",
+  "2014-025": "microbiologia-02",
+  "2014-227": "microbiologia-08",
+  "2015-013": "microbiologia-10",
+  "2015-015": "microbiologia-22",
+  "2015-016": "microbiologia-14",
+  "2015-017": "microbiologia-20",
+  "2015-018": "microbiologia-01",
+  "2015-019": "microbiologia-06",
+  "2015-020": "microbiologia-03",
+  "2015-021": "microbiologia-05",
+  "2015-022": "microbiologia-01",
+  "2015-023": "microbiologia-21",
+  "2015-024": "microbiologia-09",
+  "2015-025": "microbiologia-20",
+  "2015-234": "microbiologia-01",
+  "2016-015": "microbiologia-20",
+  "2016-018": "microbiologia-19",
+  "2016-019": "microbiologia-18",
+  "2016-020": "microbiologia-02",
+  "2016-022": "microbiologia-03",
+  "2016-023": "microbiologia-03",
+  "2016-024": "microbiologia-18",
+  "2016-025": "microbiologia-02",
+  "2016-026": "microbiologia-11",
+  "2016-227": "microbiologia-05",
+  "2017-015": "microbiologia-17",
+  "2017-016": "microbiologia-20",
+  "2017-017": "microbiologia-20",
+  "2017-018": "microbiologia-21",
+  "2017-021": "microbiologia-17",
+  "2017-022": "microbiologia-02",
+  "2017-023": "microbiologia-11",
+  "2017-024": "microbiologia-09",
+  "2017-025": "microbiologia-01",
+  "2017-026": "microbiologia-16",
+  "2017-227": "microbiologia-15",
+  "2018-015": "microbiologia-15",
+  "2018-016": "microbiologia-13",
+  "2018-017": "microbiologia-12",
+  "2018-018": "microbiologia-22",
+  "2018-019": "microbiologia-22",
+  "2018-021": "microbiologia-06",
+  "2018-024": "microbiologia-13",
+  "2018-025": "microbiologia-04",
+  "2018-026": "microbiologia-09",
+  "2018-027": "microbiologia-16",
+  "2018-029": "microbiologia-09",
+  "2018-031": "microbiologia-21",
+  "2019-020": "microbiologia-19",
+  "2019-024": "microbiologia-17",
+  "2019-025": "microbiologia-12",
+  "2019-026": "microbiologia-19",
+  "2019-027": "microbiologia-21",
+  "2019-029": "microbiologia-11",
+  "2019-030": "microbiologia-20",
+  "2019-031": "microbiologia-06",
+  "2019-148": "microbiologia-01",
+  "2020-014": "microbiologia-21",
+  "2020-015": "microbiologia-22",
+  "2020-017": "microbiologia-11",
+  "2020-018": "microbiologia-12",
+  "2020-019": "microbiologia-17",
+  "2020-021": "microbiologia-08",
+  "2020-022": "microbiologia-15",
+  "2020-023": "microbiologia-09",
+  "2020-026": "microbiologia-05",
+  "2020-027": "microbiologia-06",
+  "2020-028": "microbiologia-06",
+  "2020-178": "microbiologia-14",
+  "2021-014": "microbiologia-22",
+  "2021-015": "microbiologia-21",
+  "2021-016": "microbiologia-11",
+  "2021-017": "microbiologia-04",
+  "2021-018": "microbiologia-07",
+  "2021-019": "microbiologia-15",
+  "2021-020": "microbiologia-10",
+  "2021-021": "microbiologia-06",
+  "2021-022": "microbiologia-17",
+  "2021-023": "microbiologia-08",
+  "2021-024": "microbiologia-17",
+  "2021-025": "microbiologia-12",
+  "2021-026": "microbiologia-19",
+  "2021-027": "microbiologia-04",
+  "2021-178": "microbiologia-16",
+  "2022-018": "microbiologia-22",
+  "2022-019": "microbiologia-04",
+  "2022-020": "microbiologia-05",
+  "2022-021": "microbiologia-05",
+  "2022-022": "microbiologia-16",
+  "2022-023": "microbiologia-15",
+  "2022-024": "microbiologia-11",
+  "2022-025": "microbiologia-07",
+  "2022-027": "microbiologia-16",
+  "2022-028": "microbiologia-16",
+  "2022-029": "microbiologia-16",
+  "2022-030": "microbiologia-16",
+  "2022-033": "microbiologia-11",
+  "2022-034": "microbiologia-11",
+  "2022-042": "microbiologia-03",
+  "2022-202": "microbiologia-08",
+  "2023-019": "microbiologia-12",
+  "2023-020": "microbiologia-19",
+  "2023-021": "microbiologia-19",
+  "2023-022": "microbiologia-16",
+  "2023-023": "microbiologia-16",
+  "2023-024": "microbiologia-13",
+  "2023-025": "microbiologia-08",
+  "2023-026": "microbiologia-17",
+  "2023-027": "microbiologia-22",
+  "2023-028": "microbiologia-07",
+  "2023-029": "microbiologia-14",
+  "2023-030": "microbiologia-12",
+  "2023-034": "microbiologia-10",
+  "2023-036": "microbiologia-16",
+  "2023-037": "microbiologia-12",
+  "2023-042": "microbiologia-03",
+  "2023-087": "microbiologia-03",
+  "2023-202": "microbiologia-16",
+  "2024-020": "microbiologia-22",
+  "2024-021": "microbiologia-21",
+  "2024-022": "microbiologia-13",
+  "2024-023": "microbiologia-18",
+  "2024-024": "microbiologia-18",
+  "2024-025": "microbiologia-07",
+  "2024-026": "microbiologia-09",
+  "2024-027": "microbiologia-19",
+  "2024-028": "microbiologia-12",
+  "2024-029": "microbiologia-16",
+  "2024-030": "microbiologia-15",
+  "2024-031": "microbiologia-09",
+  "2024-032": "microbiologia-08",
+  "2024-033": "microbiologia-04",
+  "2024-034": "microbiologia-11",
+  "2024-035": "microbiologia-08",
+  "2024-036": "microbiologia-16",
+  "2024-037": "microbiologia-07",
+  "2024-210": "microbiologia-22",
+  "2025-019": "microbiologia-22",
+  "2025-020": "microbiologia-21",
+  "2025-021": "microbiologia-08",
+  "2025-023": "microbiologia-14",
+  "2025-024": "microbiologia-06",
+  "2025-026": "microbiologia-04",
+  "2025-027": "microbiologia-17",
+  "2025-028": "microbiologia-05",
+  "2025-029": "microbiologia-18",
+  "2025-030": "microbiologia-09",
+  "2025-031": "microbiologia-07",
+  "2025-032": "microbiologia-14",
+  "2025-033": "microbiologia-06",
+  "2025-034": "microbiologia-17",
+  "2025-035": "microbiologia-10",
+  "2025-036": "microbiologia-10",
+  "2025-037": "microbiologia-04",
+  "2025-207": "microbiologia-19",
+  "2025-208": "microbiologia-20",
+  "2026-019": "microbiologia-20",
+  "2026-021": "microbiologia-10",
+  "2026-022": "microbiologia-08",
+  "2026-023": "microbiologia-07",
+  "2026-025": "microbiologia-18",
+  "2026-027": "microbiologia-09",
+  "2026-028": "microbiologia-09",
+  "2026-029": "microbiologia-06",
+  "2026-030": "microbiologia-05",
+  "2026-031": "microbiologia-14",
+  "2026-032": "microbiologia-18",
+  "2026-033": "microbiologia-13",
+  "2026-034": "microbiologia-12",
+  "2026-035": "microbiologia-16"
+ }
+}

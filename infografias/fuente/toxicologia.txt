@@ -1,0 +1,114 @@
+@toxicologia-01|Concepto o ensayo|Base|Medida|Uso o resultado
+a1=Riesgo; a2=NOAEL; a3=TLV; a4=Test de Ames; a5=Ensayo 3T3 NRU; a6=Identificación del peligro; a7=Análisis del pelo; a8=Carcinógeno epigenético
+b1=Exposición al tóxico; b2=Curva dosis-respuesta; b3=Salmonella; b4=Análisis estructura-actividad; b5=Datos epidemiológicos; b6=Rojo neutro
+c1=Efecto no medible; c2=Reversión del crecimiento; c3=Sin reacción directa con el DNA
+d1=IDA; d2=Aire laboral; d3=Mutagénesis; d4=Fototoxicidad dérmica; d5=Exposición pasada; d6=Aditivos alimentarios
+a1>b1 depende de la 2,15; a2>b2 se sitúa en la 3; a2>c1 indica un 3; a2>d1 sirve para calcular la 4; d1>d6 es un índice de los 5; a3>d2 limita tóxicos en el 6,24; a4>b3 utiliza 9; b3>c2 revela mutágenos por 9; a4>d3 detecta 8; a5>b6 mide la captación de 10; a5>d4 evalúa la 10; a6>b4 utiliza 12; a6>b5 utiliza 12; a7>d5 revela la 13; a8>c3 suele actuar 11
+T Valores de referencia|Qué significa
+r NOAEL|Mayor dosis sin efecto adverso observado|3,18
+r LOAEL|Menor dosis con efecto adverso|18
+r DL50|Mata a la mitad de los animales|19
+r IDA|Ingesta diaria para toda la vida|4,21
+r TLV|Límite en el aire laboral|6,24
+@toxicologia-02|Sustancia|Reacción|Metabolito|Efecto
+a1=Aflatoxina B1; a2=Benzo(a)pireno; a3=Paratión; a4=Ciclofosfamida; a5=Glutatión; a6=Tóxico liposoluble; a7=Peróxido de hidrógeno
+b1=Oxidación; b2=Desulfuración; b3=Glutatión transferasa; b4=Difusión pasiva; b5=Reacción de Fenton
+c1=Epóxido; c2=Paraoxón; c3=Acroleína; c4=Mercapturato; c5=Radical hidroxilo
+d1=Unión a la guanina; d2=Acción cancerígena; d3=Inhibe la acetilcolinesterasa; d4=Cistitis hemorrágica; d5=Protección con acetilcisteína
+a1>b1 sufre 5,14; a2>b1 sufre 7,14; b1>c1 forma un 4; c1>d1 en la aflatoxina, causa 6; d1>d2 explica la 6; c1>d2 causa la 6,7; a3>b2 sufre 3; b2>c2 produce 3; c2>d3 actúa porque 20; a4>c3 genera 8; c3>d4 causa la 8; c3>d5 se combate dando 9; a5>b3 se une al tóxico por la 2,15; b3>c4 interviene en formar 2; a6>b4 se absorbe por 1,11; a7>b5 participa en la 29; b5>c5 genera el 10,29
+T Tóxico y metabolito responsable|Metabolito|Daño
+r Aflatoxina B1|Epóxido|Hígado y DNA|5,6
+r Paratión|Paraoxón|Acetilcolinesterasa|3,20
+r Ciclofosfamida|Acroleína|Vejiga|8,27
+r Benzo(a)pireno|Epóxido|Cáncer|7
+@toxicologia-03|Situación|Signo o causa|Medida|Efecto
+a1=Toxíndrome opioide; a2=Toxíndrome atropínico; a3=Toxíndrome serotoninérgico; a4=Sobredosis de salicilatos; a5=Sobredosis de betabloqueante; a6=Ingestión de metales
+b1=Miosis; b2=Bradipnea; b3=Midriasis arreactiva; b4=Piel y boca secas; b5=Alteración neuromuscular; b6=Fallo renal
+c1=Naloxona; c2=Orina alcalina; c3=Carbón activado; c4=Hemodiálisis; c5=Hemoperfusión; c6=Benzodiacepinas
+d1=Excreción más rápida; d2=Adsorción del tóxico; d3=Corrección de la acidosis
+a1>b1 cursa con 1; a1>b2 cursa con 1; a1>c1 responde a 9; a2>b3 cursa con 2; a2>b4 cursa con 2; a3>b5 cursa con 3; a3>c6 se trata con 16; a4>c2 se trata con 6; c2>d1 consigue una 6; a4>b6 puede cursar con 7; b6>c4 si es grave, obliga a 7; c4>d3 además logra la 29; a5>c3 se descontamina con 4; c3>d2 actúa por 18; c5>d2 depura por 8,18; a6>c3 no se trata con 4
+T Toxíndromes|Pupila|Dato clave
+r Opioide|Miosis|Bradipnea|1,9
+r Anticolinérgico|Midriasis|Piel seca|2,10
+r Colinérgico|Miosis|Salivación y broncorrea|11
+r Simpaticomimético|Midriasis|Piel sudorosa|12
+@toxicologia-04|Fármaco|Metabolito o diana|Antídoto|Efecto
+a1=Paracetamol; a2=Opiáceos; a3=Benzodiacepinas; a4=Digoxina; a5=Heparina; a6=Isoniazida; a7=Dabigatrán
+b1=NAPQI; b2=Citocromo P450; b3=Receptor GABA A; b4=Glutatión
+c1=N-acetilcisteína; c2=Naloxona; c3=Flumazenil; c4=Fragmentos Fab; c5=Protamina; c6=Piridoxina; c7=Idarucizumab
+d1=Daño hepático; d2=Abstinencia; d3=Convulsiones
+a1>c1 se trata con 1; a1>b2 pasa en parte por el 10; b2>b1 genera la 4,10; b2>d1 inducido, aumenta el 4; b1>d1 causa 2,11; b1>b4 agota el 11; b4>c1 se repone con 19; a2>c2 se revierten con 5; c2>d2 puede desencadenar 23; a3>c3 se revierten con 6; a3>b3 tienen su sitio en el 24; b3>c3 es bloqueado por 24; c3>d3 puede provocar 25; a4>c4 se trata con 7; a5>c5 se neutraliza con 28; a6>c6 se trata con 30; a7>c7 se revierte con 29
+T Antídotos de fármacos|Antídoto
+r Paracetamol|N-acetilcisteína|1
+r Opiáceos|Naloxona|5
+r Benzodiacepinas|Flumazenil|6
+r Digoxina|Fragmentos Fab|7
+r Betabloqueantes|Glucagón e insulina a dosis altas|28
+@toxicologia-05|Tóxico o causa|Mecanismo|Efecto|Signo o medida
+a1=Antidepresivos tricíclicos; a2=IMAO; a3=Cocaína; a4=MPTP; a5=Déficit de G6PD; a6=Fármaco reintroducido
+b1=Bloqueo de canales de sodio; b2=Tiramina no degradada; b3=Efecto simpaticomimético; b4=MPP+; b5=Menor poder reductor
+c1=Arritmias; c2=Crisis hipertensiva; c3=Isquemia miocárdica; c4=Neuronas dopaminérgicas; c5=Anemia hemolítica; c6=Agranulocitosis
+d1=QRS ancho; d2=Bicarbonato sódico; d3=Parkinsonismo; d4=Fiebre y úlceras orales
+a1>b1 causan 8; b1>c1 provoca 8; b1>d1 se manifiesta por 1,8; a1>d2 se tratan con 11; a2>b2 dejan 13; b2>c2 causa la 3,13; a3>b3 tiene 17; b3>c3 causa 4; a3>b1 también produce 18; a3>c1 causa 4; a4>b4 se convierte en 22; b4>c4 daña las 5,22; c4>d3 dañadas, causan 21; a5>b5 causa un 6; b5>c5 favorece la 6; a6>c6 puede causar 7; c6>d4 cursa con 7
+T Fármaco y complicación|Lo más característico
+r Tricíclicos|QRS ancho|1
+r IMAO|Crisis hipertensiva|3
+r Cocaína|Infarto y arritmias|4
+r Déficit de G6PD|Anemia hemolítica|6
+@toxicologia-06|Plaguicida|Diana|Manifestación|Tratamiento o dato
+a1=Organofosforados; a2=Carbamatos; a3=Paraquat; a4=Rodenticidas cumarínicos; a5=Organoclorados
+b1=Acetilcolinesterasa; b2=Neumocitos; b3=Vitamina K; b4=Exceso de acetilcolina
+c1=Efectos muscarínicos; c2=Efectos nicotínicos; c3=Fibrosis pulmonar; c4=Hemorragias; c5=Fasciculaciones; c6=Neurotoxicidad
+d1=Atropina; d2=Pralidoxima; d3=Obidoxima; d4=Limitar el oxígeno
+a1>b1 inhiben la 1; a2>b1 inhiben de forma reversible 9; b1>b4 inhibida, causa 7; b4>c1 produce 7,11; b4>c2 produce 7,12; c1>d1 se tratan con 4,16; c2>d2 se revierten con 2; c2>c5 incluyen las 3,12; a1>d3 pueden tratarse con 5; a1>d1 se tratan con 4,5; a1>d2 se tratan con 2,5; a3>b2 entra en los 23; b2>c3 dañados, llevan a 6,24; a3>d4 obliga a 25; a4>b3 frenan el reciclaje de 27; b3>c4 si falta, hay 27; a5>c6 producen 26
+T Signos de los organofosforados|Ejemplos|Antídoto
+r Muscarínicos|Miosis y broncorrea|Atropina|11,16
+r Nicotínicos|Fasciculaciones y parálisis|Oxima|2,12
+r Centrales|Convulsiones|Benzodiacepinas|13,18
+@toxicologia-07|Metal|Forma o proceso|Órgano o alteración|Tratamiento o prueba
+a1=Cadmio; a2=Mercurio; a3=Plomo; a4=Cobre; a5=Hierro
+b1=Mercurio orgánico; b2=Sales inorgánicas; b3=Metalotioneína; b4=Síntesis de hemoglobina; b5=Enfermedad de Wilson
+c1=Riñón; c2=Cerebro; c3=Anemia; c4=Coproporfirina III; c5=Punteado basófilo; c6=Neurotoxicidad infantil
+d1=Proteinuria; d2=EDTA cálcico; d3=Penicilamina; d4=Deferoxamina; d5=Plumbemia
+a1>c1 daña sobre todo el 1,2; a1>b3 se une a la 21; c1>d1 dañado, da 2,22; a2>b1 existe como 4,18; a2>b2 existe como 17; b1>c2 afecta al 4; b2>c1 dañan el 17; a3>b4 altera la 8; b4>c3 alterada, causa 8; a3>c4 aumenta en orina la 9; a3>c5 causa 10; a3>c6 causa 7; a3>d2 se trata con 5; a3>d5 se valora con la 14; a4>b5 se relaciona con la 6,28; b5>d3 se trata con 6; a5>d4 se trata con 28
+T Metal, diana y quelante|Órgano diana|Quelante
+r Plomo|Sistema nervioso y sangre|EDTA cálcico o DMSA|5,8,12,26
+r Mercurio orgánico|Cerebro|-|4
+r Mercurio inorgánico|Riñón|Dimercaprol|17,25
+r Cadmio|Riñón|Utilidad limitada|1,24
+r Hierro|Digestivo e hígado|Deferoxamina|28,31
+@toxicologia-08|Tóxico|Diana o metabolito|Consecuencia|Tratamiento
+a1=Monóxido de carbono; a2=Cianuro; a3=Agentes oxidantes; a4=Metanol; a5=Etilenglicol; a6=Antimicina
+b1=Hemoglobina con Fe2+; b2=Citocromo oxidasa con Fe3+; b3=Ácido fórmico; b4=Oxalato; b5=Cadena respiratoria
+c1=Carboxihemoglobina; c2=Metahemoglobina; c3=Acidosis láctica; c4=Daño del nervio óptico; c5=Daño renal; c6=Gap osmolar alto
+d1=Oxígeno al 100 %; d2=Hidroxicobalamina; d3=Azul de metileno; d4=Etanol; d5=Fomepizol
+a1>b1 se une a la 9; b1>c1 con el tóxico, forma 2,9; c1>d1 se trata con 12; a2>b2 bloquea la 3; b2>c3 bloqueada, causa 13; a2>d2 se trata con 15; a2>b5 actúa sobre la 4; a6>b5 actúa sobre la 4; a3>c2 producen 18,19; c2>d3 se revierte con 5; a4>b3 se convierte en 23; b3>c4 causa 23; a5>b4 se convierte en 24; b4>c5 causa 24; a4>c6 causa al principio un 8; a5>c6 causa al principio un 8; a4>d4 se trata con 6; a5>d4 se trata con 7; a5>d5 se trata con 26
+T Tóxico y antídoto|Antídoto|Hierro o enzima
+r Monóxido de carbono|Oxígeno|Fe2+|9,12
+r Cianuro|Hidroxicobalamina|Fe3+|3,15
+r Metahemoglobina|Azul de metileno|Fe3+|5,18
+r Metanol y etilenglicol|Etanol o fomepizol|Alcohol deshidrogenasa|6,7,26
+@toxicologia-09|Contaminante|Fuente o tipo|Diana|Daño
+a1=Tetracloruro de carbono; a2=Sílice; a3=Asbesto; a4=Bisfenol A; a5=Bifenilos policlorados; a6=Hidrocarburos clorados; a7=Iperita; a8=Tiocianato; a9=Ftalatos; a10=DDT
+b1=Policarbonato; b2=Plastificantes; b3=Disruptor endocrino; b4=Agente vesicante
+c1=Hígado; c2=Pulmón; c3=Pleura; c4=Glándulas sebáceas; c5=Tiroides; c6=Piel
+d1=Fibrosis pulmonar; d2=Mesotelioma; d3=Ampollas; d4=Cloracné
+a1>c1 daña el 1; a2>d1 causa 3; a3>c2 daña el 5; a3>c3 daña la 4; c3>d2 puede sufrir 4; a4>b1 procede del 6; a4>b3 es un 7,8; a9>b2 son 21; a9>b3 actúan como 8; a10>b3 es un 8; a5>b3 actúan como 9; a5>c5 alteran también el 25; a6>c4 afectan a las 10; c4>d4 se alteran en el 10,26; a7>b4 es un 11; b4>c6 lesiona la 30; c6>d3 responde con 30; a8>c5 altera el 2
+T Tóxico y órgano diana|Órgano|Daño típico
+r Tetracloruro de carbono|Hígado|Peroxidación lipídica|1,12
+r Benceno|Médula ósea|Aplasia y leucemia|13
+r n-Hexano|Nervio periférico|Neuropatía|14
+r Sílice|Pulmón|Fibrosis|3
+r Asbesto|Pleura y pulmón|Mesotelioma y fibrosis|4,5
+@toxicologia-10|Origen|Toxina|Diana|Efecto
+a1=Pez globo; a2=Dinoflagelados; a3=Amanita phalloides; a4=Setas Coprinus; a5=Peces grandes; a6=Neurotóxicos clásicos
+b1=Tetrodotoxina; b2=Saxitoxina; b3=Amanitina; b4=Coprina; b5=Ciguatoxina; b6=Estricnina; b7=Toxina botulínica; b8=Excitotoxinas
+c1=Canales de sodio; c2=RNA polimerasa II; c3=Receptor de glicina; c4=Receptor NMDA; c5=Liberación de acetilcolina
+d1=Intoxicación paralizante; d2=Fallo hepático; d3=Efecto disulfiram; d4=Convulsiones; d5=Parálisis flácida
+a1>b1 contiene 17; b1>c1 bloquea los 4; a2>b2 producen 5; b2>c1 bloquea los 5; b2>d1 causa la 6; a3>b3 contiene 8; b3>c2 inhibe la 24; b3>d2 causa 8,24; a4>b4 contienen 28; b4>d3 con alcohol, causa 9,28; a5>b5 acumulan la 7,19; b5>c1 mantiene abiertos los 20; a6>b6 incluyen la 1; b6>c3 bloquea el 1; c3>d4 bloqueado, causa 1; a6>b7 incluyen la 3; b7>c5 bloquea la 3; c5>d5 bloqueada, causa 3,11; a6>b8 incluyen las 2; b8>c4 activan el 2
+T Intoxicaciones por marisco y pescado|Toxina|Diana
+r Paralizante|Saxitoxina|Canales de sodio|5,6,15
+r Amnésica|Ácido domoico|Receptores de glutamato|15
+r Diarreica|Ácido okadaico|Fosfatasas de proteínas|16
+r Ciguatera|Ciguatoxina|Canales de sodio|7,19,20
+r Pez globo|Tetrodotoxina|Canales de sodio|4,17

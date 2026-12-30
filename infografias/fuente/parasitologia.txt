@@ -1,0 +1,95 @@
+@parasitologia-01|Protozoo|Rasgo o forma|Cuadro clínico|Diagnóstico o tratamiento
+a1=Naegleria fowleri; a2=Acanthamoeba; a3=Entamoeba histolytica; a4=Giardia intestinalis; a5=Dientamoeba fragilis; a6=Balamuthia mandrillaris
+b1=Fase flagelada; b2=Agua dulce; b3=Hematíes en el citoplasma; b4=Disco suctorio ventral; b5=Lentes de contacto; b6=Entamoeba dispar
+c1=Meningoencefalitis amebiana primaria; c2=Encefalitis granulomatosa; c3=Queratitis; c4=Absceso hepático; c5=Malabsorción grave
+d1=Enterotest; d2=Paromomicina oral; d3=Antígeno específico o PCR; d4=Declaración obligatoria
+a1>b1 tiene 3; a1>b2 se adquiere en 2,11; a1>c1 causa 1,2; a2>c2 causa 12; a6>c2 causa 13; a2>b5 se asocia a 12; b5>c3 predisponen a 12; a3>b3 muestra 5; a3>b6 es idéntica a 4; b6>d3 se distingue por 17; a3>c4 puede causar 16; a4>b4 se fija con 6; a4>c5 puede causar 7; a4>d1 se diagnostica con 8; a4>d4 es de 9; a5>d2 se trata con 10
+T Dónde vive cada uno|Localización|Idea clave
+r Naegleria fowleri|Encéfalo|Aguda, en personas sanas|2,11
+r Entamoeba histolytica|Colon e hígado|Hematíes fagocitados|5,16
+r Giardia intestinalis|Duodeno y yeyuno|Heces grasas, sin sangre|20,21
+r Entamoeba coli|Intestino|Comensal, no patógena|24
+
+@parasitologia-02|Coccidio|Forma o vía|Situación clínica|Prueba o tratamiento
+a1=Toxoplasma gondii; a2=Cryptosporidium; a3=Cystoisospora belli; a4=Cyclospora cayetanensis
+b1=Gato; b2=Ooquistes ya infectantes; b3=Ooquistes por madurar; b4=Vía transplacentaria; b5=Carne poco hecha
+c1=Toxoplasmosis congénita; c2=Transmisión sexual; c3=Inmunodeprimidos; c4=Encefalitis en el sida; c5=Infección pasada
+d1=Prueba de Sabin-Feldman; d2=IgG de alta avidez; d3=Tinción de Kinyoun; d4=Cotrimoxazol; d5=Coriorretinitis e hidrocefalia
+a1>b1 se reproduce en 1,9; a1>b4 pasa al feto por 12; a1>b5 se adquiere con 12; b4>c1 origina 12,15; c1>d5 cursa con 2; a1>c4 causa 14; a1>d1 se estudia con 3; c5>d2 se reconoce por 4,20; a1>c5 puede reflejar 4; a1>d4 puede tratarse con 5; a2>b2 elimina 7; b2>c2 permiten la 7; a2>c3 es grave en 8; a3>d3 se ve con 6; a3>b3 elimina 22; a4>b3 elimina 22; a4>d4 responde a 24
+T Ooquistes en heces|Tamaño|Al salir
+r Cryptosporidium|4-6 µm|Infectantes|7,21
+r Cyclospora|8-10 µm|Han de madurar|22
+r Cystoisospora|20-30 µm|Han de madurar|22,23
+
+@parasitologia-03|Parásito|Fase o vector|Imagen en el frotis|Clínica o lugar
+a1=Plasmodium; a2=P. falciparum; a3=P. vivax; a4=P. knowlesi; a5=P. malariae; a6=Babesia microti
+b1=Células hepáticas; b2=Esquizogonia; b3=Hipnozoítos; b4=Garrapatas Ixodes; b5=Macacos
+c1=Gametocitos en media luna; c2=Gránulos de Schüffner; c3=12-24 merozoítos; c4=Tétradas en cruz; c5=Trofozoíto en banda; c6=Gametocitos redondeados
+d1=Fiebre diaria; d2=Recaídas; d3=Estados Unidos; d4=Esplenectomizados; d5=Formas más graves
+a1>b1 empieza en 2,9; a1>b2 se multiplica por 1; a2>c1 presenta 3; a2>d5 causa las 19; a3>c2 muestra 4; a3>c3 forma 4; a3>c6 tiene 5; a3>b3 deja 12; b3>d2 causan 12; a4>d1 produce 6; a4>b5 procede de 20; a5>c5 muestra 16; a6>c4 forma 8; a6>b4 se transmite por 8,24; a6>d3 predomina en 7; a6>d4 es grave en 8
+T Especie de Plasmodium|Ciclo en el hematíe|Clave del frotis
+r P. falciparum|48 horas|Gametocito en media luna|3,18
+r P. vivax|48 horas|Hematíe agrandado|4,18
+r P. malariae|72 horas|Trofozoíto en banda|16,18
+r P. knowlesi|24 horas|-|6
+
+@parasitologia-04|Parásito|Vector o reservorio|Enfermedad o signo|Diagnóstico o tratamiento
+a1=Leishmania infantum; a2=Trypanosoma cruzi; a3=T. brucei; a4=Leishmania donovani
+b1=Phlebotomus; b2=Perro; b3=Triatominos; b4=Mosca tse-tse; b5=Lutzomyia
+c1=Leishmaniosis visceral; c2=Leishmaniosis cutánea; c3=Infección por VIH; c4=Enfermedad de Chagas; c5=Signo de Romaña; c6=Tripanosomosis africana
+d1=Miltefosina oral; d2=Anfotericina B liposomal; d3=Benznidazol; d4=Sangre periférica en fresco; d5=Edema bipalpebral unilateral
+a1>b1 la transmite 1,3; a1>b5 en América la lleva 5,11; a1>b2 tiene de reservorio al 12; a1>c1 causa 3; a1>c2 causa 3; a4>c1 causa 13; c1>c3 se asocia a 4; c1>d2 se trata con 18; c1>d1 puede tratarse con 6; a2>b3 lo transmiten 22; a2>c4 causa 8,9; c4>c5 puede mostrar 7; c5>d5 es un 7; c4>d3 se trata con 8; a2>d4 en fase aguda se ve en 9; a3>b4 lo transmite 27; a3>c6 causa 28
+T Vector y especie|Enfermedad|Dónde
+r Phlebotomus|Leishmaniosis|Viejo Mundo|1,11
+r Lutzomyia|Leishmaniosis|América|5,11
+r Triatominos|Chagas|-|22
+r Glossina|Tripanosomosis africana|África|27,28
+
+@parasitologia-05|Trematodo|Fuente o rasgo|Órgano o cuadro|Diagnóstico o tratamiento
+a1=Paragonimus westermani; a2=Clonorchis sinensis; a3=Opisthorchis viverrini; a4=Fasciola hepatica; a5=Fasciolopsis buski; a6=Schistosoma haematobium; a7=Schistosoma
+b1=Crustáceos poco hechos; b2=Asia oriental; b3=Ciegos ramificados; b4=Verdura o berros crudos; b5=Caracol; b6=Cercaria
+c1=Pulmón; c2=Conductos biliares; c3=Distomatosis hepática; c4=Síndrome de Katayama
+d1=Huevos en orina; d2=Prueba de Vogel y Minning; d3=Prazicuantel y corticoides; d4=Triclabendazol; d5=Colangiocarcinoma
+a1>c1 parasita el 2; a1>b1 se adquiere con 24; a2>c2 vive en los 3; a2>b2 se limita a 5; a3>c2 altera los 4; a3>d5 se asocia al 32; a4>b3 tiene 6; a4>b4 se adquiere con 7,22; a4>c3 causa 7; c3>d4 se trata con 31; a5>b5 tiene de intermediario al 8; a6>d1 se diagnostica por 10; a7>b6 infecta como 1,16; a7>c4 en fase aguda causa 12; a7>d2 se estudia con la 11; c4>d3 se trata con 13
+T Especie de Schistosoma|Distribución|Dato del huevo
+r S. haematobium|África y Oriente Medio|Espolón terminal|9,26
+r S. mansoni|África, Sudamérica y Caribe|Espolón lateral grande|9,27
+r S. japonicum|China, Filipinas e Indonesia|Espolón rudimentario|9,27
+r S. intercalatum|África|-|9
+
+@parasitologia-06|Cestodo|Cómo se adquiere|Forma o localización|Enfermedad o fármaco
+a1=Taenia solium; a2=Taenia saginata; a3=Echinococcus granulosus; a4=Hymenolepis nana; a5=Dipylidium caninum; a6=Pseudofilídeos; a7=E. multilocularis
+b1=Huevos de T. solium; b2=Carne de vacuno poco hecha; b3=Heces de perro; b4=Pulgas ingeridas; b5=Único huésped final: humano
+c1=Larva en músculo; c2=Larva en cerebro; c3=Hígado y pulmón; c4=Botrios; c5=Huevo con filamentos polares; c6=Paquetes de huevos
+d1=Crisis convulsivas; d2=Quiste hidatídico; d3=Prazicuantel; d4=Hidatidosis alveolar
+a1>b5 tiene como 1; a2>b5 tiene como 1; a2>b2 se adquiere con 13; a1>b1 da cisticercosis por 14; b1>c1 originan 5,14; b1>c2 originan 4,14; c2>d1 provoca 4; a3>b3 se elimina en 17; a3>c3 se enquista en 18; a3>d2 causa 2; a4>c5 pone un 8; a5>b4 se adquiere por 24; a5>c6 elimina 6; a5>d3 se trata con 7; a6>c4 se fijan con 3; a7>d4 causa 19
+T Trampas de los cestodos|Sí|No
+r Taenia solium|Cisticercosis humana|-|5,14
+r Taenia saginata|Tenia intestinal|Cisticercosis humana|13,15
+r H. nana|Filamentos polares|-|8
+r H. diminuta|Huevo mayor|Filamentos polares|22
+
+@parasitologia-07|Nematodo|Vía o vector|Ciclo o localización|Dato clínico o diagnóstico
+a1=Trichuris trichiura; a2=Enterobius vermicularis; a3=Strongyloides; a4=Trichinella spiralis; a5=Trichinella papuae; a6=Loa loa; a7=Onchocerca volvulus; a8=Anisakis; a9=Toxocara canis
+b1=Ingestión de huevos; b2=Piel atravesada por la larva; b3=Tábano Chrysops; b4=Pescado marino crudo; b5=Mosca Simulium
+c1=Ciego; c2=Ciclo autoheteroxeno; c3=Larvas sin cápsula; c4=Paso por el pulmón; c5=Larvas en los tejidos
+d1=Método de Graham; d2=Edema de Calabar; d3=Microfilarias en la piel; d4=Reacciones alérgicas
+a1>b1 se adquiere por 2; a1>c1 vive en el 1; a2>d1 se diagnostica con el 3; a3>b2 entra por la 5; a4>c2 tiene un 7; a4>c5 deja 8; a5>c3 tiene 9; a6>b3 lo transmite el 10; a6>d2 produce 10; a7>b5 lo transmite la 27; a7>d3 se busca como 11; a8>b4 se adquiere con 30; a8>d4 puede causar 12; a9>c4 tiene un 6
+T Nematodo intestinal|Dónde vive el adulto|Dato
+r Trichuris trichiura|Ciego|Prolapso rectal|1,15
+r Ascaris lumbricoides|Intestino delgado|Larvas por el pulmón|13
+r Ancylostoma duodenale|Intestino delgado|Anemia ferropénica|14
+r Enterobius vermicularis|-|Prurito anal nocturno|16
+
+@parasitologia-08|Grupo|Especie|Papel|Enfermedad
+a1=Ácaros; a2=Dípteros; a3=Pulgas; a4=Garrapatas; a5=Piojo del cuerpo
+b1=Sarcoptes scabiei; b2=Dermatobia hominis; b3=Chrysomya; b4=Aedes aegypti; b5=Tunga penetrans; b6=Xenopsylla cheopis; b7=Ixodes; b8=Hyalomma
+c1=Parásitos de la piel; c2=Vectores
+d1=Sarna; d2=Miasis; d3=Fiebre amarilla; d4=Tungiasis; d5=Peste; d6=Enfermedad de Lyme; d7=Crimea-Congo; d8=Tifus epidémico
+a1>b1 incluyen a 1,5; a2>b3 incluyen a 4; a2>b4 incluyen a 6,7; a2>d2 sus larvas causan 2; b1>d1 causa 1; b2>c1 es de los 3; b2>d2 causa 3; b3>d2 causa 16; b4>c2 es de los 6; b4>d3 transmite la 6; a3>b5 incluyen a 17; b5>d4 causa 17; a3>b6 incluyen a 21; b6>d5 transmite la 21; a4>b7 incluyen a 22; a4>b8 incluyen a 22; b7>d6 transmite la 22; b8>d7 transmite 22; a5>d8 transmite el 23
+T Vector|Qué transmite
+r Anopheles|Paludismo|19
+r Culex|Nilo Occidental y filariosis linfática|19
+r Phlebotomus|Leishmaniosis|20
+r Simulium|Oncocercosis|20
+r Triatominos|Enfermedad de Chagas|21

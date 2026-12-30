@@ -1,0 +1,4471 @@
+{
+ "asig": "fisiologia",
+ "temas": [
+  {
+   "id": "fisiologia-01",
+   "nombre": "Membranas, líquidos corporales y señalización celular",
+   "resumen": "Compartimentos del agua corporal, transporte a través de la membrana y receptores hormonales. El FIR pregunta sobre todo el transporte activo primario y secundario, y qué hormonas actúan en la membrana y cuáles en el núcleo.",
+   "hechos": [
+    {
+     "texto": "El transporte activo mueve un soluto en contra de su gradiente de concentración o electroquímico, con gasto de energía.",
+     "preguntas": [
+      "2010-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bomba sodio-potasio es un transporte activo primario: mantiene el gradiente de sodio a través de la membrana, sacando sodio y metiendo potasio.",
+     "preguntas": [
+      "2011-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transporte activo secundario aprovecha la energía de un ion que se mueve a favor de su gradiente para llevar otra molécula o ion en contra del suyo.",
+     "preguntas": [
+      "2021-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cotransportadores SGLT introducen glucosa en la célula gracias al gradiente de sodio: son transporte activo secundario.",
+     "preguntas": [
+      "2011-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El medio interno es el líquido extracelular, no el intracelular; el líquido intracelular es rico en potasio y su composición es muy distinta de la del extracelular.",
+     "preguntas": [
+      "2011-062"
+     ],
+     "nota": "La opción que daba al líquido intracelular tres cuartas partes del agua corporal tampoco es exacta: son unos dos tercios."
+    },
+    {
+     "texto": "En el plasma normal la concentración de cloruro es mayor que la de bicarbonato; el sodio supera tanto al potasio como al cloruro.",
+     "preguntas": [
+      "2017-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La antipirina se distribuye por toda el agua del organismo y sirve para medir el agua corporal total.",
+     "preguntas": [
+      "2017-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al activarse un receptor acoplado a proteína G, la subunidad α cambia GDP por GTP y se separa del complejo βγ, con lo que empieza la señalización.",
+     "preguntas": [
+      "2026-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxitocina, como hormona peptídica, actúa sobre un receptor de membrana que genera segundos mensajeros; tiroxina, vitamina D, testosterona y estriol usan receptores intracelulares.",
+     "preguntas": [
+      "2011-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroxina atraviesa la membrana plasmática y su receptor está en el núcleo.",
+     "preguntas": [
+      "2024-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fibrosis quística falla el canal de cloro (CFTR) de las células secretoras del epitelio respiratorio.",
+     "preguntas": [
+      "2012-255"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Compartimentos líquidos",
+     "puntos": [
+      "El agua supone alrededor del 60 % del peso de un varón adulto: unos dos tercios son líquido intracelular y un tercio, extracelular.",
+      "El líquido extracelular se reparte entre el intersticial (unas tres cuartas partes) y el plasma (cerca de una cuarta parte).",
+      "El líquido extracelular es rico en sodio, cloruro y bicarbonato; el intracelular, en potasio, magnesio, fosfatos y proteínas.",
+      "Trampa FIR: «medio interno» es sinónimo de líquido extracelular, aunque suene a interior de la célula."
+     ]
+    },
+    {
+     "titulo": "Medida de los volúmenes por dilución",
+     "puntos": [
+      "Volumen = cantidad de marcador administrada (menos la eliminada) / concentración en el equilibrio.",
+      "Agua total: antipirina, agua tritiada o agua deuterada.",
+      "Líquido extracelular: inulina o manitol. Volumen plasmático: azul de Evans o albúmina marcada.",
+      "El líquido intracelular no se mide directamente: es la diferencia entre el agua total y el líquido extracelular."
+     ]
+    },
+    {
+     "titulo": "Transporte pasivo",
+     "puntos": [
+      "La difusión simple va a favor de gradiente y no se satura; es la vía de los gases y las moléculas liposolubles pequeñas.",
+      "La difusión facilitada también va a favor de gradiente, pero usa proteínas transportadoras y se satura; así actúan los GLUT.",
+      "Las acuoporinas son canales proteicos con un poro hidrófilo por el que pasa el agua."
+     ]
+    },
+    {
+     "titulo": "Transporte activo",
+     "puntos": [
+      "La Na+/K+-ATPasa saca 3 Na+ y mete 2 K+ por cada ATP; por eso es electrogénica.",
+      "Son también transportadores primarios la Ca2+-ATPasa del retículo sarcoplásmico y la H+/K+-ATPasa gástrica.",
+      "En el cotransporte, el ion y el soluto van en el mismo sentido (SGLT); en el contratransporte, en sentidos opuestos (intercambiador Na+/Ca2+).",
+      "El intercambiador de cloruro y bicarbonato del eritrocito los mueve en sentidos opuestos."
+     ]
+    },
+    {
+     "titulo": "Receptores y señalización",
+     "puntos": [
+      "Receptores de membrana: ionotrópicos (canales), acoplados a proteína G y ligados a enzimas, como el de insulina, que es tirosina-cinasa.",
+      "Gs activa la adenilato-ciclasa y sube el AMPc; Gi la inhibe; Gq activa la fosfolipasa C, que genera IP3 y diacilglicerol.",
+      "Las hormonas esteroideas, las tiroideas y el calcitriol usan receptores intracelulares que regulan la transcripción: su efecto es más lento y duradero.",
+      "La señal de la proteína G termina cuando la subunidad α hidroliza el GTP a GDP y se reasocia con βγ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué transporta la bomba Na+/K+ por cada ATP?",
+     "r": "3 Na+ hacia fuera y 2 K+ hacia dentro"
+    },
+    {
+     "p": "¿Qué tipo de transporte hacen los SGLT?",
+     "r": "Transporte activo secundario"
+    },
+    {
+     "p": "¿A qué líquido se llama medio interno?",
+     "r": "Al líquido extracelular"
+    },
+    {
+     "p": "¿Con qué se mide el agua corporal total?",
+     "r": "Con antipirina"
+    },
+    {
+     "p": "¿Qué hace la subunidad α al activarse la proteína G?",
+     "r": "Cambia GDP por GTP y se separa de βγ"
+    },
+    {
+     "p": "¿Dónde está el receptor de la tiroxina?",
+     "r": "En el núcleo"
+    },
+    {
+     "p": "¿Qué canal falla en la fibrosis quística?",
+     "r": "El de cloro (CFTR)"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-02",
+   "nombre": "Potencial de membrana, impulso nervioso y sinapsis",
+   "resumen": "Potencial de reposo y de acción, conducción por el axón y neurotransmisores. Caen las afirmaciones incorrectas sobre el potencial de reposo y el de acción, y los rasgos propios de cada neurotransmisor.",
+   "hechos": [
+    {
+     "texto": "En reposo sí hay diferencia de potencial entre los dos lados de la membrana; depende del reparto desigual de iones y de la permeabilidad a cada uno, y está cerca del potencial de equilibrio del potasio.",
+     "preguntas": [
+      "2026-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De los iones habituales, el cloruro es el que está más cerca de su potencial de equilibrio en la neurona en reposo.",
+     "preguntas": [
+      "2013-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los canales dependientes de voltaje se abren cuando la membrana se despolariza, constan de varias unidades proteicas y sostienen la excitabilidad; no están acoplados a proteínas G.",
+     "preguntas": [
+      "2016-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La repolarización del potencial de acción nervioso se debe a la salida de potasio.",
+     "preguntas": [
+      "2018-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de acción es de todo o nada y se propaga por el axón sin atenuarse; el potencial graduado es proporcional al estímulo.",
+     "preguntas": [
+      "2026-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el periodo refractario absoluto no se puede disparar otro potencial de acción.",
+     "preguntas": [
+      "2026-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras amielínicas conducen más despacio que las mielinizadas, que tienen conducción saltatoria.",
+     "preguntas": [
+      "2010-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay divergencia cuando una neurona emite colaterales axónicas que hacen sinapsis con varias neuronas distintas.",
+     "preguntas": [
+      "2016-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido nítrico se sintetiza casi al instante por activación enzimática y difunde fuera del terminal; no se almacena ni se libera en vesículas.",
+     "preguntas": [
+      "2022-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glutamato es un aminoácido con función de neurotransmisor excitador.",
+     "preguntas": [
+      "2026-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La monoaminooxidasa (MAO) degrada la noradrenalina en el terminal presináptico adrenérgico.",
+     "preguntas": [
+      "2009-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dopamina es el neurotransmisor más característicamente alterado en la enfermedad de Parkinson.",
+     "preguntas": [
+      "2022-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Potencial de reposo",
+     "puntos": [
+      "En la neurona suele rondar los −70 mV, con el interior negativo.",
+      "Lo origina sobre todo la difusión de potasio por canales de fuga; la bomba Na+/K+ mantiene los gradientes y añade una pequeña contribución directa.",
+      "La ecuación de Nernst da el potencial de equilibrio de un solo ion; la de Goldman combina varios iones y sus permeabilidades.",
+      "Trampa FIR: el reposo no significa 0 mV."
+     ]
+    },
+    {
+     "titulo": "Potencial de acción",
+     "puntos": [
+      "Despolarización: se abren los canales de Na+ dependientes de voltaje y entra sodio.",
+      "Repolarización: se inactivan los canales de Na+ y sale K+ por canales de apertura más lenta.",
+      "Hiperpolarización tardía: los canales de K+ tardan en cerrarse.",
+      "En el periodo refractario relativo hace falta un estímulo mayor de lo normal."
+     ]
+    },
+    {
+     "titulo": "Conducción",
+     "puntos": [
+      "La mielina aumenta la resistencia de la membrana y el potencial se regenera en los nódulos de Ranvier.",
+      "La velocidad crece con el diámetro de la fibra y con la mielinización.",
+      "La mielina la forman los oligodendrocitos en el sistema nervioso central y las células de Schwann en el periférico."
+     ]
+    },
+    {
+     "titulo": "Sinapsis e integración",
+     "puntos": [
+      "La llegada del impulso abre canales de Ca2+ y el calcio desencadena la exocitosis de las vesículas.",
+      "Convergencia: varias neuronas hacen sinapsis sobre una. Divergencia: una neurona lo hace sobre varias.",
+      "La suma temporal junta potenciales sucesivos de una misma sinapsis; la espacial, los de sinapsis distintas."
+     ]
+    },
+    {
+     "titulo": "Neurotransmisores",
+     "puntos": [
+      "Glutamato: principal excitador del sistema nervioso central. GABA: principal inhibidor del encéfalo. Glicina: inhibidor importante en la médula espinal.",
+      "Catecolaminas: tirosina, DOPA, dopamina, noradrenalina y adrenalina, por este orden de síntesis.",
+      "La señal de las catecolaminas termina sobre todo por recaptación; después las degradan la MAO y la COMT.",
+      "El óxido nítrico activa la guanilato-ciclasa soluble y aumenta el GMPc.",
+      "En el Parkinson se pierden neuronas dopaminérgicas de la sustancia negra que proyectan al estriado."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ion repolariza el axón?",
+     "r": "El potasio, al salir de la célula"
+    },
+    {
+     "p": "¿Se atenúa el potencial de acción con la distancia?",
+     "r": "No: es de todo o nada"
+    },
+    {
+     "p": "¿Qué ion está más cerca de su potencial de equilibrio?",
+     "r": "El cloruro"
+    },
+    {
+     "p": "¿Qué neurotransmisor no se guarda en vesículas?",
+     "r": "El óxido nítrico"
+    },
+    {
+     "p": "Aminoácido excitador del sistema nervioso",
+     "r": "Glutamato"
+    },
+    {
+     "p": "Enzima que degrada noradrenalina en el terminal",
+     "r": "Monoaminooxidasa (MAO)"
+    },
+    {
+     "p": "Una neurona conecta con varias: ¿cómo se llama?",
+     "r": "Divergencia"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-03",
+   "nombre": "Músculo, placa motora y reflejos medulares",
+   "resumen": "Unión neuromuscular, contracción y reflejos de estiramiento y tendinoso. Las preguntas típicas son la acetilcolinesterasa, el calcio, el huso muscular y los signos de lesión piramidal.",
+   "hechos": [
+    {
+     "texto": "En la placa motora, la acetilcolina se une a receptores nicotínicos y aumenta la permeabilidad al sodio de la célula muscular, lo que lleva a la contracción.",
+     "preguntas": [
+      "2026-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetilcolinesterasa degrada la acetilcolina en el espacio sináptico de la unión neuromuscular.",
+     "preguntas": [
+      "2013-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La contracción muscular se inicia por una señal de calcio (Ca2+).",
+     "preguntas": [
+      "2017-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El músculo esquelético se contrae al aumentar la superposición entre los filamentos de actina y miosina.",
+     "preguntas": [
+      "2011-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la contracción isotónica cambia la longitud del músculo sin cambiar la tensión.",
+     "preguntas": [
+      "2016-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El músculo liso carece de troponina y está inervado principalmente por fibras autónomas.",
+     "preguntas": [
+      "2010-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al empezar un esfuerzo intenso, el músculo recurre a su propio glucógeno.",
+     "preguntas": [
+      "2009-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema oxidativo aporta la mayor proporción de ATP en las actividades largas y de baja intensidad (una partida de ajedrez de 30 minutos), no en los esfuerzos intensos de segundos o de uno o dos minutos.",
+     "preguntas": [
+      "2023-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo miotático o de estiramiento es monosináptico: lo inician los husos musculares, se integra en la médula espinal y su ejemplo es el reflejo rotuliano.",
+     "preguntas": [
+      "2019-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras intrafusales del huso muscular están en paralelo con las extrafusales.",
+     "preguntas": [
+      "2016-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el reflejo miotático inverso, el músculo homónimo responde con una relajación refleja.",
+     "preguntas": [
+      "2016-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los reflejos patológicos, como el signo de Babinski, indican lesión de la vía piramidal o primera motoneurona.",
+     "preguntas": [
+      "2010-088",
+      "2019-073"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Acoplamiento excitación-contracción",
+     "puntos": [
+      "El potencial de acción entra por los túbulos T y activa el receptor de dihidropiridinas, que abre el de rianodina del retículo sarcoplásmico.",
+      "El Ca2+ se une a la troponina C, la tropomiosina se desplaza y la miosina puede unirse a la actina.",
+      "El ATP separa la miosina de la actina; sin ATP los puentes quedan fijos, como en el rigor mortis.",
+      "La relajación exige devolver el calcio al retículo mediante la bomba SERCA.",
+      "Trampa FIR: el calcio sale del retículo para contraer, no para relajar."
+     ]
+    },
+    {
+     "titulo": "Tipos de músculo",
+     "puntos": [
+      "Esquelético: estriado, voluntario, con troponina e inervación por motoneuronas somáticas.",
+      "Cardiaco: estriado, involuntario, con discos intercalares y uniones comunicantes.",
+      "Liso: sin sarcómeros ni troponina; el complejo calcio-calmodulina activa la cinasa de la cadena ligera de la miosina."
+     ]
+    },
+    {
+     "titulo": "Fuentes de energía",
+     "puntos": [
+      "Fosfocreatina: aporta ATP en los primeros segundos.",
+      "Glucólisis anaerobia del glucógeno: esfuerzos intensos de hasta un par de minutos, con producción de lactato.",
+      "Fosforilación oxidativa: domina en reposo y en ejercicio prolongado, con glucosa y ácidos grasos."
+     ]
+    },
+    {
+     "titulo": "Reflejos medulares",
+     "puntos": [
+      "Huso muscular: detecta longitud y velocidad de estiramiento; sus aferentes son las fibras Ia y II.",
+      "Órgano tendinoso de Golgi: detecta tensión, está en serie con el músculo y su aferente es la fibra Ib.",
+      "El reflejo miotático inverso es disináptico: una interneurona inhibe la motoneurona del mismo músculo.",
+      "Las motoneuronas gamma inervan las fibras intrafusales y mantienen sensible el huso."
+     ]
+    },
+    {
+     "titulo": "Lesión de primera y segunda motoneurona",
+     "puntos": [
+      "Primera (vía piramidal): espasticidad, hiperreflexia, signo de Babinski y poca atrofia inicial.",
+      "Segunda: debilidad flácida, hiporreflexia, atrofia y fasciculaciones.",
+      "Trampa FIR: hipotonía, arreflexia y fasciculaciones apuntan a la segunda motoneurona, no a la vía piramidal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Enzima que degrada la acetilcolina en la placa motora",
+     "r": "Acetilcolinesterasa"
+    },
+    {
+     "p": "¿Qué ion inicia la contracción?",
+     "r": "El calcio"
+    },
+    {
+     "p": "Contracción con cambio de longitud y tensión constante",
+     "r": "Isotónica"
+    },
+    {
+     "p": "¿Cuántas sinapsis tiene el reflejo miotático?",
+     "r": "Una: es monosináptico"
+    },
+    {
+     "p": "¿Qué respuesta da el reflejo miotático inverso?",
+     "r": "Relajación del músculo homónimo"
+    },
+    {
+     "p": "El signo de Babinski indica lesión de",
+     "r": "La vía piramidal"
+    },
+    {
+     "p": "¿Qué músculo carece de troponina?",
+     "r": "El liso"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-04",
+   "nombre": "Sistema nervioso autónomo y médula suprarrenal",
+   "resumen": "Organización simpática y parasimpática, neurotransmisores, receptores y reflejos vegetativos. Hay que dominar qué fibras son colinérgicas y cuáles adrenérgicas.",
+   "hechos": [
+    {
+     "texto": "Los receptores nicotínicos están en los ganglios simpáticos y también en los parasimpáticos.",
+     "preguntas": [
+      "2014-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las únicas fibras adrenérgicas del sistema autónomo son los axones de las neuronas simpáticas posganglionares.",
+     "preguntas": [
+      "2015-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las sinapsis efectoras con receptores muscarínicos, el neurotransmisor liberado es la acetilcolina.",
+     "preguntas": [
+      "2012-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema vegetativo inerva músculo liso, músculo cardiaco y glándulas exocrinas y endocrinas, pero no el músculo estriado esquelético.",
+     "preguntas": [
+      "2012-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo de la micción depende de neuronas parasimpáticas situadas en la médula sacra.",
+     "preguntas": [
+      "2011-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bulbo raquídeo es la zona encefálica más directamente implicada en el control reflejo del sistema nervioso autónomo.",
+     "preguntas": [
+      "2009-158"
+     ],
+     "nota": "El hipotálamo es el centro integrador superior; el bulbo contiene los centros reflejos cardiovascular y respiratorio."
+    },
+    {
+     "texto": "En el reflejo fotomotor, la señal va por el nervio óptico hasta el pretectum y de ahí al núcleo de Edinger-Westphal.",
+     "preguntas": [
+      "2022-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina que circula en la sangre procede sobre todo de la médula suprarrenal.",
+     "preguntas": [
+      "2012-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina aumenta la glucosa y los ácidos grasos disponibles como combustible.",
+     "preguntas": [
+      "2018-160"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Organización",
+     "puntos": [
+      "Simpático: origen toracolumbar, fibra preganglionar corta y posganglionar larga.",
+      "Parasimpático: origen craneosacro (pares III, VII, IX y X, y S2-S4), con ganglios próximos al órgano o en su pared.",
+      "Trampa FIR: los ganglios situados en el órgano efector o muy cerca de él son del parasimpático; los simpáticos son paravertebrales o prevertebrales.",
+      "El nervio vago lleva la mayor parte de las fibras parasimpáticas."
+     ]
+    },
+    {
+     "titulo": "Neurotransmisores",
+     "puntos": [
+      "Todas las neuronas preganglionares, simpáticas y parasimpáticas, liberan acetilcolina.",
+      "Las posganglionares parasimpáticas liberan acetilcolina sobre receptores muscarínicos.",
+      "Las posganglionares simpáticas liberan noradrenalina; la excepción clásica son las glándulas sudoríparas ecrinas, que reciben acetilcolina.",
+      "El receptor nicotínico es un canal iónico; el muscarínico está acoplado a proteína G."
+     ]
+    },
+    {
+     "titulo": "Receptores adrenérgicos",
+     "puntos": [
+      "α1: vasoconstricción y midriasis. α2: inhibición presináptica de la liberación de noradrenalina.",
+      "β1: aumento de la frecuencia y la fuerza cardiacas y liberación de renina.",
+      "β2: relajación del músculo liso bronquial, uterino y vascular del músculo esquelético.",
+      "β3: relajación del detrusor de la vejiga y lipólisis."
+     ]
+    },
+    {
+     "titulo": "Efectos opuestos en los órganos",
+     "puntos": [
+      "Pupila: el simpático dilata (midriasis) y el parasimpático contrae (miosis).",
+      "Digestivo: el parasimpático aumenta motilidad y secreción; el simpático las reduce.",
+      "Vejiga: el parasimpático contrae el detrusor; el simpático favorece el llenado."
+     ]
+    },
+    {
+     "titulo": "Médula suprarrenal",
+     "puntos": [
+      "Funciona como un ganglio simpático modificado: la estimulan fibras preganglionares colinérgicas.",
+      "Libera sobre todo adrenalina y, en menor cantidad, noradrenalina.",
+      "La adrenalina activa la glucogenólisis y la lipólisis e inhibe la secreción de insulina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Receptor presente en todos los ganglios autónomos",
+     "r": "Nicotínico"
+    },
+    {
+     "p": "¿Qué fibras autónomas son adrenérgicas?",
+     "r": "Las simpáticas posganglionares"
+    },
+    {
+     "p": "¿Dónde están las neuronas parasimpáticas de la micción?",
+     "r": "En la médula sacra"
+    },
+    {
+     "p": "Origen principal de la adrenalina circulante",
+     "r": "Médula suprarrenal"
+    },
+    {
+     "p": "Núcleo parasimpático del reflejo fotomotor",
+     "r": "Edinger-Westphal"
+    },
+    {
+     "p": "¿Qué músculo no recibe inervación vegetativa?",
+     "r": "El estriado esquelético"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-05",
+   "nombre": "Estructura del encéfalo, meninges y nervios craneales",
+   "resumen": "Divisiones del encéfalo, meninges, barrera hematoencefálica y pares craneales. Son preguntas directas de localización: diencéfalo, piamadre, duramadre y función de cada par.",
+   "hechos": [
+    {
+     "texto": "El tálamo y el hipotálamo forman parte del diencéfalo.",
+     "preguntas": [
+      "2011-228",
+      "2015-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pirámides son dos abultamientos de sustancia blanca de la cara ventral del bulbo raquídeo.",
+     "preguntas": [
+      "2010-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipófisis se aloja en la silla turca del hueso esfenoides.",
+     "preguntas": [
+      "2011-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piamadre es la meninge que se adhiere al encéfalo y a la médula espinal.",
+     "preguntas": [
+      "2014-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La duramadre es la meninge más externa.",
+     "preguntas": [
+      "2016-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bulbo raquídeo contiene una zona sin barrera hematoencefálica.",
+     "preguntas": [
+      "2016-047"
+     ],
+     "nota": "Es el área postrema. La respuesta es discutible: el hipotálamo también tiene zonas sin barrera, como la eminencia media."
+    },
+    {
+     "texto": "Los nervios raquídeos son mixtos: llevan fibras sensitivas y motoras.",
+     "preguntas": [
+      "2009-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VIII par craneal (vestibulococlear) es el de la audición.",
+     "preguntas": [
+      "2009-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El V par (trigémino) inerva los músculos de la masticación.",
+     "preguntas": [
+      "2009-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nervio troclear (IV par) no es sensitivo, sino motor; olfatorio, óptico y vestibulococlear son sensitivos, y el trigémino lleva fibras sensitivas.",
+     "preguntas": [
+      "2011-229"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Divisiones del encéfalo",
+     "puntos": [
+      "Telencéfalo: hemisferios cerebrales y ganglios basales.",
+      "Diencéfalo: tálamo, hipotálamo, epitálamo y subtálamo.",
+      "Tronco del encéfalo: mesencéfalo, protuberancia y bulbo raquídeo.",
+      "El metencéfalo da lugar a la protuberancia y al cerebelo; el mielencéfalo, al bulbo.",
+      "El cuarto ventrículo tiene por delante la protuberancia y el bulbo, y por detrás el cerebelo."
+     ]
+    },
+    {
+     "titulo": "Meninges y líquido cefalorraquídeo",
+     "puntos": [
+      "De fuera a dentro: duramadre, aracnoides y piamadre; las tres son de tejido conectivo.",
+      "El líquido cefalorraquídeo circula por el espacio subaracnoideo, entre aracnoides y piamadre.",
+      "Lo producen sobre todo los plexos coroideos y se reabsorbe por las vellosidades aracnoideas."
+     ]
+    },
+    {
+     "titulo": "Barrera hematoencefálica",
+     "puntos": [
+      "La forman células endoteliales con uniones estrechas, con apoyo de la membrana basal, los pericitos y los pies de los astrocitos.",
+      "Pasan bien las moléculas pequeñas y liposolubles; la glucosa entra por GLUT1.",
+      "Los órganos circunventriculares carecen de ella: área postrema, eminencia media, neurohipófisis, órgano subfornical y glándula pineal.",
+      "El área postrema detecta sustancias emetógenas de la sangre."
+     ]
+    },
+    {
+     "titulo": "Nervios raquídeos",
+     "puntos": [
+      "Son 31 pares: 8 cervicales, 12 torácicos, 5 lumbares, 5 sacros y 1 coccígeo.",
+      "La raíz dorsal es sensitiva y contiene el ganglio espinal; la ventral es motora.",
+      "Trampa FIR: la raíz dorsal no conduce información motora."
+     ]
+    },
+    {
+     "titulo": "Pares craneales",
+     "puntos": [
+      "Sensitivos: I olfatorio, II óptico y VIII vestibulococlear.",
+      "Motores: III oculomotor, IV troclear, VI motor ocular externo, XI accesorio y XII hipogloso.",
+      "Mixtos: V trigémino, VII facial, IX glosofaríngeo y X vago.",
+      "El trigémino recoge la sensibilidad de la cara; el facial mueve la mímica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué división pertenece el tálamo?",
+     "r": "Al diencéfalo"
+    },
+    {
+     "p": "¿Qué meninge se adhiere al encéfalo?",
+     "r": "La piamadre"
+    },
+    {
+     "p": "¿Cuál es la meninge más externa?",
+     "r": "La duramadre"
+    },
+    {
+     "p": "¿Dónde se aloja la hipófisis?",
+     "r": "En la silla turca del esfenoides"
+    },
+    {
+     "p": "Par craneal de la masticación",
+     "r": "V, trigémino"
+    },
+    {
+     "p": "Par craneal de la audición",
+     "r": "VIII, vestibulococlear"
+    },
+    {
+     "p": "¿Dónde están las pirámides?",
+     "r": "En la cara ventral del bulbo"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-06",
+   "nombre": "Corteza cerebral, lenguaje, sistema límbico y control motor",
+   "resumen": "Funciones de los lóbulos, afasias, memoria, emoción, sueño y cerebelo. Lo más repetido es distinguir Broca de Wernicke.",
+   "hechos": [
+    {
+     "texto": "La percepción consciente de la visión corresponde al lóbulo occipital.",
+     "preguntas": [
+      "2009-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las señales auditivas se interpretan en el lóbulo temporal.",
+     "preguntas": [
+      "2017-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El área de Broca está en el lóbulo frontal y se encarga de elaborar el lenguaje hablado.",
+     "preguntas": [
+      "2013-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión del área de Broca causa la afasia motora, expresiva o no fluida.",
+     "preguntas": [
+      "2013-071",
+      "2015-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afasia de Wernicke o receptiva se caracteriza por no comprender el lenguaje.",
+     "preguntas": [
+      "2016-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si no se comprende el lenguaje hablado ni el escrito y el habla es fluida pero llena de errores, la lesión está en el área de Wernicke.",
+     "preguntas": [
+      "2025-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipocampo pertenece al sistema límbico y su función principal es la memoria y el aprendizaje.",
+     "preguntas": [
+      "2009-169",
+      "2013-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las zonas periventriculares de hipotálamo y tálamo, la sustancia gris central del mesencéfalo y áreas de amígdala e hipocampo son centros de castigo.",
+     "preguntas": [
+      "2021-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el sueño REM o paradójico, el electroencefalograma se parece al de la vigilia.",
+     "preguntas": [
+      "2018-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cerebrocerebelo se encarga de planificar y programar los movimientos voluntarios.",
+     "preguntas": [
+      "2025-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cerebelo coordina los movimientos del músculo esquelético y participa en el equilibrio estático y dinámico.",
+     "preguntas": [
+      "2026-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quimiorreceptores olfatorios no envían información al cerebelo; sí lo hacen husos, órganos de Golgi, receptores articulares y vestibulares.",
+     "preguntas": [
+      "2012-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lóbulos de la corteza",
+     "puntos": [
+      "Frontal: corteza motora primaria (circunvolución precentral), área de Broca y funciones ejecutivas.",
+      "Parietal: corteza somatosensorial primaria (circunvolución poscentral).",
+      "Temporal: corteza auditiva y área de Wernicke. Occipital: corteza visual."
+     ]
+    },
+    {
+     "titulo": "Afasias",
+     "puntos": [
+      "Broca: habla escasa y con esfuerzo, comprensión bastante conservada; el paciente suele ser consciente de su déficit.",
+      "Wernicke: habla fluida con parafasias, comprensión alterada; el paciente a menudo no es consciente del déficit.",
+      "De conducción: lesión que desconecta Broca y Wernicke (fascículo arqueado), con repetición muy alterada.",
+      "Trampa FIR: Broca es frontal y Wernicke, temporal; las opciones suelen cruzar el lóbulo."
+     ]
+    },
+    {
+     "titulo": "Sistema límbico",
+     "puntos": [
+      "Hipocampo: consolidación de la memoria declarativa.",
+      "Amígdala: miedo y valor emocional de los estímulos.",
+      "Área septal: su lesión se asocia a respuestas de ira, lo que indica un papel en su control.",
+      "Los centros de recompensa más potentes siguen el haz prosencefálico medial."
+     ]
+    },
+    {
+     "titulo": "Sueño",
+     "puntos": [
+      "El sueño no REM profundo tiene ondas delta lentas y predomina al principio de la noche.",
+      "En el sueño REM hay movimientos oculares rápidos, atonía muscular y ensueños vívidos.",
+      "En el REM la frecuencia cardiaca y la respiratoria son irregulares.",
+      "Trampa FIR: se llama paradójico porque el cerebro está activo y el tono muscular, muy bajo."
+     ]
+    },
+    {
+     "titulo": "Cerebelo y ganglios basales",
+     "puntos": [
+      "Vestibulocerebelo: equilibrio y movimientos oculares. Espinocerebelo: corrección del movimiento en marcha. Cerebrocerebelo: planificación.",
+      "La lesión cerebelosa produce ataxia, dismetría y temblor intencional, en el mismo lado del cuerpo.",
+      "Los ganglios basales participan en el inicio y la escala de los movimientos; su afectación da parkinsonismo o corea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Afasia por lesión del área de Broca",
+     "r": "Motora, expresiva o no fluida"
+    },
+    {
+     "p": "Lóbulo del área de Broca",
+     "r": "Frontal"
+    },
+    {
+     "p": "Habla fluida sin comprensión: ¿qué área falla?",
+     "r": "Wernicke"
+    },
+    {
+     "p": "Función principal del hipocampo",
+     "r": "Memoria"
+    },
+    {
+     "p": "¿A qué se parece el EEG del sueño REM?",
+     "r": "Al de la vigilia"
+    },
+    {
+     "p": "Parte del cerebelo que planifica el movimiento",
+     "r": "Cerebrocerebelo"
+    },
+    {
+     "p": "Lóbulo de la visión consciente",
+     "r": "Occipital"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-07",
+   "nombre": "Sensibilidad somática y dolor",
+   "resumen": "Receptores cutáneos, fibras aferentes, vías sensitivas y dolor. Hay que asociar cada corpúsculo con su función y cada lesión con su patrón de pérdida sensitiva.",
+   "hechos": [
+    {
+     "texto": "Los corpúsculos de Meissner localizan con precisión los estímulos táctiles en la superficie del cuerpo.",
+     "preguntas": [
+      "2020-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los corpúsculos de Ruffini están en la dermis profunda, se adaptan despacio y median el contacto intenso o persistente.",
+     "preguntas": [
+      "2021-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adaptación sensorial es la pérdida progresiva de sensibilidad de un receptor ante un estímulo repetido.",
+     "preguntas": [
+      "2026-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras aferentes del grupo Ib proceden de los órganos tendinosos de Golgi.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras que conducen la temperatura se clasifican en el grupo III.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": "Son las Aδ, que llevan el frío y el dolor rápido. El calor viaja sobre todo por fibras C, del grupo IV, que no figuraba entre las opciones."
+    },
+    {
+     "texto": "Un dermatoma es la región de piel cuya información somestésica llega a una misma raíz de la médula espinal.",
+     "preguntas": [
+      "2011-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión de las raíces posteriores afecta a todas las formas de sensibilidad, en el mismo lado y con distribución metamérica.",
+     "preguntas": [
+      "2014-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La termoanalgesia alterna (una mitad de la cara y la contraria del cuerpo) indica lesión en la zona inferior del tronco del encéfalo.",
+     "preguntas": [
+      "2011-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor visceral nace al estimular nociceptores de vísceras como el intestino; el parénquima cerebral y el pulmonar no duelen.",
+     "preguntas": [
+      "2013-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alodinia es sentir dolor ante estímulos que normalmente no lo producen.",
+     "preguntas": [
+      "2015-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sustancia P, un undecapéptido, es el neurotransmisor que el examen asocia al dolor crónico.",
+     "preguntas": [
+      "2018-059"
+     ],
+     "nota": "Es una simplificación: el glutamato es el principal transmisor de las aferentes nociceptivas y la sustancia P actúa como cotransmisor de las fibras C."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanorreceptores",
+     "puntos": [
+      "Meissner: superficiales, en la piel sin vello, de adaptación rápida; tacto fino y vibración de baja frecuencia.",
+      "Pacini: profundos, de adaptación muy rápida; vibración de alta frecuencia.",
+      "Merkel: superficiales, de adaptación lenta; presión sostenida, bordes y texturas.",
+      "Ruffini: profundos, de adaptación lenta; estiramiento de la piel."
+     ]
+    },
+    {
+     "titulo": "Fibras nerviosas aferentes",
+     "puntos": [
+      "Ia: terminaciones anuloespirales del huso. Ib: órgano tendinoso de Golgi.",
+      "II (Aβ): tacto fino y terminaciones secundarias del huso.",
+      "III (Aδ): frío, dolor rápido y tacto grueso. IV (C): dolor lento, calor y picor, sin mielina.",
+      "La velocidad de conducción baja del grupo I al IV."
+     ]
+    },
+    {
+     "titulo": "Vías ascendentes",
+     "puntos": [
+      "Cordones posteriores y lemnisco medial: tacto fino, vibración y propiocepción; se cruzan en el bulbo.",
+      "Vía espinotalámica: dolor y temperatura; se cruza en la médula, cerca de su nivel de entrada.",
+      "La hemisección medular (Brown-Séquard) quita la propiocepción del mismo lado y el dolor y la temperatura del contrario.",
+      "La lesión centromedular, como la siringomielia, da pérdida bilateral y suspendida del dolor y la temperatura."
+     ]
+    },
+    {
+     "titulo": "Dolor",
+     "puntos": [
+      "Nociceptivo: por estímulo de nociceptores. Neuropático: por lesión o enfermedad del sistema somatosensorial.",
+      "El dolor visceral es difuso, mal localizado y a menudo referido a un dermatoma.",
+      "La distensión, el espasmo y la isquemia provocan dolor visceral; el corte del intestino, apenas."
+     ]
+    },
+    {
+     "titulo": "Términos que se confunden",
+     "puntos": [
+      "Alodinia: dolor por un estímulo no doloroso. Hiperalgesia: respuesta exagerada a un estímulo doloroso.",
+      "Parestesia: sensación anormal, como hormigueo, no necesariamente desagradable.",
+      "Hipoestesia: disminución de la sensibilidad.",
+      "Trampa FIR: la hiperalgesia necesita un estímulo que ya duele; la alodinia, no."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La suzetrigina bloquea de forma selectiva el canal de sodio NaV1.8 de las neuronas sensitivas periféricas. La FDA la autorizó para el dolor agudo moderado o intenso del adulto.",
+     "fuente": "FDA 2025 · FDA Approves Novel Non-Opioid Treatment for Moderate to Severe Acute Pain",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Receptor que localiza el tacto con precisión",
+     "r": "Corpúsculo de Meissner"
+    },
+    {
+     "p": "Receptor profundo de adaptación lenta",
+     "r": "Corpúsculo de Ruffini"
+    },
+    {
+     "p": "¿De dónde proceden las fibras Ib?",
+     "r": "De los órganos tendinosos de Golgi"
+    },
+    {
+     "p": "Dolor ante un estímulo no doloroso",
+     "r": "Alodinia"
+    },
+    {
+     "p": "Región de piel ligada a una raíz medular",
+     "r": "Dermatoma"
+    },
+    {
+     "p": "Termoanalgesia alterna: ¿dónde está la lesión?",
+     "r": "En la zona inferior del tronco del encéfalo"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-08",
+   "nombre": "Visión, audición, equilibrio y olfato",
+   "resumen": "Estructura y transducción en los órganos de los sentidos. Se repiten la estereopsis, el oído interno y la cascada de la fototransducción.",
+   "hechos": [
+    {
+     "texto": "La coroides es la capa pigmentada y muy vascularizada de la pared posterior del globo ocular.",
+     "preguntas": [
+      "2014-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto cercano de acomodación es la distancia más próxima al ojo a la que se puede enfocar bien una imagen en la retina.",
+     "preguntas": [
+      "2015-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estereopsis es la percepción de la profundidad a partir de las diferencias entre las imágenes de las dos retinas.",
+     "preguntas": [
+      "2021-043",
+      "2022-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fototransducción, la luz activa rodopsina, transducina y fosfodiesterasa de GMPc; se cierran canales de sodio y el fotorreceptor se hiperpolariza.",
+     "preguntas": [
+      "2024-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los huesecillos del oído medio forman un puente desde la membrana timpánica hasta la ventana oval.",
+     "preguntas": [
+      "2024-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La membrana basilar permite al oído discriminar las frecuencias del sonido, por sus características anatómicas y físicas.",
+     "preguntas": [
+      "2009-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El órgano de Corti transduce la información sensorial auditiva.",
+     "preguntas": [
+      "2010-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los órganos otolíticos son el sáculo y el utrículo.",
+     "preguntas": [
+      "2011-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las máculas del utrículo y del sáculo detectan la orientación de la cabeza respecto a la gravedad.",
+     "preguntas": [
+      "2022-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El receptor de los odorantes está ligado a una proteína G.",
+     "preguntas": [
+      "2016-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el glomérulo olfatorio, las células olfatorias hacen sinapsis con las células mitrales.",
+     "preguntas": [
+      "2018-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ojo y refracción",
+     "puntos": [
+      "Capas del globo: externa (esclera y córnea), media o úvea (coroides, cuerpo ciliar e iris) e interna (retina).",
+      "La córnea aporta la mayor parte del poder de refracción; el cristalino lo ajusta.",
+      "Para enfocar de cerca, el músculo ciliar se contrae, la zónula se relaja y el cristalino se abomba.",
+      "Presbicia: el punto cercano se aleja con la edad porque el cristalino pierde elasticidad."
+     ]
+    },
+    {
+     "titulo": "Fototransducción",
+     "puntos": [
+      "En la oscuridad, el GMPc mantiene abiertos canales catiónicos; el fotorreceptor está despolarizado y libera glutamato.",
+      "Con luz baja el GMPc, se cierran los canales, la célula se hiperpolariza y libera menos glutamato.",
+      "Bastones: rodopsina, visión con poca luz. Conos: color y agudeza, concentrados en la fóvea.",
+      "Trampa FIR: el fotorreceptor responde al estímulo hiperpolarizándose, al revés que casi todos los receptores."
+     ]
+    },
+    {
+     "titulo": "Oído y audición",
+     "puntos": [
+      "El martillo, el yunque y el estribo adaptan la impedancia entre el aire y el líquido coclear.",
+      "Los sonidos agudos hacen vibrar la base de la membrana basilar; los graves, el vértice.",
+      "Al doblarse los estereocilios se abren canales y entra potasio desde la endolinfa, lo que despolariza la célula ciliada.",
+      "La endolinfa es rica en potasio y pobre en sodio, aunque sea un líquido extracelular."
+     ]
+    },
+    {
+     "titulo": "Equilibrio",
+     "puntos": [
+      "Utrículo y sáculo: aceleración lineal y gravedad, gracias a los otolitos.",
+      "Conductos semicirculares: aceleración angular, con receptores en las crestas de las ampollas.",
+      "Trampa FIR: las ampollas no son órganos otolíticos."
+     ]
+    },
+    {
+     "titulo": "Olfato",
+     "puntos": [
+      "La proteína Golf activa la adenilato-ciclasa, sube el AMPc y se abren canales catiónicos.",
+      "Las neuronas olfatorias se renuevan durante toda la vida.",
+      "El olfato llega a la corteza olfatoria sin relevo previo en el tálamo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Percepción de profundidad por disparidad retiniana",
+     "r": "Estereopsis"
+    },
+    {
+     "p": "¿Qué le ocurre al fotorreceptor con la luz?",
+     "r": "Se hiperpolariza"
+    },
+    {
+     "p": "¿Qué estructura discrimina las frecuencias?",
+     "r": "La membrana basilar"
+    },
+    {
+     "p": "Órganos otolíticos",
+     "r": "Utrículo y sáculo"
+    },
+    {
+     "p": "¿Con qué células conectan las olfatorias en el glomérulo?",
+     "r": "Con las mitrales"
+    },
+    {
+     "p": "¿Dónde acaba la cadena de huesecillos?",
+     "r": "En la ventana oval"
+    },
+    {
+     "p": "Capa vascular y pigmentada del ojo",
+     "r": "Coroides"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-09",
+   "nombre": "Conducción cardiaca y electrocardiograma",
+   "resumen": "Automatismo, sistema de conducción y significado de cada onda del ECG. Las ondas P, QRS y T caen casi todos los años.",
+   "hechos": [
+    {
+     "texto": "El nódulo sinoauricular está en la aurícula derecha, junto a la desembocadura de la vena cava superior.",
+     "preguntas": [
+      "2012-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los haces que llevan el impulso por las aurículas son los de Bachmann (anterior), Wenckebach (medio) y Thorel (posterior); el haz de His no conduce por las aurículas.",
+     "preguntas": [
+      "2021-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nodo auriculoventricular es el lugar donde el impulso cardiaco se propaga más despacio.",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El retraso del impulso en el nodo auriculoventricular da tiempo a que se llenen los ventrículos.",
+     "preguntas": [
+      "2018-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo QRS corresponde a la despolarización de los ventrículos.",
+     "preguntas": [
+      "2015-049",
+      "2018-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La onda T corresponde a la repolarización de los ventrículos.",
+     "preguntas": [
+      "2013-048",
+      "2016-060",
+      "2022-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una onda P invertida con QRS y T normales indica que el impulso nace en el nodo auriculoventricular.",
+     "preguntas": [
+      "2016-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la unión auriculoventricular toma el mando, aparece un ritmo regular de unos 50 latidos/min: el ritmo de escape de la unión.",
+     "preguntas": [
+      "2009-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bloqueo auriculoventricular de primer grado se reconoce por un intervalo PR alargado.",
+     "preguntas": [
+      "2023-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las 6 derivaciones precordiales se colocan en el tórax, no a lo largo del brazo izquierdo.",
+     "preguntas": [
+      "2019-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la derivación I, el polo negativo va al brazo derecho y el positivo al izquierdo; en la II, de brazo derecho a pierna izquierda; en la III, de brazo izquierdo a pierna izquierda.",
+     "preguntas": [
+      "2019-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertrofia del miocardio aumenta el voltaje del QRS; lo disminuyen el enfisema, el líquido pericárdico y los infartos antiguos.",
+     "preguntas": [
+      "2021-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bloquear los canales HCN, responsables de la corriente If, produce bradicardia.",
+     "preguntas": [
+      "2025-067"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema de conducción",
+     "puntos": [
+      "Orden: nódulo sinoauricular, vías internodales, nodo auriculoventricular, haz de His, ramas y red de Purkinje.",
+      "Frecuencia propia: nódulo sinoauricular 60-100 latidos/min; unión auriculoventricular 40-60; Purkinje, 20-40.",
+      "La conducción más rápida es la de las fibras de Purkinje.",
+      "Manda el nódulo sinoauricular porque es el que se despolariza más deprisa."
+     ]
+    },
+    {
+     "titulo": "Potencial de acción",
+     "puntos": [
+      "Miocito ventricular: fase 0 por entrada de Na+, fase 2 o meseta por entrada de Ca2+ y fase 3 por salida de K+.",
+      "La meseta alarga el periodo refractario y evita la tetania del corazón.",
+      "Célula marcapasos: despolarización diastólica por la corriente If y fase 0 por Ca2+, no por Na+.",
+      "La ivabradina inhibe la corriente If y baja la frecuencia sin reducir la contractilidad."
+     ]
+    },
+    {
+     "titulo": "Ondas e intervalos del ECG",
+     "puntos": [
+      "Onda P: despolarización auricular.",
+      "Intervalo PR: de la aurícula al ventrículo; lo normal es 0,12-0,20 s.",
+      "QRS: despolarización ventricular; la repolarización auricular queda oculta en él.",
+      "Intervalo QT: despolarización y repolarización de los ventrículos."
+     ]
+    },
+    {
+     "titulo": "Derivaciones",
+     "puntos": [
+      "Bipolares de los miembros: I, II y III (triángulo de Einthoven).",
+      "Monopolares aumentadas: aVR, aVL y aVF.",
+      "Precordiales: V1 a V6, en el plano horizontal.",
+      "Ley de Einthoven: II = I + III."
+     ]
+    },
+    {
+     "titulo": "Alteraciones que caen",
+     "puntos": [
+      "Bloqueo de primer grado: PR mayor de 0,20 s y todas las P seguidas de QRS; suele no requerir tratamiento.",
+      "Segundo grado: algunas P no conducen. Tercer grado: aurículas y ventrículos van disociados.",
+      "El verapamilo frena el nodo auriculoventricular, por lo que puede empeorar un bloqueo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué representa la onda T?",
+     "r": "La repolarización ventricular"
+    },
+    {
+     "p": "¿Qué representa el QRS?",
+     "r": "La despolarización ventricular"
+    },
+    {
+     "p": "¿Dónde es más lenta la conducción?",
+     "r": "En el nodo auriculoventricular"
+    },
+    {
+     "p": "Signo del bloqueo de primer grado",
+     "r": "Intervalo PR alargado"
+    },
+    {
+     "p": "P invertida con QRS normal: ¿origen?",
+     "r": "El nodo auriculoventricular"
+    },
+    {
+     "p": "¿Qué provoca bloquear los canales HCN?",
+     "r": "Bradicardia"
+    },
+    {
+     "p": "¿Dónde se colocan las precordiales?",
+     "r": "En el tórax"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-10",
+   "nombre": "Ciclo cardiaco, gasto y circulación coronaria",
+   "resumen": "Fases del ciclo, ruidos, regulación de la frecuencia y del gasto, y flujo coronario. Predominan las preguntas de mecanismo con una sola respuesta clara.",
+   "hechos": [
+    {
+     "texto": "Las válvulas semilunares impiden que la sangre vuelva de las grandes arterias a los ventrículos; la aórtica lo hace entre la aorta y el ventrículo izquierdo.",
+     "preguntas": [
+      "2009-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer ruido cardiaco se debe al cierre de las válvulas auriculoventriculares.",
+     "preguntas": [
+      "2018-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La contracción isométrica (isovolumétrica) ventricular termina cuando empieza el vaciado del ventrículo.",
+     "preguntas": [
+      "2011-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estimulación simpática aumenta la frecuencia cardiaca y, con ella, el gasto cardiaco.",
+     "preguntas": [
+      "2016-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estimulación parasimpática tiene efecto cronotrópico negativo: baja la frecuencia.",
+     "preguntas": [
+      "2010-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo de Bainbridge aumenta la frecuencia cardiaca cuando se estiran las paredes de las aurículas.",
+     "preguntas": [
+      "2020-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La circulación coronaria se llena al máximo durante la diástole ventricular.",
+     "preguntas": [
+      "2016-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo coronario en reposo, unos 250 mL/min, supone cerca del 5 % del gasto cardiaco.",
+     "preguntas": [
+      "2024-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficiencia normal de la contracción cardiaca (trabajo entre energía química consumida) es del 20-25 %.",
+     "preguntas": [
+      "2022-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un bombeo insuficiente se activan el simpático, el sistema renina-angiotensina-aldosterona y el mecanismo de Frank-Starling; reducir la angiogénesis no es un mecanismo compensador.",
+     "preguntas": [
+      "2022-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases del ciclo cardiaco",
+     "puntos": [
+      "Llenado ventricular: válvulas auriculoventriculares abiertas; la contracción auricular lo completa.",
+      "Contracción isovolumétrica: las cuatro válvulas están cerradas y sube la presión.",
+      "Eyección: se abren las semilunares cuando la presión ventricular supera la arterial.",
+      "Relajación isovolumétrica: se cierran las semilunares y cae la presión."
+     ]
+    },
+    {
+     "titulo": "Ruidos cardiacos",
+     "puntos": [
+      "Primer ruido: cierre de mitral y tricúspide, al inicio de la sístole.",
+      "Segundo ruido: cierre de aórtica y pulmonar, al inicio de la diástole.",
+      "Tercer ruido: llenado ventricular rápido. Cuarto ruido: contracción auricular contra un ventrículo rígido."
+     ]
+    },
+    {
+     "titulo": "Gasto cardiaco",
+     "puntos": [
+      "Gasto cardiaco = frecuencia × volumen sistólico; en reposo, unos 5 L/min.",
+      "Fracción de eyección = volumen sistólico / volumen telediastólico; lo normal supera el 50 %.",
+      "El volumen sistólico depende de precarga, contractilidad y poscarga.",
+      "Ley de Frank-Starling: cuanto más se llena el ventrículo, con más fuerza se contrae, dentro de límites fisiológicos."
+     ]
+    },
+    {
+     "titulo": "Regulación nerviosa",
+     "puntos": [
+      "Simpático (β1): efectos cronotrópico, inotrópico y dromotrópico positivos.",
+      "Parasimpático (vago, M2): frena el nódulo sinoauricular y el auriculoventricular; actúa poco sobre la fuerza ventricular.",
+      "Trampa FIR: Bainbridge acelera el corazón por estiramiento auricular; el reflejo barorreceptor lo frena al subir la presión.",
+      "El reflejo de Bezold-Jarisch produce bradicardia, vasodilatación e hipotensión."
+     ]
+    },
+    {
+     "titulo": "Circulación coronaria y fetal",
+     "puntos": [
+      "En la sístole, el miocardio comprime sus vasos, sobre todo los del ventrículo izquierdo.",
+      "El corazón extrae ya en reposo alrededor del 70 % del oxígeno; si necesita más, tiene que aumentar el flujo.",
+      "La adenosina es un vasodilatador coronario local.",
+      "En el feto, el foramen oval comunica las dos aurículas y el conducto arterioso, la arteria pulmonar con la aorta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué causa el primer ruido cardiaco?",
+     "r": "El cierre de las válvulas auriculoventriculares"
+    },
+    {
+     "p": "¿Cuándo se llenan más las coronarias?",
+     "r": "En la diástole ventricular"
+    },
+    {
+     "p": "Porcentaje del gasto que va a las coronarias en reposo",
+     "r": "Cerca del 5 %"
+    },
+    {
+     "p": "Reflejo que acelera el corazón al estirarse la aurícula",
+     "r": "Bainbridge"
+    },
+    {
+     "p": "Eficiencia normal de la contracción cardiaca",
+     "r": "20-25 %"
+    },
+    {
+     "p": "¿Cuándo acaba la contracción isovolumétrica?",
+     "r": "Cuando empieza la eyección"
+    },
+    {
+     "p": "Efecto del parasimpático sobre la frecuencia",
+     "r": "La disminuye"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-11",
+   "nombre": "Hemodinámica, presión arterial, capilares y linfa",
+   "resumen": "Leyes del flujo, presión arterial y su control reflejo, intercambio capilar y drenaje linfático. Conviene distinguir bien las leyes de Ohm y de Poiseuille.",
+   "hechos": [
+    {
+     "texto": "La ley de Ohm aplicada a la circulación calcula el flujo a partir del gradiente de presión y la resistencia: flujo = ΔP / resistencia.",
+     "preguntas": [
+      "2021-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la ley de Poiseuille, el flujo es directamente proporcional a la cuarta potencia del radio del vaso.",
+     "preguntas": [
+      "2024-050"
+     ],
+     "nota": "El enunciado hablaba de «velocidad del flujo», pero la magnitud proporcional al radio elevado a 4 es el flujo (volumen por tiempo)."
+    },
+    {
+     "texto": "La presión de pulso es la diferencia entre la presión sistólica y la diastólica.",
+     "preguntas": [
+      "2023-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión arterial sistólica depende del gasto cardiaco.",
+     "preguntas": [
+      "2011-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los barorreceptores más importantes para regular la presión arterial están en las arterias carótidas.",
+     "preguntas": [
+      "2014-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los receptores de estiramiento del arco aórtico y del seno carotídeo son barorreceptores que modulan los centros vasomotor y cardiaco del bulbo raquídeo.",
+     "preguntas": [
+      "2023-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La endotelina es vasoconstrictora; el óxido nítrico, vasodilatador.",
+     "preguntas": [
+      "2014-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una anastomosis arteriovenosa une directamente una arteria y una vena sin red capilar entre ambas.",
+     "preguntas": [
+      "2017-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si bajan las proteínas plasmáticas, aumenta la filtración de líquido desde los capilares al intersticio.",
+     "preguntas": [
+      "2019-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La linfa deriva directamente del líquido intersticial.",
+     "preguntas": [
+      "2016-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La linfa de los grandes vasos linfáticos termina en las venas subclavias.",
+     "preguntas": [
+      "2010-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conducto torácico drena en la vena subclavia izquierda.",
+     "preguntas": [
+      "2023-057"
+     ],
+     "nota": "Con más precisión, en la unión de las venas subclavia y yugular interna izquierdas."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Flujo, presión y resistencia",
+     "puntos": [
+      "Presión arterial media ≈ diastólica + un tercio de la presión de pulso.",
+      "Presión arterial = gasto cardiaco × resistencia periférica total.",
+      "Poiseuille: flujo = π · ΔP · r⁴ / (8 · viscosidad · longitud).",
+      "Si el radio se reduce a la mitad, el flujo cae a 1/16.",
+      "Las arteriolas son el principal lugar de resistencia; las venas, el principal reservorio de sangre."
+     ]
+    },
+    {
+     "titulo": "Presión arterial",
+     "puntos": [
+      "La sistólica sube con el volumen sistólico y con la rigidez de las grandes arterias.",
+      "La diastólica depende sobre todo de la resistencia periférica.",
+      "Con la edad las arterias pierden distensibilidad, y suben la sistólica y la presión de pulso.",
+      "Trampa FIR: en un adulto joven sano, 80 mmHg es la diastólica, no la sistólica."
+     ]
+    },
+    {
+     "titulo": "Control reflejo y local",
+     "puntos": [
+      "Si sube la presión, los barorreceptores aumentan el tono vagal y reducen el simpático.",
+      "Los del seno carotídeo informan por el nervio glosofaríngeo y los del arco aórtico, por el vago.",
+      "El reflejo barorreceptor amortigua cambios rápidos; el riñón fija la presión a largo plazo.",
+      "Vasodilatadores: óxido nítrico, prostaciclina y adenosina. Vasoconstrictores: endotelina, angiotensina II y noradrenalina."
+     ]
+    },
+    {
+     "titulo": "Intercambio capilar",
+     "puntos": [
+      "Fuerzas de Starling: la presión hidrostática capilar empuja hacia fuera y la oncótica del plasma retiene líquido.",
+      "La albúmina es la proteína que más contribuye a la presión oncótica del plasma.",
+      "Causas de edema: más presión hidrostática, menos proteínas plasmáticas, más permeabilidad u obstrucción linfática."
+     ]
+    },
+    {
+     "titulo": "Sistema linfático",
+     "puntos": [
+      "Devuelve a la sangre el líquido y las proteínas que se filtran, y transporta los quilomicrones.",
+      "El conducto torácico atraviesa el diafragma junto a la aorta y drena la mayor parte del cuerpo.",
+      "El conducto linfático derecho recoge la mitad derecha de cabeza, cuello y tórax, y el brazo derecho."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El aprocitentán, antagonista de los receptores de endotelina, está autorizado en la UE para la hipertensión resistente del adulto no controlada con al menos tres fármacos.",
+     "fuente": "EMA 2024 · Jeraygo (aprocitentan), EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jeraygo",
+     "anio": 2024
+    },
+    {
+     "texto": "La guía europea de 2024 crea la categoría «presión arterial elevada» (sistólica 120-139 o diastólica 70-89 mmHg) y propone una sistólica de 120-129 mmHg en la mayoría de los adultos tratados, si se tolera.",
+     "fuente": "ESC 2024 · 2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+     "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehae178/7741010?login=false",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Flujo según la ley de Ohm",
+     "r": "ΔP / resistencia"
+    },
+    {
+     "p": "¿A qué potencia del radio es proporcional el flujo?",
+     "r": "A la cuarta (Poiseuille)"
+    },
+    {
+     "p": "¿Qué es la presión de pulso?",
+     "r": "Sistólica menos diastólica"
+    },
+    {
+     "p": "Barorreceptores más importantes",
+     "r": "Los de las arterias carótidas"
+    },
+    {
+     "p": "¿Dónde drena el conducto torácico?",
+     "r": "En la vena subclavia izquierda"
+    },
+    {
+     "p": "Mediador endotelial vasoconstrictor",
+     "r": "Endotelina"
+    },
+    {
+     "p": "¿De qué líquido deriva la linfa?",
+     "r": "Del intersticial"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-12",
+   "nombre": "Eritrocitos y hemostasia",
+   "resumen": "Vida y función del hematíe, y fases de la hemostasia: plaquetas, coagulación y fibrinólisis. El FIR insiste en qué pone en marcha cada vía.",
+   "hechos": [
+    {
+     "texto": "Un eritrocito vive de media unos cuatro meses (120 días).",
+     "preguntas": [
+      "2015-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los eritrocitos participan en el equilibrio ácido-base de la sangre.",
+     "preguntas": [
+      "2009-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eritropoyetina se sintetiza sobre todo en el riñón.",
+     "preguntas": [
+      "2017-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tromboxano A2 de las primeras fases de la hemostasia lo sintetizan las plaquetas.",
+     "preguntas": [
+      "2016-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alteraciones del colágeno afectan a la hemostasia primaria porque reducen la adhesión de las plaquetas al subendotelio.",
+     "preguntas": [
+      "2010-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coagulación se inicia cuando el factor tisular se une al factor VIIa.",
+     "preguntas": [
+      "2019-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía intrínseca se activa con el colágeno que queda expuesto en la pared vascular dañada.",
+     "preguntas": [
+      "2016-048"
+     ],
+     "nota": "El enunciado habla de «liberación» de colágeno; lo correcto es exposición. En el modelo celular actual, la hemostasia in vivo la inicia el factor tisular."
+    },
+    {
+     "texto": "El paso de plasminógeno a plasmina no forma parte de la formación del coágulo: pertenece a la fibrinólisis. Sí intervienen la vitamina K, el paso de protrombina a trombina y el de fibrinógeno a fibrina.",
+     "preguntas": [
+      "2018-064"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El eritrocito",
+     "puntos": [
+      "Carece de núcleo y de mitocondrias; obtiene ATP por glucólisis anaerobia.",
+      "Su anhidrasa carbónica convierte CO2 y agua en bicarbonato e H+, y la hemoglobina amortigua ese H+.",
+      "Los hematíes viejos los retiran los macrófagos, sobre todo en el bazo.",
+      "El reticulocito es el precursor inmediato que circula en sangre."
+     ]
+    },
+    {
+     "titulo": "Eritropoyetina",
+     "puntos": [
+      "La hipoxia renal estimula su síntesis en células intersticiales de la corteza.",
+      "El hígado produce una parte menor en el adulto y es la fuente principal en el feto.",
+      "La insuficiencia renal crónica causa anemia por déficit de eritropoyetina."
+     ]
+    },
+    {
+     "titulo": "Hemostasia primaria",
+     "puntos": [
+      "Secuencia: vasoconstricción, adhesión, activación y agregación plaquetarias.",
+      "Adhesión: el factor de von Willebrand une el colágeno con la glucoproteína Ib de la plaqueta.",
+      "Agregación: el fibrinógeno une plaquetas a través de la glucoproteína IIb/IIIa.",
+      "El tromboxano A2 agrega plaquetas y contrae el vaso; la prostaciclina endotelial hace lo contrario."
+     ]
+    },
+    {
+     "titulo": "Coagulación",
+     "puntos": [
+      "Vía extrínseca: factor tisular y factor VII. Vía intrínseca: factores XII, XI, IX y VIII.",
+      "Vía común: factores X, V, II (protrombina) y I (fibrinógeno); el factor XIII estabiliza la fibrina.",
+      "Dependen de la vitamina K los factores II, VII, IX y X y las proteínas C y S.",
+      "El tiempo de protrombina explora la vía extrínseca; el de tromboplastina parcial activada, la intrínseca."
+     ]
+    },
+    {
+     "titulo": "Frenos y fibrinólisis",
+     "puntos": [
+      "Anticoagulantes naturales: antitrombina, proteínas C y S, e inhibidor de la vía del factor tisular.",
+      "El activador tisular del plasminógeno lo convierte en plasmina, que degrada la fibrina.",
+      "El dímero D es un producto de degradación de la fibrina estabilizada."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El marstacimab es un anticuerpo que bloquea el inhibidor de la vía del factor tisular y así favorece la coagulación. Está autorizado en la UE para prevenir hemorragias en hemofilia A o B grave.",
+     "fuente": "EMA 2024 · Hympavzi (marstacimab), resumen del EPAR",
+     "url": "https://www.ema.europa.eu/en/documents/overview/hympavzi-epar-medicine-overview_en.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vive de media un eritrocito?",
+     "r": "Unos 120 días"
+    },
+    {
+     "p": "¿Dónde se produce la eritropoyetina?",
+     "r": "Sobre todo en el riñón"
+    },
+    {
+     "p": "¿Qué inicia la coagulación?",
+     "r": "La unión del factor tisular al factor VIIa"
+    },
+    {
+     "p": "¿Qué células liberan tromboxano A2?",
+     "r": "Las plaquetas"
+    },
+    {
+     "p": "Plasminógeno a plasmina: ¿a qué proceso pertenece?",
+     "r": "A la fibrinólisis"
+    },
+    {
+     "p": "¿Qué falla si se altera el colágeno?",
+     "r": "La adhesión plaquetaria"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-13",
+   "nombre": "Mecánica respiratoria y control de la ventilación",
+   "resumen": "Volúmenes y capacidades, mecánica de la inspiración, surfactante y centros respiratorios. Las definiciones de los volúmenes son puntos seguros.",
+   "hechos": [
+    {
+     "texto": "El volumen corriente es el aire que se inspira o se espira en un ciclo respiratorio normal.",
+     "preguntas": [
+      "2009-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capacidad vital es el máximo volumen de aire que se puede espirar tras una inspiración máxima.",
+     "preguntas": [
+      "2015-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen residual es el aire que queda en el pulmón tras una espiración máxima.",
+     "preguntas": [
+      "2018-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Durante la inspiración disminuye la presión pleural, que se hace más negativa.",
+     "preguntas": [
+      "2011-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distensibilidad pulmonar (compliancia) es el cambio de volumen por unidad de cambio de la presión transpulmonar: ΔV / ΔP.",
+     "preguntas": [
+      "2011-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El componente fundamental del surfactante pulmonar es la lecitina (fosfatidilcolina).",
+     "preguntas": [
+      "2011-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una relación ventilación/perfusión entre 0,8 y 1 indica alvéolos bien ventilados y bien perfundidos.",
+     "preguntas": [
+      "2012-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regulación central de la respiración reside en el tronco del encéfalo.",
+     "preguntas": [
+      "2018-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuerpos aórticos informan a los centros respiratorios de la presión parcial de oxígeno.",
+     "preguntas": [
+      "2012-042"
+     ],
+     "nota": "Discutible: los quimiorreceptores periféricos responden sobre todo a la hipoxia, pero también detectan CO2; al pH, principalmente los cuerpos carotídeos."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Volúmenes y capacidades",
+     "puntos": [
+      "Volumen corriente: unos 500 mL. Volumen residual: alrededor de 1,2 L.",
+      "Capacidad vital = volumen corriente + reserva inspiratoria + reserva espiratoria.",
+      "Capacidad pulmonar total = capacidad vital + volumen residual.",
+      "Capacidad residual funcional = reserva espiratoria + volumen residual.",
+      "Trampa FIR: la espirometría simple no mide el volumen residual ni las capacidades que lo incluyen."
+     ]
+    },
+    {
+     "titulo": "Mecánica",
+     "puntos": [
+      "En la inspiración se contraen el diafragma y los intercostales externos; aumenta el volumen torácico.",
+      "La presión alveolar baja por debajo de la atmosférica y entra aire.",
+      "La espiración en reposo es pasiva; la forzada usa los intercostales internos y los abdominales."
+     ]
+    },
+    {
+     "titulo": "Surfactante y distensibilidad",
+     "puntos": [
+      "Lo secretan los neumocitos tipo II; su lípido principal es la dipalmitoilfosfatidilcolina.",
+      "Reduce la tensión superficial, aumenta la distensibilidad y evita el colapso alveolar.",
+      "Su déficit en el prematuro causa el síndrome de dificultad respiratoria.",
+      "La distensibilidad baja en la fibrosis y sube en el enfisema."
+     ]
+    },
+    {
+     "titulo": "Ventilación y perfusión",
+     "puntos": [
+      "Ventilación alveolar = (volumen corriente − espacio muerto) × frecuencia.",
+      "V/Q igual a 0: hay perfusión sin ventilación (cortocircuito). V/Q infinito: ventilación sin perfusión (espacio muerto).",
+      "En bipedestación, la relación V/Q es mayor en los vértices que en las bases."
+     ]
+    },
+    {
+     "titulo": "Control de la ventilación",
+     "puntos": [
+      "El ritmo se genera en el bulbo; la protuberancia lo modula.",
+      "Los quimiorreceptores centrales responden al CO2 a través del pH del líquido cefalorraquídeo.",
+      "Los periféricos (cuerpos carotídeos y aórticos) son los que detectan la hipoxia.",
+      "El reflejo de Hering-Breuer frena la inspiración cuando el pulmón se distiende mucho."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Aire de un ciclo respiratorio normal",
+     "r": "Volumen corriente"
+    },
+    {
+     "p": "Aire que queda tras una espiración máxima",
+     "r": "Volumen residual"
+    },
+    {
+     "p": "Espiración máxima tras inspiración máxima",
+     "r": "Capacidad vital"
+    },
+    {
+     "p": "¿Qué le pasa a la presión pleural al inspirar?",
+     "r": "Disminuye"
+    },
+    {
+     "p": "ΔV / ΔP en el pulmón",
+     "r": "Distensibilidad"
+    },
+    {
+     "p": "Componente principal del surfactante",
+     "r": "Lecitina"
+    },
+    {
+     "p": "¿Dónde se regula la respiración?",
+     "r": "En el tronco del encéfalo"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-14",
+   "nombre": "Intercambio y transporte de gases",
+   "resumen": "Difusión alveolar, transporte de O2 y CO2 en la sangre y causas de hipoxia. La curva de disociación de la hemoglobina es la pregunta estrella.",
+   "hechos": [
+    {
+     "texto": "El nitrógeno es el gas más abundante del aire alveolar.",
+     "preguntas": [
+      "2014-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de Henry relaciona la presión de un gas disuelto en un líquido con su concentración y su solubilidad.",
+     "preguntas": [
+      "2023-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CO2 difunde por la membrana respiratoria unas 20 veces más rápido que el O2 porque es mucho más soluble.",
+     "preguntas": [
+      "2019-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayor parte del CO2 se transporta en la sangre como ion bicarbonato.",
+     "preguntas": [
+      "2009-161",
+      "2010-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-difosfoglicerato disminuye la afinidad de la hemoglobina A por el oxígeno.",
+     "preguntas": [
+      "2009-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curva de disociación de la hemoglobina se desplaza a la derecha cuando baja el pH o suben la temperatura, la pCO2 o el 2,3-DPG.",
+     "preguntas": [
+      "2023-053",
+      "2024-055",
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disminución de la temperatura desplaza la curva a la izquierda, no a la derecha.",
+     "preguntas": [
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Haldane consiste en que la unión del oxígeno a la hemoglobina desplaza el CO2 hacia la sangre.",
+     "preguntas": [
+      "2022-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Subir a la alta montaña puede causar hipoxemia.",
+     "preguntas": [
+      "2013-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Causan hipoxia el aumento del espacio muerto fisiológico, la intoxicación por monóxido de carbono y la insuficiencia cardiaca; el aumento de la distensibilidad pulmonar, por sí mismo, no.",
+     "preguntas": [
+      "2021-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Presiones parciales",
+     "puntos": [
+      "Presión parcial = fracción del gas × presión total (ley de Dalton).",
+      "Valores aproximados en el alvéolo: pO2 de 100 mmHg y pCO2 de 40 mmHg.",
+      "En la sangre venosa mixta, la pO2 ronda los 40 mmHg y la pCO2, los 45 mmHg.",
+      "En la altitud la fracción de oxígeno no cambia: baja la presión atmosférica y con ella la pO2."
+     ]
+    },
+    {
+     "titulo": "Difusión",
+     "puntos": [
+      "Según la ley de Fick, aumenta con la superficie, el gradiente y la solubilidad, y baja con el grosor de la membrana.",
+      "El CO2 difunde bien con un gradiente pequeño gracias a su solubilidad.",
+      "La fibrosis y el edema engrosan la membrana; el enfisema reduce la superficie."
+     ]
+    },
+    {
+     "titulo": "Transporte de oxígeno",
+     "puntos": [
+      "Casi todo va unido a la hemoglobina; cerca del 1,5 % va disuelto.",
+      "La curva es sigmoidea por la unión cooperativa del oxígeno.",
+      "P50: presión de oxígeno con la hemoglobina saturada al 50 %, unos 27 mmHg en el adulto.",
+      "El monóxido de carbono ocupa el sitio del oxígeno y además desplaza la curva a la izquierda."
+     ]
+    },
+    {
+     "titulo": "Curva de disociación",
+     "puntos": [
+      "Derecha: menos afinidad, P50 mayor y más oxígeno cedido al tejido.",
+      "Izquierda: más afinidad; ocurre con pH alto, frío, pCO2 baja, menos 2,3-DPG y hemoglobina fetal.",
+      "La hemoglobina fetal une poco el 2,3-DPG, y por eso capta oxígeno de la sangre materna.",
+      "Trampa FIR: el efecto Bohr trata de cómo el CO2 y los H+ cambian la afinidad por el O2; el Haldane, de cómo el O2 cambia la del CO2."
+     ]
+    },
+    {
+     "titulo": "Transporte de dióxido de carbono",
+     "puntos": [
+      "Alrededor del 70 % va como bicarbonato; el resto, como carbaminohemoglobina y disuelto.",
+      "El bicarbonato sale del eritrocito a cambio de cloruro (desplazamiento de cloruro).",
+      "Trampa FIR: la carboxihemoglobina lleva monóxido de carbono; la carbaminohemoglobina, CO2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo viaja la mayor parte del CO2?",
+     "r": "Como bicarbonato"
+    },
+    {
+     "p": "Gas más abundante en el alvéolo",
+     "r": "Nitrógeno"
+    },
+    {
+     "p": "¿Hacia dónde mueve la curva un pH bajo?",
+     "r": "Hacia la derecha"
+    },
+    {
+     "p": "¿Qué hace el 2,3-DPG?",
+     "r": "Baja la afinidad de la hemoglobina por el O2"
+    },
+    {
+     "p": "El O2 desplaza al CO2 de la hemoglobina: ¿qué efecto es?",
+     "r": "Haldane"
+    },
+    {
+     "p": "Ley de los gases disueltos",
+     "r": "Ley de Henry"
+    },
+    {
+     "p": "¿Por qué difunde tan bien el CO2?",
+     "r": "Porque es mucho más soluble que el O2"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-15",
+   "nombre": "Riñón: estructura, filtración glomerular y aclaramiento",
+   "resumen": "Anatomía renal básica, fuerzas de la filtración, sustancias que la modifican y concepto de aclaramiento. Se pregunta la relación entre lo filtrado, lo reabsorbido y lo excretado.",
+   "hechos": [
+    {
+     "texto": "El hilio renal es la depresión por la que pasan la arteria y las venas renales, los linfáticos, los nervios y el uréter.",
+     "preguntas": [
+      "2023-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pelvis renal es el lugar donde confluyen los 2 o 3 cálices mayores.",
+     "preguntas": [
+      "2016-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cápsula de Bowman interviene en la formación del filtrado glomerular.",
+     "preguntas": [
+      "2011-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión hidrostática del capilar glomerular favorece la ultrafiltración.",
+     "preguntas": [
+      "2018-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cantidad excretada en la orina = cantidad filtrada − cantidad reabsorbida + cantidad secretada.",
+     "preguntas": [
+      "2017-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aclaramiento de creatinina endógena bajo indica que el riñón ha perdido capacidad de filtrar la sangre.",
+     "preguntas": [
+      "2009-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prostaglandina E2 aumenta la filtración glomerular.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La noradrenalina disminuye el filtrado glomerular.",
+     "preguntas": [
+      "2024-056"
+     ],
+     "nota": "La angiotensina II, otra opción, contrae sobre todo la arteriola eferente y tiende a mantener el filtrado; a dosis altas también lo reduce."
+    },
+    {
+     "texto": "Las células yuxtaglomerulares sintetizan y almacenan la renina.",
+     "preguntas": [
+      "2015-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estructura",
+     "puntos": [
+      "La nefrona consta de corpúsculo (glomérulo y cápsula de Bowman) y túbulo.",
+      "La orina pasa de la papila al cáliz menor, al cáliz mayor, a la pelvis renal y al uréter.",
+      "Las nefronas yuxtamedulares tienen asas de Henle largas y permiten concentrar la orina."
+     ]
+    },
+    {
+     "titulo": "Barrera y fuerzas de filtración",
+     "puntos": [
+      "La barrera tiene tres capas: endotelio fenestrado, membrana basal y podocitos.",
+      "Restringe el paso según el tamaño y la carga; las proteínas grandes, como la albúmina, apenas pasan.",
+      "Se oponen a la filtración la presión oncótica del capilar glomerular y la hidrostática de la cápsula de Bowman.",
+      "El filtrado normal ronda los 125 mL/min, unos 180 L al día."
+     ]
+    },
+    {
+     "titulo": "Regulación del filtrado",
+     "puntos": [
+      "Contraer la arteriola aferente baja el flujo y el filtrado; dilatarla los sube.",
+      "Una contracción moderada de la eferente baja el flujo y mantiene o sube el filtrado.",
+      "Autorregulación: mecanismo miogénico y retroalimentación tubuloglomerular desde la mácula densa.",
+      "Los AINE reducen las prostaglandinas y pueden bajar el filtrado en pacientes con hipovolemia o insuficiencia cardiaca."
+     ]
+    },
+    {
+     "titulo": "Aclaramiento",
+     "puntos": [
+      "Aclaramiento = concentración en orina × flujo de orina / concentración en plasma; se expresa en mL/min.",
+      "La inulina se filtra y ni se reabsorbe ni se secreta: mide el filtrado glomerular.",
+      "La creatinina se secreta un poco en el túbulo, por lo que su aclaramiento sobrestima algo el filtrado.",
+      "El ácido paraaminohipúrico mide el flujo plasmático renal."
+     ]
+    },
+    {
+     "titulo": "Aparato yuxtaglomerular",
+     "puntos": [
+      "Lo forman las células yuxtaglomerulares, la mácula densa y las células mesangiales extraglomerulares.",
+      "La renina se libera si baja la presión en la arteriola aferente, si llega menos NaCl a la mácula densa o por estímulo β1.",
+      "Trampa FIR: la mácula densa detecta el NaCl, pero no fabrica renina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía KDIGO recomienda clasificar la enfermedad renal crónica con el filtrado estimado a partir de creatinina y cistatina C juntas, cuando se dispone de cistatina C.",
+     "fuente": "KDIGO 2024 · Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Fórmula de la cantidad excretada",
+     "r": "Filtrada − reabsorbida + secretada"
+    },
+    {
+     "p": "¿Qué fuerza favorece la filtración?",
+     "r": "La presión hidrostática del capilar glomerular"
+    },
+    {
+     "p": "¿Qué células fabrican renina?",
+     "r": "Las yuxtaglomerulares"
+    },
+    {
+     "p": "Efecto de la prostaglandina E2 sobre el filtrado",
+     "r": "Lo aumenta"
+    },
+    {
+     "p": "Efecto de la noradrenalina sobre el filtrado",
+     "r": "Lo disminuye"
+    },
+    {
+     "p": "¿Dónde confluyen los cálices mayores?",
+     "r": "En la pelvis renal"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-16",
+   "nombre": "Función tubular y concentración de la orina",
+   "resumen": "Reabsorción y secreción a lo largo de la nefrona, y mecanismos que concentran o diluyen la orina. El túbulo proximal es la respuesta más repetida.",
+   "hechos": [
+    {
+     "texto": "El túbulo contorneado proximal reabsorbe la mayor parte del agua y el sodio filtrados.",
+     "preguntas": [
+      "2010-058",
+      "2011-068",
+      "2019-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En condiciones normales se reabsorbe casi el 100 % del bicarbonato filtrado, en su mayor parte en el túbulo contorneado proximal.",
+     "preguntas": [
+      "2015-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células principales del túbulo colector cortical reabsorben sodio y secretan potasio.",
+     "preguntas": [
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células intercaladas del túbulo colector secretan H+ y forman bicarbonato.",
+     "preguntas": [
+      "2022-055",
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células intercaladas secretan H+ mediante una bomba H+-ATPasa, y el túbulo colector cortical está regulado por la aldosterona.",
+     "preguntas": [
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema multiplicador contracorriente se basa en el intercambio de agua e iones entre el intersticio renal y el filtrado del asa de Henle.",
+     "preguntas": [
+      "2024-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona antidiurética lleva las acuoporinas 2 a la membrana luminal del túbulo renal.",
+     "preguntas": [
+      "2018-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inhibir el sistema renina-angiotensina-aldosterona conduce a una orina más diluida.",
+     "preguntas": [
+      "2016-063"
+     ],
+     "nota": "Era la única opción válida: vasopresina, osmorreceptores y médula hiperosmolar concentran la orina. El factor principal de la dilución es la falta de ADH."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Túbulo proximal",
+     "puntos": [
+      "Reabsorbe cerca del 65 % del agua y del sodio, de forma isoosmótica.",
+      "Recupera casi toda la glucosa y los aminoácidos por cotransporte con sodio.",
+      "Reabsorbe bicarbonato gracias al intercambiador Na+/H+ y a la anhidrasa carbónica.",
+      "La glucosa aparece en la orina cuando se supera su transporte máximo."
+     ]
+    },
+    {
+     "titulo": "Asa de Henle",
+     "puntos": [
+      "Rama descendente delgada: permeable al agua y poco a los solutos.",
+      "Rama ascendente gruesa: impermeable al agua; reabsorbe Na+, K+ y Cl− con el cotransportador NKCC2, diana de la furosemida.",
+      "La rama ascendente diluye el líquido tubular y crea la hiperosmolaridad de la médula.",
+      "El intercambio contracorriente de los vasos rectos conserva el gradiente medular, pero no lo crea."
+     ]
+    },
+    {
+     "titulo": "Túbulo distal y colector",
+     "puntos": [
+      "Túbulo distal: cotransportador Na+/Cl−, diana de las tiazidas; allí la PTH aumenta la reabsorción de calcio.",
+      "Células principales: canal epitelial de sodio (ENaC), canales de potasio y acuoporina 2.",
+      "Células intercaladas tipo A: secretan H+ y reabsorben K+.",
+      "Trampa FIR: las opciones cambian los iones; la célula principal absorbe Na+ y secreta K+, nunca al revés."
+     ]
+    },
+    {
+     "titulo": "Concentrar o diluir",
+     "puntos": [
+      "Con ADH, el colector es permeable al agua y la orina puede llegar a unos 1.200 mOsm/L.",
+      "Sin ADH, la orina puede bajar a unos 50 mOsm/L.",
+      "La ADH actúa sobre receptores V2, acoplados a Gs, que aumentan el AMPc.",
+      "La urea contribuye a la osmolaridad de la médula interna."
+     ]
+    },
+    {
+     "titulo": "Riñón y equilibrio ácido-base",
+     "puntos": [
+      "El riñón recupera el bicarbonato filtrado y genera bicarbonato nuevo.",
+      "Los H+ se excretan sobre todo como amonio y como acidez titulable (fosfato).",
+      "La acidosis crónica aumenta la producción renal de amonio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se reabsorbe la mayor parte del agua y el sodio?",
+     "r": "En el túbulo proximal"
+    },
+    {
+     "p": "¿Qué porcentaje del bicarbonato filtrado se reabsorbe?",
+     "r": "Casi el 100 %"
+    },
+    {
+     "p": "¿Qué hacen las células principales?",
+     "r": "Absorben Na+ y secretan K+"
+    },
+    {
+     "p": "¿Qué células secretan H+?",
+     "r": "Las intercaladas"
+    },
+    {
+     "p": "¿Qué hormona moviliza la acuoporina 2?",
+     "r": "La antidiurética (ADH)"
+    },
+    {
+     "p": "¿Dónde actúa el multiplicador contracorriente?",
+     "r": "En el asa de Henle"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-17",
+   "nombre": "ADH y sistema renina-angiotensina-aldosterona",
+   "resumen": "Regulación hormonal del volumen, el sodio, el potasio y la presión arterial. Abundan las preguntas en negativo sobre acciones de la angiotensina II y la aldosterona.",
+   "hechos": [
+    {
+     "texto": "La vasopresina (ADH) se produce en el hipotálamo, en neuronas del núcleo supraóptico.",
+     "preguntas": [
+      "2011-060",
+      "2012-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasopresina regula la homeostasis del agua y el sodio.",
+     "preguntas": [
+      "2012-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Oxitocina y vasopresina son péptidos cíclicos.",
+     "preguntas": [
+      "2013-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las náuseas estimulan la secreción de ADH; el alcohol, la baja osmolaridad y el aumento del volumen plasmático la inhiben.",
+     "preguntas": [
+      "2022-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El llenado excesivo de la aurícula inhibe la secreción de ADH.",
+     "preguntas": [
+      "2021-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La angiotensina II aumenta la liberación de ADH, la sed, la vasoconstricción, la aldosterona y la reabsorción renal de sodio.",
+     "preguntas": [
+      "2013-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La angiotensina II aumenta el volumen de líquido extracelular y reduce la eliminación urinaria de sodio.",
+     "preguntas": [
+      "2011-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aldosterona se sintetiza en la zona glomerular de la corteza suprarrenal, regulada por la angiotensina II.",
+     "preguntas": [
+      "2023-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ACTH influye muy poco en la velocidad de secreción de aldosterona en la mayoría de las situaciones.",
+     "preguntas": [
+      "2020-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función principal de la aldosterona es regular la concentración plasmática de sodio y potasio.",
+     "preguntas": [
+      "2026-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aldosterona aumenta la secreción de potasio y la absorción de sodio en el riñón y el intestino.",
+     "preguntas": [
+      "2021-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aldosterona aumenta el volumen sanguíneo y la presión arterial.",
+     "preguntas": [
+      "2010-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras una hemorragia se libera aldosterona, que aumenta la reabsorción renal de sodio.",
+     "preguntas": [
+      "2016-083"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hormona antidiurética",
+     "puntos": [
+      "Se sintetiza en los núcleos supraóptico y paraventricular y se libera en la neurohipófisis.",
+      "Los osmorreceptores hipotalámicos responden a cambios de osmolaridad del orden del 1 %.",
+      "Receptor V2: reabsorción de agua en el colector. Receptor V1: vasoconstricción.",
+      "Trampa FIR: el soma está en el hipotálamo; la neurohipófisis solo almacena y libera."
+     ]
+    },
+    {
+     "titulo": "Trastornos de la ADH",
+     "puntos": [
+      "Su falta o la resistencia renal causan poliuria con orina diluida (diabetes insípida central o nefrogénica).",
+      "Su exceso causa hiponatremia por retención de agua (secreción inadecuada de ADH).",
+      "La denominación actual de la diabetes insípida es déficit de arginina-vasopresina o resistencia a ella."
+     ]
+    },
+    {
+     "titulo": "Cascada de la renina",
+     "puntos": [
+      "La renina convierte el angiotensinógeno hepático en angiotensina I.",
+      "La enzima convertidora, abundante en el endotelio pulmonar, la transforma en angiotensina II.",
+      "El receptor AT1 media vasoconstricción, sed, aldosterona y reabsorción proximal de sodio.",
+      "La enzima convertidora también degrada la bradicinina, lo que explica la tos por sus inhibidores."
+     ]
+    },
+    {
+     "titulo": "Aldosterona",
+     "puntos": [
+      "Estímulos principales: angiotensina II y aumento del potasio extracelular.",
+      "Actúa sobre un receptor intracelular de mineralcorticoides, en las células principales.",
+      "Aumenta el ENaC, los canales de potasio y la Na+/K+-ATPasa, y favorece la secreción de H+.",
+      "Trampa FIR: es un mineralcorticoide de la corteza, no un glucocorticoide ni un producto de la médula."
+     ]
+    },
+    {
+     "titulo": "Péptidos natriuréticos",
+     "puntos": [
+      "El péptido auricular se libera cuando se distienden las aurículas.",
+      "Aumenta la excreción de sodio y agua y dilata los vasos.",
+      "Inhibe la renina, la aldosterona y la ADH: es el contrapeso del sistema."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El baxdrostat inhibe la aldosterona sintasa. La FDA lo autorizó en mayo de 2026, junto con otros antihipertensivos, para adultos con hipertensión no controlada.",
+     "fuente": "ACC 2026 · FDA Update: Agency Approves Baxdrostat to Treat Adults With HTN",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/05/19/15/49/FDA-Update-Agency-Approves-Baxdrostat-to-Treat-Adults-With-HTN",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se sintetiza la ADH?",
+     "r": "En el hipotálamo (núcleo supraóptico)"
+    },
+    {
+     "p": "¿Qué efecto tienen las náuseas sobre la ADH?",
+     "r": "Estimulan su secreción"
+    },
+    {
+     "p": "¿Qué hace la angiotensina II con la ADH?",
+     "r": "Aumenta su liberación"
+    },
+    {
+     "p": "¿Qué hace la aldosterona con el potasio?",
+     "r": "Aumenta su secreción en la orina"
+    },
+    {
+     "p": "¿Dónde se sintetiza la aldosterona?",
+     "r": "En la zona glomerular suprarrenal"
+    },
+    {
+     "p": "¿Cuánto influye la ACTH en la aldosterona?",
+     "r": "Muy poco"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-18",
+   "nombre": "Estómago y motilidad digestiva",
+   "resumen": "Estructura de la pared, secreción gástrica, gastrina y vaciamiento. Las células parietales, el factor intrínseco y las células G son lo más preguntado.",
+   "hechos": [
+    {
+     "texto": "El estómago tiene tres capas musculares en su pared.",
+     "preguntas": [
+      "2010-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células parietales gástricas secretan ácido clorhídrico y factor intrínseco.",
+     "preguntas": [
+      "2010-063",
+      "2012-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina B12 necesita el factor intrínseco para absorberse en el intestino.",
+     "preguntas": [
+      "2018-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estómago almacena alimento, inicia la digestión de proteínas y secreta factor intrínseco y hormonas, pero no secreta amilasa.",
+     "preguntas": [
+      "2014-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gastrina, histamina y acetilcolina estimulan la secreción de ácido clorhídrico; la secretina no la estimula.",
+     "preguntas": [
+      "2019-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gastrina la secretan las células G del antro.",
+     "preguntas": [
+      "2023-054",
+      "2022-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gastrina estimula la secreción de ácido por las células parietales y de pepsinógeno por las principales, y mantiene la mucosa gástrica.",
+     "preguntas": [
+      "2025-049",
+      "2022-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acidez del quimo en el duodeno retrasa el vaciamiento gástrico.",
+     "preguntas": [
+      "2018-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ángulo de His contribuye a evitar el reflujo gastroesofágico.",
+     "preguntas": [
+      "2014-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los movimientos de segmentación sirven sobre todo para mezclar el contenido intestinal.",
+     "preguntas": [
+      "2013-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plexo de Auerbach (mientérico) está entre las capas musculares longitudinal y circular del tubo digestivo.",
+     "preguntas": [
+      "2025-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pared y sistema nervioso entérico",
+     "puntos": [
+      "Capas del tubo digestivo: mucosa, submucosa, muscular y serosa o adventicia.",
+      "La muscular del estómago es longitudinal, circular y oblicua; en el resto del tubo suele haber dos capas.",
+      "Plexo mientérico (Auerbach): motilidad. Plexo submucoso (Meissner): secreción y flujo sanguíneo.",
+      "Trampa FIR: el plexo de Meissner y el corpúsculo de Meissner son cosas distintas."
+     ]
+    },
+    {
+     "titulo": "Células de la mucosa gástrica",
+     "puntos": [
+      "Parietales: HCl y factor intrínseco. Principales: pepsinógeno.",
+      "Células G: gastrina. Células D: somatostatina. Células enterocromafines: histamina.",
+      "Células mucosas: moco y bicarbonato, que protegen el epitelio."
+     ]
+    },
+    {
+     "titulo": "Secreción de ácido",
+     "puntos": [
+      "La H+/K+-ATPasa de la membrana apical secreta el H+; es la diana de los inhibidores de la bomba de protones.",
+      "Receptores estimuladores de la célula parietal: M3, CCK-B de la gastrina y H2.",
+      "Frenan el ácido la somatostatina, las prostaglandinas y la secretina.",
+      "El pepsinógeno se activa a pepsina por el ácido."
+     ]
+    },
+    {
+     "titulo": "Motilidad y vaciamiento",
+     "puntos": [
+      "El peristaltismo propulsa; la segmentación mezcla.",
+      "Aceleran el vaciamiento el volumen gástrico y la gastrina.",
+      "Lo frenan en el duodeno el ácido, la grasa, la hiperosmolaridad y la colecistocinina.",
+      "Los líquidos se vacían antes que los sólidos y las grasas son las más lentas."
+     ]
+    },
+    {
+     "titulo": "Esfínteres y barreras",
+     "puntos": [
+      "El esfínter esofágico inferior es la principal barrera frente al reflujo; ayudan el diafragma y el ángulo de His.",
+      "El píloro regula la salida hacia el duodeno.",
+      "La válvula ileocecal impide que el contenido del colon vuelva al íleon."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué secretan las células parietales?",
+     "r": "HCl y factor intrínseco"
+    },
+    {
+     "p": "¿Qué células secretan gastrina?",
+     "r": "Las células G del antro"
+    },
+    {
+     "p": "Vitamina que necesita factor intrínseco",
+     "r": "B12"
+    },
+    {
+     "p": "¿Qué efecto tiene el ácido duodenal sobre el vaciamiento?",
+     "r": "Lo retrasa"
+    },
+    {
+     "p": "Función de la segmentación",
+     "r": "Mezclar el contenido intestinal"
+    },
+    {
+     "p": "Plexo situado entre las dos capas musculares",
+     "r": "El de Auerbach"
+    },
+    {
+     "p": "¿Cuántas capas musculares tiene el estómago?",
+     "r": "Tres"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-19",
+   "nombre": "Intestino, páncreas y bilis",
+   "resumen": "Hormonas intestinales, secreción pancreática y biliar, digestión y absorción. Hay que emparejar cada hormona con su célula: S, I, K y G.",
+   "hechos": [
+    {
+     "texto": "El pH ácido en el duodeno es el estímulo más potente para que las células S liberen secretina.",
+     "preguntas": [
+      "2013-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colecistocinina (CCK) la secretan las células I del duodeno y del yeyuno.",
+     "preguntas": [
+      "2022-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CCK promueve la secreción de enzimas pancreáticas.",
+     "preguntas": [
+      "2026-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vesícula biliar se contrae por la colecistocinina y por la activación parasimpática.",
+     "preguntas": [
+      "2015-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El péptido inhibidor gástrico (GIP) lo secretan las células K.",
+     "preguntas": [
+      "2024-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el jugo pancreático, cloruro y bicarbonato varían de forma inversa entre sí según la tasa de secreción.",
+     "preguntas": [
+      "2013-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos biliares solubilizan los lípidos durante la digestión.",
+     "preguntas": [
+      "2013-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bomba BSEP secreta los ácidos biliares por la membrana canalicular del hepatocito.",
+     "preguntas": [
+      "2017-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glucosa y galactosa se absorben por cotransporte con sodio; la fructosa, por transporte facilitado independiente del sodio.",
+     "preguntas": [
+      "2026-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tripsina activa otras proenzimas pancreáticas, como la de la elastasa.",
+     "preguntas": [
+      "2024-054"
+     ],
+     "nota": "La opción oficial añade la aminopeptidasa, pero esta es una enzima del borde en cepillo y no se activa por la tripsina: respuesta discutible."
+    },
+    {
+     "texto": "Con las heces se pierden unos 100-200 mL de agua al día.",
+     "preguntas": [
+      "2025-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hormonas gastrointestinales",
+     "puntos": [
+      "Gastrina: células G. Secretina: células S. CCK: células I. GIP: células K. GLP-1: células L.",
+      "Secretina: aumenta el bicarbonato pancreático y biliar y frena el ácido gástrico.",
+      "CCK: enzimas pancreáticas, contracción de la vesícula, relajación del esfínter de Oddi y retraso del vaciamiento gástrico.",
+      "GIP y GLP-1 son incretinas: potencian la insulina cuando sube la glucosa.",
+      "La motilina activa el complejo motor migratorio en el ayuno."
+     ]
+    },
+    {
+     "titulo": "Páncreas exocrino",
+     "puntos": [
+      "Los acinos secretan enzimas; los conductos, agua y bicarbonato.",
+      "Al aumentar el flujo sube el bicarbonato y baja el cloruro; sodio y potasio apenas cambian.",
+      "La enteropeptidasa del borde en cepillo convierte el tripsinógeno en tripsina.",
+      "La tripsina activa quimotripsinógeno, proelastasa y procarboxipeptidasas.",
+      "Trampa FIR: las carboxipeptidasas A y B son exopeptidasas y la colipasa ayuda a la lipasa; no digiere azúcares."
+     ]
+    },
+    {
+     "titulo": "Bilis",
+     "puntos": [
+      "Ácidos biliares primarios: cólico y quenodesoxicólico; las bacterias forman los secundarios.",
+      "Se conjugan con glicina o taurina y forman micelas.",
+      "La mayor parte se reabsorbe en el íleon terminal y vuelve al hígado (circulación enterohepática)."
+     ]
+    },
+    {
+     "titulo": "Digestión y absorción",
+     "puntos": [
+      "SGLT1 mete glucosa y galactosa; GLUT5 mete fructosa; GLUT2 saca las tres hacia la sangre.",
+      "Los di y tripéptidos entran por el cotransportador PEPT1, ligado a H+.",
+      "Los lípidos se reesterifican en el enterocito y salen a la linfa como quilomicrones.",
+      "Hierro y calcio se absorben sobre todo en el duodeno; la vitamina B12, en el íleon terminal."
+     ]
+    },
+    {
+     "titulo": "Agua en el tubo digestivo",
+     "puntos": [
+      "Entran unos 9 L al día, entre lo ingerido y las secreciones.",
+      "El intestino delgado absorbe la mayor parte y el colon, casi todo el resto.",
+      "El agua sigue de forma osmótica a los solutos absorbidos, sobre todo al sodio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estímulo principal de la secretina",
+     "r": "El pH ácido en el duodeno"
+    },
+    {
+     "p": "Células que secretan CCK",
+     "r": "Células I"
+    },
+    {
+     "p": "Células que secretan GIP",
+     "r": "Células K"
+    },
+    {
+     "p": "¿Qué contrae la vesícula?",
+     "r": "La CCK y el parasimpático"
+    },
+    {
+     "p": "Transportador canalicular de ácidos biliares",
+     "r": "BSEP"
+    },
+    {
+     "p": "¿Cómo se absorbe la fructosa?",
+     "r": "Por transporte facilitado, sin sodio"
+    },
+    {
+     "p": "Agua perdida en las heces al día",
+     "r": "100-200 mL"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-20",
+   "nombre": "Hipotálamo, hipófisis, hormona de crecimiento y prolactina",
+   "resumen": "Ejes hipotálamo-hipofisarios y acciones de la hormona de crecimiento, la prolactina y la oxitocina. Se pregunta qué hormona es hipofisaria y qué efecto no le corresponde.",
+   "hechos": [
+    {
+     "texto": "El eje hipotálamo-adenohipófisis-corteza suprarrenal sigue la secuencia CRH, ACTH y cortisol.",
+     "preguntas": [
+      "2009-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotálamo es el centro de control del reflejo de eyección de la leche que desencadena la succión del pezón.",
+     "preguntas": [
+      "2009-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenohipófisis secreta la mayor parte de la prolactina.",
+     "preguntas": [
+      "2017-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La progesterona no es una hormona hipofisaria; la hipófisis libera hormona de crecimiento, prolactina y oxitocina.",
+     "preguntas": [
+      "2018-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prolactina inhibe la secreción hipotalámica de la hormona liberadora de gonadotropinas; no la estimula.",
+     "preguntas": [
+      "2014-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona de crecimiento la secreta la adenohipófisis, aumenta durante el sueño, es hiperglucemiante y estimula la producción de somatomedinas.",
+     "preguntas": [
+      "2014-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona de crecimiento no es un péptido cíclico de 8 aminoácidos, sino una proteína de una sola cadena mucho mayor.",
+     "preguntas": [
+      "2014-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona de crecimiento favorece la lipólisis, no la lipogénesis; se opone a la insulina en el hígado y aumenta la masa muscular.",
+     "preguntas": [
+      "2014-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muchos efectos de la hormona de crecimiento se deben al IGF-1, y uno de ellos es el crecimiento longitudinal de los huesos.",
+     "preguntas": [
+      "2014-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la resistencia a la hormona de crecimiento por fallo del receptor (síndrome de Laron), esta hormona está alta y el IGF-1, bajo.",
+     "preguntas": [
+      "2021-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Adenohipófisis y neurohipófisis",
+     "puntos": [
+      "Adenohipófisis: GH, prolactina, ACTH, TSH, FSH y LH.",
+      "Neurohipófisis: libera oxitocina y ADH, fabricadas en el hipotálamo.",
+      "El sistema porta hipofisario lleva los factores hipotalámicos a la adenohipófisis.",
+      "Trampa FIR: la neurohipófisis libera, pero no sintetiza."
+     ]
+    },
+    {
+     "titulo": "Factores hipotalámicos",
+     "puntos": [
+      "CRH estimula la ACTH; TRH, la TSH y la prolactina; GnRH, la LH y la FSH.",
+      "GHRH estimula la hormona de crecimiento y la somatostatina la inhibe.",
+      "La dopamina inhibe de forma continua la prolactina.",
+      "La GnRH debe liberarse en pulsos: la exposición continua desensibiliza el receptor."
+     ]
+    },
+    {
+     "titulo": "Hormona de crecimiento",
+     "puntos": [
+      "Tiene 191 aminoácidos y se libera en pulsos, el mayor en el sueño profundo.",
+      "La estimulan la hipoglucemia, el ejercicio y la grelina; la frenan la hiperglucemia y el IGF-1.",
+      "Su exceso da gigantismo si las epífisis están abiertas y acromegalia en el adulto.",
+      "El hígado es la fuente principal del IGF-1 circulante."
+     ]
+    },
+    {
+     "titulo": "Prolactina",
+     "puntos": [
+      "Estimula la producción de leche; sus niveles suben en la gestación y con la succión.",
+      "Su exceso causa galactorrea, amenorrea e infertilidad.",
+      "Los antagonistas de la dopamina la aumentan; los agonistas, como la cabergolina, la reducen."
+     ]
+    },
+    {
+     "titulo": "Oxitocina",
+     "puntos": [
+      "Contrae las células mioepiteliales de la mama (eyección) y el músculo uterino.",
+      "Participa en asas de retroalimentación positiva durante el parto.",
+      "Trampa FIR: la prolactina produce la leche; la oxitocina la expulsa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Secuencia del eje suprarrenal",
+     "r": "CRH, ACTH y cortisol"
+    },
+    {
+     "p": "¿Dónde se secreta la prolactina?",
+     "r": "En la adenohipófisis"
+    },
+    {
+     "p": "Efecto de la prolactina sobre la GnRH",
+     "r": "La inhibe"
+    },
+    {
+     "p": "Efecto de la GH sobre la grasa",
+     "r": "Lipólisis"
+    },
+    {
+     "p": "Síndrome de Laron: ¿GH e IGF-1?",
+     "r": "GH alta e IGF-1 bajo"
+    },
+    {
+     "p": "Centro del reflejo de eyección de leche",
+     "r": "El hipotálamo"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-21",
+   "nombre": "Tiroides, paratiroides y corteza suprarrenal",
+   "resumen": "Síntesis y acción de las hormonas tiroideas, control del calcio por la PTH y zonas de la corteza suprarrenal. El yoduro, el calcio y la zona glomerular concentran las preguntas.",
+   "hechos": [
+    {
+     "texto": "Las células foliculares del tiroides captan yoduro por su polo basal con un cotransportador de sodio y yoduro.",
+     "preguntas": [
+      "2015-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pendrina facilita la salida de yoduro de la célula tiroidea hacia el coloide.",
+     "preguntas": [
+      "2016-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayor parte de las respuestas a la T3 pasan por un receptor nuclear.",
+     "preguntas": [
+      "2015-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TSH aumenta la bomba de yoduro, la proteólisis de la tiroglobulina y el crecimiento de la glándula; su segundo mensajero no es el GMPc, sino el AMPc.",
+     "preguntas": [
+      "2019-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La zona glomerulosa, capa externa de la corteza suprarrenal, secreta los mineralcorticoides, sobre todo aldosterona.",
+     "preguntas": [
+      "2017-229",
+      "2018-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desoxicorticosterona se sintetiza en la zona glomerular de la corteza suprarrenal.",
+     "preguntas": [
+      "2024-207"
+     ],
+     "nota": "También se produce en la zona fasciculada, bajo control de la ACTH."
+    },
+    {
+     "texto": "El hiperaldosteronismo primario cursa con hipertensión e hipopotasemia, no con hiperpotasemia.",
+     "preguntas": [
+      "2018-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Addison es una insuficiencia suprarrenal primaria; la de Cushing, un exceso de cortisol.",
+     "preguntas": [
+      "2018-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concentración plasmática de calcio es la señal que regula la secreción de hormona paratiroidea (PTH): si baja, la PTH sube.",
+     "preguntas": [
+      "2018-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La restricción de fósforo reduce la PTH, y la hiperfosfatemia la estimula; el calcio alto la frena por retroalimentación negativa.",
+     "preguntas": [
+      "2012-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PTH estimula la resorción de calcio y fosfato en el hueso.",
+     "preguntas": [
+      "2022-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis de hormonas tiroideas",
+     "puntos": [
+      "Pasos: captación de yoduro, oxidación, yodación de la tiroglobulina, acoplamiento y liberación por proteólisis.",
+      "La peroxidasa tiroidea oxida, yoda y acopla; es la diana del tiamazol y del propiltiouracilo.",
+      "El tiroides libera sobre todo T4; las desyodasas la convierten en T3, que es la forma más activa.",
+      "Trampa FIR: el cotransportador de sodio y yoduro está en el polo basal y la pendrina, en el apical."
+     ]
+    },
+    {
+     "titulo": "Efectos y regulación tiroidea",
+     "puntos": [
+      "Aumentan el metabolismo basal, el consumo de oxígeno y la frecuencia cardiaca.",
+      "Son imprescindibles para la maduración del sistema nervioso y el crecimiento.",
+      "T3 y T4 frenan la TSH y la TRH por retroalimentación negativa."
+     ]
+    },
+    {
+     "titulo": "Corteza suprarrenal",
+     "puntos": [
+      "De fuera a dentro: glomerular (mineralcorticoides), fasciculada (glucocorticoides) y reticular (andrógenos).",
+      "La ACTH controla sobre todo las zonas fasciculada y reticular.",
+      "El cortisol es máximo por la mañana; eleva la glucemia y tiene efecto antiinflamatorio.",
+      "La médula produce catecolaminas, no esteroides."
+     ]
+    },
+    {
+     "titulo": "PTH y calcio",
+     "puntos": [
+      "La célula paratiroidea detecta el Ca2+ con un receptor sensible al calcio, acoplado a proteína G.",
+      "En el riñón, la PTH aumenta la reabsorción de calcio y la excreción de fosfato.",
+      "La PTH activa la 1-alfa-hidroxilasa renal, que forma calcitriol.",
+      "Resultado global: sube el calcio y baja el fosfato en el plasma.",
+      "La PTH actúa sobre los osteoblastos, que a través de RANKL activan los osteoclastos."
+     ]
+    },
+    {
+     "titulo": "Vitamina D y calcitonina",
+     "puntos": [
+      "La vitamina D se hidroxila en el hígado (25) y en el riñón (1), donde se vuelve activa.",
+      "El calcitriol aumenta la absorción intestinal de calcio y fosfato.",
+      "La calcitonina, de las células C del tiroides, inhibe los osteoclastos; su papel en el adulto es escaso."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La palopegteriparatida es una terapia de sustitución de la PTH, autorizada en la UE para adultos con hipoparatiroidismo crónico.",
+     "fuente": "EMA 2023 · Yorvipath (palopegteriparatide), EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorvipath",
+     "anio": 2023
+    },
+    {
+     "texto": "El crinecerfont antagoniza el receptor CRF1. La FDA lo autorizó, junto con glucocorticoides, para controlar los andrógenos en la hiperplasia suprarrenal congénita clásica desde los 4 años.",
+     "fuente": "FDA 2024 · FDA Approves New Treatment for Congenital Adrenal Hyperplasia",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-treatment-congenital-adrenal-hyperplasia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo entra el yoduro en la célula folicular?",
+     "r": "Por cotransporte con sodio"
+    },
+    {
+     "p": "¿Qué hace la pendrina?",
+     "r": "Saca yoduro hacia el coloide"
+    },
+    {
+     "p": "Segundo mensajero de la TSH",
+     "r": "AMPc"
+    },
+    {
+     "p": "¿Qué secreta la zona glomerular?",
+     "r": "Aldosterona"
+    },
+    {
+     "p": "Potasio en el hiperaldosteronismo primario",
+     "r": "Bajo"
+    },
+    {
+     "p": "¿Qué señal regula la PTH?",
+     "r": "El calcio plasmático"
+    },
+    {
+     "p": "Efecto de la PTH en el hueso",
+     "r": "Resorción de calcio y fosfato"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-22",
+   "nombre": "Páncreas endocrino y regulación de la glucemia",
+   "resumen": "Acciones de la insulina y el glucagón, hormonas contrarreguladoras y adaptación al ayuno. La insulina es la hormona anabólica por excelencia, y las preguntas buscan la opción que lo contradice.",
+   "hechos": [
+    {
+     "texto": "Cuando sube la glucosa plasmática, aumenta la insulina y disminuye el glucagón.",
+     "preguntas": [
+      "2026-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoglucemia es el estímulo más potente para la secreción de glucagón.",
+     "preguntas": [
+      "2014-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células beta producen una molécula de insulina por cada péptido C.",
+     "preguntas": [
+      "2014-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina actúa a través de receptores de membrana.",
+     "preguntas": [
+      "2016-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hígado, la insulina activa la síntesis de glucógeno e inactiva la fosforilasa.",
+     "preguntas": [
+      "2014-047",
+      "2021-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina inhibe la lipólisis.",
+     "preguntas": [
+      "2014-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina disminuye la actividad de la lipasa que hidroliza la grasa del tejido adiposo y aumenta la de la lipoproteinlipasa.",
+     "preguntas": [
+      "2021-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina mete potasio en las células al activar la Na+/K+-ATPasa, y favorece la captación de aminoácidos.",
+     "preguntas": [
+      "2021-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adrenalina, cortisol y lactógeno placentario son hormonas contrarreguladoras de la insulina; la tirotropina (TSH) no lo es.",
+     "preguntas": [
+      "2022-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno prolongado (72 h o más), el sistema nervioso central usa más cuerpos cetónicos, baja la gluconeogénesis y se ahorra proteína.",
+     "preguntas": [
+      "2026-178"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Islotes de Langerhans",
+     "puntos": [
+      "Células beta: insulina y amilina. Alfa: glucagón. Delta: somatostatina. PP: polipéptido pancreático.",
+      "La proinsulina se escinde en insulina y péptido C, que se liberan juntos.",
+      "El péptido C mide la producción propia de insulina, también en quien se inyecta insulina."
+     ]
+    },
+    {
+     "titulo": "Secreción de insulina",
+     "puntos": [
+      "La glucosa se metaboliza en la célula beta, sube el ATP y se cierran los canales de potasio sensibles a ATP.",
+      "La célula se despolariza, entra calcio y se liberan los gránulos.",
+      "Las sulfonilureas cierran ese mismo canal de potasio.",
+      "GLP-1 y GIP la potencian; la adrenalina, por receptores α2, la inhibe."
+     ]
+    },
+    {
+     "titulo": "Efectos de la insulina",
+     "puntos": [
+      "El receptor es una tirosina-cinasa.",
+      "En músculo y tejido adiposo lleva el GLUT4 a la membrana.",
+      "Hígado: más glucogenogénesis, glucólisis y lipogénesis; menos gluconeogénesis y cetogénesis.",
+      "Trampa FIR: toda opción que atribuya a la insulina catabolismo o hiperglucemia es falsa."
+     ]
+    },
+    {
+     "titulo": "Glucagón y contrarregulación",
+     "puntos": [
+      "El glucagón actúa sobre todo en el hígado: glucogenólisis, gluconeogénesis y cetogénesis, mediante AMPc.",
+      "La adrenalina responde rápido; el cortisol y la hormona de crecimiento, en horas.",
+      "Los aminoácidos estimulan tanto la insulina como el glucagón."
+     ]
+    },
+    {
+     "titulo": "Ayuno",
+     "puntos": [
+      "Primeras horas: glucogenólisis hepática.",
+      "Después gana peso la gluconeogénesis, a partir de alanina, lactato y glicerol.",
+      "En el ayuno prolongado, los cuerpos cetónicos cubren gran parte de la energía del cerebro.",
+      "El cociente respiratorio baja hacia 0,7 porque se oxidan grasas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estímulo más potente del glucagón",
+     "r": "La hipoglucemia"
+    },
+    {
+     "p": "Proporción entre insulina y péptido C",
+     "r": "Una molécula de cada"
+    },
+    {
+     "p": "Efecto de la insulina sobre la lipólisis",
+     "r": "La inhibe"
+    },
+    {
+     "p": "¿Dónde está el receptor de la insulina?",
+     "r": "En la membrana"
+    },
+    {
+     "p": "Hormona hipofisaria que no es contrarreguladora",
+     "r": "La TSH"
+    },
+    {
+     "p": "Combustible del cerebro en el ayuno prolongado",
+     "r": "Cuerpos cetónicos"
+    },
+    {
+     "p": "¿Qué hace la insulina con el potasio?",
+     "r": "Lo introduce en la célula"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-23",
+   "nombre": "Ingesta, gasto energético y temperatura corporal",
+   "resumen": "Señales de hambre y saciedad, cociente respiratorio, obesidad y termorregulación. La grelina abre el apetito y la leptina lo frena.",
+   "hechos": [
+    {
+     "texto": "La grelina aumenta el apetito y la ingesta de alimentos.",
+     "preguntas": [
+      "2013-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La grelina activa las neuronas hipotalámicas AGRP-NPY, que estimulan la ingesta.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al unirse la leptina a su receptor se activa la vía de JAK2.",
+     "preguntas": [
+      "2025-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La termogenina es una proteína del tejido adiposo pardo que desacopla la cadena respiratoria.",
+     "preguntas": [
+      "2025-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasodilatación cutánea favorece la pérdida de calor (termólisis).",
+     "preguntas": [
+      "2010-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertermia, a diferencia de la fiebre, no sigue un ritmo circadiano.",
+     "preguntas": [
+      "2011-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cociente respiratorio no es constante en cada persona: varía con la dieta y baja al aumentar la proporción de grasa.",
+     "preguntas": [
+      "2011-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cociente respiratorio relaciona el CO2 producido con el O2 captado.",
+     "preguntas": [
+      "2011-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la obesidad el gasto cardiaco aumenta, no disminuye; también suben el filtrado glomerular y la actividad enzimática del hepatocito.",
+     "preguntas": [
+      "2016-033"
+     ],
+     "nota": "Otra opción daba por cierto que aumenta el porcentaje de agua corporal; en realidad sube el volumen total de agua, pero baja su porcentaje."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control hipotalámico de la ingesta",
+     "puntos": [
+      "Núcleo arcuato: neuronas POMC/CART, que reducen la ingesta, y neuronas AGRP/NPY, que la aumentan.",
+      "La α-MSH actúa sobre receptores MC4 y sacia; la proteína AGRP los bloquea.",
+      "La leptina y la insulina estimulan las POMC e inhiben las AGRP/NPY."
+     ]
+    },
+    {
+     "titulo": "Señales periféricas",
+     "puntos": [
+      "Grelina: la secreta sobre todo el estómago; sube en ayunas y baja tras comer.",
+      "Leptina: la secreta el tejido adiposo en proporción a la grasa almacenada; en la obesidad común hay resistencia a ella.",
+      "CCK, GLP-1 y péptido YY son señales intestinales de saciedad.",
+      "La grelina también estimula la secreción de hormona de crecimiento."
+     ]
+    },
+    {
+     "titulo": "Gasto energético",
+     "puntos": [
+      "Componentes: metabolismo basal, efecto térmico de los alimentos y actividad física.",
+      "El metabolismo basal suele ser la parte mayor del gasto diario.",
+      "Cociente respiratorio: 1,0 con hidratos de carbono, alrededor de 0,7 con grasas y 0,8 con proteínas.",
+      "Las hormonas tiroideas y las catecolaminas aumentan el gasto."
+     ]
+    },
+    {
+     "titulo": "Termorregulación",
+     "puntos": [
+      "El centro integrador está en el área preóptica del hipotálamo.",
+      "Frente al frío: vasoconstricción cutánea, escalofríos y termogénesis sin escalofríos.",
+      "Frente al calor: vasodilatación cutánea y sudoración.",
+      "La termogenina (UCP1) deja volver los protones a la matriz mitocondrial sin formar ATP: la energía sale como calor."
+     ]
+    },
+    {
+     "titulo": "Fiebre e hipertermia",
+     "puntos": [
+      "Fiebre: los pirógenos aumentan la prostaglandina E2 y sube el punto de ajuste hipotalámico.",
+      "Hipertermia: el punto de ajuste es normal, pero fallan o se desbordan los mecanismos de pérdida de calor.",
+      "Los antitérmicos bajan la fiebre, pero no son eficaces en la hipertermia.",
+      "Trampa FIR: las citocinas proinflamatorias causan fiebre, no hipertermia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La tirzepatida, agonista de los receptores de GIP y GLP-1, amplió en la UE su indicación al control del peso en adultos con obesidad, o sobrepeso con comorbilidad.",
+     "fuente": "EMA 2023 · Mounjaro (tirzepatide), dictamen favorable del CHMP",
+     "url": "https://www.ema.europa.eu/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-mounjaro-ii-07_en.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "El fezolinetant bloquea el receptor NK3 en neuronas del hipotálamo que influyen en la termorregulación. Está autorizado en la UE para los sofocos moderados o graves de la menopausia.",
+     "fuente": "EMA 2023 · Veoza (fezolinetant), EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veoza",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hormona que estimula el apetito",
+     "r": "Grelina"
+    },
+    {
+     "p": "¿Qué neuronas activa la grelina?",
+     "r": "Las AGRP-NPY"
+    },
+    {
+     "p": "Vía de señal del receptor de leptina",
+     "r": "JAK2"
+    },
+    {
+     "p": "¿Dónde está la termogenina?",
+     "r": "En el tejido adiposo pardo"
+    },
+    {
+     "p": "¿Qué efecto térmico tiene la vasodilatación cutánea?",
+     "r": "Favorece la pérdida de calor"
+    },
+    {
+     "p": "Gasto cardiaco en la obesidad",
+     "r": "Aumentado"
+    },
+    {
+     "p": "¿Qué hace la grasa de la dieta con el cociente respiratorio?",
+     "r": "Lo baja"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-24",
+   "nombre": "Fisiología de la reproducción",
+   "resumen": "Ciclo ovárico, cuerpo lúteo, embarazo, lactancia y función testicular. Qué hormona mantiene el cuerpo lúteo se pregunta una y otra vez: LH en el ciclo y hCG en el embarazo.",
+   "hechos": [
+    {
+     "texto": "En un ciclo sin fecundación, la LH es la que determina el desarrollo y el mantenimiento del cuerpo lúteo en los primeros días tras la ovulación.",
+     "preguntas": [
+      "2017-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gonadotropina coriónica humana (hCG) mantiene el cuerpo lúteo desde la implantación y durante las primeras 10 semanas de gestación.",
+     "preguntas": [
+      "2009-166",
+      "2016-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuerpo lúteo aparece tras la ovulación, en la fase lútea, y no en la fase menstrual.",
+     "preguntas": [
+      "2010-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuerpo lúteo se forma con células de la teca y de la granulosa, y produce mucha progesterona.",
+     "preguntas": [
+      "2010-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin embarazo, la caída de estrógeno y progesterona estimula la liberación hipofisaria de FSH y el ciclo menstrual vuelve a empezar.",
+     "preguntas": [
+      "2025-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La progesterona eleva la temperatura corporal basal durante la fase lútea.",
+     "preguntas": [
+      "2019-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Durante la lactancia no hay ciclos ováricos porque los niveles de FSH y LH son bajos.",
+     "preguntas": [
+      "2015-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células de Sertoli secretan la proteína de unión a andrógenos (ABP).",
+     "preguntas": [
+      "2024-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El epidídimo es un tubo muy fino y de unos 6 metros que recorre la cara posterolateral del testículo y conecta con el conducto deferente.",
+     "preguntas": [
+      "2014-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las glándulas de Cowper vierten una secreción lubricante en la uretra masculina.",
+     "preguntas": [
+      "2019-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo ovárico",
+     "puntos": [
+      "Fase folicular: la FSH hace crecer los folículos y aumenta el estradiol.",
+      "El estradiol alto y mantenido provoca, por retroalimentación positiva, el pico de LH que causa la ovulación.",
+      "Fase lútea: dura unos 14 días y domina la progesterona.",
+      "Dos células, dos gonadotropinas: la teca, con LH, da andrógenos; la granulosa, con FSH, los aromatiza a estrógenos."
+     ]
+    },
+    {
+     "titulo": "Endometrio",
+     "puntos": [
+      "Fase proliferativa: la dirigen los estrógenos.",
+      "Fase secretora: la dirige la progesterona.",
+      "La menstruación se debe a la caída de estrógenos y progesterona al degenerar el cuerpo lúteo."
+     ]
+    },
+    {
+     "titulo": "Embarazo",
+     "puntos": [
+      "El sincitiotrofoblasto produce hCG, que mantiene el cuerpo lúteo.",
+      "Entre las semanas 8 y 10, aproximadamente, la placenta asume la producción de progesterona.",
+      "La hCG comparte la subunidad α con LH, FSH y TSH; la β es específica y se mide en las pruebas de embarazo.",
+      "El lactógeno placentario tiene efecto antiinsulínico.",
+      "Trampa FIR: el cuerpo lúteo no sostiene el embarazo 6 meses, sino las primeras semanas."
+     ]
+    },
+    {
+     "titulo": "Lactancia y estrógenos",
+     "puntos": [
+      "La succión mantiene alta la prolactina, que frena la GnRH y con ella la FSH y la LH.",
+      "Los estrógenos desarrollan la mama y frenan la resorción ósea por los osteoclastos.",
+      "En la menopausia bajan los estrógenos y suben FSH y LH."
+     ]
+    },
+    {
+     "titulo": "Aparato reproductor masculino",
+     "puntos": [
+      "La LH estimula las células de Leydig, que producen testosterona; la FSH actúa sobre las de Sertoli.",
+      "Sertoli: sostiene la espermatogénesis, forma la barrera hematotesticular y secreta ABP e inhibina.",
+      "La inhibina frena la FSH.",
+      "En el epidídimo los espermatozoides maduran y adquieren movilidad.",
+      "Las glándulas de Bartolino son el equivalente femenino de las de Cowper."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién mantiene el cuerpo lúteo sin embarazo?",
+     "r": "La LH"
+    },
+    {
+     "p": "¿Quién mantiene el cuerpo lúteo en el embarazo?",
+     "r": "La hCG"
+    },
+    {
+     "p": "Hormona que sube la temperatura basal",
+     "r": "Progesterona"
+    },
+    {
+     "p": "¿Qué proteína secretan las células de Sertoli?",
+     "r": "La de unión a andrógenos (ABP)"
+    },
+    {
+     "p": "¿Por qué no hay ciclos en la lactancia?",
+     "r": "Porque FSH y LH están bajas"
+    },
+    {
+     "p": "Glándulas lubricantes de la uretra masculina",
+     "r": "Las de Cowper"
+    },
+    {
+     "p": "¿En qué fase aparece el cuerpo lúteo?",
+     "r": "En la lútea"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-25",
+   "nombre": "Anatomía del aparato locomotor",
+   "resumen": "Huesos, articulaciones, músculos y nervios de los miembros y la cabeza. Son preguntas de dato único: inserción, hueso o acción de un músculo.",
+   "hechos": [
+    {
+     "texto": "El trocánter menor forma parte del fémur.",
+     "preguntas": [
+      "2014-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El olécranon pertenece al cúbito.",
+     "preguntas": [
+      "2016-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apófisis pterigoides pertenece al hueso esfenoides.",
+     "preguntas": [
+      "2015-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La articulación humerocubital es una articulación en bisagra (tróclea).",
+     "preguntas": [
+      "2014-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El deltoides es un músculo abductor.",
+     "preguntas": [
+      "2014-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bíceps braquial tiene uno de sus orígenes en la apófisis coracoides de la escápula.",
+     "preguntas": [
+      "2015-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El masetero va del arco cigomático a la superficie externa de la mandíbula.",
+     "preguntas": [
+      "2016-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sartorio va de la espina iliaca anterosuperior a la parte superior de la cara medial de la tibia.",
+     "preguntas": [
+      "2010-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El psoas menor se inserta distalmente en la eminencia iliopectínea.",
+     "preguntas": [
+      "2009-239"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gastrocnemio hace la flexión plantar del pie y la flexión de la rodilla.",
+     "preguntas": [
+      "2011-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nervio más grande del cuerpo, el ciático, procede del plexo sacro.",
+     "preguntas": [
+      "2012-250"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Articulaciones sinoviales",
+     "puntos": [
+      "Bisagra o tróclea: un eje, como la humerocubital y las interfalángicas.",
+      "Pivote o trocoide: giro sobre un eje, como la radiocubital proximal.",
+      "Silla de montar: trapeciometacarpiana del pulgar.",
+      "Esférica: hombro y cadera, con movimiento en todos los ejes."
+     ]
+    },
+    {
+     "titulo": "Miembro superior",
+     "puntos": [
+      "Manguito de los rotadores: supraespinoso, infraespinoso, redondo menor y subescapular.",
+      "Deltoides: abduce el brazo; el supraespinoso lo ayuda al inicio.",
+      "Bíceps braquial: la cabeza corta nace en la coracoides y la larga, en el tubérculo supraglenoideo.",
+      "Trampa FIR: el olécranon es del cúbito; la fosa olecraniana en la que encaja, del húmero."
+     ]
+    },
+    {
+     "titulo": "Miembro inferior",
+     "puntos": [
+      "El psoas mayor y el iliaco terminan en el trocánter menor; el psoas menor, en la pelvis.",
+      "Cuádriceps: recto femoral y los tres vastos; extiende la rodilla.",
+      "Pata de ganso: sartorio, grácil y semitendinoso, en la cara medial de la tibia.",
+      "Gastrocnemio y sóleo forman el tríceps sural y terminan en el calcáneo por el tendón de Aquiles."
+     ]
+    },
+    {
+     "titulo": "Cabeza",
+     "puntos": [
+      "Músculos de la masticación: masetero, temporal, pterigoideo medial y pterigoideo lateral.",
+      "Los inerva el trigémino; los de la mímica, el facial.",
+      "La órbita la forman frontal, cigomático, maxilar, lagrimal, etmoides, esfenoides y palatino; el temporal, no."
+     ]
+    },
+    {
+     "titulo": "Plexos nerviosos",
+     "puntos": [
+      "Cervical: da el nervio frénico, que mueve el diafragma.",
+      "Braquial: musculocutáneo, axilar, radial, mediano y cubital.",
+      "Lumbar: femoral y obturador. Sacro: ciático, glúteos y pudendo.",
+      "El ciático se divide en tibial y peroneo común."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué hueso pertenece el olécranon?",
+     "r": "Al cúbito"
+    },
+    {
+     "p": "¿A qué hueso pertenece el trocánter menor?",
+     "r": "Al fémur"
+    },
+    {
+     "p": "Tipo de articulación humerocubital",
+     "r": "En bisagra"
+    },
+    {
+     "p": "Origen de una cabeza del bíceps",
+     "r": "Apófisis coracoides"
+    },
+    {
+     "p": "Músculo del arco cigomático a la mandíbula",
+     "r": "Masetero"
+    },
+    {
+     "p": "Músculo que flexiona la rodilla y hace la flexión plantar",
+     "r": "Gastrocnemio"
+    },
+    {
+     "p": "¿De qué plexo sale el ciático?",
+     "r": "Del sacro"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia-26",
+   "nombre": "Anatomía de vísceras y grandes vasos",
+   "resumen": "Ramas de la aorta, venas principales y algunas estructuras de cabeza, cuello y abdomen. Son datos anatómicos sueltos de respuesta inmediata.",
+   "hechos": [
+    {
+     "texto": "La segunda rama del cayado aórtico es la arteria carótida común izquierda.",
+     "preguntas": [
+      "2016-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tronco celiaco es una rama de la aorta abdominal y nace por debajo del diafragma.",
+     "preguntas": [
+      "2010-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vena esplénica drena en la vena porta.",
+     "preguntas": [
+      "2009-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vena ácigos sube a la derecha de la columna vertebral y termina en la vena cava superior.",
+     "preguntas": [
+      "2009-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vena cava superior es más anterior que la tráquea, el esófago y la columna vertebral.",
+     "preguntas": [
+      "2016-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cartílago aritenoides forma parte de la laringe.",
+     "preguntas": [
+      "2009-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las glándulas parótidas están entre la piel y el músculo masetero, por delante y debajo del oído externo.",
+     "preguntas": [
+      "2014-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El epiplón mayor es una estructura del peritoneo.",
+     "preguntas": [
+      "2015-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aorta torácica y cayado",
+     "puntos": [
+      "De la aorta ascendente salen las arterias coronarias.",
+      "Ramas del cayado, en orden: tronco braquiocefálico, carótida común izquierda y subclavia izquierda.",
+      "El tronco braquiocefálico se divide en carótida común derecha y subclavia derecha.",
+      "Trampa FIR: solo hay tronco braquiocefálico arterial en el lado derecho."
+     ]
+    },
+    {
+     "titulo": "Aorta abdominal",
+     "puntos": [
+      "Ramas viscerales impares: tronco celiaco, mesentérica superior y mesentérica inferior.",
+      "El tronco celiaco da las arterias gástrica izquierda, hepática común y esplénica.",
+      "Ramas pares: renales, suprarrenales medias y gonadales.",
+      "Termina dividiéndose en las dos iliacas comunes."
+     ]
+    },
+    {
+     "titulo": "Sistema venoso",
+     "puntos": [
+      "La vena porta se forma al unirse la esplénica y la mesentérica superior.",
+      "La mesentérica inferior suele desembocar en la esplénica.",
+      "La sangre portal pasa por el hígado y sale por las venas hepáticas hacia la cava inferior.",
+      "El sistema ácigos comunica los territorios de las cavas inferior y superior."
+     ]
+    },
+    {
+     "titulo": "Laringe y glándulas salivales",
+     "puntos": [
+      "Cartílagos impares de la laringe: tiroides, cricoides y epiglotis. Pares: aritenoides, corniculados y cuneiformes.",
+      "El conducto parotídeo (de Stenon) se abre en la boca frente al segundo molar superior.",
+      "La parótida es serosa; la submandibular, mixta con predominio seroso; la sublingual, sobre todo mucosa.",
+      "El nervio facial atraviesa la parótida, aunque no es quien estimula su secreción: lo hace el glosofaríngeo."
+     ]
+    },
+    {
+     "titulo": "Peritoneo y mediastino",
+     "puntos": [
+      "El peritoneo parietal tapiza la pared y el visceral recubre los órganos.",
+      "Epiplón mayor: cuelga de la curvatura mayor del estómago. Epiplón menor: une la curvatura menor con el hígado.",
+      "Son retroperitoneales los riñones, las suprarrenales y la mayor parte del páncreas y del duodeno.",
+      "En el mediastino, el esófago queda por detrás de la tráquea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Segunda rama del cayado aórtico",
+     "r": "Carótida común izquierda"
+    },
+    {
+     "p": "¿Dónde drena la vena esplénica?",
+     "r": "En la vena porta"
+    },
+    {
+     "p": "¿Dónde termina la ácigos?",
+     "r": "En la vena cava superior"
+    },
+    {
+     "p": "¿De dónde sale el tronco celiaco?",
+     "r": "De la aorta abdominal"
+    },
+    {
+     "p": "Cartílago aritenoides: ¿de qué órgano es?",
+     "r": "De la laringe"
+    },
+    {
+     "p": "Glándula situada sobre el masetero",
+     "r": "La parótida"
+    },
+    {
+     "p": "¿De qué membrana forma parte el epiplón mayor?",
+     "r": "Del peritoneo"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-042": "fisiologia-15",
+  "2009-043": "fisiologia-09",
+  "2009-156": "fisiologia-24",
+  "2009-157": "fisiologia-06",
+  "2009-158": "fisiologia-04",
+  "2009-159": "fisiologia-05",
+  "2009-160": "fisiologia-05",
+  "2009-161": "fisiologia-14",
+  "2009-162": "fisiologia-12",
+  "2009-163": "fisiologia-20",
+  "2009-164": "fisiologia-08",
+  "2009-165": "fisiologia-02",
+  "2009-166": "fisiologia-24",
+  "2009-167": "fisiologia-13",
+  "2009-168": "fisiologia-14",
+  "2009-169": "fisiologia-06",
+  "2009-181": "fisiologia-03",
+  "2009-230": "fisiologia-20",
+  "2009-239": "fisiologia-25",
+  "2009-240": "fisiologia-26",
+  "2009-241": "fisiologia-05",
+  "2009-242": "fisiologia-26",
+  "2009-243": "fisiologia-26",
+  "2009-244": "fisiologia-10",
+  "2010-054": "fisiologia-08",
+  "2010-055": "fisiologia-17",
+  "2010-056": "fisiologia-03",
+  "2010-057": "fisiologia-10",
+  "2010-058": "fisiologia-16",
+  "2010-059": "fisiologia-24",
+  "2010-060": "fisiologia-14",
+  "2010-061": "fisiologia-04",
+  "2010-062": "fisiologia-02",
+  "2010-063": "fisiologia-18",
+  "2010-087": "fisiologia-23",
+  "2010-088": "fisiologia-03",
+  "2010-146": "fisiologia-01",
+  "2010-178": "fisiologia-12",
+  "2010-225": "fisiologia-25",
+  "2010-226": "fisiologia-05",
+  "2010-227": "fisiologia-18",
+  "2010-228": "fisiologia-18",
+  "2010-229": "fisiologia-11",
+  "2010-230": "fisiologia-26",
+  "2011-058": "fisiologia-24",
+  "2011-059": "fisiologia-17",
+  "2011-060": "fisiologia-17",
+  "2011-061": "fisiologia-23",
+  "2011-062": "fisiologia-01",
+  "2011-063": "fisiologia-01",
+  "2011-065": "fisiologia-03",
+  "2011-066": "fisiologia-10",
+  "2011-067": "fisiologia-11",
+  "2011-068": "fisiologia-16",
+  "2011-069": "fisiologia-13",
+  "2011-070": "fisiologia-01",
+  "2011-071": "fisiologia-07",
+  "2011-072": "fisiologia-04",
+  "2011-073": "fisiologia-08",
+  "2011-074": "fisiologia-13",
+  "2011-075": "fisiologia-13",
+  "2011-076": "fisiologia-15",
+  "2011-077": "fisiologia-04",
+  "2011-078": "fisiologia-01",
+  "2011-079": "fisiologia-21",
+  "2011-092": "fisiologia-23",
+  "2011-093": "fisiologia-07",
+  "2011-227": "fisiologia-25",
+  "2011-228": "fisiologia-05",
+  "2011-229": "fisiologia-05",
+  "2011-230": "fisiologia-05",
+  "2011-231": "fisiologia-25",
+  "2012-039": "fisiologia-13",
+  "2012-042": "fisiologia-13",
+  "2012-160": "fisiologia-09",
+  "2012-161": "fisiologia-04",
+  "2012-162": "fisiologia-04",
+  "2012-163": "fisiologia-18",
+  "2012-164": "fisiologia-06",
+  "2012-165": "fisiologia-08",
+  "2012-166": "fisiologia-04",
+  "2012-167": "fisiologia-17",
+  "2012-190": "fisiologia-17",
+  "2012-218": "fisiologia-21",
+  "2012-246": "fisiologia-25",
+  "2012-247": "fisiologia-11",
+  "2012-248": "fisiologia-05",
+  "2012-249": "fisiologia-09",
+  "2012-250": "fisiologia-25",
+  "2012-255": "fisiologia-01",
+  "2012-259": "fisiologia-10",
+  "2013-046": "fisiologia-14",
+  "2013-048": "fisiologia-09",
+  "2013-049": "fisiologia-08",
+  "2013-051": "fisiologia-17",
+  "2013-052": "fisiologia-15",
+  "2013-053": "fisiologia-18",
+  "2013-054": "fisiologia-19",
+  "2013-055": "fisiologia-06",
+  "2013-056": "fisiologia-06",
+  "2013-057": "fisiologia-03",
+  "2013-058": "fisiologia-02",
+  "2013-059": "fisiologia-19",
+  "2013-060": "fisiologia-19",
+  "2013-071": "fisiologia-06",
+  "2013-077": "fisiologia-07",
+  "2013-136": "fisiologia-23",
+  "2013-233": "fisiologia-17",
+  "2014-046": "fisiologia-22",
+  "2014-047": "fisiologia-22",
+  "2014-048": "fisiologia-22",
+  "2014-049": "fisiologia-20",
+  "2014-050": "fisiologia-20",
+  "2014-051": "fisiologia-18",
+  "2014-052": "fisiologia-11",
+  "2014-053": "fisiologia-18",
+  "2014-054": "fisiologia-04",
+  "2014-055": "fisiologia-06",
+  "2014-057": "fisiologia-14",
+  "2014-058": "fisiologia-14",
+  "2014-060": "fisiologia-11",
+  "2014-061": "fisiologia-22",
+  "2014-069": "fisiologia-07",
+  "2014-094": "fisiologia-20",
+  "2014-201": "fisiologia-05",
+  "2014-202": "fisiologia-08",
+  "2014-203": "fisiologia-26",
+  "2014-204": "fisiologia-24",
+  "2014-205": "fisiologia-25",
+  "2014-206": "fisiologia-25",
+  "2014-233": "fisiologia-25",
+  "2015-046": "fisiologia-24",
+  "2015-047": "fisiologia-21",
+  "2015-048": "fisiologia-13",
+  "2015-049": "fisiologia-09",
+  "2015-050": "fisiologia-08",
+  "2015-051": "fisiologia-19",
+  "2015-053": "fisiologia-12",
+  "2015-054": "fisiologia-16",
+  "2015-056": "fisiologia-21",
+  "2015-078": "fisiologia-06",
+  "2015-080": "fisiologia-07",
+  "2015-201": "fisiologia-15",
+  "2015-202": "fisiologia-05",
+  "2015-203": "fisiologia-25",
+  "2015-204": "fisiologia-04",
+  "2015-205": "fisiologia-25",
+  "2015-206": "fisiologia-26",
+  "2016-033": "fisiologia-23",
+  "2016-047": "fisiologia-05",
+  "2016-048": "fisiologia-12",
+  "2016-049": "fisiologia-11",
+  "2016-050": "fisiologia-02",
+  "2016-051": "fisiologia-08",
+  "2016-052": "fisiologia-10",
+  "2016-053": "fisiologia-12",
+  "2016-054": "fisiologia-24",
+  "2016-055": "fisiologia-21",
+  "2016-057": "fisiologia-03",
+  "2016-058": "fisiologia-03",
+  "2016-059": "fisiologia-08",
+  "2016-060": "fisiologia-09",
+  "2016-061": "fisiologia-22",
+  "2016-062": "fisiologia-10",
+  "2016-063": "fisiologia-16",
+  "2016-064": "fisiologia-03",
+  "2016-079": "fisiologia-09",
+  "2016-083": "fisiologia-17",
+  "2016-084": "fisiologia-02",
+  "2016-201": "fisiologia-26",
+  "2016-202": "fisiologia-25",
+  "2016-203": "fisiologia-25",
+  "2016-204": "fisiologia-05",
+  "2016-205": "fisiologia-26",
+  "2016-206": "fisiologia-15",
+  "2016-229": "fisiologia-06",
+  "2017-041": "fisiologia-11",
+  "2017-042": "fisiologia-15",
+  "2017-043": "fisiologia-03",
+  "2017-044": "fisiologia-04",
+  "2017-045": "fisiologia-06",
+  "2017-047": "fisiologia-24",
+  "2017-048": "fisiologia-11",
+  "2017-049": "fisiologia-01",
+  "2017-050": "fisiologia-19",
+  "2017-052": "fisiologia-20",
+  "2017-061": "fisiologia-12",
+  "2017-121": "fisiologia-01",
+  "2017-229": "fisiologia-21",
+  "2018-044": "fisiologia-21",
+  "2018-045": "fisiologia-09",
+  "2018-046": "fisiologia-21",
+  "2018-047": "fisiologia-09",
+  "2018-048": "fisiologia-15",
+  "2018-049": "fisiologia-18",
+  "2018-050": "fisiologia-09",
+  "2018-051": "fisiologia-21",
+  "2018-052": "fisiologia-16",
+  "2018-053": "fisiologia-18",
+  "2018-054": "fisiologia-21",
+  "2018-055": "fisiologia-10",
+  "2018-056": "fisiologia-06",
+  "2018-057": "fisiologia-02",
+  "2018-058": "fisiologia-08",
+  "2018-059": "fisiologia-07",
+  "2018-060": "fisiologia-13",
+  "2018-064": "fisiologia-12",
+  "2018-158": "fisiologia-24",
+  "2018-159": "fisiologia-20",
+  "2018-160": "fisiologia-04",
+  "2018-161": "fisiologia-21",
+  "2018-228": "fisiologia-13",
+  "2019-046": "fisiologia-24",
+  "2019-047": "fisiologia-12",
+  "2019-048": "fisiologia-21",
+  "2019-049": "fisiologia-24",
+  "2019-053": "fisiologia-03",
+  "2019-054": "fisiologia-18",
+  "2019-056": "fisiologia-11",
+  "2019-057": "fisiologia-16",
+  "2019-058": "fisiologia-16",
+  "2019-061": "fisiologia-14",
+  "2019-062": "fisiologia-09",
+  "2019-073": "fisiologia-03",
+  "2020-042": "fisiologia-10",
+  "2020-044": "fisiologia-17",
+  "2020-051": "fisiologia-07",
+  "2021-040": "fisiologia-07",
+  "2021-041": "fisiologia-17",
+  "2021-042": "fisiologia-17",
+  "2021-043": "fisiologia-08",
+  "2021-044": "fisiologia-11",
+  "2021-045": "fisiologia-14",
+  "2021-046": "fisiologia-22",
+  "2021-047": "fisiologia-09",
+  "2021-048": "fisiologia-09",
+  "2021-049": "fisiologia-16",
+  "2021-051": "fisiologia-06",
+  "2021-065": "fisiologia-20",
+  "2021-182": "fisiologia-01",
+  "2022-045": "fisiologia-08",
+  "2022-046": "fisiologia-14",
+  "2022-047": "fisiologia-08",
+  "2022-048": "fisiologia-19",
+  "2022-049": "fisiologia-09",
+  "2022-050": "fisiologia-14",
+  "2022-051": "fisiologia-18",
+  "2022-052": "fisiologia-10",
+  "2022-054": "fisiologia-02",
+  "2022-055": "fisiologia-16",
+  "2022-056": "fisiologia-21",
+  "2022-058": "fisiologia-23",
+  "2022-059": "fisiologia-17",
+  "2022-070": "fisiologia-02",
+  "2022-071": "fisiologia-10",
+  "2022-148": "fisiologia-22",
+  "2022-203": "fisiologia-04",
+  "2023-048": "fisiologia-11",
+  "2023-049": "fisiologia-14",
+  "2023-050": "fisiologia-07",
+  "2023-051": "fisiologia-15",
+  "2023-052": "fisiologia-11",
+  "2023-053": "fisiologia-14",
+  "2023-054": "fisiologia-18",
+  "2023-055": "fisiologia-15",
+  "2023-057": "fisiologia-11",
+  "2023-059": "fisiologia-17",
+  "2023-067": "fisiologia-09",
+  "2023-130": "fisiologia-03",
+  "2024-048": "fisiologia-10",
+  "2024-049": "fisiologia-08",
+  "2024-050": "fisiologia-11",
+  "2024-051": "fisiologia-07",
+  "2024-052": "fisiologia-19",
+  "2024-054": "fisiologia-19",
+  "2024-055": "fisiologia-14",
+  "2024-056": "fisiologia-15",
+  "2024-057": "fisiologia-24",
+  "2024-059": "fisiologia-16",
+  "2024-205": "fisiologia-08",
+  "2024-206": "fisiologia-01",
+  "2024-207": "fisiologia-21",
+  "2025-049": "fisiologia-18",
+  "2025-050": "fisiologia-24",
+  "2025-052": "fisiologia-09",
+  "2025-053": "fisiologia-17",
+  "2025-055": "fisiologia-19",
+  "2025-056": "fisiologia-23",
+  "2025-057": "fisiologia-06",
+  "2025-058": "fisiologia-18",
+  "2025-067": "fisiologia-09",
+  "2025-129": "fisiologia-23",
+  "2025-203": "fisiologia-06",
+  "2026-011": "fisiologia-01",
+  "2026-051": "fisiologia-02",
+  "2026-052": "fisiologia-02",
+  "2026-053": "fisiologia-03",
+  "2026-054": "fisiologia-02",
+  "2026-055": "fisiologia-07",
+  "2026-056": "fisiologia-06",
+  "2026-057": "fisiologia-17",
+  "2026-058": "fisiologia-22",
+  "2026-059": "fisiologia-19",
+  "2026-177": "fisiologia-19",
+  "2026-178": "fisiologia-22"
+ }
+}

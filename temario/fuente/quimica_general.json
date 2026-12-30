@@ -1,0 +1,1743 @@
+{
+ "asig": "quimica_general",
+ "temas": [
+  {
+   "id": "quimica_general-01",
+   "nombre": "Estructura atómica: orbitales y configuración electrónica",
+   "resumen": "Espectro del hidrógeno, especies hidrogenoides, penetración y apantallamiento de los orbitales y reglas de llenado. El FIR pregunta el orden s, p, d, f y las propiedades magnéticas.",
+   "hechos": [
+    {
+     "texto": "La serie de Balmer es una de las series del espectro de emisión del átomo de hidrógeno.",
+     "preguntas": [
+      "2016-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de Rydberg permite calcular la energía del electrón en el átomo de hidrógeno.",
+     "preguntas": [
+      "2017-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un mismo número cuántico principal, el poder de penetración de los orbitales sigue el orden s > p > d > f.",
+     "preguntas": [
+      "2017-193",
+      "2016-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capacidad de apantallamiento de los orbitales de una misma capa sigue el orden 3s > 3p > 3d.",
+     "preguntas": [
+      "2022-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia al núcleo de máxima probabilidad de encontrar al electrón aumenta con el número cuántico principal: 3s > 2s > 1s.",
+     "preguntas": [
+      "2019-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las especies de un solo electrón (H, He+, Li2+ y Be3+), los orbitales 2s y 2p de cada una tienen la misma energía.",
+     "preguntas": [
+      "2019-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre H, He+ y Li2+, la energía necesaria para arrancar el electrón es mayor en Li2+, por su mayor carga nuclear.",
+     "preguntas": [
+      "2023-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Hund: cuando hay varios orbitales de idéntica energía, los electrones los ocupan primero de forma desapareada.",
+     "preguntas": [
+      "2012-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cromo es una excepción en la configuración electrónica del estado fundamental: [Ar] 3d5 4s1.",
+     "preguntas": [
+      "2016-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una sustancia cuyos átomos solo tienen electrones apareados es diamagnética.",
+     "preguntas": [
+      "2012-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio es paramagnético, porque tiene un electrón 3s desapareado; Mg, Cl− y Zn tienen todos sus electrones apareados.",
+     "preguntas": [
+      "2018-202"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Números cuánticos",
+     "puntos": [
+      "n (1, 2, 3…): tamaño y energía. l (de 0 a n − 1): forma; 0 es s, 1 es p, 2 es d y 3 es f.",
+      "m, de −l a +l: orientación. Espín: +½ o −½.",
+      "No existe un orbital con l igual o mayor que n: la combinación (2,2,1) es imposible.",
+      "Cada subcapa tiene 2l + 1 orbitales y admite 2(2l + 1) electrones: s 2, p 6, d 10, f 14."
+     ]
+    },
+    {
+     "titulo": "Átomo de hidrógeno y especies hidrogenoides",
+     "puntos": [
+      "Energía del electrón: E = −RH · Z²/n², con RH = 2,18·10^−18 J (13,6 eV).",
+      "Con un solo electrón, la energía depende solo de n y de Z: 2s y 2p están degenerados.",
+      "Energía de ionización: 13,6 · Z² eV; por tanto, He+ necesita 4 veces y Li2+ 9 veces la del hidrógeno.",
+      "Series del espectro según el nivel final: Lyman, n = 1 (ultravioleta); Balmer, n = 2 (visible); Paschen, n = 3 (infrarrojo)."
+     ]
+    },
+    {
+     "titulo": "Penetración y apantallamiento",
+     "puntos": [
+      "Penetrar es tener probabilidad apreciable cerca del núcleo. El orbital s es el que más penetra.",
+      "Quien más penetra apantalla mejor a los demás y nota mayor carga nuclear efectiva.",
+      "Por eso, en átomos polielectrónicos, la energía sigue el orden s < p < d < f dentro de cada capa.",
+      "Trampa FIR: más penetrante significa más apantallador y menor energía."
+     ]
+    },
+    {
+     "titulo": "Reglas de llenado",
+     "puntos": [
+      "Principio de construcción (Aufbau): se ocupan primero los orbitales de menor energía.",
+      "Exclusión de Pauli: dos electrones de un átomo no pueden tener los cuatro números cuánticos iguales.",
+      "Hund: máxima multiplicidad de espín en orbitales degenerados.",
+      "Excepciones frecuentes: Cr, [Ar] 3d5 4s1, y Cu, [Ar] 3d10 4s1."
+     ]
+    },
+    {
+     "titulo": "Propiedades magnéticas y recuento",
+     "puntos": [
+      "Paramagnético: con electrones desapareados; lo atrae un campo magnético.",
+      "Diamagnético: todos apareados; el campo lo repele débilmente.",
+      "En un átomo neutro, el número de electrones es igual al de protones (Z).",
+      "El número de neutrones es el número másico menos el atómico.",
+      "Al formar cationes, los metales de transición pierden antes los electrones 4s que los 3d."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Orden de penetración con igual n",
+     "r": "s > p > d > f."
+    },
+    {
+     "p": "¿Qué establece la regla de Hund?",
+     "r": "Que los orbitales de igual energía se ocupan primero con electrones desapareados."
+    },
+    {
+     "p": "Configuración del cromo",
+     "r": "[Ar] 3d5 4s1."
+    },
+    {
+     "p": "¿Qué es una sustancia diamagnética?",
+     "r": "La que solo tiene electrones apareados."
+    },
+    {
+     "p": "¿Para qué sirve la constante de Rydberg?",
+     "r": "Para calcular la energía del electrón en el hidrógeno."
+    },
+    {
+     "p": "Entre H, He+ y Li2+, ¿cuál cuesta más ionizar?",
+     "r": "Li2+."
+    },
+    {
+     "p": "¿Son iguales las energías 2s y 2p en He+?",
+     "r": "Sí, como en toda especie de un solo electrón."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-02",
+   "nombre": "Tabla periódica y propiedades periódicas",
+   "resumen": "Situación de los elementos en la tabla y tendencias del radio atómico, el radio iónico y la afinidad electrónica. El FIR pide comparar parejas de elementos y conocer las excepciones.",
+   "hechos": [
+    {
+     "texto": "Los experimentos de espectroscopia de rayos X de H. G. J. Moseley permitieron establecer el orden actual de la tabla periódica.",
+     "preguntas": [
+      "2011-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bario y el estaño están en períodos distintos: el bario en el sexto y el estaño en el quinto.",
+     "preguntas": [
+      "2010-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volframio y el renio son elementos adyacentes en la tabla periódica.",
+     "preguntas": [
+      "2011-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La configuración [Kr] 4d10 5s2 5p4 corresponde a un elemento representativo.",
+     "preguntas": [
+      "2020-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hierro es un metal de transición.",
+     "preguntas": [
+      "2026-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radio atómico decrece de izquierda a derecha en la tabla periódica.",
+     "preguntas": [
+      "2011-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flúor tiene el menor radio atómico de los halógenos.",
+     "preguntas": [
+      "2016-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radio de un catión es menor que el de su átomo neutro: Na+ es más pequeño que Na.",
+     "preguntas": [
+      "2013-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radio de un anión es mayor que el de su átomo neutro.",
+     "preguntas": [
+      "2021-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre las especies del oxígeno, O2− es la de mayor radio, porque tiene más electrones para la misma carga nuclear.",
+     "preguntas": [
+      "2019-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloro es el halógeno con mayor afinidad electrónica, por encima del flúor.",
+     "preguntas": [
+      "2017-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden creciente de afinidad electrónica: N < P < Si < O.",
+     "preguntas": [
+      "2018-199"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Organización de la tabla",
+     "puntos": [
+      "Los elementos se ordenan por número atómico creciente, no por masa atómica como hizo Mendeléiev.",
+      "Período: mismo número cuántico principal de la capa externa. Grupo: misma configuración de valencia.",
+      "Bloques s y p: elementos representativos. Bloque d: metales de transición. Bloque f: transición interna (lantánidos y actínidos).",
+      "[Kr] 4d10 5s2 5p4 es el teluro: el último electrón entra en un orbital p, aunque tenga la subcapa d llena."
+     ]
+    },
+    {
+     "titulo": "Posiciones que conviene saber",
+     "puntos": [
+      "Quinto período: Rb, Sr, Y, Zr, Nb, Mo, Tc, Ru, Rh, Pd, Ag, Cd, In, Sn, Sb, Te, I, Xe.",
+      "Sexto período, tras los lantánidos: Hf, Ta, W, Re, Os, Ir, Pt, Au, Hg, Tl, Pb, Bi, Po, At, Rn.",
+      "Entre rutenio y paladio está el rodio; entre plomo y polonio, el bismuto; entre terbio y erbio, disprosio y holmio.",
+      "Cesio, bario, oro, mercurio y plomo son del sexto período."
+     ]
+    },
+    {
+     "titulo": "Radio atómico",
+     "puntos": [
+      "En un período disminuye hacia la derecha: aumenta la carga nuclear efectiva sobre la misma capa.",
+      "En un grupo aumenta hacia abajo: hay más capas.",
+      "Por la contracción lantánida, los metales de la segunda y la tercera serie de transición tienen radios parecidos.",
+      "El átomo más pequeño es el hidrógeno (o el helio, según la escala de radios), no el litio."
+     ]
+    },
+    {
+     "titulo": "Radio iónico",
+     "puntos": [
+      "Catión: menos electrones y menos repulsión, luego menor que el átomo. A mayor carga positiva, menor: Fe3+ es menor que Fe2+.",
+      "Anión: más repulsión, luego mayor que el átomo.",
+      "Iones isoelectrónicos: a más protones, menor radio. O2− > F− > Na+ > Mg2+.",
+      "Trampa FIR: isoelectrónico no quiere decir del mismo tamaño."
+     ]
+    },
+    {
+     "titulo": "Energías de ionización y afinidad electrónica",
+     "puntos": [
+      "La energía de ionización aumenta hacia la derecha y hacia arriba; el helio tiene la máxima.",
+      "Hay retrocesos: B menor que Be y O menor que N, por el orbital p y por el apareamiento de electrones.",
+      "La afinidad electrónica del flúor es menor que la del cloro porque su pequeño tamaño aumenta la repulsión entre electrones.",
+      "El nitrógeno tiene afinidad casi nula: su subcapa 2p está semillena.",
+      "El flúor es el elemento más electronegativo, aunque no sea el de mayor afinidad electrónica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién fijó el orden de la tabla por número atómico?",
+     "r": "Moseley, con espectros de rayos X."
+    },
+    {
+     "p": "¿Qué hace el radio atómico de izquierda a derecha?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "Halógeno con mayor afinidad electrónica",
+     "r": "El cloro."
+    },
+    {
+     "p": "Halógeno de menor radio",
+     "r": "El flúor."
+    },
+    {
+     "p": "Catión frente a su átomo neutro",
+     "r": "Es más pequeño."
+    },
+    {
+     "p": "Anión frente a su átomo neutro",
+     "r": "Es más grande."
+    },
+    {
+     "p": "¿Qué tipo de elemento es [Kr] 4d10 5s2 5p4?",
+     "r": "Representativo (es el teluro)."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-03",
+   "nombre": "Enlace covalente: Lewis y orbitales moleculares",
+   "resumen": "Estructuras de Lewis y carga formal, excepciones al octeto, fortaleza de los enlaces y teoría de orbitales moleculares. Lo más preguntado es relacionar orden, energía y distancia de enlace.",
+   "hechos": [
+    {
+     "texto": "La carga formal es el número de electrones del átomo libre menos los que se le asignan en la estructura de Lewis de la molécula.",
+     "preguntas": [
+      "2011-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido nítrico (NO) es una excepción a la regla del octeto porque tiene un número impar de electrones.",
+     "preguntas": [
+      "2017-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enlace covalente simple es más fuerte que el enlace de hidrógeno, las interacciones hidrofóbicas, las de Van der Waals y la interacción iónica entre grupos.",
+     "preguntas": [
+      "2013-125"
+     ],
+     "nota": "Vale para interacciones iónicas en medio acuoso, como en las biomoléculas; la energía de red de un sólido iónico puede ser mayor que la de un enlace covalente."
+    },
+    {
+     "texto": "Entre los enlaces sencillos C-C, I-I, N-H y O-H, el más fuerte es O-H.",
+     "preguntas": [
+      "2017-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al solaparse dos orbitales atómicos s de dos átomos distintos se forman un orbital molecular sigma enlazante y otro antienlazante.",
+     "preguntas": [
+      "2021-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A menor orden de enlace, mayor distancia: el enlace es más largo en N2+ (orden 2,5) que en N2 (orden 3).",
+     "preguntas": [
+      "2020-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estructuras de Lewis",
+     "puntos": [
+      "Se cuentan los electrones de valencia, se unen los átomos y se completan octetos empezando por los externos.",
+      "Carga formal = electrones de valencia − electrones no enlazantes − ½ de los enlazantes.",
+      "Es preferible la estructura con cargas formales más pequeñas y con la negativa en el átomo más electronegativo.",
+      "Si hay varias estructuras válidas que solo difieren en la posición de los electrones, hay resonancia."
+     ]
+    },
+    {
+     "titulo": "Excepciones al octeto",
+     "puntos": [
+      "Número impar de electrones: NO, NO2 y ClO2. Una molécula así nunca puede cumplir el octeto en todos sus átomos.",
+      "Octeto incompleto: BeCl2 y BF3.",
+      "Octeto expandido, a partir del tercer período: PCl5, SF6, ClF3 y XeF4.",
+      "Trampa FIR: el NO no expande el octeto; falla por tener 11 electrones de valencia."
+     ]
+    },
+    {
+     "titulo": "Orden, energía y longitud de enlace",
+     "puntos": [
+      "A mayor orden, más energía de enlace y menor distancia.",
+      "N2 tiene enlace triple; O2, doble; F2, Cl2 y los demás halógenos, sencillo.",
+      "Energías aproximadas en kJ/mol: O-H 463, N-H 391, C-C 347, I-I 151.",
+      "Entre los halógenos, Cl2 tiene la mayor energía de enlace; en F2 la debilita la repulsión entre pares libres."
+     ]
+    },
+    {
+     "titulo": "Teoría de orbitales moleculares",
+     "puntos": [
+      "Combinar n orbitales atómicos da n orbitales moleculares.",
+      "El enlazante tiene menor energía que los orbitales atómicos de partida; el antienlazante, mayor.",
+      "Dos orbitales s solo dan orbitales sigma; los p dan sigma si se enfrentan y pi si se solapan lateralmente.",
+      "Orden de enlace = (electrones enlazantes − antienlazantes)/2."
+     ]
+    },
+    {
+     "titulo": "Aplicación a moléculas diatómicas",
+     "puntos": [
+      "N2 pierde un electrón enlazante al pasar a N2+: el orden baja de 3 a 2,5.",
+      "O2 tiene orden 2 y dos electrones desapareados: es paramagnético, algo que Lewis no explica.",
+      "Al ionizar O2 a O2+ se pierde un electrón antienlazante y el orden sube a 2,5.",
+      "F2 tiene orden 1; He2 tendría orden 0 y por eso no existe como molécula estable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Carga formal",
+     "r": "Electrones del átomo libre menos los asignados en la estructura de Lewis."
+    },
+    {
+     "p": "¿Por qué el NO incumple el octeto?",
+     "r": "Porque tiene un número impar de electrones."
+    },
+    {
+     "p": "¿Qué se forma al solapar dos orbitales s?",
+     "r": "Un orbital sigma enlazante y otro antienlazante."
+    },
+    {
+     "p": "¿Dónde es mayor la distancia de enlace, en N2 o en N2+?",
+     "r": "En N2+, de menor orden de enlace."
+    },
+    {
+     "p": "El más fuerte entre C-C, I-I, N-H y O-H",
+     "r": "O-H."
+    },
+    {
+     "p": "¿Es más fuerte un enlace covalente simple que uno de hidrógeno?",
+     "r": "Sí, mucho más."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-04",
+   "nombre": "Geometría molecular e hibridación",
+   "resumen": "Modelo de repulsión de los pares de electrones de la capa de valencia (RPECV), ángulos de enlace e hibridación del átomo central. Hay que saber deducir la forma de moléculas concretas.",
+   "hechos": [
+    {
+     "texto": "En una molécula AB2 con dos pares libres en A, el ángulo de referencia es el tetraédrico, 109,5º.",
+     "preguntas": [
+      "2009-233"
+     ],
+     "nota": "Es el valor ideal: los pares libres lo cierran, y en el agua real es de 104,5º."
+    },
+    {
+     "texto": "Según el modelo de repulsión de los pares de electrones de valencia, las moléculas AB6 son octaédricas.",
+     "preguntas": [
+      "2015-200"
+     ],
+     "nota": "Se cumple cuando el átomo central no tiene pares libres; con un par libre, como en XeF6, la forma se distorsiona."
+    },
+    {
+     "texto": "El ClF3 tiene forma de T.",
+     "preguntas": [
+      "2016-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molécula de CO2 es lineal, con un ángulo de 180º, mayor que el del CH4, el NH3 y el H2O.",
+     "preguntas": [
+      "2019-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SO2 es una molécula angular; CO2, HCN y NO son lineales.",
+     "preguntas": [
+      "2024-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion nitrato es trigonal plano.",
+     "preguntas": [
+      "2026-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el amoniaco, el nitrógeno tiene hibridación sp3.",
+     "preguntas": [
+      "2020-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La geometría cuadrada plana del XeF4 es coherente con una hibridación sp3d2.",
+     "preguntas": [
+      "2022-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El átomo central tiene hibridación sp2 en el ion carbonato y en el SO2.",
+     "preguntas": [
+      "2023-181"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo aplicar el modelo",
+     "puntos": [
+      "Cuenta los grupos de electrones del átomo central: cada enlace, sencillo o múltiple, vale uno, y cada par libre, otro.",
+      "Con ese número se sitúan los grupos; la geometría molecular solo describe los átomos.",
+      "Orden de repulsión: par libre-par libre > par libre-par enlazante > par enlazante-par enlazante.",
+      "Por eso los pares libres cierran los ángulos: 109,5º en CH4, 107º en NH3 y 104,5º en H2O."
+     ]
+    },
+    {
+     "titulo": "Dos, tres y cuatro grupos",
+     "puntos": [
+      "Dos grupos: lineal, sp, 180º (CO2, HCN).",
+      "Tres grupos: triangular plana, sp2, 120º (BF3, NO3−, CO3 2−, SO3); con un par libre, angular (SO2, O3).",
+      "Cuatro grupos: tetraédrica, sp3 (CH4, CCl4); con un par libre, piramidal trigonal (NH3); con dos, angular (H2O).",
+      "Trampa FIR: la hibridación del nitrógeno en NH3 es sp3 aunque la molécula no sea un tetraedro."
+     ]
+    },
+    {
+     "titulo": "Cinco grupos: sp3d",
+     "puntos": [
+      "Sin pares libres, bipirámide trigonal (PF5), con ángulos de 90º y 120º.",
+      "Un par libre: balancín (SF4). Dos: forma de T (ClF3). Tres: lineal (XeF2).",
+      "Los pares libres ocupan posiciones ecuatoriales, donde sufren menos repulsión."
+     ]
+    },
+    {
+     "titulo": "Seis grupos: sp3d2",
+     "puntos": [
+      "Sin pares libres: octaédrica (SF6).",
+      "Un par libre: pirámide de base cuadrada (BrF5).",
+      "Dos pares libres, en posiciones opuestas: cuadrada plana (XeF4)."
+     ]
+    },
+    {
+     "titulo": "Resonancia y simetría",
+     "puntos": [
+      "En NO3− y CO3 2− los tres enlaces son iguales por resonancia.",
+      "CO2 es lineal porque el carbono no tiene pares libres; SO2 es angular porque el azufre conserva uno.",
+      "Una molécula AB2 puede ser lineal o angular; una AB3, triangular plana, piramidal o en T, según los pares libres.",
+      "Toda molécula diatómica, como NO, es lineal por definición."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Geometría del ClF3",
+     "r": "Forma de T."
+    },
+    {
+     "p": "Geometría del XeF4 e hibridación",
+     "r": "Cuadrada plana, sp3d2."
+    },
+    {
+     "p": "Geometría del ion nitrato",
+     "r": "Trigonal plana."
+    },
+    {
+     "p": "Hibridación del nitrógeno en NH3",
+     "r": "sp3."
+    },
+    {
+     "p": "¿Es lineal el SO2?",
+     "r": "No, es angular por el par libre del azufre."
+    },
+    {
+     "p": "Geometría de AB6 sin pares libres",
+     "r": "Octaédrica."
+    },
+    {
+     "p": "Hibridación central en CO3 2− y SO2",
+     "r": "sp2."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-05",
+   "nombre": "Polaridad y fuerzas intermoleculares",
+   "resumen": "Cuándo una molécula con enlaces polares es apolar y qué fuerzas actúan entre moléculas. CO2 y BF3 son los ejemplos que el FIR repite.",
+   "hechos": [
+    {
+     "texto": "El CO2 es apolar: su momento dipolar es cero.",
+     "preguntas": [
+      "2019-197",
+      "2020-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El BF3 es una molécula apolar con enlaces polares.",
+     "preguntas": [
+      "2021-156",
+      "2025-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trifluoruro de boro todos los enlaces son polares, aunque la molécula no lo sea.",
+     "preguntas": [
+      "2023-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las moléculas H2O, NH3 y SO2 son polares.",
+     "preguntas": [
+      "2019-197",
+      "2020-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las especies NO2, SO2 y ClF3 son polares, a diferencia del BF3.",
+     "preguntas": [
+      "2025-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Que el helio gaseoso pueda licuarse se explica exclusivamente por las fuerzas de dispersión o de London.",
+     "preguntas": [
+      "2016-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fuerzas entre las moléculas de clorometano son del tipo dipolo-dipolo.",
+     "preguntas": [
+      "2026-173"
+     ],
+     "nota": "También actúan fuerzas de London, presentes en todas las moléculas; dipolo-dipolo es la que lo distingue."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Polaridad del enlace y de la molécula",
+     "puntos": [
+      "Un enlace es polar si los átomos tienen distinta electronegatividad.",
+      "El momento dipolar de la molécula es la suma vectorial de los momentos de sus enlaces.",
+      "Si la geometría es simétrica y los átomos unidos son iguales, los momentos se anulan.",
+      "Trampa FIR: «enlaces polares» no equivale a «molécula polar»."
+     ]
+    },
+    {
+     "titulo": "Moléculas apolares y polares",
+     "puntos": [
+      "Apolares por simetría: CO2 (lineal), BF3 (triangular), CH4 y CCl4 (tetraédricas), PF5, SF6 y XeF4.",
+      "Apolares sin enlaces polares: H2, N2, O2 y Cl2.",
+      "Polares por un par libre en el átomo central: H2O, NH3, PF3 y SO2.",
+      "El isómero trans del 1,2-dicloroeteno es apolar; el cis, polar."
+     ]
+    },
+    {
+     "titulo": "Fuerzas de London",
+     "puntos": [
+      "Nacen de dipolos instantáneos que inducen otros en las moléculas vecinas.",
+      "Existen entre todas las moléculas y son las únicas en gases nobles y moléculas apolares.",
+      "Aumentan con el número de electrones y con la superficie de contacto.",
+      "Por eso el I2 es sólido, el Br2 líquido y el Cl2 gas a temperatura ambiente."
+     ]
+    },
+    {
+     "titulo": "Fuerzas dipolo y enlace de hidrógeno",
+     "puntos": [
+      "Dipolo-dipolo: entre moléculas polares, como CH3Cl, HCl o SO2.",
+      "Ion-dipolo: explica la hidratación de los iones al disolver sales en agua.",
+      "Enlace de hidrógeno: requiere H unido a F, O o N y un par libre de otro F, O o N.",
+      "El CH3Cl no forma enlaces de hidrógeno entre sus moléculas: su H está unido a carbono."
+     ]
+    },
+    {
+     "titulo": "Consecuencias sobre los puntos de ebullición",
+     "puntos": [
+      "A mayor fuerza intermolecular, mayor punto de ebullición.",
+      "HF, H2O y NH3 hierven a temperaturas mucho mayores que los hidruros siguientes de su grupo, por el enlace de hidrógeno.",
+      "En el grupo 14 (CH4, SiH4, GeH4, SnH4) el punto de ebullición sube con la masa, porque solo hay fuerzas de London.",
+      "El hielo es menos denso que el agua líquida porque los enlaces de hidrógeno imponen una red abierta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Tiene momento dipolar el CO2?",
+     "r": "No, es cero por ser lineal y simétrico."
+    },
+    {
+     "p": "Molécula apolar con enlaces polares",
+     "r": "BF3."
+    },
+    {
+     "p": "¿Qué fuerzas permiten licuar el helio?",
+     "r": "Las de dispersión o de London."
+    },
+    {
+     "p": "Fuerza característica entre moléculas de clorometano",
+     "r": "Dipolo-dipolo."
+    },
+    {
+     "p": "¿Es polar el SO2?",
+     "r": "Sí, por ser angular."
+    },
+    {
+     "p": "¿Es polar el BF3?",
+     "r": "No, aunque lo son sus enlaces."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-06",
+   "nombre": "Sólidos iónicos, metales y formas alotrópicas",
+   "resumen": "Propiedades que se deducen del tipo de enlace en el sólido, energía reticular, conductividad de los metales y alótropos del carbono, el azufre y el oxígeno.",
+   "hechos": [
+    {
+     "texto": "Los compuestos iónicos son quebradizos.",
+     "preguntas": [
+      "2013-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fluoruro de calcio (CaF2) es un compuesto fundamentalmente iónico; CO2, BF3 y HCl son covalentes.",
+     "preguntas": [
+      "2021-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre MgF2, MgO, Na2O y NaF, el de mayor energía reticular es MgO, porque sus dos iones tienen carga 2.",
+     "preguntas": [
+      "2022-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conductividad eléctrica de los metales disminuye al aumentar la temperatura.",
+     "preguntas": [
+      "2018-203",
+      "2022-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los metales alcalinos Li, Na, K y Rb, el de mayor punto de fusión es el litio.",
+     "preguntas": [
+      "2019-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diamante, grafito y fullerenos son alótropos del carbono.",
+     "preguntas": [
+      "2020-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "O2 y O3 son alótropos del oxígeno.",
+     "preguntas": [
+      "2023-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diamante se puede obtener aplicando altas presiones sobre grafito.",
+     "preguntas": [
+      "2010-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El azufre presenta una forma alotrópica constituida por anillos de ocho átomos.",
+     "preguntas": [
+      "2016-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A temperatura ambiente, todos los elementos del grupo 14 (C, Si, Ge, Sn y Pb) son sólidos.",
+     "preguntas": [
+      "2018-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sólidos iónicos",
+     "puntos": [
+      "Se forman entre elementos de electronegatividad muy distinta, normalmente un metal y un no metal.",
+      "Son duros pero quebradizos: un golpe desplaza las capas, enfrenta iones de igual signo y el cristal se rompe.",
+      "Conducen la electricidad fundidos o disueltos, no en estado sólido.",
+      "Tienen puntos de fusión altos."
+     ]
+    },
+    {
+     "titulo": "Energía reticular",
+     "puntos": [
+      "Es la energía necesaria para separar un mol de sólido en sus iones gaseosos.",
+      "Aumenta con el producto de las cargas y disminuye con la distancia entre los iones.",
+      "La carga pesa más que el tamaño: MgO (2+ y 2−) supera a MgF2, Na2O y NaF.",
+      "Se calcula con el ciclo de Born-Haber."
+     ]
+    },
+    {
+     "titulo": "Metales",
+     "puntos": [
+      "Electrones de valencia deslocalizados: explican la conductividad, el brillo y la ductilidad.",
+      "Al calentar, las vibraciones de la red dispersan los electrones y baja la conductividad.",
+      "En los semiconductores ocurre lo contrario: la conductividad sube con la temperatura.",
+      "En los alcalinos el punto de fusión baja al descender en el grupo, porque el enlace metálico se debilita al crecer el átomo."
+     ]
+    },
+    {
+     "titulo": "Alótropos del carbono",
+     "puntos": [
+      "Diamante: red tridimensional, carbono sp3, aislante eléctrico y muy duro.",
+      "Grafito: láminas de carbono sp2 con electrones deslocalizados; conduce la electricidad y es blando.",
+      "Fullerenos, como el C60: moléculas cerradas de carbono. El grafeno es una sola lámina de grafito.",
+      "A temperatura y presión ambiente la forma más estable es el grafito.",
+      "Trampa FIR: es fácil confundir la hibridación y la conductividad; sp3 y aislante es el diamante."
+     ]
+    },
+    {
+     "titulo": "Otros alótropos y conceptos parecidos",
+     "puntos": [
+      "Azufre: la forma rómbica, la más estable, está hecha de moléculas S8. Fósforo: blanco (P4), rojo y negro.",
+      "Alótropos: formas distintas de un mismo elemento. Isótopos: átomos del mismo elemento con distinto número de neutrones.",
+      "Isómeros: compuestos distintos con la misma fórmula molecular.",
+      "En el grupo 14, el carbono es no metal; Si y Ge, semimetales; Sn y Pb, metales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué se rompe un cristal iónico al golpearlo?",
+     "r": "Porque quedan enfrentados iones del mismo signo; es quebradizo."
+    },
+    {
+     "p": "¿Qué hace la conductividad de un metal al calentarlo?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "Mayor energía reticular entre MgF2, MgO, Na2O y NaF",
+     "r": "MgO."
+    },
+    {
+     "p": "¿Qué son el O2 y el O3 entre sí?",
+     "r": "Alótropos."
+    },
+    {
+     "p": "¿Cómo se obtiene diamante del grafito?",
+     "r": "Con altas presiones."
+    },
+    {
+     "p": "Elemento con un alótropo en anillo de ocho átomos",
+     "r": "El azufre."
+    },
+    {
+     "p": "Alcalino con mayor punto de fusión",
+     "r": "El litio."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-07",
+   "nombre": "Química descriptiva y procesos industriales",
+   "resumen": "Obtención industrial de elementos y compuestos, oxidantes, óxidos y haluros de hidrógeno. Son preguntas de dato, casi todas de una línea.",
+   "hechos": [
+    {
+     "texto": "El silicio es el segundo elemento más abundante de la corteza terrestre.",
+     "preguntas": [
+      "2009-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dinitrógeno (N2) se obtiene industrialmente por destilación fraccionada del aire líquido.",
+     "preguntas": [
+      "2009-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio se obtiene por electrólisis de sales fundidas.",
+     "preguntas": [
+      "2011-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proceso Haber se desarrolló para sintetizar amoniaco.",
+     "preguntas": [
+      "2012-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flúor (F2) es más oxidante que Cl2, Br2, I2 y N2.",
+     "preguntas": [
+      "2009-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion permanganato es fuertemente oxidante porque tiene un potencial estándar de reducción positivo y elevado.",
+     "preguntas": [
+      "2026-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trióxido de azufre (SO3) es líquido a temperatura ambiente.",
+     "preguntas": [
+      "2009-235"
+     ],
+     "nota": "Funde a unos 17 °C y hierve a unos 45 °C."
+    },
+    {
+     "texto": "Los haluros de hidrógeno son ácidos en disolución acuosa y su fuerza aumenta en el orden HF < HCl < HBr < HI.",
+     "preguntas": [
+      "2018-204"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Abundancia y obtención de elementos",
+     "puntos": [
+      "En la corteza terrestre, en masa: oxígeno, silicio, aluminio y hierro, por este orden.",
+      "El aire contiene un 78 % de N2 y un 21 % de O2 en volumen; se licúa y se destila.",
+      "Los metales muy reductores (Na, Mg, Al) se obtienen por electrólisis de compuestos fundidos, porque en agua se reduciría antes el agua.",
+      "El hierro se obtiene reduciendo sus óxidos con carbono en el alto horno."
+     ]
+    },
+    {
+     "titulo": "Grandes procesos industriales",
+     "puntos": [
+      "Haber-Bosch: N2 + 3 H2 ⇌ 2 NH3, con catalizador de hierro, alta presión y unos 400-500 °C.",
+      "Contacto: SO2 se oxida a SO3 con V2O5 como catalizador, para fabricar ácido sulfúrico.",
+      "Ostwald: oxidación catalítica del amoniaco para obtener ácido nítrico.",
+      "Solvay: carbonato sódico. Cloro-álcali: electrólisis de salmuera, que da cloro, sosa e hidrógeno."
+     ]
+    },
+    {
+     "titulo": "Oxidantes",
+     "puntos": [
+      "Cuanto más alto es el potencial estándar de reducción, más oxidante es la especie.",
+      "En los halógenos baja al descender en el grupo: F2 > Cl2 > Br2 > I2.",
+      "Un halógeno oxida a los haluros situados debajo de él: el Cl2 convierte el I− en I2.",
+      "En el permanganato, el manganeso está en su estado de oxidación máximo, +7; en medio ácido pasa a Mn2+ con E° de +1,51 V."
+     ]
+    },
+    {
+     "titulo": "Óxidos",
+     "puntos": [
+      "Los óxidos de no metales son ácidos: SO3 da H2SO4, y P4O10 da H3PO4 con agua.",
+      "Los de metales alcalinos y alcalinotérreos son básicos: Na2O, BaO.",
+      "Anfóteros, que reaccionan con ácidos y con bases: Al2O3, ZnO y SnO2, entre otros.",
+      "N2O y NO son gases a temperatura ambiente; N2O5 y TiO2 son sólidos."
+     ]
+    },
+    {
+     "titulo": "Haluros de hidrógeno",
+     "puntos": [
+      "Todos son gases a 25 °C; el HF hierve cerca de 20 °C.",
+      "El HF es el único que forma enlaces de hidrógeno intermoleculares apreciables.",
+      "El HF es un ácido débil en agua porque su enlace es muy fuerte; los demás son fuertes.",
+      "Trampa FIR: la acidez aumenta al bajar en el grupo, al revés que la electronegatividad del halógeno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Segundo elemento más abundante de la corteza",
+     "r": "El silicio."
+    },
+    {
+     "p": "¿Qué se obtiene con el proceso Haber?",
+     "r": "Amoniaco."
+    },
+    {
+     "p": "¿Cómo se obtiene el sodio?",
+     "r": "Por electrólisis de sales fundidas."
+    },
+    {
+     "p": "¿Cómo se obtiene el N2 industrial?",
+     "r": "Por destilación fraccionada del aire líquido."
+    },
+    {
+     "p": "Halógeno más oxidante",
+     "r": "El flúor."
+    },
+    {
+     "p": "Orden de acidez de los haluros de hidrógeno",
+     "r": "HF < HCl < HBr < HI."
+    },
+    {
+     "p": "¿Por qué oxida el permanganato?",
+     "r": "Por su potencial estándar de reducción, positivo y elevado."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-08",
+   "nombre": "Compuestos de coordinación y quelatos",
+   "resumen": "Tipos de ligandos, efecto quelato, campo cristalino en complejos octaédricos y valoraciones con EDTA. El oxalato y el Co3+ de bajo espín son los ejemplos preguntados.",
+   "hechos": [
+    {
+     "texto": "El oxalato es un ligando polidentado.",
+     "preguntas": [
+      "2009-236",
+      "2012-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ligandos polidentados que forman un anillo al coordinarse a un metal se llaman quelatos.",
+     "preguntas": [
+      "2011-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los agentes de la quelatoterapia, usada en el envenenamiento por metales pesados, son ligandos polidentados.",
+     "preguntas": [
+      "2024-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un complejo octaédrico de Co3+ (3d6) de bajo espín no tiene electrones desapareados.",
+     "preguntas": [
+      "2021-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de formación condicional del complejo Ca-EDTA aumenta al aumentar el pH.",
+     "preguntas": [
+      "2019-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un complejo octaédrico de bajo espín, los seis electrones d del Co3+ ocupan apareados los tres orbitales de menor energía.",
+     "preguntas": [
+      "2021-154"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ligandos y número de coordinación",
+     "puntos": [
+      "El ligando es una base de Lewis: cede un par de electrones al metal, que actúa como ácido de Lewis.",
+      "Monodentados: H2O, NH3, Cl−, CN− y piridina. Bidentados: oxalato y etilendiamina. Hexadentado: EDTA.",
+      "El número de coordinación es el número de átomos dadores unidos al metal.",
+      "Ambidentados: pueden unirse por dos átomos distintos, pero solo por uno cada vez, como NO2− (N u O) y SCN− (S o N).",
+      "Trampa FIR: ambidentado no es lo mismo que bidentado."
+     ]
+    },
+    {
+     "titulo": "Efecto quelato y uso terapéutico",
+     "puntos": [
+      "Un complejo con ligandos quelantes es más estable que otro análogo con ligandos monodentados, sobre todo por el aumento de entropía.",
+      "Los anillos de cinco y seis miembros son los más estables.",
+      "Quelantes usados como antídotos: dimercaprol, edetato cálcico disódico, penicilamina y deferoxamina.",
+      "El edetato se administra como sal cálcica para no provocar hipocalcemia."
+     ]
+    },
+    {
+     "titulo": "Campo cristalino en complejos octaédricos",
+     "puntos": [
+      "Los orbitales d se separan: dxy, dxz y dyz (t2g) se estabilizan; dz2 y dx2−y2 (eg) se desestabilizan.",
+      "Bajo espín: campo fuerte (CN−, CO), los electrones se aparean antes en t2g. Alto espín: campo débil (haluros, H2O).",
+      "d6 de bajo espín: t2g6 eg0, sin electrones desapareados, diamagnético.",
+      "d6 de alto espín: t2g4 eg2, con cuatro electrones desapareados."
+     ]
+    },
+    {
+     "titulo": "EDTA y pH",
+     "puntos": [
+      "El EDTA, H4Y, solo está totalmente desprotonado (Y4−) a pH muy alcalino.",
+      "Al subir el pH crece la fracción de Y4− y con ella la constante condicional: K’ = K · α(Y4−).",
+      "El EDTA forma complejos 1:1 con los cationes metálicos.",
+      "La dureza del agua se valora con EDTA a pH 10."
+     ]
+    },
+    {
+     "titulo": "Isomería en los complejos",
+     "puntos": [
+      "De enlace: con ligandos ambidentados, como nitro y nitrito.",
+      "Geométrica: cis y trans en cuadrados planos MA2B2 y octaédricos MA4B2. El cisplatino es el isómero cis.",
+      "Óptica: por ejemplo, [Co(en)3]3+.",
+      "De ionización: se intercambian un ligando y un contraión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ejemplo de ligando polidentado muy preguntado",
+     "r": "El oxalato."
+    },
+    {
+     "p": "¿Cómo se llama el ligando que forma un anillo con el metal?",
+     "r": "Quelato."
+    },
+    {
+     "p": "Electrones desapareados del Co3+ octaédrico de bajo espín",
+     "r": "Ninguno."
+    },
+    {
+     "p": "¿Cómo varía la constante condicional Ca-EDTA con el pH?",
+     "r": "Aumenta al aumentar el pH."
+    },
+    {
+     "p": "Tipo de ligandos en la quelatoterapia",
+     "r": "Polidentados."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-09",
+   "nombre": "Ácidos, bases y disoluciones reguladoras",
+   "resumen": "Cálculo y estimación del pH de ácidos, sales y tampones, especies anfóteras y puntos de equivalencia. Es el tema con más problemas numéricos de la asignatura.",
+   "hechos": [
+    {
+     "texto": "Las especies con propiedades ácidas y básicas se llaman anfóteras.",
+     "preguntas": [
+      "2013-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion dihidrógeno fosfato, H2PO4−, es una especie anfótera o anfólita.",
+     "preguntas": [
+      "2018-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH de las disoluciones tampón se calcula con la ecuación de Henderson-Hasselbalch.",
+     "preguntas": [
+      "2013-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capacidad amortiguadora es máxima cuando el pH de la disolución es igual al pKa.",
+     "preguntas": [
+      "2019-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un tampón de pH 5, entre los ácidos fosfórico, carbónico, acético e hipocloroso, el más adecuado es el acético (pKa 4,75).",
+     "preguntas": [
+      "2023-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ácido HA de pKa 5,0 en un medio tamponado a pH 7,0 tiene 100 veces más base conjugada que ácido: log([A−]/[HA]) = 7 − 5 = 2.",
+     "preguntas": [
+      "2018-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ácido diprótico con pKa1 3,0 y pKa2 7,0, a pH 5,0 la especie mayoritaria es HA−.",
+     "preguntas": [
+      "2019-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución de HCl 1 nM tiene pH 7,0: la aportación del ácido es despreciable frente a la autoionización del agua.",
+     "preguntas": [
+      "2017-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la valoración de un ácido débil con una base fuerte, el pH en el punto de equivalencia siempre es básico.",
+     "preguntas": [
+      "2017-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH de una disolución de NaHCO3 es prácticamente igual a 0,1 M que a 0,01 M, porque depende de los valores de Ka1 y Ka2.",
+     "preguntas": [
+      "2021-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución 0,01 M de bicarbonato sódico (pKa 6,35 y 10,33) tiene un pH entre 6,0 y 10,0; se estima en (6,35 + 10,33)/2 = 8,34.",
+     "preguntas": [
+      "2024-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución 0,01 M de dihidrógeno fosfato de sodio (pKa1 2,15 y pKa2 7,21) tiene un pH entre 3,0 y 7,0; se estima en (2,15 + 7,21)/2 = 4,68.",
+     "preguntas": [
+      "2022-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definiciones de ácido y base",
+     "puntos": [
+      "Arrhenius: el ácido da H+ en agua y la base, OH−.",
+      "Brønsted-Lowry: el ácido cede protones y la base los acepta.",
+      "Lewis: el ácido acepta un par de electrones y la base lo cede. BF3 y BCl3 son ácidos de Lewis; NH3, base.",
+      "Pares conjugados en agua a 25 °C: pKa + pKb = 14."
+     ]
+    },
+    {
+     "titulo": "pH de ácidos y bases",
+     "puntos": [
+      "Ácido fuerte: [H+] igual a la concentración, si es muy superior a 10^−7 M.",
+      "Ácido débil: [H+] ≈ √(Ka · c).",
+      "Por debajo de unas 10^−6 M hay que contar con los protones del agua.",
+      "Trampa FIR: diluir un ácido nunca da pH básico; HCl 1 nM no tiene pH 9."
+     ]
+    },
+    {
+     "titulo": "Sales y anfolitos",
+     "puntos": [
+      "Sal de ácido fuerte y base fuerte (NaCl): neutra. De ácido débil y base fuerte (acetato potásico): básica.",
+      "Sal de ácido fuerte y base débil (nitrato amónico): ácida.",
+      "Anfolito intermedio de un ácido poliprótico: pH ≈ ½(pKa1 + pKa2), casi independiente de la concentración si no es muy diluida.",
+      "Son anfolitos HCO3−, H2PO4−, HPO4 2−, HS− y los aminoácidos."
+     ]
+    },
+    {
+     "titulo": "Tampones",
+     "puntos": [
+      "pH = pKa + log([A−]/[HA]). Cada unidad de diferencia es un factor 10 en el cociente.",
+      "pH = pKa: concentraciones iguales. Dos unidades por encima: 100 a 1 a favor de la base.",
+      "Se elige un ácido cuyo pKa esté a menos de una unidad del pH deseado.",
+      "La capacidad aumenta con la concentración total de sus componentes."
+     ]
+    },
+    {
+     "titulo": "Valoraciones y ácidos polipróticos",
+     "puntos": [
+      "Ácido débil con base fuerte: equivalencia básica. Base débil con ácido fuerte: equivalencia ácida. Fuerte con fuerte: 7.",
+      "En la semiequivalencia de un ácido débil, pH = pKa.",
+      "El indicador debe virar en el salto de pH: fenolftaleína para la valoración de un ácido débil con base fuerte.",
+      "En un diprótico: predomina H2A por debajo de pKa1, HA− entre ambos pKa y A2− por encima de pKa2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es una especie anfótera?",
+     "r": "La que actúa como ácido y como base."
+    },
+    {
+     "p": "Condición de máxima capacidad tampón",
+     "r": "pH = pKa."
+    },
+    {
+     "p": "pKa 5 y pH 7: relación base/ácido",
+     "r": "100 a 1."
+    },
+    {
+     "p": "pH de HCl 1 nM",
+     "r": "Aproximadamente 7."
+    },
+    {
+     "p": "pH en la equivalencia de un ácido débil con base fuerte",
+     "r": "Básico."
+    },
+    {
+     "p": "Diprótico con pKa 3 y 7, a pH 5",
+     "r": "Predomina HA−."
+    },
+    {
+     "p": "¿Cómo se estima el pH del bicarbonato sódico?",
+     "r": "Con la semisuma de pKa1 y pKa2, unos 8,3."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-10",
+   "nombre": "Equilibrio, solubilidad, disoluciones y leyes básicas",
+   "resumen": "Equilibrios homogéneos y heterogéneos, efecto del ion común, fuerza iónica, conductividad y conceptos elementales como la fórmula empírica o la ley de Graham.",
+   "hechos": [
+    {
+     "texto": "Añadir un gas inerte a volumen constante no desplaza el equilibrio 2A(g) ⇌ B(g) + C(g).",
+     "preguntas": [
+      "2011-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El equilibrio de precipitación es heterogéneo.",
+     "preguntas": [
+      "2014-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por efecto del ion común, el AgCl es menos soluble en AgNO3 0,1 M que en agua pura.",
+     "preguntas": [
+      "2013-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza iónica de una disolución se calcula como I = ½ Σ c(i) · z(i)², con c la concentración y z la carga de cada ion.",
+     "preguntas": [
+      "2024-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre NH3 0,1 M, NaCl 0,1 M, ácido acético 2 M y etanol 2 M, la que mejor conduce la electricidad es la de NaCl y la que peor, la de etanol.",
+     "preguntas": [
+      "2025-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución de Al2(SO4)3 0,080 M tiene 3 × 0,080 = 0,24 M de sulfato, más que MgSO4 0,22 M, Na2SO4 0,15 M o H2SO4 0,075 M.",
+     "preguntas": [
+      "2025-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entalpía de formación del agua líquida a 25 °C y 1 atm coincide con la entalpía de combustión del hidrógeno.",
+     "preguntas": [
+      "2011-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de Graham explica la velocidad de efusión de los gases.",
+     "preguntas": [
+      "2012-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fórmula empírica indica los elementos presentes y la relación mínima, en números enteros, entre sus átomos.",
+     "preguntas": [
+      "2012-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unidad de carga eléctrica es el culombio (C).",
+     "preguntas": [
+      "2013-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Equilibrios homogéneos y heterogéneos",
+     "puntos": [
+      "Homogéneo: todas las especies en la misma fase, como los ácido-base o los de formación de complejos en disolución.",
+      "Heterogéneo: intervienen varias fases, como la precipitación (sólido y disolución).",
+      "El gas inerte a volumen constante no cambia las presiones parciales, y por tanto no altera el equilibrio.",
+      "Si además el número de moles de gas es igual en ambos lados, como en 2A ⇌ B + C, tampoco influye la presión total."
+     ]
+    },
+    {
+     "titulo": "Solubilidad",
+     "puntos": [
+      "Producto de solubilidad: para AgCl, Kps = [Ag+][Cl−]; en agua pura, s = √Kps.",
+      "Con un ion común 0,1 M, s ≈ Kps/0,1, mucho menor que en agua pura.",
+      "El efecto del AgNO3 0,1 M y del NaCl 0,1 M sobre el AgCl es, en primera aproximación, el mismo.",
+      "Una sal ajena, sin iones comunes, aumenta algo la solubilidad por la fuerza iónica (efecto salino).",
+      "Se forma precipitado cuando el producto iónico supera Kps."
+     ]
+    },
+    {
+     "titulo": "Electrolitos en disolución",
+     "puntos": [
+      "Fuertes: disociación total (NaCl, HCl, NaOH). Débiles: parcial (NH3, ácido acético). No electrolitos: etanol, glucosa.",
+      "La conductividad depende del número de iones, de su carga y de su movilidad.",
+      "Trampa FIR: una disolución 2 M de un electrolito débil puede conducir menos que una 0,1 M de uno fuerte.",
+      "Fuerza iónica: en Na2SO4 0,1 M, I = ½(0,2 · 1 + 0,1 · 4) = 0,3 M."
+     ]
+    },
+    {
+     "titulo": "Gases",
+     "puntos": [
+      "Graham: la velocidad de efusión es inversamente proporcional a la raíz cuadrada de la masa molar.",
+      "Boyle: P · V constante a T constante. Charles y Gay-Lussac: V o P proporcionales a T.",
+      "Dalton: la presión total es la suma de las parciales.",
+      "Gas ideal: PV = nRT, con R = 0,082 atm·L/(mol·K)."
+     ]
+    },
+    {
+     "titulo": "Fórmulas y magnitudes",
+     "puntos": [
+      "La fórmula molecular es un múltiplo entero de la empírica: glucosa, C6H12O6 y CH2O.",
+      "Amperio: corriente. Voltio: potencial. Ohmio: resistencia. Julio: energía. Un culombio es la carga que transporta un amperio en un segundo.",
+      "H2 + ½ O2 → H2O (l): es a la vez la formación del agua y la combustión del hidrógeno, con ΔH° de −286 kJ/mol.",
+      "La carga de un mol de electrones es la constante de Faraday, unos 96.485 C."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace un gas inerte a volumen constante en un equilibrio?",
+     "r": "Nada."
+    },
+    {
+     "p": "¿Qué tipo de equilibrio es el de precipitación?",
+     "r": "Heterogéneo."
+    },
+    {
+     "p": "¿Cómo afecta el AgNO3 a la solubilidad del AgCl?",
+     "r": "La disminuye por el efecto del ion común."
+    },
+    {
+     "p": "Fuerza iónica",
+     "r": "I = ½ Σ c · z²."
+    },
+    {
+     "p": "¿Qué describe la ley de Graham?",
+     "r": "La velocidad de efusión de los gases."
+    },
+    {
+     "p": "Fórmula empírica",
+     "r": "La relación mínima entera entre los átomos de un compuesto."
+    },
+    {
+     "p": "Concentración de sulfato en Al2(SO4)3 0,080 M",
+     "r": "0,24 M."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-11",
+   "nombre": "Química nuclear: isótopos y radiaciones",
+   "resumen": "Composición del núcleo, desintegración beta y poder de penetración de las radiaciones alfa, beta y gamma. Preguntas breves y muy repetidas.",
+   "hechos": [
+    {
+     "texto": "El tritio, isótopo del hidrógeno, contiene 2 neutrones y 1 protón.",
+     "preguntas": [
+      "2013-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuando un elemento de número atómico Z emite una partícula beta, el elemento formado tiene número atómico Z + 1.",
+     "preguntas": [
+      "2018-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la datación con carbono radiactivo, el 14C se desintegra a 14N emitiendo una partícula beta negativa.",
+     "preguntas": [
+      "2024-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capacidad de penetración de las radiaciones sigue el orden α < β < γ.",
+     "preguntas": [
+      "2019-199",
+      "2025-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación gamma es la de mayor poder de penetración en la materia.",
+     "preguntas": [
+      "2025-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al pasar de 14C a 14N el número másico no cambia y el número atómico aumenta de 6 a 7.",
+     "preguntas": [
+      "2024-179"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Núcleo e isótopos",
+     "puntos": [
+      "Número atómico Z: protones. Número másico A: protones más neutrones.",
+      "Isótopos: mismo Z y distinto A. Isóbaros: mismo A y distinto Z, como 14C y 14N.",
+      "Hidrógeno: protio (sin neutrones), deuterio (1 neutrón) y tritio (2 neutrones).",
+      "El tritio es radiactivo, emisor beta negativo; el protio y el deuterio son estables."
+     ]
+    },
+    {
+     "titulo": "Tipos de desintegración",
+     "puntos": [
+      "Alfa: emite un núcleo de 4He; Z baja 2 y A baja 4.",
+      "Beta negativa: un neutrón pasa a protón y se emite un electrón y un antineutrino; Z sube 1 y A no cambia.",
+      "Beta positiva: un protón pasa a neutrón y se emite un positrón y un neutrino; Z baja 1. La captura electrónica tiene el mismo efecto sobre Z.",
+      "Gamma: emisión de energía; no cambian ni Z ni A.",
+      "Trampa FIR: «partícula beta», sin más, es la beta negativa."
+     ]
+    },
+    {
+     "titulo": "Penetración e ionización",
+     "puntos": [
+      "Alfa: la detiene una hoja de papel o la capa córnea de la piel; es la más ionizante.",
+      "Beta: la frenan unos milímetros de plástico o de aluminio.",
+      "Gamma: requiere plomo u hormigón de espesor suficiente.",
+      "Penetración e ionización van en sentido contrario.",
+      "Un emisor alfa es peligroso sobre todo si se inhala o se ingiere."
+     ]
+    },
+    {
+     "titulo": "Cinética y datación",
+     "puntos": [
+      "La desintegración es de primer orden: N = N0 · e^(−λt), y la semivida es 0,693/λ.",
+      "La semivida no depende de la cantidad, la temperatura ni la forma química.",
+      "La semivida del 14C es de unos 5.730 años.",
+      "Un organismo vivo renueva el 14C; al morir deja de incorporarlo y su actividad decae."
+     ]
+    },
+    {
+     "titulo": "Usos sanitarios",
+     "puntos": [
+      "99mTc: emisor gamma, el más usado en gammagrafía.",
+      "18F: emisor de positrones, para la tomografía por emisión de positrones (PET).",
+      "131I: emisor beta y gamma, para tratar el hipertiroidismo y el cáncer de tiroides.",
+      "223Ra: emisor alfa, para metástasis óseas del cáncer de próstata resistente a la castración."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Composición del núcleo de tritio",
+     "r": "1 protón y 2 neutrones."
+    },
+    {
+     "p": "¿Qué ocurre con Z en la emisión beta?",
+     "r": "Aumenta en una unidad."
+    },
+    {
+     "p": "¿Qué partícula emite el 14C?",
+     "r": "Beta negativa."
+    },
+    {
+     "p": "Orden de penetración de las radiaciones",
+     "r": "Alfa < beta < gamma."
+    },
+    {
+     "p": "¿Qué radiación penetra más?",
+     "r": "La gamma."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-233": "quimica_general-04",
+  "2009-234": "quimica_general-07",
+  "2009-235": "quimica_general-07",
+  "2009-236": "quimica_general-08",
+  "2009-237": "quimica_general-07",
+  "2009-238": "quimica_general-07",
+  "2010-219": "quimica_general-02",
+  "2010-220": "quimica_general-06",
+  "2010-221": "quimica_general-07",
+  "2010-223": "quimica_general-07",
+  "2011-208": "quimica_general-10",
+  "2011-209": "quimica_general-10",
+  "2011-219": "quimica_general-08",
+  "2011-220": "quimica_general-07",
+  "2011-221": "quimica_general-03",
+  "2011-222": "quimica_general-01",
+  "2011-223": "quimica_general-02",
+  "2011-224": "quimica_general-02",
+  "2011-225": "quimica_general-02",
+  "2011-226": "quimica_general-03",
+  "2012-236": "quimica_general-03",
+  "2012-237": "quimica_general-08",
+  "2012-238": "quimica_general-08",
+  "2012-239": "quimica_general-08",
+  "2012-240": "quimica_general-07",
+  "2012-241": "quimica_general-10",
+  "2012-242": "quimica_general-10",
+  "2012-243": "quimica_general-01",
+  "2012-244": "quimica_general-01",
+  "2013-125": "quimica_general-03",
+  "2013-159": "quimica_general-09",
+  "2013-161": "quimica_general-10",
+  "2013-164": "quimica_general-09",
+  "2013-168": "quimica_general-09",
+  "2013-176": "quimica_general-10",
+  "2013-196": "quimica_general-05",
+  "2013-198": "quimica_general-11",
+  "2013-199": "quimica_general-04",
+  "2013-200": "quimica_general-02",
+  "2013-201": "quimica_general-06",
+  "2014-168": "quimica_general-10",
+  "2014-194": "quimica_general-05",
+  "2014-195": "quimica_general-05",
+  "2014-196": "quimica_general-06",
+  "2014-197": "quimica_general-04",
+  "2014-198": "quimica_general-03",
+  "2014-199": "quimica_general-03",
+  "2014-200": "quimica_general-01",
+  "2015-194": "quimica_general-03",
+  "2015-195": "quimica_general-07",
+  "2015-196": "quimica_general-07",
+  "2015-197": "quimica_general-05",
+  "2015-198": "quimica_general-04",
+  "2015-199": "quimica_general-04",
+  "2015-200": "quimica_general-04",
+  "2016-194": "quimica_general-01",
+  "2016-195": "quimica_general-01",
+  "2016-196": "quimica_general-01",
+  "2016-197": "quimica_general-02",
+  "2016-198": "quimica_general-04",
+  "2016-199": "quimica_general-05",
+  "2016-200": "quimica_general-06",
+  "2017-160": "quimica_general-09",
+  "2017-163": "quimica_general-09",
+  "2017-192": "quimica_general-01",
+  "2017-193": "quimica_general-01",
+  "2017-194": "quimica_general-02",
+  "2017-196": "quimica_general-03",
+  "2017-198": "quimica_general-03",
+  "2018-168": "quimica_general-09",
+  "2018-198": "quimica_general-11",
+  "2018-199": "quimica_general-02",
+  "2018-200": "quimica_general-09",
+  "2018-201": "quimica_general-06",
+  "2018-202": "quimica_general-01",
+  "2018-203": "quimica_general-06",
+  "2018-204": "quimica_general-07",
+  "2019-168": "quimica_general-09",
+  "2019-169": "quimica_general-09",
+  "2019-170": "quimica_general-08",
+  "2019-197": "quimica_general-05",
+  "2019-198": "quimica_general-02",
+  "2019-199": "quimica_general-11",
+  "2019-200": "quimica_general-04",
+  "2019-201": "quimica_general-06",
+  "2019-202": "quimica_general-01",
+  "2019-203": "quimica_general-01",
+  "2020-153": "quimica_general-03",
+  "2020-154": "quimica_general-06",
+  "2020-155": "quimica_general-02",
+  "2020-156": "quimica_general-04",
+  "2020-157": "quimica_general-05",
+  "2021-133": "quimica_general-09",
+  "2021-153": "quimica_general-06",
+  "2021-154": "quimica_general-08",
+  "2021-155": "quimica_general-02",
+  "2021-156": "quimica_general-05",
+  "2021-157": "quimica_general-03",
+  "2022-153": "quimica_general-09",
+  "2022-178": "quimica_general-06",
+  "2022-179": "quimica_general-06",
+  "2022-180": "quimica_general-01",
+  "2022-181": "quimica_general-04",
+  "2022-182": "quimica_general-09",
+  "2023-151": "quimica_general-09",
+  "2023-179": "quimica_general-01",
+  "2023-180": "quimica_general-05",
+  "2023-181": "quimica_general-04",
+  "2023-182": "quimica_general-06",
+  "2024-153": "quimica_general-10",
+  "2024-154": "quimica_general-09",
+  "2024-179": "quimica_general-11",
+  "2024-180": "quimica_general-04",
+  "2024-181": "quimica_general-08",
+  "2024-182": "quimica_general-04",
+  "2025-179": "quimica_general-10",
+  "2025-180": "quimica_general-10",
+  "2025-181": "quimica_general-05",
+  "2025-182": "quimica_general-11",
+  "2026-173": "quimica_general-05",
+  "2026-174": "quimica_general-02",
+  "2026-175": "quimica_general-04",
+  "2026-176": "quimica_general-07"
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "asig": "biologia_celular",
+ "temas": [
+  {
+   "id": "biologia_celular-01",
+   "nombre": "Membrana, transporte y destino de las proteínas",
+   "resumen": "Composición de la membrana, tipos de transporte, señales que dirigen a las proteínas y receptores acoplados a proteínas G. El FIR pregunta sobre todo qué transporte gasta energía, qué proteínas son integrales y qué se sintetiza en el retículo rugoso.",
+   "hechos": [
+    {
+     "texto": "El péptido señal es una secuencia de la proteína recién sintetizada que permite fijarla a una membrana, la del retículo endoplásmico, para que entre en la vía secretora.",
+     "preguntas": [
+      "2010-155"
+     ],
+     "nota": "Discutible: el péptido señal es también una extensión rica en aminoácidos hidrófobos, como decía otra opción."
+    },
+    {
+     "texto": "Los ribosomas unidos al retículo endoplásmico sintetizan las proteínas de secreción; las nucleares y la mayoría de las mitocondriales se fabrican en ribosomas libres.",
+     "preguntas": [
+      "2018-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unir SUMO a una lisina de una proteína es una señal de localización intracelular, no de degradación en el proteosoma.",
+     "preguntas": [
+      "2010-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas integrales se anclan con firmeza a los lípidos de la membrana mediante dominios ricos en aminoácidos hidrofóbicos.",
+     "preguntas": [
+      "2018-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la membrana del eritrocito, la glucoforina es una proteína integral; espectrina, anquirina, proteína 4.1 y actina son periféricas o del citoesqueleto.",
+     "preguntas": [
+      "2011-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difusión facilitada utiliza proteínas transportadoras y va a favor de gradiente, sin gastar ATP.",
+     "preguntas": [
+      "2017-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ionóforo solo facilita el paso de iones a favor de su gradiente electroquímico; no existe transporte facilitado por ionóforo en contra de gradiente.",
+     "preguntas": [
+      "2015-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caveolina interacciona con el colesterol y se encuentra en las caveolas, invaginaciones de la membrana de células como las endoteliales.",
+     "preguntas": [
+      "2021-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los receptores acoplados a proteínas G tienen residuos de serina y treonina que se fosforilan, proceso esencial para regular su señalización.",
+     "preguntas": [
+      "2024-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ferritina existe en el citosol, en el núcleo, en la mitocondria y como forma secretada, pero no como fracción propia de la membrana citoplasmática.",
+     "preguntas": [
+      "2012-193"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "La membrana plasmática",
+     "puntos": [
+      "Es una bicapa de fosfolípidos con colesterol y proteínas; el colesterol modula su fluidez.",
+      "Las proteínas integrales atraviesan la bicapa o se insertan en ella y solo se extraen con detergentes.",
+      "Las proteínas periféricas se unen por interacciones débiles y se liberan cambiando el pH o la fuerza iónica.",
+      "El segmento transmembrana más habitual es una hélice alfa de unos 20 aminoácidos hidrófobos."
+     ]
+    },
+    {
+     "titulo": "Tipos de transporte",
+     "puntos": [
+      "Difusión simple: moléculas pequeñas y apolares, como O2 y CO2, a favor de gradiente y sin proteína.",
+      "Difusión facilitada: por transportadores, como los GLUT de glucosa, a favor de gradiente y saturable.",
+      "Canales iónicos: paso muy rápido de iones a favor de gradiente electroquímico.",
+      "Transporte activo primario: gasta ATP directamente, como la bomba Na+/K+ ATPasa, que saca 3 Na+ y mete 2 K+.",
+      "Transporte activo secundario: aprovecha el gradiente de otro soluto, como el cotransportador SGLT de sodio y glucosa.",
+      "Trampa FIR: canal y transportador son ambos pasivos en la difusión facilitada, pero el examen reserva este nombre para las proteínas transportadoras."
+     ]
+    },
+    {
+     "titulo": "La vía secretora",
+     "puntos": [
+      "La partícula de reconocimiento de la señal (SRP) reconoce el péptido señal y lleva el ribosoma al retículo rugoso.",
+      "La peptidasa señal suele cortar el péptido señal dentro del retículo.",
+      "Después la proteína pasa al aparato de Golgi, donde se completa su glucosilación y se clasifica.",
+      "La manosa-6-fosfato es la señal que dirige enzimas a los lisosomas."
+     ]
+    },
+    {
+     "titulo": "Plegamiento y etiquetas",
+     "puntos": [
+      "Las chaperonas se unen a las cadenas nacientes y facilitan su plegamiento, evitando que se agreguen.",
+      "Las cadenas de ubiquitina marcan proteínas para que las degrade el proteosoma 26S.",
+      "SUMO se parece a la ubiquitina, pero modifica la localización, las interacciones o la actividad de la proteína."
+     ]
+    },
+    {
+     "titulo": "Receptores acoplados a proteínas G",
+     "puntos": [
+      "Tienen siete hélices transmembrana y activan proteínas G de tres subunidades: alfa, beta y gamma.",
+      "Al activarse, la subunidad alfa cambia GDP por GTP; su actividad GTPasa apaga la señal.",
+      "Las GRK fosforilan el receptor activado en serinas y treoninas; se une la arrestina y el receptor se desensibiliza o se internaliza.",
+      "Trampa FIR: la proteína G no tiene una cuarta subunidad zeta, y el receptor está en la membrana, no dentro de la célula."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se sintetizan las proteínas de secreción?",
+     "r": "En los ribosomas unidos al retículo endoplásmico."
+    },
+    {
+     "p": "¿Qué utiliza la difusión facilitada?",
+     "r": "Proteínas transportadoras, sin gasto de ATP."
+    },
+    {
+     "p": "¿Qué proteína integral es típica del eritrocito?",
+     "r": "La glucoforina."
+    },
+    {
+     "p": "¿Qué proteína de las caveolas interacciona con el colesterol?",
+     "r": "La caveolina."
+    },
+    {
+     "p": "¿Qué indica la unión de SUMO a una lisina?",
+     "r": "Localización intracelular de la proteína."
+    },
+    {
+     "p": "¿Qué residuos de los receptores acoplados a proteínas G se fosforilan?",
+     "r": "Serinas y treoninas."
+    },
+    {
+     "p": "¿Qué aminoácidos predominan en los dominios transmembrana?",
+     "r": "Los hidrofóbicos."
+    }
+   ]
+  },
+  {
+   "id": "biologia_celular-02",
+   "nombre": "Núcleo, cromatina y ciclo celular",
+   "resumen": "Organización del núcleo, diferencias entre heterocromatina y eucromatina y control del ciclo celular. El FIR repite la inactividad de la heterocromatina, el nucleolo como fábrica de RNA ribosómico y el papel frenador de la proteína del retinoblastoma.",
+   "hechos": [
+    {
+     "texto": "El RNA ribosómico se sintetiza en el nucleolo.",
+     "preguntas": [
+      "2015-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heterocromatina es transcripcionalmente inactiva: es la cromatina más condensada.",
+     "preguntas": [
+      "2020-120",
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gen eucariótico queda fuertemente reprimido cuando su DNA está condensado en heterocromatina.",
+     "preguntas": [
+      "2020-120",
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heterocromatina está asociada a los centrómeros.",
+     "preguntas": [
+      "2020-120",
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína del retinoblastoma actúa como supresora de la proliferación celular.",
+     "preguntas": [
+      "2018-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El nucleolo",
+     "puntos": [
+      "No tiene membrana y se forma alrededor de los genes ribosómicos repetidos, las regiones organizadoras del nucleolo.",
+      "La RNA polimerasa I transcribe allí el precursor de los rRNA 18S, 5,8S y 28S.",
+      "El rRNA 5S es la excepción: lo transcribe la RNA polimerasa III fuera del nucleolo.",
+      "En el nucleolo también se ensamblan las subunidades ribosómicas, que salen por separado al citoplasma."
+     ]
+    },
+    {
+     "titulo": "Empaquetamiento del DNA",
+     "puntos": [
+      "El nucleosoma tiene un octámero de histonas (dos copias de H2A, H2B, H3 y H4) rodeado por unos 147 pares de bases de DNA.",
+      "La histona H1 se une al DNA de unión entre nucleosomas y ayuda a compactar la fibra.",
+      "Las histonas son ricas en lisina y arginina, con carga positiva que neutraliza los fosfatos del DNA.",
+      "Además del DNA nuclear lineal, la célula eucariota tiene DNA circular en las mitocondrias."
+     ]
+    },
+    {
+     "titulo": "Eucromatina y heterocromatina",
+     "puntos": [
+      "Eucromatina: laxa, rica en genes y accesible a la transcripción.",
+      "Heterocromatina constitutiva: siempre condensada, como en centrómeros y telómeros.",
+      "Heterocromatina facultativa: se condensa según el tipo celular, como el cromosoma X inactivo o corpúsculo de Barr.",
+      "Trampa FIR: si una opción dice que la heterocromatina se transcribe activamente, es la falsa."
+     ]
+    },
+    {
+     "titulo": "Fases del ciclo celular",
+     "puntos": [
+      "G1: crecimiento y decisión de dividirse. S: replicación del DNA. G2: preparación y revisión. M: mitosis y citocinesis.",
+      "G0 es un estado de reposo fuera del ciclo.",
+      "Las ciclinas activan a las quinasas dependientes de ciclina (CDK), que hacen avanzar el ciclo."
+     ]
+    },
+    {
+     "titulo": "Frenos del ciclo",
+     "puntos": [
+      "La proteína Rb poco fosforilada retiene al factor E2F e impide el paso de G1 a S.",
+      "Las CDK4 y CDK6 con ciclina D fosforilan Rb, que suelta E2F, y la célula entra en fase S.",
+      "p53 detiene el ciclo ante daño del DNA, en parte induciendo p21, o lleva a la apoptosis.",
+      "Trampa FIR: Rb frena en G1; no actúa como activador de la proliferación ni es una proteína propia de G2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se sintetiza el RNA ribosómico?",
+     "r": "En el nucleolo."
+    },
+    {
+     "p": "¿Se transcribe la heterocromatina?",
+     "r": "No, es transcripcionalmente inactiva."
+    },
+    {
+     "p": "¿Qué cromatina está más condensada?",
+     "r": "La heterocromatina."
+    },
+    {
+     "p": "¿A qué región del cromosoma se asocia la heterocromatina?",
+     "r": "A los centrómeros."
+    },
+    {
+     "p": "¿Qué función tiene la proteína del retinoblastoma?",
+     "r": "Suprime la proliferación celular."
+    },
+    {
+     "p": "¿Qué le pasa a un gen incluido en heterocromatina?",
+     "r": "Su transcripción queda fuertemente reprimida."
+    }
+   ]
+  },
+  {
+   "id": "biologia_celular-03",
+   "nombre": "Huesos, articulaciones y músculo",
+   "resumen": "Anatomía básica del aparato locomotor y proteínas de la contracción. El FIR pregunta la pertenencia de cada hueso, el tipo de articulación, las inserciones de músculos muy conocidos y las parejas de proteínas del filamento fino.",
+   "hechos": [
+    {
+     "texto": "El astrágalo es un hueso del tarso; pisiforme, semilunar, grande y piramidal son del carpo.",
+     "preguntas": [
+      "2011-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apófisis crista galli pertenece al etmoides.",
+     "preguntas": [
+      "2013-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esfenoides protege la hipófisis, que se aloja en su silla turca.",
+     "preguntas": [
+      "2017-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contienen senos paranasales el frontal, el etmoides, el esfenoides y el maxilar; el cigomático no los tiene.",
+     "preguntas": [
+      "2016-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La raíz del diente se une a su alvéolo óseo por el ligamento periodontal, en una articulación tipo gonfosis.",
+     "preguntas": [
+      "2012-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La articulación de la cadera es una enartrosis o articulación esferoidea.",
+     "preguntas": [
+      "2017-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tríceps braquial se inserta en el olécranon del cúbito.",
+     "preguntas": [
+      "2013-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esternocleidomastoideo se origina en el esternón y la clavícula y se inserta en la apófisis mastoides del temporal.",
+     "preguntas": [
+      "2017-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los condrocitos de la placa epifisaria son los responsables del crecimiento longitudinal del hueso.",
+     "preguntas": [
+      "2019-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tropomiosina, proteína de 70 kDa con hélices enrolladas, cubre los puntos activos de la actina donde se uniría la miosina.",
+     "preguntas": [
+      "2020-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tropomiosina se asocia a la actina, no a la miosina.",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada troponina tiene su pareja: la I se une a la actina, la T a la tropomiosina y la C al calcio.",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Huesos que confunden",
+     "puntos": [
+      "Carpo: escafoides, semilunar, piramidal, pisiforme, trapecio, trapezoide, grande y ganchoso.",
+      "Tarso: astrágalo, calcáneo, navicular, cuboides y tres cuñas.",
+      "El etmoides aporta la crista galli, la lámina cribosa y los cornetes superior y medio.",
+      "Trampa FIR: el tarso también tiene un navicular, llamado a veces escafoides tarsiano, distinto del escafoides del carpo."
+     ]
+    },
+    {
+     "titulo": "Clases de articulaciones",
+     "puntos": [
+      "Fibrosas: suturas del cráneo, sindesmosis y gonfosis; apenas se mueven.",
+      "Cartilaginosas: sincondrosis, como la placa de crecimiento, y sínfisis, como la del pubis.",
+      "Sinoviales: tienen cavidad con líquido sinovial y son las más móviles."
+     ]
+    },
+    {
+     "titulo": "Tipos de articulación sinovial",
+     "puntos": [
+      "Enartrosis: cadera y hombro, con movimiento en todos los ejes.",
+      "Troclear o gínglimo: humerocubital, en bisagra.",
+      "Trocoide o de pivote: atlantoaxoidea media y radiocubital proximal, con rotación.",
+      "Artrodia o plana: entre huesos del carpo, con deslizamiento."
+     ]
+    },
+    {
+     "titulo": "Crecimiento y remodelado óseo",
+     "puntos": [
+      "Los condrocitos proliferan, se hipertrofian y dejan una matriz que luego se osifica: osificación endocondral.",
+      "Los osteoblastos forman hueso, los osteoclastos lo reabsorben y los osteocitos son células maduras atrapadas en la matriz.",
+      "El crecimiento en grosor es aposicional y depende del periostio."
+     ]
+    },
+    {
+     "titulo": "Contracción del músculo esquelético",
+     "puntos": [
+      "Filamento fino: actina, tropomiosina y complejo de troponinas. Filamento grueso: miosina II.",
+      "El Ca2+ liberado por el retículo sarcoplásmico se une a la troponina C y desplaza a la tropomiosina.",
+      "La cabeza de miosina se une entonces a la actina; la unión de ATP la suelta.",
+      "La titina actúa como muelle del sarcómero y la nebulina acompaña al filamento fino."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué grupo de huesos pertenece el astrágalo?",
+     "r": "Al tarso."
+    },
+    {
+     "p": "¿De qué hueso es la crista galli?",
+     "r": "Del etmoides."
+    },
+    {
+     "p": "¿Qué articulación une el diente con el alvéolo?",
+     "r": "Una gonfosis."
+    },
+    {
+     "p": "¿Qué tipo de articulación es la cadera?",
+     "r": "Una enartrosis o esferoidea."
+    },
+    {
+     "p": "¿Qué músculo se inserta en el olécranon?",
+     "r": "El tríceps braquial."
+    },
+    {
+     "p": "¿Qué células hacen crecer el hueso en longitud?",
+     "r": "Los condrocitos de la placa epifisaria."
+    },
+    {
+     "p": "¿Qué proteína cubre los puntos activos de la actina?",
+     "r": "La tropomiosina."
+    }
+   ]
+  },
+  {
+   "id": "biologia_celular-04",
+   "nombre": "Sistema nervioso y órganos de los sentidos",
+   "resumen": "Partes del tronco del encéfalo, células de sostén y anatomía elemental del ojo y el oído. El FIR pide situar cada estructura y distinguir la glía central de la periférica.",
+   "hechos": [
+    {
+     "texto": "El tronco del encéfalo está formado por el mesencéfalo, la protuberancia o puente y el bulbo.",
+     "preguntas": [
+      "2013-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La protuberancia o puente es la región del tronco del encéfalo situada entre el bulbo y el mesencéfalo.",
+     "preguntas": [
+      "2017-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células de Schwann no pertenecen al sistema nervioso central, sino al periférico; astrocitos, microglía y oligodendrocitos son del central.",
+     "preguntas": [
+      "2022-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células ganglionares de la retina transmiten la señal de salida al cerebro a través del nervio óptico.",
+     "preguntas": [
+      "2019-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La córnea es la porción anterior transparente de la túnica fibrosa del ojo.",
+     "preguntas": [
+      "2025-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ventana oval está en contacto con el estribo por un lado y con la escala vestibular de la cóclea por el otro.",
+     "preguntas": [
+      "2014-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Divisiones del encéfalo",
+     "puntos": [
+      "Telencéfalo: hemisferios cerebrales. Diencéfalo: tálamo e hipotálamo, entre otros.",
+      "Metencéfalo: protuberancia y cerebelo. Mielencéfalo: bulbo raquídeo.",
+      "El bulbo contiene centros vitales respiratorios y cardiovasculares.",
+      "Trampa FIR: el cerebelo está detrás del tronco, pero no forma parte de él."
+     ]
+    },
+    {
+     "titulo": "La neuroglía",
+     "puntos": [
+      "Oligodendrocitos: forman la mielina del sistema nervioso central; cada uno mieliniza varios axones.",
+      "Células de Schwann: forman la mielina periférica; cada una mieliniza un segmento de un solo axón.",
+      "Astrocitos: sostén, regulación del K+ extracelular y participación en la barrera hematoencefálica.",
+      "Microglía: células fagocíticas residentes, de origen distinto al del resto de la glía.",
+      "Células ependimarias: revisten los ventrículos cerebrales."
+     ]
+    },
+    {
+     "titulo": "Las capas del ojo",
+     "puntos": [
+      "Túnica fibrosa: córnea por delante y esclerótica por detrás.",
+      "Túnica vascular o úvea: iris, cuerpo ciliar y coroides.",
+      "Túnica interna: retina.",
+      "La córnea carece de vasos, tiene mucha inervación sensitiva y limita por delante la cámara anterior."
+     ]
+    },
+    {
+     "titulo": "El circuito de la retina",
+     "puntos": [
+      "Los fotorreceptores, conos y bastones, captan la luz.",
+      "Las células bipolares llevan la señal de los fotorreceptores a las ganglionares.",
+      "Las células horizontales y amacrinas modulan la señal lateralmente.",
+      "Los axones de las ganglionares forman el nervio óptico."
+     ]
+    },
+    {
+     "titulo": "El camino del sonido",
+     "puntos": [
+      "El tímpano vibra y mueve la cadena de huesecillos: martillo, yunque y estribo.",
+      "La base del estribo empuja la ventana oval y mueve la perilinfa de la escala vestibular.",
+      "La onda se libera por la ventana redonda, al final de la escala timpánica.",
+      "El órgano de Corti, en el conducto coclear, contiene las células ciliadas que detectan el sonido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué partes forman el tronco del encéfalo?",
+     "r": "Mesencéfalo, protuberancia y bulbo."
+    },
+    {
+     "p": "¿Qué hay entre el bulbo y el mesencéfalo?",
+     "r": "La protuberancia o puente."
+    },
+    {
+     "p": "¿Qué célula de sostén es del sistema nervioso periférico?",
+     "r": "La célula de Schwann."
+    },
+    {
+     "p": "¿Qué células envían la señal de la retina al cerebro?",
+     "r": "Las ganglionares."
+    },
+    {
+     "p": "¿De qué túnica forma parte la córnea?",
+     "r": "De la túnica fibrosa."
+    },
+    {
+     "p": "¿Qué huesecillo contacta con la ventana oval?",
+     "r": "El estribo."
+    }
+   ]
+  },
+  {
+   "id": "biologia_celular-05",
+   "nombre": "Vísceras: tórax, digestivo, riñón y reproductor",
+   "resumen": "Anatomía e histología de vísceras, con peso especial del hígado y el tubo digestivo. El FIR pregunta nombres propios de células, glándulas, vasos y conductos.",
+   "hechos": [
+    {
+     "texto": "El mediastino es la porción central del tórax, situada entre los dos sacos pleurales.",
+     "preguntas": [
+      "2011-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células de Kupffer son los macrófagos de los sinusoides hepáticos.",
+     "preguntas": [
+      "2013-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vena porta lleva al hígado la sangre del bazo, el páncreas, la vesícula biliar y el tubo digestivo.",
+     "preguntas": [
+      "2013-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tríada portal del lobulillo hepático la forman una rama de la arteria hepática, una de la vena porta y una de un conducto biliar.",
+     "preguntas": [
+      "2017-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los conductos hepáticos izquierdo y derecho se unen y forman el conducto hepático común.",
+     "preguntas": [
+      "2013-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arteria hepática común nace del tronco celíaco.",
+     "preguntas": [
+      "2017-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células parietales de las glándulas gástricas secretan el factor intrínseco.",
+     "preguntas": [
+      "2015-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las glándulas de Brunner secretan moco en la pared de los primeros centímetros del duodeno, entre el píloro y la ampolla de Vater.",
+     "preguntas": [
+      "2022-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago de Barrett presenta un epitelio columnar simple en lugar del escamoso estratificado normal.",
+     "preguntas": [
+      "2023-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cálices mayores del riñón confluyen en la pelvis renal.",
+     "preguntas": [
+      "2013-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espermatozoide debe atravesar la zona pelúcida para alcanzar el óvulo.",
+     "preguntas": [
+      "2014-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los órganos accesorios de la reproducción masculina derivan de los conductos de Wolff o mesonéfricos.",
+     "preguntas": [
+      "2023-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "El hígado por dentro",
+     "puntos": [
+      "Recibe dos entradas de sangre: la vena porta, que aporta la mayor parte del flujo, y la arteria hepática.",
+      "La sangre recorre los sinusoides hacia la vena central y sale por las venas hepáticas a la cava inferior.",
+      "La bilis va en sentido contrario: del hepatocito al conducto biliar de la tríada.",
+      "Las células de Ito o estrelladas guardan vitamina A y producen colágeno en la fibrosis.",
+      "Trampa FIR: en la tríada hay una rama de la vena porta, no de la vena hepática."
+     ]
+    },
+    {
+     "titulo": "La vía biliar",
+     "puntos": [
+      "El conducto hepático común se une al cístico, que viene de la vesícula, y forma el colédoco.",
+      "El colédoco desemboca, normalmente junto al conducto pancreático principal, en la ampolla de Vater.",
+      "El esfínter de Oddi regula la salida de bilis al duodeno."
+     ]
+    },
+    {
+     "titulo": "Arterias del abdomen",
+     "puntos": [
+      "El tronco celíaco da tres ramas: gástrica izquierda, esplénica y hepática común.",
+      "La mesentérica superior irriga el intestino delgado y parte del colon; la inferior, el colon distal.",
+      "Las arterias renales nacen directamente de la aorta."
+     ]
+    },
+    {
+     "titulo": "Células y glándulas del tubo digestivo",
+     "puntos": [
+      "Células parietales u oxínticas: ácido clorhídrico y factor intrínseco, necesario para absorber la vitamina B12 en el íleon.",
+      "Células principales: pepsinógeno. Células G: gastrina.",
+      "Criptas de Lieberkühn: glándulas del intestino delgado; en su fondo están las células de Paneth, con péptidos antimicrobianos.",
+      "El esófago de Barrett es una metaplasia intestinal por reflujo crónico y aumenta el riesgo de adenocarcinoma."
+     ]
+    },
+    {
+     "titulo": "Riñón y vía urinaria",
+     "puntos": [
+      "La orina pasa de la papila a los cálices menores, los mayores, la pelvis renal y el uréter.",
+      "El hilio es la entrada de vasos y salida del uréter; el seno renal es la cavidad que contiene la pelvis.",
+      "La corteza contiene los glomérulos y la médula, las pirámides."
+     ]
+    },
+    {
+     "titulo": "Reproducción y su origen embrionario",
+     "puntos": [
+      "Los conductos de Wolff originan epidídimo, conducto deferente y vesículas seminales gracias a la testosterona.",
+      "Los conductos de Müller o paramesonéfricos originan trompas, útero y parte superior de la vagina.",
+      "La hormona antimülleriana de las células de Sertoli hace desaparecer los conductos de Müller en el varón.",
+      "La reacción acrosómica libera enzimas que ayudan a atravesar la zona pelúcida."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se llaman los macrófagos de los sinusoides hepáticos?",
+     "r": "Células de Kupffer."
+    },
+    {
+     "p": "¿Qué forma la tríada portal?",
+     "r": "Ramas de arteria hepática, vena porta y conducto biliar."
+    },
+    {
+     "p": "¿Qué células secretan el factor intrínseco?",
+     "r": "Las parietales del estómago."
+    },
+    {
+     "p": "¿Dónde están las glándulas de Brunner?",
+     "r": "Al principio del duodeno."
+    },
+    {
+     "p": "¿Qué epitelio aparece en el esófago de Barrett?",
+     "r": "Columnar simple."
+    },
+    {
+     "p": "¿De qué derivan los órganos accesorios masculinos?",
+     "r": "De los conductos de Wolff."
+    },
+    {
+     "p": "¿De qué tronco nace la arteria hepática común?",
+     "r": "Del tronco celíaco."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2010-155": "biologia_celular-01",
+  "2010-164": "biologia_celular-01",
+  "2010-165": "biologia_celular-01",
+  "2011-083": "biologia_celular-01",
+  "2011-232": "biologia_celular-05",
+  "2011-253": "biologia_celular-03",
+  "2012-193": "biologia_celular-01",
+  "2012-198": "biologia_celular-02",
+  "2012-202": "biologia_celular-02",
+  "2012-245": "biologia_celular-03",
+  "2013-047": "biologia_celular-05",
+  "2013-202": "biologia_celular-03",
+  "2013-203": "biologia_celular-03",
+  "2013-204": "biologia_celular-05",
+  "2013-205": "biologia_celular-05",
+  "2013-206": "biologia_celular-05",
+  "2013-207": "biologia_celular-04",
+  "2014-056": "biologia_celular-04",
+  "2014-059": "biologia_celular-05",
+  "2015-132": "biologia_celular-01",
+  "2015-153": "biologia_celular-02",
+  "2015-233": "biologia_celular-05",
+  "2016-234": "biologia_celular-03",
+  "2017-076": "biologia_celular-01",
+  "2017-199": "biologia_celular-05",
+  "2017-200": "biologia_celular-03",
+  "2017-201": "biologia_celular-03",
+  "2017-202": "biologia_celular-04",
+  "2017-203": "biologia_celular-05",
+  "2017-204": "biologia_celular-03",
+  "2018-134": "biologia_celular-01",
+  "2018-138": "biologia_celular-01",
+  "2018-141": "biologia_celular-02",
+  "2019-055": "biologia_celular-04",
+  "2019-059": "biologia_celular-03",
+  "2020-043": "biologia_celular-03",
+  "2020-120": "biologia_celular-02",
+  "2021-039": "biologia_celular-01",
+  "2021-122": "biologia_celular-02",
+  "2022-053": "biologia_celular-04",
+  "2022-057": "biologia_celular-05",
+  "2023-056": "biologia_celular-05",
+  "2023-058": "biologia_celular-05",
+  "2024-102": "biologia_celular-01",
+  "2025-048": "biologia_celular-04",
+  "2025-059": "biologia_celular-03"
+ }
+}

@@ -45,6 +45,9 @@ Qué asignaturas caerán en el FIR 2027 (sábado 23 de enero de 2027), estimado 
 11. **Avisar de un error** desde cada pregunta: abre una incidencia de GitHub ya rellenada.
 12. **Instalable y sin conexión** (manifest + service worker): una vez abierta, funciona sin internet.
 13. **Página «Cómo se valida»**, con el cotejo de cada examen frente a lo publicado.
+14. **Temario deducido de los exámenes** ([`temario/`](https://fborrasumh.github.io/oraculofir/temario/)): 329 temas en 22 asignaturas, con 3.272 hechos que citan las preguntas oficiales de las que salen, desarrollo, novedades con su fuente y 2.194 tarjetas de repaso. El mapa interactivo muestra el peso y la tendencia de cada tema. Está redactado con IA, sin revisión de un especialista. Falta Química farmacéutica: sus preguntas están en el banco, los simulacros y la predicción, pero aún no tienen ficha, tarjetas ni infografía.
+15. **Infografías por tema** ([`infografias/`](https://fborrasumh.github.io/oraculofir/infografias/)): 329 mapas de relaciones, uno por tema, con buscador, conexiones entre temas y [PDF completo](https://fborrasumh.github.io/oraculofir/infografias/infografias_oraculofir.pdf) (una página A4 por tema, con índice). Cada relación cita las frases de la ficha en que se apoya y marca si ya se ha preguntado en el FIR. Están redactadas con IA a partir del temario: hay que contrastarlas antes de usarlas en la práctica.
+16. **OráculoFIR en una página** ([`flyer/`](https://fborrasumh.github.io/oraculofir/flyer/)): resumen imprimible, con imagen y PDF.
 
 ## Lo que no hace (límites reales)
 
@@ -119,6 +122,10 @@ python3 build.py                   # monta index.html
 node tests/test_nucleo.js          # predicción, validación, muestreo, puntuación, comprobaciones del generador
 python3 tests/test_datos.py        # extracción de cuadernos y plantillas (textos de prueba)
 python3 tests/smoke_test.py        # app completa en Chromium con IA simulada
+python3 scripts/temario_build.py       # genera temario/ desde temario/fuente/*.json
+python3 scripts/infografias_build.py   # valida infografias/fuente/*.txt y genera las páginas y el índice
+python3 scripts/infografias_pdf.py     # hace el PDF completo (Chrome, poppler y pikepdf)
+python3 scripts/flyer_build.py         # flyer/index.html (qrcode); la imagen y el PDF, con scripts/flyer_render.py
 ```
 
 ## Autoría
@@ -138,6 +145,10 @@ Borrás Rocher, F. (2026). *OráculoFIR* (v1.0.0) [Software]. https://github.com
 ## Licencia
 
 Código: MIT. Véase [LICENSE](LICENSE). Las preguntas oficiales pertenecen a su fuente (Ministerio de Sanidad) y se reproducen citándola.
+
+### Infografías (`infografias/`)
+
+Los mapas se escriben en `infografias/fuente/<asignatura>.txt`: por cada tema, tres o cuatro columnas de nodos, relaciones `a1>b1 verbo 3,12` (los números son las frases de la ficha que la apoyan) y una tabla. `python3 scripts/infografias_build.py --frases <tema>` lista las frases numeradas. El generador se detiene si una cifra no está en la ficha, si una relación no tiene cita, si va hacia atrás o si queda un nodo suelto. No se editan a mano `infografias/temas/` ni `infografias/index.html`.
 
 ### Preguntas con el criterio cambiado y alegaciones (`data/notas.json`)
 

@@ -1,0 +1,86 @@
+@legislacion-01|Administración|Órgano|Competencia|Dato que recordar
+a1=Estado; a2=Comunidades autónomas; a3=Hospital
+b1=AEMPS; b2=Ministerio de Sanidad; b3=Consejo Interterritorial; b4=Servicio de farmacia; b5=INGESA
+c1=Código nacional; c2=DOE del principio activo; c3=Fármacos en investigación; c4=Condiciones de dispensación; c5=Sanidad exterior; c6=Planificación farmacéutica; c7=Comunicación entre servicios; c8=Compra de productos sanitarios
+d1=2.800 habitantes por farmacia; d2=Coincide con la DCI; d3=Ley 16/2003; d4=250 metros entre farmacias; d5=Ceuta y Melilla
+a1>b1 actúa a través de 14; a1>b2 actúa a través de 15; a1>c5 tiene en exclusiva 6,11; a2>c6 deciden la 4; a2>b4 autorizan el 7,27; a2>b3 se coordinan en el 2,19; a3>b4 dispone de 25; b1>c1 asigna el 8; b1>c2 otorga la 9; b1>c3 evalúa los 1; b2>c4 fija las 3,15; b3>c7 asegura la 2; b4>c8 gestiona la 10,26; b5>d5 presta asistencia en 17; c6>d1 parte del módulo de 5,22; c6>d4 respeta los 24; c2>d2 procura que 9; c7>d3 se regula en la 18
+T Pregunta típica|Quién responde
+r Autorizar un ensayo clínico|AEMPS|1,14
+r Planificar farmacias|Comunidad autónoma|4,13
+r Autorizar farmacia hospitalaria|Comunidad autónoma|7,27
+r Sanidad exterior|Estado|6,11
+r Comunicar a los servicios de salud|Consejo Interterritorial|2
+
+@legislacion-02|Medicamento o título|Vía o requisito|Regla|Consecuencia
+a1=Biotecnológico; a2=Huérfano; a3=Sin autorización previa; a4=Genérico; a5=Patente; a6=Sin interés comercial
+b1=Centralizado; b2=Descentralizado; b3=Bioequivalencia; b4=Certificado complementario; b5=Autorización de comercialización
+c1=Agencia Europea; c2=Varios Estados a la vez; c3=Cinco años de validez; c4=Cinco años como máximo; c5=Misma forma farmacéutica; c6=Falta de suministro
+d1=Válida en toda la UE; d2=Renovación indefinida; d3=Siglas EFG; d4=Caduca sin comercializar
+a1>b1 se autoriza por el 2,12; a2>b1 se autoriza por el 3,12; a3>b2 puede ir por el 4,14; a4>b3 debe demostrar 8; a4>c5 comparte la 8; a4>d3 se identifica con 22; a5>b4 se prolonga con el 5,20; a5>b5 no sustituye a la 7,21; a6>c6 se define por la 9,28; b1>c1 se solicita a la 2,3; b2>c2 se presenta en 4,14; b4>c4 dura 5; b4>b5 exige una 6; b5>c3 nace con 1,15; b1>d1 da una autorización 12; c3>d2 admiten después una 1,16; b5>d4 a los tres años 17
+T Procedimiento|Punto de partida|Alcance
+r Nacional|Solicitud a la AEMPS|Un solo Estado|11
+r Centralizado|Solicitud a la EMA|Toda la UE|12
+r Reconocimiento mutuo|Autorización previa en un Estado|Otros Estados|13
+r Descentralizado|Ninguna autorización previa|Varios Estados a la vez|4,14
+
+@legislacion-03|Tipo de producto|Norma o texto|Exigencia|Matiz
+a1=Fórmula magistral; a2=Preparado oficinal; a3=Homeopático; a4=Terapia avanzada; a5=Producto sanitario; a6=Óxido nitroso
+b1=Formulario Nacional; b2=Real Farmacopea Española; b3=Registro simplificado; b4=Medicamento especial; b5=Real Decreto 175/2001
+c1=Zona dentro de la farmacia; c2=Calidad de sustancias; c3=Vía oral o externa; c4=Solo en el hospital autorizado; c5=Paciente individualizado; c6=Software médico
+d1=Farmacopea Europea; d2=Sin indicación aprobada; d3=No puede exportarse; d4=Células CAR-T; d5=Es un medicamento
+a1>c5 se destina a un 10; a1>b5 se elabora según el 17; a2>b1 está descrito en el 1,11; a2>b5 se elabora según el 17; b5>c1 exige una 4,18; b2>c2 fija la 2,14; b2>d1 incorpora la 16; a1>b2 usa materias según la 2; a3>b3 puede ir por el 5,20; a3>b4 tiene rango de 6; b3>c3 solo admite la 5,21; b3>d2 es para productos 5,21; a4>c4 no industrial se usa 7; a4>d4 incluye las 8; c4>d3 por eso 7; a5>c6 incluye el 9,25; a6>d5 en rigor 9
+T Diferencia|Fórmula magistral|Preparado oficinal
+r Para quién|Paciente individualizado|Pacientes de la farmacia|1,10,11
+r De dónde sale|Prescripción detallada|Formulario Nacional|1,10,11
+r Quién responde|Farmacéutico|Farmacéutico|13
+
+@legislacion-04|Situación|Norma o figura|Condición|Detalle
+a1=Uso compasivo; a2=Fuera de ficha técnica; a3=Medicamento extranjero; a4=Ensayo clínico; a5=Estudio observacional; a6=Farmacovigilancia
+b1=RD 1015/2009; b2=RD 1090/2015; b3=Monitor; b4=Promotor; b5=CEIm; b6=AEMPS
+c1=Sin alternativa autorizada; c2=Equipo investigador; c3=Cumplimiento del protocolo; c4=Menor desde 12 años; c5=Reacción adversa grave
+d1=Prolonga la hospitalización; d2=También consiente; d3=Práctica clínica habitual; d4=Base de datos FEDRA
+a1>b1 se regula en el 2; a1>c1 exige estar 4; a2>b1 se regula en el 2; a3>b1 se regula en el 1,2; a4>b2 se regula en el 22; a4>b5 necesita informe del 5,20; a4>b4 lo inicia el 16; b4>b3 elige al 18; b3>c2 no puede estar en el 6; b3>c3 verifica el 7; a4>c4 puede incluir al 8; c4>d2 además de los padres 8; a5>d3 sigue la 23; a5>b5 necesita informe del 25; a6>b6 está coordinada por la 11,26; a6>d4 registra en la 27; a6>c5 clasifica la 10,28; c5>d1 por ejemplo 10,28
+T Figura del ensayo|Qué hace
+r Promotor|Inicia, gestiona y financia|16
+r Investigador principal|Responde del ensayo en su centro|17
+r Monitor|Verifica que se cumple el protocolo|7,18
+r CEIm|Emite el dictamen ético|5,20
+
+@legislacion-05|Ámbito|Grupo o elemento|Requisito|Ejemplo o límite
+a1=Estupefacientes de 1961; a2=Psicótropos de 1971; a3=Etiquetado; a4=Publicidad al público; a5=Muestras gratuitas
+b1=Lista I de 1961; b2=Lista II de 1961; b3=Lista IV de 1961; b4=Lista I de Viena; b5=Siglas del envase; b6=Identificador único
+c1=Libro de contabilidad; c2=Receta oficial; c3=Receta ordinaria; c4=Uso prohibido salvo permiso; c5=Sin autorización previa; c6=No puede dispensarse
+d1=Fentanilo y oxicodona; d2=Codeína; d3=H, uso hospitalario; d4=MTP, plantas; d5=Número de serie; d6=Dos años como máximo
+a1>b1 se dividen en 13; a1>b2 se dividen en 13; a1>b3 se dividen en 13; a2>b4 tienen como más estricta la 14; b1>c1 se registra en el 4; b1>c2 exige 5,16; b2>c3 se dispensa con 5,17; b3>c6 en la práctica 2; b4>c4 tiene el 1; c2>d1 es obligatoria para 5; c3>d2 basta para la 5; a3>b5 incluye las 7,9; b5>d3 por ejemplo 9,19; b5>d4 por ejemplo 7,21; a3>b6 puede llevar el 23; b6>d5 contiene el 24; a4>c5 sin receta va 12; a5>d6 se entregan durante 11
+T Sigla|Significado|Situación
+r H|Uso hospitalario|Vigente|9,19
+r DH|Diagnóstico hospitalario|Vigente|19
+r TLD|Dispensación renovable|Vigente|20
+r MTP|Tradicional a base de plantas|Vigente|7,21
+r ECM|Especial control médico|Suprimida en 2019|8,22
+
+@legislacion-06|Punto de partida|Quién o qué|Regla|Cifra o ejemplo
+a1=Medicamento financiado; a2=Medicamento no financiado; a3=Usuario del SNS; a4=Compra pública
+b1=Comisión de Precios; b2=Valor terapéutico y social; b3=Precio notificado; b4=Exento de aportación; b5=Aportación reducida; b6=Mutualista; b7=Nomenclátor
+c1=Laboratorio; c2=Código TSI 001; c3=Sin industria farmacéutica; c4=Deducción de huérfanos; c5=Contrato menor
+d1=Pensión no contributiva; d2=10 % del PVP con tope; d3=30 %; d4=4 %; d5=15.000 euros
+a1>b1 recibe su precio de la 12; a1>b2 se elige por su 7,16; a1>b7 figura en el 8; a2>b3 se vende a 14; b3>c1 lo fija el 6; b1>c3 está formada 5; a3>b4 puede estar 3,24; a3>b5 paga menos con 1; a3>b6 puede ser 2,23; b4>c2 lleva el 4; b4>d1 es quien cobra 3,24; b5>d2 supone el 1; b6>d3 aporta el 2,23; a4>c4 aplica la 9,28; a4>c5 puede hacerse por 10,29; c4>d4 es del 9,28; c5>d5 se limita a 10,29
+T Usuario|Porcentaje de aportación
+r Activo con renta menor de 18.000 euros|40 %|19
+r Activo de 18.000 a 60.000 euros|45 %|19
+r Activo de 60.000 a 100.000 euros|50 %|19
+r Renta desde 100.000 euros|60 %|19,20
+r Pensionista en general|10 %|20
+r Mutualista|30 %|23
+
+@legislacion-07|Área|Herramienta|Qué contiene|Ejemplo
+a1=Evaluación económica; a2=Contabilidad; a3=Gestión de almacén; a4=Reglamento (UE) 2021/2282
+b1=Coste-utilidad; b2=Coste-efectividad; b3=Patrimonio; b4=Activo circulante; b5=Pasivo; b6=Ley de Pareto; b7=Tecnología sanitaria
+c1=Calidad de vida; c2=Unidades clínicas; c3=Bienes, derechos y obligaciones; c4=Existencias; c5=Créditos de terceros; c6=20 % de los medicamentos; c7=Costes sin precio de mercado
+d1=AVAC; d2=Años de vida ganados; d3=80 % del gasto; d4=Procedimientos médicos
+a1>b1 puede ser de 1,10; a1>b2 puede ser de 9; a1>c7 también incluye 2; b1>c1 tiene en cuenta la 1,12; c1>d1 se mide en 10; b2>c2 usa 9; c2>d2 por ejemplo 9; a2>b3 describe el 3; b3>c3 reúne 3; a2>b4 distingue el 20,22; b4>c4 incluye las 4,22; a2>b5 distingue el 5,20; b5>c5 incluye los 5; a3>b6 aplica la 24; b6>c6 se fija en el 6; c6>d3 suponen el 6; a4>b7 define la 7; b7>d4 incluye los 7
+T Análisis|Cómo mide el resultado
+r Minimización de costes|Resultados iguales|8
+r Coste-efectividad|Unidades clínicas|9
+r Coste-utilidad|AVAC|1,10
+r Coste-beneficio|Unidades monetarias|11

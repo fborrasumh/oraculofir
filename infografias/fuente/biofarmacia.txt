@@ -1,0 +1,209 @@
+@biofarmacia-01|Forma o muestra|Proceso|Factor|Lectura
+a1=Liberación prolongada; a2=Forma sólida oral; a3=Sustancia pura compactada; a4=Membrana; a5=Perfil de disolución
+b1=Disgregación; b2=Disolución; b3=Disolución intrínseca; b4=Difusión; b5=Factor f1; b6=Factor f2
+c1=Tamaño de partícula; c2=Forma hidratada; c3=Forma amorfa; c4=Área superficial constante; c5=Cuadrado del espesor
+d1=Más lenta en agua; d2=Más soluble; d3=Similar entre 50 y 100; d4=Se acepta hasta 15; d5=Tiempo de latencia
+a1>b2 está limitada por la 1,11; a2>b1 empieza por la 9; b1>b2 facilita la 9,10; a3>b3 sirve para medir la 7; b3>c4 exige un 7; b2>c1 depende del 14; b1>c1 se asocia al 6; b2>c2 se frena con la 2; b2>c3 mejora con la 15; c2>d1 se disuelve 2; c3>d2 es 15; a5>b5 se compara con el 5; a5>b6 se compara con el 5; b6>d3 indica perfil 4,20; b5>d4 es bueno si es bajo 19,21; a4>b4 se atraviesa por 24; b4>c5 se retrasa con el 8; c5>d5 es proporcional al 8,22
+T Factor|Identidad|Límite aceptado
+r f1, diferencia|0|Hasta 15|19
+r f2, similitud|100|50 o más|4,20
+
+@biofarmacia-02|Mecanismo|Condición|Fármaco|Consecuencia
+a1=Difusión pasiva; a2=Difusión facilitada; a3=Transporte activo; a4=Pares de iones; a5=Glicoproteína P; a6=Modelo de Plá y Moreno
+b1=Forma no ionizada; b2=Ley de Fick; b3=Transportador limitado; b4=Gasto de energía; b5=Secreción a la luz; b6=Relación bihiperbólica
+c1=Ácido acetilsalicílico; c2=Fenilbutazona; c3=Amoxicilina; c4=Quinina; c5=Dabigatrán
+d1=Saturable y selectiva; d2=Menos dosis con inhibidores; d3=Depende del pH; d4=Menor absorción
+a1>b1 requiere la 2; a1>b2 sigue la 1; a2>b3 usa un 4,5; a3>b3 usa un 23; a3>b4 implica 22; b3>d1 hace que sea 5,23; b1>c1 en el estómago predomina en 10,19; b1>c2 varía con el pH en la 11; c2>d3 tiene una absorción que 11; a3>c3 absorbe la 7,24; a4>c4 explica el paso de la 6; a5>b5 provoca 8; a5>b4 funciona con 25; b5>c5 afecta al 9; b5>d4 conduce a una 8; c5>d2 puede necesitar 9; a6>b6 propone una 12
+T Rasgo|Difusión pasiva|Facilitada|Transporte activo
+r Gasto de energía|No|No|Sí|5,13,21,22
+r Transportador|No|Sí|Sí|4,13,23
+r Se satura|No|Sí|Sí|5,13,23
+r Gradiente|A favor|A favor|En contra|2,4,22
+
+@biofarmacia-03|Factor|Lugar o proceso|Efecto|Ejemplo o regla
+a1=Grasas; a2=Volumen de comida; a3=Comida proteica; a4=Hidróxido de aluminio; a5=Medio ácido; a6=Intestino corto; a7=Líquidos y ayuno
+b1=Vaciado gástrico; b2=Colon; b3=Constante de absorción; b4=Hidrólisis del fármaco
+c1=Vaciado más lento; c2=Bacterias abundantes; c3=Más biodisponibilidad; c4=Menos biodisponibilidad; c5=Cambia la Cmax; c6=Evitar liberación lenta
+d1=Orden uno aparente; d2=Propranolol; d3=Tetraciclinas; d4=Sonda nasoyeyunal; d5=El área no cambia; d6=Disolver la gragea
+a1>c1 provocan un 1,11; a2>c1 provoca un 2,11; a7>b1 aceleran el 12; b1>d1 sigue un 3; a3>c3 puede dar 4; c3>d2 se observa en el 4,19; a4>c4 causa 5,20; c4>d3 se observa en las 5; b2>c2 contiene 8; a5>b4 favorece la 9; b4>d4 se evita con la 9; b3>c5 si baja 6,21; c5>d5 pero 6,21; a6>c6 aconseja 10,17; a6>d6 mejora al 10; b2>b3 reduce la 22
+T Situación|Vaciado gástrico
+r Comida grasa|Más lento|1,11
+r Volumen alto|Más lento|2,11
+r Líquidos o ayuno|Más rápido|12
+r Colinérgicos y procinéticos|Más rápido|12
+r Lado izquierdo|Más lento que el derecho|13
+
+@biofarmacia-04|Clase|Propiedades|Etapa limitante|Ejemplo o regla
+a1=Clase I; a2=Clase II; a3=Clase III; a4=Clase IV; a5=Número de dosis; a6=Número de absorción
+b1=Alta solubilidad; b2=Baja solubilidad; b3=Alta permeabilidad; b4=Baja permeabilidad
+c1=Vaciado gástrico; c2=Disolución in vivo; c3=Paso por la membrana; c4=Bioexención
+d1=Metoprolol; d2=Carbamazepina; d3=Cimetidina; d4=Furosemida; d5=Liberación inmediata
+a1>b1 tiene 1,8; a1>b3 tiene 1,8; a2>b2 tiene 6,9; a2>b3 tiene 6,9; a3>b1 tiene 2,3; a3>b4 tiene 2,3; a4>b2 tiene 11; a4>b4 tiene 11; a5>b2 mayor de 1 indica 6,20; a6>b3 mayor de 1 indica 6,21; a1>c1 está limitada por el 12; a2>c2 está limitada por la 5,13; a3>c3 está limitada por el 14; a1>c4 puede optar a 7,24; c4>d5 exige una forma de 7,24; a1>d1 incluye el 4,8; a2>d2 incluye la 9; a3>d3 incluye la 2,10; a4>d4 incluye la 11
+T Clase|Solubilidad|Permeabilidad
+r I|Alta|Alta|1,8
+r II|Baja|Alta|6,9
+r III|Alta|Baja|2,10
+r IV|Baja|Baja|11
+
+@biofarmacia-05|Vía|Barrera o lugar|Requisito o rasgo|Aplicación
+a1=Nasal; a2=Ocular; a3=Transdérmica; a4=Pulmonar; a5=Sublingual; a6=Subcutánea; a7=Intramuscular
+b1=Aclaramiento mucociliar; b2=Córnea; b3=Estrato córneo; b4=Alveolos; b5=Pared capilar
+c1=Lipofilia con algo de hidrofilia; c2=Menos de 500 Da; c3=Reparto de 10 a 1.000; c4=Partículas de 5 μm o menos; c5=Inicio rápido; c6=Fase de absorción
+d1=Metilcelulosa; d2=Nitroglicerina; d3=Implantes de cesión lenta; d4=Péptidos y proteínas
+a1>b1 está limitada por el 1; b1>d1 se contrarresta con 2; a2>b2 debe atravesar la 3; b2>c1 pide 3,18; a3>b3 debe atravesar el 19; b3>c2 deja pasar moléculas de 6,20; b3>c3 pide un 5,21; a4>b4 llega a los 23; b4>c4 reciben 7,23; a5>c5 ofrece un 9; c5>d2 es propio de la 27; a6>b5 cruza la 12; a7>b5 cruza la 12; a7>c6 tiene 11; a6>d3 admite 13; a6>d4 se usa para 14; a7>d4 se usa para 14
+T Vía|Primer paso hepático
+r Oral|El mayor|10
+r Pulmonar|Lo evita|25
+r Sublingual|Lo evita|26
+r Nasal|Lo evita|15
+r Rectal|Lo evita en parte|28
+
+@biofarmacia-06|Elemento|Dónde o con qué|Fármaco|Situación clínica
+a1=Perfusión tisular; a2=Albúmina; a3=Alfa-1-glicoproteína ácida; a4=Barrera hematoencefálica; a5=Lipofilia muy alta; a6=Unión a proteínas
+b1=Pulmón; b2=Sitio I; b3=Sitio II; b4=Tejido adiposo; b5=Diálisis de equilibrio; b6=Fracción libre
+c1=Warfarina; c2=Diazepam; c3=Lidocaína; c4=Fenitoína; c5=Penicilinas
+d1=Mieloma múltiple; d2=Insuficiencia renal; d3=Inflamación; d4=Filtración glomerular
+a1>b1 es máxima en el 2; a2>b2 posee el 7,20; a2>b3 posee el 7,21; b2>c1 une 20; b3>c2 tiene como marcador el 8; a3>c3 une la 7,18; a2>d1 baja en el 9; a4>d3 es más permeable con 4; a4>c5 inflamada deja pasar 29; a5>b4 lleva al 5; a6>b5 se mide por 10; a6>b6 determina la 11; b6>c4 importa mucho en la 12,25; c4>d2 está más libre en la 12; b6>d4 es la única que sufre 11; a2>c4 une la 17
+T Proteína|Qué une|Cambio típico
+r Albúmina|Ácidos débiles y neutros|Baja en mieloma o cirrosis|6,9,23
+r Alfa-1-glicoproteína ácida|Bases|Sube en fase aguda|7,18
+r Lipoproteínas|Fármacos muy lipófilos|-|19
+
+@biofarmacia-07|Dato|Parámetro o modelo|Cálculo|Interpretación
+a1=Dosis intravenosa; a2=Unión tisular alta; a3=Unión plasmática alta; a4=Momentos; a5=Bicompartimental; a6=Agua corporal
+b1=Concentración inicial; b2=Vd elevado; b3=Vd bajo; b4=Vss; b5=Vd por áreas
+c1=Dosis entre C0; c2=MRT por aclaramiento; c3=Dosis entre AUC por β; c4=Dosis de carga
+d1=Digoxina y cloroquina; d2=Aminoglucósidos; d3=400 L; d4=Poca hemodiálisis
+a1>b1 produce una 3; b1>c1 permite calcular 3,20; c1>d3 con 400 mg y 1 mg/L da 4; a2>b2 da un 1,13; a3>b3 favorece un 14; b2>d1 es típico de 19; b2>d4 implica 25; b3>d2 es propio de 17; a4>b4 dan el 7; b4>c2 se calcula como 7,22; a5>b5 permite hallar el 6; b5>c3 se calcula como 6; b2>c4 exige más 24; a6>b2 es superada por un 2,9
+T Volumen aproximado|Dónde está|Ejemplo
+r 3-5 L|Plasma|Heparina|16
+r 15 L|Líquido extracelular|Aminoglucósidos|17
+r 40 L|Agua corporal total|Etanol|18
+r Cientos o miles de litros|Tejidos|Digoxina|1,19
+
+@biofarmacia-08|Proceso|Tipo o factor|Fármaco|Consecuencia
+a1=Primer paso; a2=Alta extracción; a3=Baja extracción; a4=Biotransformación
+b1=Intestino e hígado; b2=Flujo hepático; b3=Unión a proteínas; b4=Fase I; b5=Fase II; b6=CYP2C9
+c1=Propranolol; c2=Morfina; c3=Teofilina; c4=Cumarínicos; c5=Conjugación; c6=Oxidación
+d1=AUC oral reducida; d2=Baja en insuficiencia cardiaca; d3=Variabilidad individual
+a1>b1 ocurre en 1; a1>c2 supera el 40 % en la 3; a1>c1 es marcado en el 2; c1>d1 tiene un 2; a2>b2 depende del 6; b2>d2 se reduce y 8; a2>c1 incluye el 9,20; a2>c2 incluye la 20; a3>b3 depende de la 10; a3>c3 incluye la 9,21; a4>b4 consta de 4,23; a4>b5 consta de 4,24; b4>c6 incluye la 4,23; b5>c5 consiste en 4,24; b6>c4 metaboliza los 5,26; c4>d3 presentan gran 5; a4>b6 puede usar 26
+T Extracción|EH|De qué depende|Ejemplos
+r Alta|Mayor de 0,7|Flujo hepático|Propranolol, lidocaína|6,9,17
+r Baja|Menor de 0,3|Unión y enzimas|Teofilina, warfarina|10,18,21
+
+@biofarmacia-09|Proceso|Dónde o cómo|Condición|Resultado
+a1=Filtración glomerular; a2=Secreción tubular; a3=Reabsorción tubular; a4=Aclaramiento renal; a5=Función renal; a6=Excreción urinaria máxima
+b1=Fracción libre; b2=Túbulo proximal; b3=Contra gradiente; b4=Primer orden; b5=Aclaramiento de creatinina
+c1=Tamaño molecular; c2=Orina básica; c3=Orina ácida; c4=Cantidad en orina entre AUC; c5=Fármaco inalterado total
+d1=Extracción menor de 0,3; d2=Elimina barbitúricos; d3=Elimina metanfetamina; d4=Vuelve al plasma; d5=Ajuste de dosis
+a1>b1 afecta solo a la 6,16; a1>c1 está limitada por el 7; a1>b4 sigue un 10; a1>d1 por sí sola da una 11; a2>b2 predomina en el 8; a2>b3 actúa 8; a3>b4 pasiva sigue un 10; a3>d4 hace que el fármaco 9; a3>c2 de ácidos cae con 19; a3>c3 de bases cae con 20; c2>d2 en mayor grado 12; c3>d3 en mayor grado 13; a4>c4 se calcula como 2; a5>b5 se estima con el 14; b5>d5 guía el 14; a6>c5 equivale al 3
+T Curva urinaria|Qué se representa|Tiempo
+r Distributiva|Velocidad de excreción|Medio del intervalo|5,27
+r Acumulativa|Cantidad acumulada|Final del intervalo|28
+r ARE|Cantidad por excretar|Tiempo de recogida|29
+
+@biofarmacia-10|Vía|Mecanismo|Condición|Consecuencia
+a1=Excreción biliar; a2=Saliva; a3=Anticuerpos monoclonales; a4=Leche materna
+b1=Transporte activo; b2=Difusión pasiva; b3=Proteólisis en lisosomas; b4=Receptor FcRn
+c1=Alto peso molecular; c2=Glucurónidos polares; c3=Reabsorción intestinal; c4=Bases débiles; c5=Fármaco libre
+d1=Ciclo enterohepático; d2=Fármaco en heces; d3=Más fármaco que en plasma; d4=Semivida larga; d5=Vía saturable
+a1>b1 se realiza por 3; a1>c1 favorece moléculas de 4,8; a1>c2 elimina 2,9; a1>c3 puede ir seguida de 1; c3>d1 completa el 1; a1>d2 sin reabsorción deja 5; d1>d4 da una 13; a2>b2 suele recibir fármaco por 16; a2>b1 a veces recibe fármaco por 6; b1>d3 en saliva puede dar 6; b1>d5 es una 11; a3>b3 se eliminan por 7,20; a3>b4 son reciclados por el 21; b4>d4 explica una 21; a4>c4 concentra más las 18; b2>c5 solo mueve 16
+T Fármaco|Vía principal|Motivo
+r Molécula grande y polar|Bilis|Transportadores canaliculares|2,4,10
+r Anticuerpo monoclonal|Degradación proteolítica|No se filtra ni usa citocromo|7,19
+r Fármaco libre no ionizado|Saliva por difusión|Refleja la concentración libre|16,17
+
+@biofarmacia-11|Concepto|Relación|Regla|Resultado
+a1=Orden uno; a2=Orden cero; a3=Aclaramiento; a4=Volumen de distribución; a5=Bolo intravenoso
+b1=Constante de eliminación; b2=Semivida; b3=Velocidad de eliminación; b4=Término e^(−kt)
+c1=Fracción constante; c2=Cantidad constante; c3=Independiente de la dosis; c4=Fracción que queda; c5=Tres semividas; c6=Dos semividas
+d1=Queda 1/8; d2=Queda el 25 %; d3=13 mg/L a las 7 horas; d4=16 horas si t½ es de 8
+a1>c1 elimina una 20; a2>c2 elimina una 21; c2>d3 de 10 mg/h deja 9; a3>b1 determina la 5,18; a4>b1 determina la 5,18; a3>b3 relaciona concentración y 6,13; a1>b3 hace que dependa de C la 1; b1>b2 fija la 11; b2>c3 en orden uno es 3; a5>b4 decae según el 4,10; b4>c4 representa la 4; b2>c5 tras pasar 7; c5>d1 significan que 7; b2>c6 tras pasar 8; c6>d2 significan que 8,14; c6>d4 equivalen a 8; b1>c1 expresa una 2,20
+T Semividas|Queda|Eliminado
+r Una|50 %|-|14
+r Dos|25 %|-|8,14
+r Tres|12,5 %|87,5 %|7,14,16
+r Cuatro|6,25 %|-|14
+r Cinco|-|97 %|15
+
+@biofarmacia-12|Método|Parámetro|Qué significa|Detalle
+a1=Modelo bicompartimental; a2=Análisis no compartimental; a3=Michaelis-Menten; a4=Fármaco en disolución
+b1=Constante alfa; b2=Microconstante k10; b3=Microconstante k12; b4=Vss; b5=Varea; b6=MRT; b7=MAT; b8=Km
+c1=Disposición rápida; c2=Eliminación; c3=Paso al periférico; c4=Distribución total; c5=Elimina el 63,2 %
+d1=Mayor que Vss; d2=Exige linealidad; d3=Mitad de la Vmax; d4=Tiempo en lugar de absorción
+a1>b1 incluye la 1; a1>b2 incluye la 2,13; a1>b3 es el único que da la 6; b1>c1 rige la 1; b2>c2 representa la 2; b3>c3 representa el 13; a1>b4 permite calcular el 5; a1>b5 permite calcular el 3; b4>c4 es un volumen de 4; b5>c4 es un volumen de 4; b5>d1 es 3,17; a2>b6 utiliza el 19,20; a2>d2 como método 7,22; b6>c5 es el tiempo en que se 9; a4>b7 simplifica el 10; b7>d4 entonces iguala al 10,26; a3>b8 usa la 8; b8>d3 es la C que da la 8
+T Volumen|Fórmula o posición
+r Central (Vc)|Dosis/(A + B); el menor|15,17
+r Vss|Vc·(1 + k12/k21)|5,16
+r Varea|Mayor que Vss|3,17
+r Extrapolado|El mayor|17
+
+@biofarmacia-13|Situación|Proceso|Parámetro|Lectura
+a1=Flip-flop; a2=Liberación controlada; a3=Método de residuales; a4=Absorción de orden cero; a5=Menor aclaramiento; a6=Periodo de latencia
+b1=Absorción lenta; b2=Eliminación rápida; b3=Rectas extrapoladas; b4=Constantes ka y ke
+c1=Fase terminal; c2=Tmax; c3=AUC; c4=Punto de corte; c5=Mínima fluctuación
+d1=Semivida de absorción; d2=Aumenta; d3=No depende de la dosis; d4=Inicio de la absorción
+a1>b1 se debe a una 1; a1>b2 combina ka baja con 1; a2>a1 puede producir 1,18; b1>c1 marca la 2; c1>d1 refleja la 2,16; a3>b3 obtiene dos 19,20; a3>a1 sigue siendo válido en 4; b3>c4 tienen un 6; b4>c2 determinan el 7; c2>d3 en cambio 13; a5>c3 modifica el 9; c3>d2 en ese caso 9,24; a4>c5 consigue una 10; a6>c4 se lee en el 6,21; a6>d4 termina con el 5
+T Cambio|Cmax|Tmax|AUC
+r Baja solo ka|Menor|Mayor|Igual|22
+r Baja solo F|Menor|Igual|Menor|23
+r Baja el aclaramiento|-|-|Mayor|9,24
+
+@biofarmacia-14|Concepto|Componente|Medida|Interpretación
+a1=Biodisponibilidad; a2=Bioequivalencia; a3=Ensayo cruzado; a4=Dosis múltiples; a5=Alternativas farmacéuticas
+b1=Magnitud; b2=Velocidad; b3=Periodo de lavado; b4=Mismo principio activo; b5=Intervalo en equilibrio
+c1=AUC; c2=Cmax; c3=Tmax; c4=10 semividas; c5=Distinta dosis o forma
+d1=Exposición sistémica total; d2=mg·h/L; d3=Semivida sin cambios; d4=Estudio más largo; d5=Fracción absorbida
+a1>b1 tiene como componente la 1,12; a1>b2 tiene como componente la 13; b1>c1 se mide con el 2,12; b2>c2 se describe con la 13; b2>c3 se describe con el 13; a2>c1 compara el 9; a2>c2 compara la 9; a2>c3 compara el 9; c1>d1 mide la 3; c1>d2 se expresa en 3; b1>d3 si baja deja la 7; b1>d5 equivale a la 1,8; a3>b3 necesita un 11,26; b3>c4 dura unas 11; a4>b5 usan el AUC de un 4,18; a4>d4 obligan a un 5; a5>b4 comparten el 10,20; a5>c5 se diferencian por 10,20
+T Término|Principio activo|Dosis y forma
+r Equivalentes farmacéuticos|Mismo|Mismas|19
+r Alternativas farmacéuticas|Mismo|Distintas|10,20
+r Bioequivalentes|Mismo|Biodisponibilidad similar|9,21
+
+@biofarmacia-15|Factor|Parámetro|Efecto o cálculo|Ejemplo
+a1=Velocidad de perfusión; a2=Aclaramiento; a3=Volumen de distribución; a4=Semivida; a5=Concentración de la solución
+b1=Css; b2=Tiempo hasta el equilibrio; b3=Dosis de choque; b4=Caudal en mL/h
+c1=K0 entre aclaramiento; c2=Css por Vd; c3=K0 entre k; c4=90 % a 3,3 semividas
+d1=2,5 mg/L; d2=160 mg/L; d3=200 mg; d4=30 mL/h
+a1>b1 aumenta en proporción la 3; a2>b1 al bajar sube la 1,21; a4>b2 determina el 5; a3>b3 al doblarse dobla la 9; a3>b2 modifica el 22; a4>b1 al alargarse suele subir la 6; b1>c1 se calcula como 1; c1>d1 con 5 mg/h y 2 L/h da 2; b3>c2 se calcula como 8; b3>c3 se calcula como 7; c2>d3 con 10 mg/L y 20 L da 10; b2>c4 llega al 16; b1>d2 al cuadruplicar K0 llega a 4; a5>b4 permite hallar el 11; b4>d4 para 60 mg/h es de 11; b1>b3 deseada entra en la 8
+T Cambio|Css|Tiempo hasta el equilibrio
+r Doblar la velocidad|Se dobla|Igual|3,20
+r Bajar el aclaramiento|Sube|Se alarga|21
+r Cambiar solo el volumen|Igual|Cambia|22
+
+@biofarmacia-16|Dato del fármaco|Decisión|Cálculo o regla|Resultado
+a1=Aclaramiento; a2=Biodisponibilidad; a3=Semivida; a4=Margen terapéutico; a5=Volumen de distribución
+b1=Dosis de mantenimiento; b2=Intervalo; b3=Factor de acumulación; b4=Dosis de choque
+c1=Css media; c2=Mantenimiento por R; c3=Intervalo igual a t½; c4=Eliminado igual a dosis; c5=Semivida de 8 a 24 horas
+d1=120 mg cada 12 horas; d2=Doble del mantenimiento; d3=Una toma al día; d4=Estado de equilibrio
+a1>b1 es necesario para la 1; a2>b1 es necesaria para la 1; a3>b2 condiciona el 9; a4>b2 condiciona el 9; a3>b3 determina el 4; b2>b3 determina el 4; a5>b4 determina la 7; a1>c1 al subir reduce la 3; b1>c1 mantiene la 1,14; b1>d1 en un ejemplo es de 2; b4>c2 se calcula como 5,17; b3>b4 sirve para hallar la 5; c3>d2 da una carga que es el 6,16; c5>d3 permite 11,22; c4>d4 define el 13; b1>c4 repetida logra 13
+T Semivida|Pauta orientativa
+r Menos de 20 minutos|Perfusión continua|21
+r 20 minutos a 3 horas, muy seguro|Cada 3-6 semividas|12
+r 8 a 24 horas|Una vez al día|11,22
+r Más de 24 horas|Una vez al día o más espaciado|23
+
+@biofarmacia-17|Proceso|Causa|Efecto|Ejemplo o regla
+a1=Absorción; a2=Distribución; a3=Metabolismo; a4=Excreción renal; a5=Excreción biliar
+b1=Baja solubilidad; b2=Saturación tisular; b3=Saturación enzimática; b4=Saturación de la secreción; b5=Transporte activo; b6=Concentración menor que Km
+c1=Menos fracción disuelta; c2=Menor aclaramiento renal; c3=Orden cero; c4=Orden uno aparente; c5=Parámetros no constantes
+d1=Baja la biodisponibilidad; d2=Línea recta sin transformar; d3=Fenitoína; d4=La mayoría de los fármacos
+a1>b1 no es lineal con 7; b1>c1 al subir la dosis da 7; c1>d1 por eso 8; a2>b2 no es lineal por 6; b2>c5 da lugar a 1,6; a3>b3 no es lineal por 15; b3>c3 lleva al 11; b3>d3 es típica de la 21; c3>d2 se dibuja como una 3; a4>b4 no es lineal por 4,16; b4>c2 produce un 4; a5>b5 se satura por ser 5; b5>c5 saturado da 1,5; a3>b6 es lineal con 2,10; b6>c4 produce un 2,10; c4>d4 es la regla en 2
+T Qué se satura|Efecto
+r Secreción tubular|Baja el aclaramiento renal|4,20
+r Reabsorción tubular activa|Sube el aclaramiento renal|20
+r Primer paso o eliminación|El área crece de más|17
+r Disolución|El área crece de menos|7,18
+
+@biofarmacia-18|Tema|Fármaco o situación|Rasgo|Consecuencia
+a1=Monitorización; a2=Situación fisiológica; a3=Eliminación; a4=Unión a proteínas; a5=Absorción oral; a6=Interacciones
+b1=Obesidad; b2=Embarazo; b3=Digoxina; b4=Aminoglucósidos; b5=Ácido valproico; b6=Itraconazol; b7=Fluoxetina
+c1=Equilibrio de distribución; c2=Peso ideal; c3=Menos albúmina; c4=Filtración glomerular; c5=Distribución rápida; c6=Semivida prolongada; c7=Metabolismo hepático
+d1=Más fracción libre; d2=Mejora con comida; d3=Relación con el efecto; d4=Unión dependiente de C
+a1>c1 toma la muestra tras el 1; a1>d3 requiere una 2,13; a1>b3 es útil con la 14; a2>b1 incluye la 19; a2>b2 incluye el 20; b1>c2 con fármacos polares usa el 3; b2>c3 cursa con 4; c3>d1 produce 20; a3>b3 es sobre todo renal en la 6; b3>c4 se elimina por 6; b4>c5 tienen una 7; a4>b5 es saturable en el 8; b5>d4 muestra una 8; a5>b6 es limitada en el 9; b6>d2 oral 9; a3>b7 es muy lenta en la 10; b7>c6 destaca por su 10; a6>c7 importan sobre todo en el 5
+T Fármaco|Dato que cae
+r Digoxina|Filtración glomerular|6
+r Aminoglucósidos|No se metabolizan|7
+r Fluoxetina|Semivida prolongada|10
+r Itraconazol|Biodisponibilidad limitada|9
+r Rosiglitazona|Sin ajuste renal|11

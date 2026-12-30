@@ -1,0 +1,90 @@
+@farmacognosia-01|Punto de partida|Vía, método o parte|Producto o resultado|Reacción o detalle
+a1=Droga vegetal; a2=Heterósido; a3=Isopreno; a4=Ornitina; a5=Corteza de quina; a6=Ácido siquímico
+b1=Órganos subterráneos; b2=Soxhlet; b3=Genina; b4=Azúcar; b5=Mevalónico; b6=DOXP (GAP/piruvato)
+c1=Reposo vegetativo; c2=Maceración y percolación; c3=Terpenos; c4=Alcaloides tropánicos; c5=Fibras liberianas estriadas; c6=Cumarinas y lignanos; c7=Saponósidos
+d1=Invierno; d2=Vitali-Morin; d3=Liebermann; d4=Citosol; d5=Plastos
+a1>b1 puede venir de 7; b1>c1 se recogen en 7,13; c1>d1 coincide con 7; a1>b2 se extrae con 3; b2>c2 combina 3
+a2>b3 contiene 2; a2>b4 contiene 2; a3>b5 se forma por 1; a3>b6 se forma por 1; b5>c3 da origen a 1; b6>c3 da origen a 1
+b5>d4 transcurre en el 29; b6>d5 transcurre en los 29; a4>c4 da origen a 8; c4>d2 se detectan con 4
+c7>d3 se detectan con 5,25; b3>c7 es parte de los 2,10; a5>c5 se reconoce por sus 6; a6>c6 da origen a 27
+T Extracción|En qué consiste
+r Maceración|Contacto prolongado, sin calor|17
+r Infusión|Agua hirviendo y reposo|18
+r Decocción|La droga hierve con el agua|18
+r Percolación|El disolvente atraviesa la droga|19
+r Soxhlet|Extracción continua|3,20
+
+@farmacognosia-02|Grupo|Compuesto|Planta o estructura|Efecto o rasgo
+a1=Cardiotónicos; a2=Diterpenos; a3=Saponósidos; a4=Lactona sesquiterpénica; a5=Aceites esenciales
+b1=Cardenólidos; b2=Bufadienólidos; b3=Esteviósido; b4=Ginkgólidos; b5=Taxol; b6=Ginsenósidos; b7=Glicirricina; b8=Artemisinina; b9=Cinamaldehído
+c1=Lactona pentagonal; c2=Lactona hexagonal; c3=Stevia rebaudiana; c4=Ginkgo biloba; c5=Panax ginseng; c6=Regaliz; c7=Artemisia annua; c8=Canela
+d1=Edulcorante; d2=Antitumoral; d3=Mineralocorticoide; d4=Antimalárico
+a1>b1 incluyen 1; a1>b2 incluyen 2; b1>c1 tienen 1; b2>c2 tienen 2; a2>b3 incluyen 4; a2>b4 incluyen 8; a2>b5 incluyen 11
+b3>c3 está en 4; b3>d1 tiene efecto 4; b4>c4 están en 8; b5>d2 tiene efecto 11; a3>b6 incluyen 7; a3>b7 incluyen 10; b6>c5 están en 7
+b7>c6 está en el 10; b7>d3 tiene efecto 10; a4>b8 incluye 3; b8>c7 procede de 3; b8>d4 tiene efecto 3; a5>b9 pueden contener 19; b9>c8 es propio de la 6
+T Terpenos|Carbonos|Ejemplo
+r Diterpenos|C20|Taxol|14
+r Triterpenos|C30|Geninas de saponósidos|15
+r Tetraterpenos|C40|Capsantina|16
+r Cardenólidos|23|Digitalis|23
+r Bufadienólidos|24|Escila|24
+
+@farmacognosia-03|Grupo fenólico|Compuesto o droga|Origen o rasgo|Acción o uso
+a1=Naftodiantronas; a2=Estilbenos; a3=Lignanos; a4=Antraquinonas; a5=Flavonoides; a6=Cumarinas
+b1=Hipericina; b2=Resveratrol; b3=Podofilotoxina; b4=Cáscara sagrada; b5=Etopósido
+c1=Hipérico, partes aéreas; c2=Grupos fenólicos; c3=Rizoma de podofilo; c4=Emodina antrona; c5=Anillo piránico; c6=Vía del siquímico
+d1=Antirretroviral; d2=Antioxidante; d3=Condilomas acuminados; d4=Tubulina; d5=Efecto laxante; d6=Topoisomerasa II
+a1>b1 incluyen 26; b1>c1 procede de 1; b1>d1 se describe como 1; a2>b2 incluyen 3; b2>c2 contiene 2; c2>d2 dan efecto 2
+a3>b3 incluyen 12,31; b3>c3 procede del 8,30; b3>d3 trata los 9; b3>d4 inhibe la unión de 10; b3>b5 es origen del 33; b5>d6 actúa sobre la 33
+a4>b4 están en la 7,20; b4>c4 tiene heterósidos de 7; a4>d5 tienen 4; a5>c5 se clasifican por su 5; a6>c6 se originan por la 6
+T Droga|Parte utilizada|Dato clave
+r Hipérico|Sumidad florida|Induce la CYP3A4|25,27
+r Podofilo|Rizoma y raíz|Berberidaceae|30
+r Sauce|Corteza|Salicósido|13
+r Ciruelo africano|Corteza|Próstata|34
+r Centella asiática|Parte aérea|Asiaticósido|36
+
+@farmacognosia-04|Origen o grupo|Alcaloide|Planta|Acción o rasgo
+a1=Ornitina; a2=Tropánicos; a3=Tirosina y dopamina; a4=Bencilisoquinoleínas; a5=Piperidínicos; a6=Protoalcaloides; a7=Ftalidisoquinoleínas
+b1=Cocaína; b2=Hiosciamina; b3=Escopolamina; b4=Morfina; b5=Noscapina; b6=Lobelina; b7=Efedrina; b8=Galantamina
+c1=Erythroxylum coca; c2=Belladona; c3=Estramonio; c4=Papaver somniferum; c5=Lobelia inflata; c6=Amarilidáceas
+d1=Más activa que la atropina; d2=Antiespasmódica; d3=Nitrógeno fuera del ciclo; d4=Acetilcolinesterasa
+a1>a2 da origen a los 2,17; a2>b1 incluyen 1; a2>b2 incluyen 3,18; a2>b3 incluyen 2,18; b1>c1 procede de 1; b2>c2 está en la 3; b2>d1 es 4
+b3>c3 está en el 2; c2>d2 es 5; a3>a4 dan origen a las 8; a4>b4 son origen de la 9; b4>c4 procede de 9; a7>b5 incluyen 10,23; b5>c4 procede de 10
+a5>b6 incluyen 6,30; b6>c5 procede de 6,30; a6>b7 incluyen 14; b7>d3 tiene su 7; b8>c6 procede de las 11; b8>d4 inhibe la 11
+T Alcaloide|Grupo|Acción
+r Papaverina|Bencilisoquinoleína|Espasmolítica|23
+r Noscapina|Ftalidisoquinoleína|Antitusiva|23
+r Tubocurarina|-|Antagonista nicotínico|26
+r Emetina|Isoquinoleico|Emética y amebicida|27
+r Coniína|Piperidínico|Muy tóxica|31
+
+@farmacognosia-05|Origen|Unidad o grupo|Alcaloide|Acción o diana
+a1=Triptófano; a2=Catharanthus roseus; a3=Cornezuelo del centeno; a4=Haba de Calabar; a5=Rauvolfia
+b1=Catarantina; b2=Vindolina; b3=Ácido lisérgico; b4=2-aminopropanol; b5=Ergopeptinas; b6=Derivados del yohimbano; b7=Indolmonoterpénicos
+c1=Vinblastina y vincristina; c2=Ergometrina; c3=Ergotamina; c4=Fisostigmina; c5=Reserpina
+d1=Antitumoral; d2=Oxitócica; d3=Acetilcolinesterasa; d4=Antihipertensiva; d5=Tubulina; d6=Vasoconstrictora
+a1>b7 da origen a los 8; b7>c1 incluyen 1; a2>c1 contiene 2; b1>c1 forma parte de 3; b2>c1 forma parte de 3; c1>d1 tienen acción 1; c1>d5 se unen a la 13
+a3>b5 contiene 19; b5>c3 incluyen 19; c3>d6 es 20; b3>c2 forma parte de la 4,5; b4>c2 forma parte de la 5; c2>d2 es 18; a4>c4 contiene 23; c4>d3 inhibe la 6
+a5>c5 contiene 27; b6>c5 incluyen 7; c5>d4 es 7
+T Alcaloide|Procedencia|Rasgo que se pregunta
+r Vincristina|Hojas de la vinca|Neurotoxicidad|2,14
+r Vinblastina|Hojas de la vinca|Toxicidad medular|2,14
+r Ergometrina|Cornezuelo|Amida simple|4,18
+r Fisostigmina|Semillas|Inhibición reversible|6,23
+r Vincamina|Vinca minor|No es antimitótica|31
+
+@farmacognosia-06|Planta|Parte o familia|Principio activo|Efecto
+a1=Ajo; a2=Malvavisco; a3=Cúrcuma; a4=Alcachofa; a5=Valeriana; a6=Harpagofito; a7=Olivo; a8=Arándano negro
+b1=Bulbo; b2=Malváceas; b3=Rizoma; b4=Hoja de alcachofa; b5=Rizomas, raíces y estolones; b6=Hoja de olivo
+c1=Alicina; c2=Mucílagos; c3=Ácidos fenólicos; c4=Sesquiterpenos no volátiles; c5=Harpagósido; c6=Secoiridoides
+d1=Antiagregante; d2=Antiinflamatorio; d3=Sedante; d4=Hipotensor; d5=Beneficio en la retina
+a1>b1 se usa por su 1; b1>c1 da al machacarlo 13; b1>d1 tiene efecto 1; a2>b2 pertenece a las 2; a2>c2 contiene 26; a3>b3 se usa por su 3; b3>d2 tiene efecto 3
+a4>b4 se usa por su 5; b4>c3 contiene 4; a5>b5 se usa por sus 9; a5>c4 contiene 10; c4>d3 tienen efecto 10; a6>c5 contiene 30; a6>d2 tiene efecto 11
+a7>b6 se usa por su 12; b6>c6 contiene 12; c6>d4 tienen efecto 12; a8>d5 se asocia a 6
+T Planta|Principio activo|Dato clave
+r Hamamelis|Taninos|Astringente|8,28
+r Ortosifón|Diterpenos|Diurético|8,36
+r Manzanilla|Aceite esencial y flavonoides|Sin alcaloides|7
+r Valeriana|Ácido valerénico|Secado a menos de 40 ºC|9,18
+r Arándano negro|Antocianósidos|Protege los capilares|34

@@ -1,0 +1,1103 @@
+{
+ "asig": "farmacognosia",
+ "temas": [
+  {
+   "id": "farmacognosia-01",
+   "nombre": "Droga vegetal: recolección, extracción, identificación y biosíntesis",
+   "resumen": "Recoge las bases de la farmacognosia: qué es una droga y un heterósido, cómo se extraen y se reconocen los principios activos y de qué rutas proceden. El FIR repite la doble vía del isopreno y las reacciones de identificación.",
+   "hechos": [
+    {
+     "texto": "El isopreno y los terpenos de las plantas se sintetizan por dos vías: la del ácido mevalónico y la de la desoxixilulosa fosfato (DOXP), llamada también GAP/piruvato.",
+     "preguntas": [
+      "2011-126",
+      "2013-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un heterósido es un compuesto formado por una genina y un azúcar.",
+     "preguntas": [
+      "2019-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método Soxhlet es una extracción continua que combina maceración y percolación.",
+     "preguntas": [
+      "2024-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Vitali-Morin es específica de los ésteres del ácido trópico, como la hiosciamina, la atropina y la escopolamina.",
+     "preguntas": [
+      "2018-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Liebermann se emplea para caracterizar saponósidos.",
+     "preguntas": [
+      "2019-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El polvo de corteza de quina se reconoce por sus fibras liberianas (floemáticas) fuertemente estriadas.",
+     "preguntas": [
+      "2009-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los órganos subterráneos de las plantas medicinales se recolectan en invierno, durante el reposo vegetativo.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcaloides tropánicos derivan biogenéticamente de la ornitina, no del triptófano.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos básicos",
+     "puntos": [
+      "La planta medicinal es el vegetal entero; la droga es la parte que se usa, y el principio activo, la sustancia responsable del efecto.",
+      "La genina o aglicona es la parte no azucarada del heterósido y suele marcar el tipo de actividad.",
+      "El azúcar aumenta la solubilidad en agua e influye en la absorción.",
+      "Según el átomo de unión hay O-, C-, S- y N-heterósidos; los C-heterósidos resisten la hidrólisis ácida."
+     ]
+    },
+    {
+     "titulo": "Recolección y conservación",
+     "puntos": [
+      "Raíces y rizomas se recogen en reposo vegetativo, cuando acumulan reservas.",
+      "Las hojas suelen recogerse antes o al comienzo de la floración, y las flores, al abrirse.",
+      "La desecación detiene las enzimas que degradan los principios activos y evita el crecimiento de hongos.",
+      "Las drogas con aceite esencial se secan a temperatura baja para no perder los componentes volátiles."
+     ]
+    },
+    {
+     "titulo": "Métodos de extracción",
+     "puntos": [
+      "Maceración: droga y disolvente en contacto prolongado a temperatura ambiente.",
+      "Infusión: agua hirviendo sobre la droga, que se deja reposar; decocción: la droga hierve con el agua.",
+      "Percolación o lixiviación: el disolvente atraviesa la droga y se renueva.",
+      "Soxhlet: el disolvente se evapora, se condensa sobre la droga y vuelve al matraz por un sifón, así que se recicla.",
+      "Trampa FIR: el Soxhlet trabaja en caliente y no conviene para sustancias termolábiles."
+     ]
+    },
+    {
+     "titulo": "Reacciones de identificación",
+     "puntos": [
+      "Alcaloides en general: Mayer, Dragendorff y Bouchardat.",
+      "Antraquinonas: Bornträger, con color rojo en medio alcalino.",
+      "Cardenólidos: Kedde, por su lactona insaturada de cinco eslabones; los desoxiazúcares dan Keller-Kiliani.",
+      "Saponósidos: Liebermann, además del índice de espuma y del índice de hemólisis.",
+      "Flavonoides: Shinoda, con magnesio y ácido clorhídrico."
+     ]
+    },
+    {
+     "titulo": "Rutas biosintéticas",
+     "puntos": [
+      "El ácido siquímico da los aminoácidos aromáticos y, a partir de ellos, fenilpropanoides, cumarinas y lignanos; también el ácido gálico de los taninos hidrolizables.",
+      "La vía del acetato da ácidos grasos y policétidos, entre ellos muchas antraquinonas.",
+      "La vía del mevalonato transcurre sobre todo en el citosol; la de DOXP, en los plastos.",
+      "Las dos vías terminan en isopentenil difosfato y dimetilalil difosfato, unidades de cinco carbonos.",
+      "Trampa FIR: ni la vía del siquímico ni la de los ácidos grasos forman isopreno."
+     ]
+    },
+    {
+     "titulo": "Corteza de quina",
+     "puntos": [
+      "Procede de especies de Cinchona, de la familia Rubiaceae.",
+      "Contiene alcaloides quinolínicos derivados del triptófano: quinina, quinidina, cinconina y cinconidina.",
+      "Quinina y quinidina son estereoisómeros: la primera se usa como antimalárico y la segunda como antiarrítmico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA ha revisado su guía de buenas prácticas agrícolas y de recolección (GACP) para materias primas vegetales: incluye el cultivo en interior, con un anexo propio.",
+     "fuente": "EMA/HMPC 2025 · Guideline on Good Agricultural and Collection Practice, Revision 1",
+     "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-good-agricultural-collection-practice-gacp-starting-materials-herbal-origin-revision-1_en.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos vías forman el isopreno en plantas?",
+     "r": "La del mevalónico y la de DOXP (GAP/piruvato)."
+    },
+    {
+     "p": "¿Qué es un heterósido?",
+     "r": "Una genina unida a un azúcar."
+    },
+    {
+     "p": "¿Qué detecta la reacción de Vitali-Morin?",
+     "r": "Ésteres del ácido trópico."
+    },
+    {
+     "p": "¿Qué reacción caracteriza saponósidos?",
+     "r": "La de Liebermann."
+    },
+    {
+     "p": "¿En qué consiste el Soxhlet?",
+     "r": "En una extracción continua con maceración y percolación."
+    },
+    {
+     "p": "¿Qué se ve en el polvo de quina?",
+     "r": "Fibras liberianas muy estriadas."
+    },
+    {
+     "p": "¿Cuándo se recogen los órganos subterráneos?",
+     "r": "En invierno, en reposo vegetativo."
+    }
+   ]
+  },
+  {
+   "id": "farmacognosia-02",
+   "nombre": "Terpenos, saponósidos y heterósidos cardiotónicos",
+   "resumen": "Abarca los aceites esenciales, las lactonas sesquiterpénicas, los diterpenos, los saponósidos y los cardiotónicos. Lo más repetido es distinguir cardenólidos de bufadienólidos y la acción antimalárica de la artemisinina.",
+   "hechos": [
+    {
+     "texto": "Los cardiotónicos de tipo cardenólido son terpenos tetracíclicos con un anillo lactónico pentagonal insaturado.",
+     "preguntas": [
+      "2011-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cardiotónicos de tipo bufadienólido son terpenos tetracíclicos con un anillo lactónico hexagonal insaturado.",
+     "preguntas": [
+      "2009-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artemisinina, lactona sesquiterpénica de Artemisia annua, es un antimalárico selectivo.",
+     "preguntas": [
+      "2013-102",
+      "2015-106",
+      "2017-106",
+      "2022-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esteviósido es un diterpeno de las hojas de Stevia rebaudiana con efecto edulcorante.",
+     "preguntas": [
+      "2017-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aceites esenciales son sustancias volátiles que se obtienen por procesos físicos a partir de especies vegetales aromáticas.",
+     "preguntas": [
+      "2018-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinamaldehído es el aldehído característico de la canela.",
+     "preguntas": [
+      "2014-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los principios activos de Panax ginseng son saponósidos (ginsenósidos).",
+     "preguntas": [
+      "2018-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ginkgólidos son compuestos diterpénicos que participan en la actividad farmacológica de la hoja de Ginkgo biloba.",
+     "preguntas": [
+      "2018-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los principios activos de la raíz de eleuterococo (Eleutherococcus senticosus) se clasifican en la respuesta oficial como saponósidos triterpénicos pentacíclicos.",
+     "preguntas": [
+      "2022-107"
+     ],
+     "nota": "Discutible: los eleuterósidos son un grupo heterogéneo y los de referencia, B y E, son un fenilpropanoide y un lignano, no saponósidos."
+    },
+    {
+     "texto": "La glicirricina del regaliz (Glycyrrhiza glabra) es un saponósido triterpénico pentacíclico con acción mineralocorticoide; el liquiritósido es un flavonoide, no un saponósido.",
+     "preguntas": [
+      "2023-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El taxol es un diterpeno con acción antitumoral.",
+     "preguntas": [
+      "2022-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capsaicina no es un tetraterpeno ni un colorante: es la amida picante del pimiento. La camptotecina es un alcaloide quinolínico antitumoral.",
+     "preguntas": [
+      "2022-110"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de los terpenos",
+     "puntos": [
+      "Monoterpenos (C10) y sesquiterpenos (C15) forman gran parte de los aceites esenciales.",
+      "Diterpenos (C20): taxol, ginkgólidos, esteviósido.",
+      "Triterpenos (C30): geninas de muchos saponósidos; los esteroides derivan de ellos.",
+      "Tetraterpenos (C40): carotenoides, como la capsantina, que sí es el colorante del pimiento.",
+      "Trampa FIR: no confundir capsaicina, que pica, con capsantina, que colorea."
+     ]
+    },
+    {
+     "titulo": "Aceites esenciales",
+     "puntos": [
+      "Se obtienen por arrastre con vapor de agua o por expresión en frío, en el caso de los cítricos.",
+      "Contienen terpenos y también fenilpropanoides, como el cinamaldehído y el eugenol.",
+      "Son volátiles y lipófilos; los aceites fijos, en cambio, son triglicéridos.",
+      "Trampa FIR: lo que se extrae con disolventes orgánicos no es un aceite esencial, sino un concreto, un absoluto o una oleorresina."
+     ]
+    },
+    {
+     "titulo": "Heterósidos cardiotónicos",
+     "puntos": [
+      "La genina es un esteroide con un hidroxilo en C-3, donde se une el azúcar, otro en C-14 y la lactona en C-17.",
+      "Cardenólidos: lactona de 5 eslabones, 23 carbonos. Están en Digitalis, Strophanthus, Nerium y Convallaria.",
+      "Bufadienólidos: lactona de 6 eslabones, 24 carbonos. Están en la escila (Drimia maritima) y en el veneno de los sapos.",
+      "Inhiben la Na+/K+-ATPasa y aumentan la contractilidad del miocardio.",
+      "Trampa FIR: el azúcar se une en C-3, no en C-4, y la genina es tetracíclica, no pentacíclica."
+     ]
+    },
+    {
+     "titulo": "Saponósidos",
+     "puntos": [
+      "Forman espuma en agua y pueden hemolizar los eritrocitos.",
+      "Los esteroídicos tienen 27 carbonos en la genina, como los del rusco (Ruscus aculeatus).",
+      "Los triterpénicos tienen 30: los del ginseng son en su mayoría tetracíclicos de tipo dammarano y los del regaliz, pentacíclicos.",
+      "El castaño de Indias contiene aescina en la semilla, no en la corteza."
+     ]
+    },
+    {
+     "titulo": "Artemisinina y regaliz",
+     "puntos": [
+      "La actividad de la artemisinina depende de su puente endoperóxido, que se activa con el hierro del grupo hemo.",
+      "Sus derivados, como arteméter y artesunato, se usan combinados con otro antimalárico.",
+      "El ácido glicirretínico inhibe la 11-beta-hidroxiesteroide deshidrogenasa de tipo 2 y permite que el cortisol active el receptor mineralocorticoide.",
+      "El exceso de regaliz causa hipertensión, retención de sodio e hipopotasemia."
+     ]
+    },
+    {
+     "titulo": "Ginkgo",
+     "puntos": [
+      "La hoja contiene ginkgólidos (diterpenos), bilobálido (sesquiterpeno) y flavonoides.",
+      "Los ginkgólidos, sobre todo el B, antagonizan el factor activador de plaquetas (PAF).",
+      "Los extractos se purifican para reducir los ácidos ginkgólicos, que son alergénicos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS da por confirmada la resistencia parcial a la artemisinina en Eritrea, Ruanda, Uganda y Tanzania, y pide diversificar las combinaciones que se usan.",
+     "fuente": "OMS 2025 · World malaria report 2025",
+     "url": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2025",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué lactona llevan los cardenólidos?",
+     "r": "Una pentagonal insaturada."
+    },
+    {
+     "p": "¿Qué lactona llevan los bufadienólidos?",
+     "r": "Una hexagonal insaturada."
+    },
+    {
+     "p": "¿Qué tipo de compuesto es la artemisinina?",
+     "r": "Una lactona sesquiterpénica antimalárica."
+    },
+    {
+     "p": "¿Qué es el esteviósido?",
+     "r": "Un diterpeno edulcorante de Stevia rebaudiana."
+    },
+    {
+     "p": "¿Cuáles son los principios activos del ginseng?",
+     "r": "Saponósidos."
+    },
+    {
+     "p": "¿Qué son los ginkgólidos?",
+     "r": "Compuestos diterpénicos de la hoja de ginkgo."
+    },
+    {
+     "p": "¿Qué es el liquiritósido?",
+     "r": "Un flavonoide del regaliz."
+    }
+   ]
+  },
+  {
+   "id": "farmacognosia-03",
+   "nombre": "Compuestos fenólicos: estilbenos, flavonoides, lignanos y antraquinonas",
+   "resumen": "Reúne los principios activos con anillos fenólicos y sus plantas: hipérico, podofilo, cáscara sagrada, sauce y fuentes de resveratrol. Destacan la hipericina, repetida cuatro años, y la podofilotoxina.",
+   "hechos": [
+    {
+     "texto": "La hipericina se extrae de las partes aéreas de Hypericum perforatum y se le atribuye actividad antirretroviral.",
+     "preguntas": [
+      "2009-249",
+      "2010-118",
+      "2011-127",
+      "2015-105"
+     ],
+     "nota": "Es una actividad experimental, sin uso clínico. El hipérico se usa en depresión leve o moderada e induce la CYP3A4, por lo que está contraindicado con muchos antirretrovirales."
+    },
+    {
+     "texto": "El resveratrol es antioxidante gracias a sus grupos fenólicos.",
+     "preguntas": [
+      "2013-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El resveratrol es un estilbeno vegetal que se forma a partir de un ácido hidroxicinámico y acetato.",
+     "preguntas": [
+      "2016-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los derivados antraquinónicos son laxantes por irritación directa de la mucosa o por estimulación de los plexos nerviosos del intestino.",
+     "preguntas": [
+      "2017-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los flavonoides se clasifican según el grado de oxidación del anillo piránico.",
+     "preguntas": [
+      "2019-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cumarinas son derivados fenólicos que se originan por la vía del ácido siquímico.",
+     "preguntas": [
+      "2023-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza de cáscara sagrada (Rhamnus purshianus) contiene O-heterósidos y C-heterósidos con estructura de emodina antrona.",
+     "preguntas": [
+      "2023-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resina del rizoma de podofilo (Podophyllum peltatum) es la fuente de derivados semisintéticos antitumorales.",
+     "preguntas": [
+      "2011-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La podofilotoxina se utiliza en el tratamiento de los condilomas acuminados.",
+     "preguntas": [
+      "2022-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La podofilotoxina es antimitótica porque inhibe la polimerización de la tubulina.",
+     "preguntas": [
+      "2025-109"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ácidos fenólicos, cumarinas y lignanos",
+     "puntos": [
+      "Los ácidos cinámicos (C6-C3) derivan de la fenilalanina; su lactonización da las cumarinas, que son benzo-alfa-pironas.",
+      "Los lignanos resultan de la unión de dos unidades de fenilpropano; la podofilotoxina es uno de ellos.",
+      "El salicósido procede de la corteza del sauce (Salix), no de la hoja, y se transforma en ácido salicílico en el organismo.",
+      "Trampa FIR: el núcleo de benzo-alfa-pirona es de las cumarinas; los flavonoides derivan de la benzo-gamma-pirona."
+     ]
+    },
+    {
+     "titulo": "Flavonoides y estilbenos",
+     "puntos": [
+      "El esqueleto de los flavonoides es C6-C3-C6; el de los estilbenos, C6-C2-C6.",
+      "Los flavonoides se forman por la vía mixta: un cinamoil-CoA y tres unidades de malonil-CoA.",
+      "Flavonas, flavonoles, flavanonas, flavanoles y antocianos se distinguen por el anillo central.",
+      "Se les atribuye acción antioxidante y protectora de los capilares.",
+      "El resveratrol aparece en la piel de la uva y en especies de Polygonum."
+     ]
+    },
+    {
+     "titulo": "Antraquinonas laxantes",
+     "puntos": [
+      "Se encuentran en sen, cáscara sagrada, frángula, ruibarbo y acíbar del aloe.",
+      "Los heterósidos llegan intactos al colon, donde las bacterias liberan las antronas, que son las formas activas.",
+      "Aumentan la motilidad y reducen la absorción de agua y electrolitos; el efecto tarda entre 8 y 12 horas.",
+      "La corteza de cáscara sagrada se deja envejecer o se calienta para oxidar las antronas libres, que irritan demasiado.",
+      "Solo se usan durante periodos cortos; están contraindicadas en la obstrucción intestinal."
+     ]
+    },
+    {
+     "titulo": "Hipérico",
+     "puntos": [
+      "La droga es la sumidad florida; sus componentes principales son hipericina, hiperforina y flavonoides.",
+      "La hipericina es una naftodiantrona y puede causar fotosensibilidad.",
+      "La hiperforina inhibe la recaptación de monoaminas e induce la CYP3A4 y la glicoproteína P.",
+      "Interacciona con anticonceptivos orales, ciclosporina, anticoagulantes orales e inhibidores de la proteasa.",
+      "Trampa FIR: ni es hepatoprotector ni se obtiene de la raíz."
+     ]
+    },
+    {
+     "titulo": "Podofilo",
+     "puntos": [
+      "Es una planta de la familia Berberidaceae; se usan el rizoma y la raíz, de los que se obtiene la resina.",
+      "La podofilotoxina es un lignano, no un alcaloide.",
+      "Se aplica en la piel; es tóxica por vía general y está contraindicada en el embarazo.",
+      "Sus derivados etopósido y tenipósido actúan sobre la topoisomerasa II, no sobre la tubulina."
+     ]
+    },
+    {
+     "titulo": "Otras drogas que se citan como trampa",
+     "puntos": [
+      "El ciruelo africano (Pygeum africanum) se usa por su corteza, en extracto lipófilo, para la hiperplasia benigna de próstata.",
+      "El aceite de onagra (Oenothera biennis) es rico en ácidos grasos insaturados, como el linoleico y el gamma-linolénico.",
+      "De la centella asiática (Centella asiatica) se usa la parte aérea, que contiene asiaticósido."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Tribunal General de la UE anuló en noviembre de 2024 la prohibición de usar en alimentos preparados de hoja de aloe con derivados hidroxiantracénicos, incluida en el Reglamento (UE) 2021/468.",
+     "fuente": "AESAN 2024 · Asunto T-189/21",
+     "url": "https://www.aesan.gob.es/actualidad/actualidad-noticias/Lesgilacion_aloe_vera",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿De qué parte del hipérico sale la hipericina?",
+     "r": "De las partes aéreas."
+    },
+    {
+     "p": "¿Qué tipo de compuesto es el resveratrol?",
+     "r": "Un estilbeno."
+    },
+    {
+     "p": "¿Cómo actúan las antraquinonas laxantes?",
+     "r": "Irritan la mucosa o estimulan los plexos nerviosos del intestino."
+    },
+    {
+     "p": "¿Cómo se clasifican los flavonoides?",
+     "r": "Por el grado de oxidación del anillo piránico."
+    },
+    {
+     "p": "¿De qué vía derivan las cumarinas?",
+     "r": "De la del ácido siquímico."
+    },
+    {
+     "p": "¿Qué trata la podofilotoxina?",
+     "r": "Los condilomas acuminados."
+    },
+    {
+     "p": "¿Cuál es el mecanismo de la podofilotoxina?",
+     "r": "Inhibe la polimerización de la tubulina."
+    }
+   ]
+  },
+  {
+   "id": "farmacognosia-04",
+   "nombre": "Alcaloides tropánicos, isoquinoleínicos y otros no indólicos",
+   "resumen": "Clasifica los alcaloides por su núcleo y su aminoácido de origen: tropánicos de la ornitina, isoquinoleínicos de la tirosina, piperidínicos y feniletilamínicos. El FIR pregunta la planta, la parte utilizada y el grupo químico.",
+   "hechos": [
+    {
+     "texto": "La cocaína es un alcaloide tropánico de las hojas de Erythroxylum coca.",
+     "preguntas": [
+      "2010-119",
+      "2011-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Datura stramonium contiene alcaloides derivados de la ornitina, entre ellos la escopolamina.",
+     "preguntas": [
+      "2010-123",
+      "2020-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la belladona (Atropa belladonna) se recolectan hojas y raíces, que contienen hiosciamina y atropina.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiosciamina es más activa que la atropina, que es su racemato.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La belladona tiene propiedades antiespasmódicas y antiasmáticas.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcaloides de Lobelia inflata son piperidínicos.",
+     "preguntas": [
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La efedrina es un alcaloide que carece de nitrógeno heterocíclico, porque su nitrógeno está en la cadena lateral.",
+     "preguntas": [
+      "2024-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bencilisoquinoleínas simples derivan biosintéticamente de la tirosina y la dopamina.",
+     "preguntas": [
+      "2010-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La morfina procede del látex de Papaver somniferum y se clasifica entre los alcaloides de origen bencilisoquinoleínico.",
+     "preguntas": [
+      "2015-235"
+     ],
+     "nota": "Su esqueleto final es el de morfinano; se considera bencilisoquinoleínica por su biosíntesis, a partir de la reticulina."
+    },
+    {
+     "texto": "No todos los alcaloides de Papaver somniferum son bencilisoquinoleínicos: los hay de otros grupos, como los morfinanos y la noscapina, que es una ftalidisoquinoleína.",
+     "preguntas": [
+      "2026-106"
+     ],
+     "nota": "Criterio más estricto que el de 2015, cuando la morfina se dio por bencilisoquinoleínica."
+    },
+    {
+     "texto": "La galantamina es un alcaloide de las amarilidáceas (Amaryllidaceae) que inhibe la acetilcolinesterasa.",
+     "preguntas": [
+      "2013-104",
+      "2016-112"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué es un alcaloide",
+     "puntos": [
+      "Es un compuesto nitrogenado, casi siempre básico y de origen vegetal, con actividad farmacológica a dosis bajas.",
+      "Alcaloides verdaderos: derivan de un aminoácido y tienen el nitrógeno en un heterociclo.",
+      "Protoalcaloides: derivan de un aminoácido, pero su nitrógeno no está en un ciclo, como la efedrina.",
+      "Pseudoalcaloides: no derivan de aminoácidos, como la aconitina o la cafeína según muchos autores.",
+      "La base libre se disuelve en disolventes orgánicos; la sal, en agua."
+     ]
+    },
+    {
+     "titulo": "Tropánicos",
+     "puntos": [
+      "El núcleo de tropano procede de la ornitina.",
+      "Los de las solanáceas son ésteres del ácido trópico; la cocaína, de las eritroxiláceas, es un éster del ácido benzoico.",
+      "Plantas: belladona, estramonio, beleño (Hyoscyamus niger) y Duboisia.",
+      "Son antagonistas muscarínicos: midriasis, sequedad de boca, taquicardia y relajación del músculo liso.",
+      "Trampa FIR: la forma activa es la levógira; por eso la atropina, mezcla de las dos, tiene menos actividad que la hiosciamina."
+     ]
+    },
+    {
+     "titulo": "Alcaloides del opio",
+     "puntos": [
+      "El opio es el látex desecado que se obtiene de las cápsulas inmaduras.",
+      "Morfinanos: morfina, codeína y tebaína. Bencilisoquinoleína: papaverina, espasmolítica. Ftalidisoquinoleína: noscapina, antitusiva.",
+      "La morfina es analgésica por su acción sobre los receptores opioides.",
+      "La papaverina y la noscapina apenas tienen acción analgésica."
+     ]
+    },
+    {
+     "titulo": "Otros isoquinoleínicos",
+     "puntos": [
+      "La d-tubocurarina, del curare, es un antagonista nicotínico de la placa motora, no muscarínico.",
+      "La emetina de la ipecacuana es un alcaloide isoquinoleico emético y amebicida.",
+      "La galantamina se obtuvo de Galanthus y otras amarilidáceas, y se usa en la enfermedad de Alzheimer.",
+      "La colchicina, del cólquico, es una feniletilisoquinoleína por su origen y se emplea en la gota."
+     ]
+    },
+    {
+     "titulo": "Piperidínicos y feniletilamínicos",
+     "puntos": [
+      "La lobelina es el alcaloide principal de la lobelia y actúa sobre receptores nicotínicos.",
+      "La coniína de la cicuta (Conium maculatum) es piperidínica y muy tóxica.",
+      "La arecolina de la nuez de areca (Areca catechu) es un agonista colinérgico.",
+      "La efedrina procede de especies de Ephedra y es simpaticomimética."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué aminoácido derivan los alcaloides del estramonio?",
+     "r": "De la ornitina."
+    },
+    {
+     "p": "¿Qué es más activa, la atropina o la hiosciamina?",
+     "r": "La hiosciamina."
+    },
+    {
+     "p": "¿Qué tipo de alcaloides tiene Lobelia inflata?",
+     "r": "Piperidínicos."
+    },
+    {
+     "p": "¿Qué tiene de particular la efedrina?",
+     "r": "Su nitrógeno no está en un heterociclo."
+    },
+    {
+     "p": "¿De qué derivan las bencilisoquinoleínas simples?",
+     "r": "De la tirosina y la dopamina."
+    },
+    {
+     "p": "¿Qué enzima inhibe la galantamina?",
+     "r": "La acetilcolinesterasa."
+    },
+    {
+     "p": "¿A qué grupo pertenece la cocaína?",
+     "r": "Al de los alcaloides tropánicos."
+    }
+   ]
+  },
+  {
+   "id": "farmacognosia-05",
+   "nombre": "Alcaloides indólicos: vinca, cornezuelo, fisostigmina y reserpina",
+   "resumen": "Trata de los alcaloides que proceden del triptófano. Vinblastina y vincristina son lo más repetido, seguidas de la ergometrina del cornezuelo del centeno.",
+   "hechos": [
+    {
+     "texto": "La vinblastina y la vincristina son alcaloides indolmonoterpénicos diméricos con actividad antitumoral.",
+     "preguntas": [
+      "2009-250",
+      "2011-129",
+      "2014-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vinblastina y la vincristina se extraen de las hojas de Catharanthus roseus.",
+     "preguntas": [
+      "2017-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vinblastina y la vincristina se forman por la unión de catarantina y vindolina.",
+     "preguntas": [
+      "2010-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ergometrina es una amida simple del ácido lisérgico.",
+     "preguntas": [
+      "2018-114",
+      "2019-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ergometrina es la amida del ácido lisérgico con el 2-aminopropanol.",
+     "preguntas": [
+      "2022-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fisostigmina es un inhibidor reversible de la acetilcolinesterasa.",
+     "preguntas": [
+      "2016-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reserpina es un alcaloide indólico derivado del yohimbano, con propiedades antihipertensivas.",
+     "preguntas": [
+      "2025-111"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Origen biosintético",
+     "puntos": [
+      "El triptófano se descarboxila a triptamina, que se une al secologanósido, un monoterpeno, para dar los alcaloides indolmonoterpénicos.",
+      "En el cornezuelo, el triptófano se une a una unidad de isopreno para formar la ergolina.",
+      "La quinina parte del mismo precursor indólico, aunque su núcleo final es quinolínico.",
+      "Trampa FIR: ni la fenilalanina ni la tirosina son el origen de estos alcaloides."
+     ]
+    },
+    {
+     "titulo": "Alcaloides de la vinca de Madagascar",
+     "puntos": [
+      "Catharanthus roseus pertenece a la familia Apocynaceae; su contenido en alcaloides diméricos es muy bajo.",
+      "Se unen a la tubulina e impiden que se polimerice, con lo que detienen la mitosis en metafase.",
+      "La vincristina destaca por su neurotoxicidad; la vinblastina, por su toxicidad medular.",
+      "Vinorelbina, vindesina y vinflunina son derivados semisintéticos.",
+      "La administración intratecal de estos alcaloides es mortal: solo se dan por vía intravenosa."
+     ]
+    },
+    {
+     "titulo": "Cornezuelo del centeno",
+     "puntos": [
+      "Es el esclerocio de Claviceps purpurea, un hongo parásito del centeno.",
+      "Amidas simples: ergometrina, hidrosoluble y oxitócica, útil en la hemorragia posparto.",
+      "Amidas peptídicas o ergopeptinas: ergotamina y grupo de la ergotoxina (ergocristina, ergocornina y ergocriptina).",
+      "La ergotamina se ha usado en la crisis de migraña; es vasoconstrictora.",
+      "La intoxicación, llamada ergotismo, causa isquemia y gangrena de las extremidades o convulsiones.",
+      "Trampa FIR: la ergometrina no es una ergopeptina."
+     ]
+    },
+    {
+     "titulo": "Fisostigmina",
+     "puntos": [
+      "Procede de las semillas, no de las hojas, de Physostigma venenosum (haba de Calabar).",
+      "Es un carbamato con núcleo de pirroloindol, derivado del triptófano.",
+      "Carbamila la enzima, que se recupera despacio: por eso la inhibición es reversible.",
+      "Es una amina terciaria y atraviesa la barrera hematoencefálica, a diferencia de la neostigmina."
+     ]
+    },
+    {
+     "titulo": "Rauwolfia, yohimbina y otros",
+     "puntos": [
+      "La reserpina se obtiene de la raíz de especies de Rauvolfia.",
+      "Bloquea el transportador vesicular de monoaminas y vacía los depósitos de noradrenalina, dopamina y serotonina.",
+      "Puede causar sedación, depresión y parkinsonismo, y hoy apenas se usa.",
+      "La yohimbina es un antagonista alfa-2 adrenérgico.",
+      "La vincamina, de Vinca minor, es un alcaloide indólico con acción vasodilatadora cerebral, no un antimitótico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos unidades forman la vinblastina?",
+     "r": "Catarantina y vindolina."
+    },
+    {
+     "p": "¿De qué planta se extrae la vincristina?",
+     "r": "De Catharanthus roseus."
+    },
+    {
+     "p": "¿Qué actividad tienen vinblastina y vincristina?",
+     "r": "Antitumoral."
+    },
+    {
+     "p": "¿Qué es la ergometrina?",
+     "r": "Una amida simple del ácido lisérgico."
+    },
+    {
+     "p": "¿Con qué alcohol amínico se une el ácido lisérgico en la ergometrina?",
+     "r": "Con el 2-aminopropanol."
+    },
+    {
+     "p": "¿Cómo inhibe la fisostigmina la acetilcolinesterasa?",
+     "r": "De forma reversible."
+    },
+    {
+     "p": "¿Qué alcaloide del yohimbano es antihipertensivo?",
+     "r": "La reserpina."
+    }
+   ]
+  },
+  {
+   "id": "farmacognosia-06",
+   "nombre": "Plantas medicinales en fitoterapia: ajo, valeriana, alcachofa y otras",
+   "resumen": "Repasa drogas vegetales de uso común: parte utilizada, principios activos y efecto. El ajo como antiagregante es la pregunta más repetida, y suelen caer asociaciones entre planta y principio activo.",
+   "hechos": [
+    {
+     "texto": "El bulbo de ajo (Allium sativum) tiene actividad antiagregante plaquetaria.",
+     "preguntas": [
+      "2009-246",
+      "2017-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El malvavisco (Althaea officinalis) pertenece a la familia Malvaceae.",
+     "preguntas": [
+      "2019-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la cúrcuma (Curcuma longa, Zingiberaceae) se utiliza el rizoma, con actividad antiinflamatoria.",
+     "preguntas": [
+      "2020-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hoja de alcachofa (Cynara scolymus) contiene ácidos fenólicos y ácidos orgánicos, y lactonas sesquiterpénicas que le dan sabor amargo.",
+     "preguntas": [
+      "2024-111",
+      "2020-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alcachofa se usa en extracto acuoso de la hoja; el efecto antiemético no figura entre sus propiedades.",
+     "preguntas": [
+      "2024-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El arándano negro (Vaccinium myrtillus) es la planta que se asocia a beneficios en afecciones de la retina.",
+     "preguntas": [
+      "2026-105"
+     ],
+     "nota": "La monografía de la EMA para el fruto fresco solo reconoce un uso tradicional, como las molestias por trastornos venosos leves, y los estudios recientes no apoyan la mejora de la visión nocturna."
+    },
+    {
+     "texto": "La manzanilla (Matricaria recutita) no debe su actividad a alcaloides, sino a su aceite esencial y sus flavonoides.",
+     "preguntas": [
+      "2020-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hamamelis contiene taninos y el ortosifón (Orthosiphon aristatus), diterpenos.",
+     "preguntas": [
+      "2020-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la Farmacopea Europea, la droga de valeriana son los rizomas, las raíces y los estolones desecados a menos de 40 ºC.",
+     "preguntas": [
+      "2021-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acción sedante de la valeriana se atribuye a sus sesquiterpenos no volátiles, que aumentan la transmisión gabaérgica.",
+     "preguntas": [
+      "2025-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El harpagofito (Harpagophytum procumbens) destaca por sus propiedades antiinflamatorias.",
+     "preguntas": [
+      "2022-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acción hipotensora de la hoja de olivo se debe a compuestos derivados de secoiridoides.",
+     "preguntas": [
+      "2010-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ajo",
+     "puntos": [
+      "Al machacar el bulbo, la enzima aliinasa transforma la aliína en alicina.",
+      "De la alicina se forman ajoenos y otros compuestos azufrados, que inhiben la agregación plaquetaria.",
+      "También se le atribuyen efectos hipolipemiante e hipotensor suaves.",
+      "Puede aumentar el riesgo de sangrado con anticoagulantes y conviene suspenderlo antes de una intervención quirúrgica.",
+      "Trampa FIR: es hipotensor, no hipertensivo."
+     ]
+    },
+    {
+     "titulo": "Valeriana",
+     "puntos": [
+      "Contiene ácido valerénico, un sesquiterpeno no volátil, además de aceite esencial y valepotriatos.",
+      "Los valepotriatos son iridoides inestables que se degradan con facilidad.",
+      "El ácido valerénico modula el receptor GABA-A.",
+      "Se usa en la tensión nerviosa leve y en los trastornos del sueño; el efecto tarda días o semanas en establecerse."
+     ]
+    },
+    {
+     "titulo": "Drogas digestivas",
+     "puntos": [
+      "Alcachofa: la cinarina y los ácidos cafeilquínicos son coleréticos y favorecen la digestión; se evita en la obstrucción biliar.",
+      "Cúrcuma: los curcuminoides colorean el rizoma de amarillo; se usa en la digestión lenta y la flatulencia.",
+      "Manzanilla: alfa-bisabolol, camazuleno y apigenina explican su acción antiinflamatoria y espasmolítica.",
+      "Trampa FIR: la parte usada de la alcachofa es la hoja, no el capítulo que se come."
+     ]
+    },
+    {
+     "titulo": "Mucílagos y taninos",
+     "puntos": [
+      "La raíz de malvavisco es rica en mucílagos, que calman la irritación de la mucosa bucal y faríngea, y la tos seca.",
+      "Los mucílagos son polisacáridos que forman geles con el agua y pueden retrasar la absorción de otros medicamentos.",
+      "Los taninos precipitan proteínas: de ahí su acción astringente.",
+      "El hamamelis se usa en hemorroides, varices e irritaciones leves de la piel."
+     ]
+    },
+    {
+     "titulo": "Iridoides y secoiridoides",
+     "puntos": [
+      "El harpagofito debe su acción al harpagósido, un iridoide, no un secoiridoide.",
+      "Se usa la raíz secundaria tuberosa, no la corteza, en dolores articulares leves.",
+      "El extracto completo suele ser más activo que el harpagósido aislado.",
+      "El oleuropeósido de la hoja de olivo es un secoiridoide amargo, no un ácido graso."
+     ]
+    },
+    {
+     "titulo": "Drogas con efecto vascular o renal",
+     "puntos": [
+      "El arándano contiene antocianósidos, que protegen los capilares.",
+      "El castaño de Indias y el rusco se usan en la insuficiencia venosa.",
+      "El ortosifón se emplea para aumentar la diuresis en molestias urinarias leves."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA mantiene sin cambios la monografía de la cúrcuma tras revisar los datos nuevos: uso tradicional para molestias digestivas leves, como plenitud, digestión lenta y flatulencia.",
+     "fuente": "EMA/HMPC 2026 · Curcumae longae rhizoma, adenda al informe de evaluación",
+     "url": "https://www.ema.europa.eu/en/medicines/herbal/curcumae-longae-rhizoma",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué efecto del ajo pregunta más el FIR?",
+     "r": "El antiagregante plaquetario."
+    },
+    {
+     "p": "¿Qué parte de la cúrcuma se usa?",
+     "r": "El rizoma."
+    },
+    {
+     "p": "¿A qué se atribuye la acción de la valeriana?",
+     "r": "A sesquiterpenos no volátiles."
+    },
+    {
+     "p": "¿A qué temperatura se seca la valeriana?",
+     "r": "A menos de 40 ºC."
+    },
+    {
+     "p": "¿Qué compuestos hacen hipotensora la hoja de olivo?",
+     "r": "Los derivados de secoiridoides."
+    },
+    {
+     "p": "¿A qué familia pertenece el malvavisco?",
+     "r": "A las malváceas (Malvaceae)."
+    },
+    {
+     "p": "¿Qué efecto principal tiene el harpagofito?",
+     "r": "Antiinflamatorio."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-245": "farmacognosia-01",
+  "2009-246": "farmacognosia-06",
+  "2009-247": "farmacognosia-02",
+  "2009-249": "farmacognosia-03",
+  "2009-250": "farmacognosia-05",
+  "2010-118": "farmacognosia-03",
+  "2010-119": "farmacognosia-04",
+  "2010-120": "farmacognosia-04",
+  "2010-121": "farmacognosia-05",
+  "2010-122": "farmacognosia-06",
+  "2010-123": "farmacognosia-04",
+  "2011-126": "farmacognosia-01",
+  "2011-127": "farmacognosia-03",
+  "2011-128": "farmacognosia-02",
+  "2011-129": "farmacognosia-05",
+  "2011-130": "farmacognosia-03",
+  "2011-131": "farmacognosia-04",
+  "2013-102": "farmacognosia-02",
+  "2013-103": "farmacognosia-01",
+  "2013-104": "farmacognosia-04",
+  "2013-189": "farmacognosia-03",
+  "2014-104": "farmacognosia-05",
+  "2014-105": "farmacognosia-05",
+  "2014-106": "farmacognosia-06",
+  "2014-188": "farmacognosia-02",
+  "2015-104": "farmacognosia-01",
+  "2015-105": "farmacognosia-03",
+  "2015-106": "farmacognosia-02",
+  "2015-235": "farmacognosia-04",
+  "2016-111": "farmacognosia-05",
+  "2016-112": "farmacognosia-04",
+  "2016-113": "farmacognosia-03",
+  "2017-077": "farmacognosia-03",
+  "2017-105": "farmacognosia-06",
+  "2017-106": "farmacognosia-02",
+  "2017-107": "farmacognosia-02",
+  "2017-108": "farmacognosia-05",
+  "2018-111": "farmacognosia-02",
+  "2018-112": "farmacognosia-01",
+  "2018-113": "farmacognosia-02",
+  "2018-114": "farmacognosia-05",
+  "2018-231": "farmacognosia-02",
+  "2019-112": "farmacognosia-01",
+  "2019-113": "farmacognosia-06",
+  "2019-114": "farmacognosia-05",
+  "2019-115": "farmacognosia-01",
+  "2019-233": "farmacognosia-03",
+  "2020-090": "farmacognosia-06",
+  "2020-091": "farmacognosia-04",
+  "2020-092": "farmacognosia-06",
+  "2021-090": "farmacognosia-06",
+  "2021-091": "farmacognosia-04",
+  "2021-092": "farmacognosia-01",
+  "2022-106": "farmacognosia-03",
+  "2022-107": "farmacognosia-02",
+  "2022-108": "farmacognosia-06",
+  "2022-109": "farmacognosia-05",
+  "2022-110": "farmacognosia-02",
+  "2023-109": "farmacognosia-02",
+  "2023-110": "farmacognosia-03",
+  "2023-111": "farmacognosia-03",
+  "2024-109": "farmacognosia-01",
+  "2024-110": "farmacognosia-04",
+  "2024-111": "farmacognosia-06",
+  "2025-109": "farmacognosia-03",
+  "2025-110": "farmacognosia-06",
+  "2025-111": "farmacognosia-05",
+  "2026-105": "farmacognosia-06",
+  "2026-106": "farmacognosia-04",
+  "2026-107": "farmacognosia-04"
+ }
+}

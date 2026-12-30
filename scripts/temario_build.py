@@ -15,7 +15,7 @@ import json, pathlib, subprocess
 R = pathlib.Path(__file__).resolve().parent.parent
 T = R / 'temario'
 ANIOS = list(range(2009, 2027))
-FIRMA = 'Elaborado por Claude Opus 5.5 medio'
+FIRMA = 'Elaborado por Claude Opus 5.6'
 H = 4  # semivida en años, igual que la predicción de la app
 
 
@@ -119,6 +119,7 @@ def main():
             indice.append(f'- [{t["nombre"]}]({a}/{t["id"]}.md) · {len(qs)} preguntas · {prev:.1f} previstas')
         indice.append('')
         mapa['asignaturas'].append(fila)
+    mapa['sin_temario'] = [nombres.get(k, k) for k in pred if k not in {x['id'] for x in mapa['asignaturas']}]
     mapa['total_temas'] = sum(len(x['temas']) for x in mapa['asignaturas'])
     (T / 'temas.json').write_text(json.dumps(mapa, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # versión ligera para la app: tema y hecho de cada pregunta, y tarjetas de repaso

@@ -1,0 +1,101 @@
+@estadistica-01|Grupo de medidas|Medida|Definición|Comportamiento
+a1=Tendencia central; a2=Dispersión; a3=Posición; a4=Forma
+b1=Media; b2=Mediana; b3=Moda; b4=Varianza; b5=Rango intercuartílico; b6=Cuartiles; b7=Curtosis
+c1=Valor central ordenado; c2=Valor más frecuente; c3=Media de cuadrados de diferencias; c4=Q3 menos Q1; c5=Tres valores; c6=Comparación con la normal
+d1=Sensible a los extremos; d2=Resistente a atípicos; d3=Cuatro grupos iguales; d4=Raíz: desviación estándar
+a1>b1 incluye la 1; b1>d1 es 9,13; a1>b2 incluye la 5; b2>c1 es el 5; a1>b3 incluye la 15; b3>c2 es el 15; a2>b4 incluye la 8; b4>c3 es la 8; b4>d4 tiene como 22; a2>b5 incluye el 7; b5>c4 se calcula como 10; b5>d2 es 9; a3>b6 incluye los 2,17; b6>c5 son 3; c5>d3 forman 3; a4>b7 incluye la 11; b7>c6 se basa en la 29
+T Serie|Resultado
+r 90, 104, 165, 180, 203|Mediana 165|5
+r 0, 1, 3, 4, 4, 5, 8, 9|Mediana y moda 4|6
+r 0, 0, 0, 2, 3, 4, 5, 5, 5, 16|Rango intercuartílico 5|10
+r 1, 2, 2, 2, 3, 4, 9, 9, 9, 16|Rango intercuartílico 7|10
+
+@estadistica-02|Tipo de dato|Ejemplo o gráfico|Qué muestra|Detalle
+a1=Variable cualitativa; a2=Variable cuantitativa; a3=Población; a4=Muestra
+b1=Grupo sanguíneo; b2=Nacionalidad; b3=Edad; b4=Sectores; b5=Diagrama de caja; b6=Tallo y hojas; b7=Violín; b8=Q-Q plot; b9=Parámetro; b10=Estadístico
+c1=Categorías sin orden; c2=Rango intercuartílico; c3=Distribución de frecuencias; c4=Densidad de probabilidad; c5=Ajuste a la normal
+d1=Borde superior: Q3; d2=Línea interior: mediana
+a1>b1 tiene como ejemplo 1; b1>c1 se reparte en 1,12; a1>b2 tiene como ejemplo 2; a1>b4 se representa con 5; a2>b3 tiene como ejemplo 3; a2>b5 se representa con 6; b5>c2 encierra en la caja el 7; c2>d1 termina en el 8,27; b5>d2 marca en la 6,27; a2>b6 se representa con 9; b6>c3 muestra la 9; a2>b7 se representa con 10; b7>c4 añade la 10; a2>b8 se examina con el 11; b8>c5 comprueba el 11; a3>b9 se describe con un 4; a4>b10 se describe con un 18
+T Tipo|Ejemplo
+r Nominal|Sexo, grupo sanguíneo|1
+r Ordinal|Dolor leve, moderado, intenso|13
+r Discreta|Número de hijos|14
+r Continua|Edad|3
+
+@estadistica-03|Situación|Distribución o intervalo|Parámetro|Resultado
+a1=Ensayos independientes; a2=Sucesos raros; a3=Proporción muestral; a4=Media muestral; a5=Parámetro conocido
+b1=Binomial; b2=Poisson; b3=Normal aproximada; b4=Error estándar; b5=Intervalo de confianza; b6=Intervalo de predicción
+c1=Probabilidad constante; c2=Parámetro λ; c3=Varianza p(1 − p)/n; c4=Desviación entre raíz de n; c5=Media de la población; c6=Proporciones muestrales
+d1=Media n·p; d2=Media y varianza iguales; d3=Mayor precisión con más n
+a1>b1 siguen una 1,2; b1>c1 exige 1,8; b1>d1 tiene 9; a2>b2 siguen una 3; b2>c2 depende del 13; c2>d2 implica 13; a3>b3 sigue una 4; b3>c3 tiene 4; a4>b4 varía según su 5,20; b4>c4 se calcula como 5; b4>d3 indica 20; a4>b5 permite construir un 6,23; b5>c5 estima la 6; a5>b6 permite construir un 27; b6>c6 busca contener las 7,27
+T Problema|Cálculo|Resultado
+r Varianza 25, n = 100|5/10|0,50|5
+r Binomial n = 10, p = 0,8|10 × 0,8|Media 8|11
+r Error a la mitad|n × 4|Cuádruple muestra|21
+
+@estadistica-04|Situación|Condición|Prueba o concepto|Interpretación
+a1=Hipótesis nula cierta; a2=Alternativa cierta; a3=Dos medias independientes; a4=Dos variables cualitativas; a5=Datos sin normalidad; a6=Intervalo de la diferencia
+b1=Rechazar la nula; b2=No rechazar la nula; b3=Varianzas desiguales; b4=Dos grupos independientes; b5=Dos grupos apareados; b6=Tres o más grupos; b7=Valor 0 incluido
+c1=Error de tipo I; c2=Error de tipo II; c3=t de Welch; c4=U de Mann-Whitney; c5=Wilcoxon; c6=Kruskal-Wallis; c7=Tabla de contingencia
+d1=Probabilidad α; d2=Probabilidad β; d3=Diferencia no significativa; d4=Prueba de independencia; d5=Mediana
+a1>b1 lleva a error al 1; b1>c1 si es cierta es un 1; c1>d1 tiene 1,15; a2>b2 lleva a error al 2; b2>c2 si es falsa es un 2; c2>d2 tiene 16; a3>b3 pueden tener 6; b3>c3 piden la 6; a5>b4 pueden venir de 8; b4>c4 se comparan con la 8,23; a5>b5 pueden venir de 24; b5>c5 se comparan con 24; c5>d5 contrasta la 9; a5>b6 pueden venir de 25; b6>c6 se comparan con 10,25; a4>c7 se cruzan en una 7; c7>d4 se analiza con una 7; a6>b7 puede tener el 4; b7>d3 indica una 4
+T Prueba previa|p menor de 0,05 indica
+r Kolmogorov-Smirnov|No normalidad|31,33
+r Levene|Varianzas distintas|32
+
+@estadistica-05|Objetivo|Método|Característica|Resultado
+a1=Relación entre variables; a2=Concordancia; a3=Predicción; a4=Supervivencia
+b1=Pearson; b2=Spearman; b3=Bland-Altman; b4=Kappa; b5=Regresión logística; b6=Regresión de Cox; b7=Función de riesgo
+c1=Asociación lineal; c2=Ordenaciones de valores; c3=Métodos cuantitativos; c4=Variables categóricas; c5=Dependiente binaria; c6=Modelo semiparamétrico
+d1=Coeficiente de determinación; d2=Poco sensible a extremos; d3=Odds ratio; d4=Razón de riesgos; d5=Tasa de incidencia
+a1>b1 se mide con 1; b1>c1 resume la 1; b1>d1 al cuadrado es el 4; a1>b2 se mide con 5; b2>c2 usa las 5; b2>d2 es 5; a2>b3 se valora con 6; b3>c3 compara 6,23; a2>b4 se valora con 7; b4>c4 se aplica a 7; a3>b5 puede hacerse con 8; b5>c5 tiene 8; b5>d3 estima la 19; a4>b6 se modela con 10; b6>c6 es un 10; b6>d4 estima la 10,20; a4>b7 se describe con la 9; b7>d5 es una 9
+T Valor de r|Significado
+r −1|Recta decreciente perfecta|3
+r 0|Sin relación lineal|12
+r 0,95|Fuerte asociación creciente|2
+r 1|Recta creciente perfecta|13
+
+@estadistica-06|Punto de partida|Índice|Definición o causa|Consecuencia
+a1=Sujetos enfermos; a2=Sujetos sanos; a3=Prevalencia en aumento; a4=Curva ROC
+b1=Sensibilidad; b2=Especificidad; b3=Valor predictivo positivo; b4=Valor predictivo negativo; b5=Área de 0,50
+c1=Probabilidad de positivo; c2=Probabilidad de negativo; c3=Sin falsos negativos; c4=Sin falsos positivos; c5=Enfermos entre los positivos
+d1=Descartar si es negativa; d2=Afirmar si es positiva; d3=Prueba que no discrimina
+a1>b1 sirven para calcular la 1; b1>c1 es en ellos la 1; b1>c3 del 100 % significa 4; c3>d1 permite 4,19; a2>b2 sirven para calcular la 2; b2>c2 es en ellos la 2; b2>c4 del 100 % significa 3; c4>d2 permite 20; a3>b3 eleva el 7; b3>c5 es la proporción de 13; b1>b3 influye en el 6; b2>b3 influye en el 6; a3>b4 reduce el 8; a4>b5 puede tener un 9,23; b5>d3 indica una 9
+T Índice|Fórmula|Prevalencia
+r Sensibilidad|VP/(VP + FN)|No depende|12,18
+r Especificidad|VN/(VN + FP)|No depende|12,18
+r VPP|VP/(VP + FP)|Depende|6,13
+r VPN|VN/(VN + FN)|Depende|8,13
+
+@estadistica-07|Diseño o concepto|Tipo|Característica|Uso o medida
+a1=Casos y controles; a2=Cohortes; a3=Ensayo cruzado; a4=Simple ciego; a5=Fase II; a6=Factor de confusión; a7=Sesgo de inclusión
+b1=Estudio observacional; b2=Estudio experimental; b3=Pacientes en número moderado; b4=Controles mal elegidos; b5=Variable respuesta
+c1=Parte de la enfermedad; c2=Parte de la exposición; c3=Orden de tratamientos al azar; c4=Paciente sin conocer su grupo; c5=Eficacia y dosis
+d1=Enfermedades poco frecuentes; d2=Relación causal; d3=Odds ratio; d4=Riesgo relativo; d5=Patología ligada a la exposición
+a1>b1 es un 1; a2>b1 es un 4; a1>c1 es un diseño que 14; a1>d1 se usa en 3; a1>d3 estima la 14; a2>c2 es un diseño que 15; a2>d2 ayuda a investigar una 4; a2>d4 estima el 15; a3>b2 es un 7; a3>c3 asigna el 7; a4>c4 deja al 8; a5>b3 incluye 9; b3>c5 sirven para estudiar 9; a6>b5 se relaciona con la 6; a7>b4 se debe a 5; b4>d5 presentan una 5
+T Medida|Qué es
+r Odds|Ocurrir entre no ocurrir|10
+r Tasa|Cambio por unidad de otra magnitud|11
+r Razón|Índice de masa corporal|12
+r Proporción|Numerador incluido en denominador|33
+
+@estadistica-08|Concepto|Tipo|Medida|Aplicación
+a1=Evaluación económica; a2=Costes; a3=Dosis diaria definida; a4=Perspectiva
+b1=Coste-utilidad; b2=Coste-efectividad; b3=Coste-beneficio; b4=Minimización de costes; b5=Costes indirectos; b6=Dosis de mantenimiento; b7=Sociedad
+c1=AVAC; c2=Mismas unidades de efecto; c3=Unidades monetarias; c4=Efectos equivalentes; c5=Pérdida de productividad; c6=Peso o cantidad de sustancia
+d1=Eficiencia; d2=Tolerancia muy distinta; d3=Indicación principal; d4=Visión más completa
+a1>d1 busca la 2; a1>b1 puede ser de 7,16; b1>c1 mide el efecto en 8; b1>d2 conviene si hay 6; a1>b2 puede ser de 9; b2>c2 exige 9; a1>b3 puede ser de 17; b3>c3 lo expresa todo en 17; a1>b4 puede ser de 14; b4>c4 requiere 14; a2>b5 incluyen los 4; b5>c5 se deben a la 4; a3>b6 es la media de la 12; b6>d3 se toma de la 12; a3>c6 se expresa en 13; a4>b7 más amplia es la de la 5; b7>d4 aporta la 5
+T Coste esperado|Probabilidad|Coste
+r Responden|40 %|2.000 euros|11
+r No responden|60 %|5.000 euros|11
+r Total ponderado|-|3.800 euros|11
+
+@estadistica-09|Problema|Factor o sistema|Característica|Acción o criterio
+a1=Vacunación; a2=Ictus; a3=Agua de consumo; a4=Carbunco; a5=Vigilancia epidemiológica; a6=Maltrato infantil urgente; a7=Determinantes de la salud
+b1=Cobertura crítica; b2=Hipertensión arterial; b3=Clostridium perfringens; b4=Profesión del paciente; b5=Sistema EDO; b6=Red centinela; b7=Comportamientos de grupo
+c1=Transmisión menor de 1; c2=Esporas resistentes al cloro; c3=Ganaderos y veterinarios; c4=Declaración obligatoria; c5=Médicos voluntarios
+d1=0 UFC en 100 mL; d2=Detección precoz; d3=Comunicación telefónica inmediata
+a1>b1 debe alcanzar la 1; b1>c1 logra una 1; a2>b2 tiene como principal riesgo la 2; a3>b3 se controla buscando 3; b3>c2 forma 17; b3>d1 debe estar en 3; a4>b4 se sospecha según la 4; b4>c3 orienta en 4,21; a5>b5 incluye el 6; b5>c4 se basa en la 7,14; b5>d2 busca la 6; a5>b6 puede apoyarse en una 15; b6>c5 está formada por 15; a6>d3 requiere 8; a7>b7 se relacionan con 5
+T Determinante|¿Modificable?
+r Edad y herencia|No|25
+r Hábitos y entorno|Sí|25

@@ -12,6 +12,7 @@ T = [
  ('hero.lede', cfg['i18n']['en']['lede'], cfg['i18n']['pt']['lede']),
  ('s.empezar', 'See the forecast', 'Ver a previsão'), ('s.ejemplo', "Today's challenge", 'Desafio de hoje'),
  ('s.mapa', 'Syllabus map', 'Mapa do temário'),
+ ('s.infografias', 'Topic infographics (Spanish)', 'Infografias por tema (em espanhol)'), ('s.infografiasPdf', 'Infographics PDF (Spanish)', 'Infografias em PDF (em espanhol)'),
  ('s.flyer', 'OráculoFIR on one page', 'OráculoFIR numa página'),
  ('Practicando el tema «{0}»: {1} preguntas oficiales.', 'Practising the topic «{0}»: {1} official questions.', 'A praticar o tema «{0}»: {1} perguntas oficiais.'),
  ('s.idea', 'Based on OráculoMIR and OráculoEIR, adapted to the FIR exam.', 'Baseada no OráculoMIR e no OráculoEIR, adaptada ao exame FIR.'),

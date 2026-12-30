@@ -1,0 +1,302 @@
+@fisiologia-01|Punto de partida|Mecanismo|Molécula o vía|Resultado
+a1=Transporte activo; a2=Transporte pasivo; a3=Hormonas peptídicas; a4=Hormonas lipófilas; a5=Fibrosis quística
+b1=Activo primario; b2=Activo secundario; b3=Difusión facilitada; b4=Receptor de membrana; b5=Receptor intracelular; b6=Canal de cloro (CFTR)
+c1=Bomba Na+/K+; c2=SGLT; c3=GLUT; c4=Proteína G; c5=Tiroxina; c6=Oxitocina
+d1=Saca Na+ y mete K+; d2=Glucosa con sodio; d3=α se separa de βγ; d4=Regula la transcripción; d5=Segundos mensajeros
+a1>b1 puede ser 2,23; a1>b2 puede ser 3; a2>b3 incluye 21; b1>c1 lo realiza la 2; b2>c2 lo realiza el 4; b3>c3 la realizan los 21; c1>d1 en cada ciclo 2,23; c2>d2 introduce 4; a3>b4 actúan en 9,27; a4>b5 actúan en 9,29; b4>c4 puede activar una 8,27; b4>c6 recibe a la 9; c4>d3 al activarse 8; b5>c5 recibe a la 10; b5>d4 al activarse 29; c6>d5 genera 9; a5>b6 altera el 11
+T Volumen que se mide|Marcadores
+r Agua corporal total|Antipirina, agua tritiada o deuterada|7,17
+r Líquido extracelular|Inulina o manitol|18
+r Plasma|Azul de Evans o albúmina marcada|18
+r Líquido intracelular|Se calcula por diferencia|19
+
+@fisiologia-02|Fenómeno|Fase o neurotransmisor|Iones y enzimas|Consecuencia
+a1=Potencial de reposo; a2=Potencial de acción; a3=Conducción; a4=Transmisión sináptica
+b1=Despolarización; b2=Repolarización; b3=Fibra mielínica; b4=Fibra amielínica; b5=Glutamato; b6=Óxido nítrico; b7=Noradrenalina; b8=Dopamina
+c1=Difusión de potasio; c2=Entrada de sodio; c3=Salida de potasio; c4=Conducción saltatoria; c5=MAO; c6=Guanilato-ciclasa
+d1=Interior negativo; d2=Todo o nada; d3=Conducción lenta; d4=Excitación; d5=Aumento de GMPc; d6=Enfermedad de Parkinson
+a1>c1 se debe a la 1,14; c1>d1 deja el 13,14; a2>b1 empieza con la 17; a2>b2 acaba con la 4,18; a2>d2 es de tipo 5; b1>c2 se debe a la 17; b2>c3 se debe a la 4; a3>b3 es rápida en la 7; a3>b4 es lenta en la 7; b3>c4 presenta 7; b4>d3 presenta 7; a4>b5 puede usar 10; a4>b6 puede usar 9; a4>b7 puede usar 11; a4>b8 puede usar 12; b5>d4 produce 10,27; b6>c6 activa la 30; c6>d5 produce 30; b7>c5 se degrada por la 11; b8>d6 falla en la 12,31
+T Neurotransmisor|Rasgo propio
+r Óxido nítrico|No se guarda en vesículas|9
+r Glutamato|Aminoácido excitador|10
+r GABA|Principal inhibidor del encéfalo|27
+r Glicina|Inhibidor en la médula espinal|27
+r Dopamina|Se altera en el Parkinson|12
+
+@fisiologia-03|Elemento|Mediador o receptor|Mecanismo|Respuesta
+a1=Placa motora; a2=Músculo esquelético; a3=Músculo liso; a4=Huso muscular; a5=Órgano de Golgi; a6=Vía piramidal
+b1=Acetilcolina; b2=Calcio; b3=Fibra Ia; b4=Fibra Ib; b5=Calmodulina; b6=Glucógeno propio
+c1=Receptor nicotínico; c2=Acetilcolinesterasa; c3=Actina y miosina; c4=Reflejo miotático; c5=Reflejo miotático inverso; c6=Esfuerzo intenso
+d1=Contracción; d2=Relajación; d3=Signo de Babinski; d4=Entrada de sodio
+a1>b1 libera 1; b1>c1 se une al 1; b1>c2 se degrada por la 2; c1>d4 permite la 1; a2>b2 se activa por 3; a2>b6 consume 7; b6>c6 da energía al 7,22; b2>c3 permite unir 14; c3>d1 al superponerse dan 4; a3>b5 se activa por calcio y 20; b5>d1 inicia la 20; a4>b3 envía señal por la 24; b3>c4 inicia el 9,24; c4>d1 provoca 9; a5>b4 envía señal por la 25; b4>c5 inicia el 11,25; c5>d2 provoca 11; a6>d3 si se lesiona da 12
+T Primera o segunda motoneurona|Tono|Reflejos|Otros signos
+r Primera (vía piramidal)|Espasticidad|Hiperreflexia|Babinski|12,28
+r Segunda|Debilidad flácida|Hiporreflexia|Atrofia y fasciculaciones|29
+r Trampa frecuente|Hipotonía|Arreflexia|Segunda, no piramidal|30
+
+@fisiologia-04|División|Neurona o estructura|Transmisor y receptor|Efecto
+a1=Simpático; a2=Parasimpático; a3=Bulbo raquídeo
+b1=Origen toracolumbar; b2=Origen craneosacro; b3=Fibra preganglionar; b4=Posganglionar simpática; b5=Posganglionar parasimpática; b6=Médula suprarrenal; b7=Médula sacra; b8=Edinger-Westphal
+c1=Acetilcolina; c2=Noradrenalina; c3=Adrenalina; c4=Receptor nicotínico; c5=Receptor muscarínico
+d1=Micción; d2=Miosis; d3=Glucosa y ácidos grasos; d4=Reflejos vegetativos; d5=Vasoconstricción
+a1>b1 tiene 10; a2>b2 tiene 11; a1>b4 actúa por la 2,16; a2>b5 actúa por la 15; a1>b6 estimula la 25; a2>b7 incluye la 5,11; b3>c1 libera 14; b4>c2 libera 2,16; b5>c1 libera 3,15; b6>c3 libera 8,26; c1>c4 en los ganglios activa el 1,17; c1>c5 en el órgano activa el 3,15; b7>d1 controla la 5; a2>b8 incluye el 7,11; b8>d2 ordena la 7,22; c3>d3 moviliza 9,27; c2>d5 causa 18; a3>d4 controla 6
+T Receptor adrenérgico|Efecto principal
+r α1|Vasoconstricción y midriasis|18
+r α2|Frena la salida de noradrenalina|18
+r β1|Más frecuencia y fuerza cardiacas|19
+r β2|Relaja bronquio y útero|20
+r β3|Relaja el detrusor y da lipólisis|21
+
+@fisiologia-05|División o cubierta|Estructura|Componente|Función o lugar
+a1=Diencéfalo; a2=Tronco del encéfalo; a3=Meninges; a4=Pares craneales; a5=Nervios raquídeos
+b1=Tálamo; b2=Hipotálamo; b3=Bulbo raquídeo; b4=Duramadre; b5=Piamadre; b6=Trigémino (V); b7=Vestibulococlear (VIII); b8=Troclear (IV); b9=Raíz dorsal; b10=Raíz ventral
+c1=Pirámides; c2=Área postrema; c3=Fibras sensitivas; c4=Fibras motoras
+d1=Sin barrera hematoencefálica; d2=Capa más externa; d3=Pegada al encéfalo; d4=Audición; d5=Masticación
+a1>b1 incluye el 1,12; a1>b2 incluye el 1,12; a2>b3 incluye el 13; b3>c1 presenta las 2; b3>c2 contiene el 6,21; c2>d1 es una zona 6,21; a3>b4 incluyen la 5,16; a3>b5 incluyen la 4,16; b4>d2 es la 5; b5>d3 está 4; a4>b6 incluyen el 9,28; a4>b7 incluyen el 8,26; a4>b8 incluyen el 10,27; b7>d4 transmite la 8; b6>d5 permite la 9; b8>c4 solo lleva 10,27; a5>b9 nacen de la 24; a5>b10 nacen de la 24; b9>c3 lleva 24,25; b10>c4 lleva 24
+T Tipo de par craneal|Pares
+r Sensitivos|I, II y VIII|10,26
+r Motores|III, IV, VI, XI y XII|10,27
+r Mixtos|V, VII, IX y X|28
+
+@fisiologia-06|Región|Área|Función|Signo o detalle
+a1=Lóbulo frontal; a2=Lóbulo temporal; a3=Lóbulo occipital; a4=Sistema límbico; a5=Cerebelo; a6=Sueño REM
+b1=Área de Broca; b2=Área de Wernicke; b3=Hipocampo; b4=Amígdala; b5=Cerebrocerebelo; b6=Corteza auditiva
+c1=Elaborar el habla; c2=Comprender el lenguaje; c3=Visión consciente; c4=Memoria; c5=Miedo; c6=Planificar el movimiento; c7=EEG como en vigilia
+d1=Afasia no fluida; d2=Habla fluida con errores; d3=Atonía muscular
+a1>b1 contiene el 3; b1>c1 se encarga de 3; b1>d1 si se lesiona da 4; a2>b2 contiene el 15,19; a2>b6 contiene la 2,15; b2>c2 se encarga de 5; b2>d2 si se lesiona da 6,17; a3>c3 permite la 1; a4>b3 incluye el 7; b3>c4 se encarga de la 7,20; a4>b4 incluye la 8,21; b4>c5 procesa el 21; a5>b5 incluye el 10,28; b5>c6 se encarga de 10; a6>c7 presenta 9; a6>d3 presenta 25,27
+T Afasia|Habla|Comprensión
+r De Broca|Escasa y con esfuerzo|Bastante conservada|4,16
+r De Wernicke|Fluida con parafasias|Alterada|5,6,17
+r De conducción|Repetición muy alterada|-|18
+
+@fisiologia-07|Origen|Estructura|Vía o cualidad|Resultado
+a1=Mecanorreceptores; a2=Fibras aferentes; a3=Raíz posterior; a4=Dolor; a5=Tronco encefálico inferior
+b1=Meissner; b2=Ruffini; b3=Pacini; b4=Grupo Ib; b5=Grupo III; b6=Dermatoma; b7=Dolor visceral; b8=Alodinia; b9=Sustancia P
+c1=Localización del tacto; c2=Contacto persistente; c3=Vibración rápida; c4=Órgano de Golgi; c5=Temperatura; c6=Intestino; c7=Estímulo no doloroso
+d1=Pérdida de toda sensibilidad; d2=Termoanalgesia alterna
+a1>b1 incluyen los de 1,12; a1>b2 incluyen los de 2,15; a1>b3 incluyen los de 13; b1>c1 sirve para la 1; b2>c2 detecta el 2; b3>c3 detecta la 13; a2>b4 incluyen el 4,16; a2>b5 incluyen el 5,18; b4>c4 procede del 4; b5>c5 conduce la 5; a3>b6 corresponde a un 6; a3>d1 si se lesiona causa 7; a4>b7 puede ser 9; a4>b8 puede ser 10; a4>b9 se transmite con 11; b7>c6 nace en el 9; b8>c7 surge ante un 10,27; a5>d2 si se lesiona causa 8
+T Corpúsculo|Profundidad|Adaptación|Detecta
+r Meissner|Superficial|Rápida|Tacto fino|1,12
+r Merkel|Superficial|Lenta|Presión sostenida|14
+r Pacini|Profundo|Muy rápida|Vibración|13
+r Ruffini|Profundo|Lenta|Estiramiento|2,15
+
+@fisiologia-08|Sentido|Estructura|Elemento sensible|Función o señal
+a1=Ojo; a2=Audición; a3=Equilibrio; a4=Olfato
+b1=Coroides; b2=Retina; b3=Oído medio; b4=Cóclea; b5=Utrículo y sáculo; b6=Conductos semicirculares; b7=Glomérulo olfatorio; b8=Odorante
+c1=Rodopsina; c2=Huesecillos; c3=Membrana basilar; c4=Órgano de Corti; c5=Máculas; c6=Células mitrales; c7=Proteína G
+d1=Hiperpolarización; d2=Ventana oval; d3=Distinguir frecuencias; d4=Señal auditiva; d5=Gravedad; d6=Aceleración angular; d7=Estereopsis
+a1>b1 tiene como capa vascular la 1; a1>b2 contiene la 12; b2>c1 contiene 4,18; b2>d7 con ambos ojos permite la 3; c1>d1 con luz inicia la 4,17; a2>b3 usa el 5; a2>b4 usa la 6,7; b3>c2 contiene los 5; c2>d2 llegan a la 5; b4>c3 contiene la 6,21; b4>c4 contiene el 7; c3>d3 permite 6; c4>d4 genera la 7; a3>b5 depende de 8,9; a3>b6 depende de 25; b5>c5 contienen las 9; c5>d5 detectan la 9; b6>d6 detectan la 25; a4>b7 usa el 11; a4>b8 empieza con un 10; b7>c6 conecta con las 11; b8>c7 activa una 10,27
+T Capa del globo ocular|Partes
+r Externa|Esclera y córnea|12
+r Media o úvea|Coroides, cuerpo ciliar e iris|1,12
+r Interna|Retina|12
+
+@fisiologia-09|Origen|Conducción|Trazado|Interpretación
+a1=Nódulo sinoauricular; a2=Unión auriculoventricular; a3=Canales HCN; a4=Miocardio hipertrófico
+b1=Aurículas; b2=Haz de Bachmann; b3=Nodo auriculoventricular; b4=Ventrículos; b5=Corriente If; b6=Bloqueo de primer grado
+c1=Onda P; c2=Complejo QRS; c3=Onda T; c4=PR alargado; c5=P invertida
+d1=Llenado ventricular; d2=Despolarización ventricular; d3=Repolarización ventricular; d4=Más voltaje; d5=Bradicardia; d6=Ritmo de escape
+a1>b1 activa las 1,14; b1>b2 conducen por el 2; b1>c1 al despolarizarse dan la 22; b3>d1 con su retraso permite el 4; b3>b6 puede sufrir 9; b6>c4 se reconoce por 9,30; b3>c5 si marca el ritmo da 7; b3>b4 deja pasar el impulso a 4,14; b4>c2 al despolarizarse dan el 5; b4>c3 al repolarizarse dan la 6; c2>d2 representa la 5; c3>d3 representa la 6; a2>d6 si toma el mando da 8; a3>b5 generan la 13; b5>d5 si se bloquea causa 13,21; a4>c2 modifica el 12; a4>d4 da al QRS 12
+T Derivación|Polo negativo|Polo positivo
+r I|Brazo derecho|Brazo izquierdo|11
+r II|Brazo derecho|Pierna izquierda|11
+r III|Brazo izquierdo|Pierna izquierda|11
+r Precordiales|-|Tórax, 6 posiciones|10
+
+@fisiologia-10|Regulador o fase|Mecanismo|Efecto cardiaco|Resultado
+a1=Sístole; a2=Diástole ventricular; a3=Simpático; a4=Parasimpático; a5=Insuficiencia cardiaca; a6=Aurícula distendida
+b1=Válvulas auriculoventriculares; b2=Válvulas semilunares; b3=Contracción isovolumétrica; b4=Reflejo de Bainbridge; b5=Frank-Starling; b6=Renina-angiotensina-aldosterona
+c1=Primer ruido; c2=Segundo ruido; c3=Más frecuencia; c4=Menos frecuencia; c5=Llenado coronario; c6=Más fuerza; c7=Eyección
+d1=Más gasto cardiaco; d2=Sin reflujo de la aorta; d3=5 % del gasto en reposo
+a1>b1 al empezar cierra las 15; b1>c1 al cerrarse dan el 2,15; a1>b3 empieza con la 12,15; b3>c7 termina con la 3; a2>b2 al empezar cierra las 16; b2>c2 al cerrarse dan el 16; b2>d2 mantienen el flujo 1; a2>c5 favorece el 7; c5>d3 recibe cerca del 8; a3>c3 produce 4,22; c3>d1 produce 4,18; a4>c4 produce 5,23; a5>b5 se compensa con 10; a5>b6 se compensa con 10; b5>c6 da 21; c6>d1 produce 18,20; a6>b4 activa el 6,24; b4>c3 produce 6
+T Dato en reposo|Valor
+r Flujo coronario|Unos 250 mL/min|8
+r Parte del gasto cardiaco|Cerca del 5 %|8
+r Eficiencia de la contracción|20-25 %|9
+r Gasto cardiaco|Unos 5 L/min|18
+
+@fisiologia-11|Punto de partida|Elemento|Mecanismo|Resultado
+a1=Flujo sanguíneo; a2=Presión arterial; a3=Endotelio; a4=Capilar; a5=Linfa
+b1=Ley de Ohm; b2=Ley de Poiseuille; b3=Barorreceptores; b4=Endotelina; b5=Óxido nítrico; b6=Proteínas plasmáticas; b7=Líquido intersticial; b8=Conducto torácico; b9=Gasto cardiaco
+c1=Presión y resistencia; c2=Radio del vaso; c3=Bulbo raquídeo; c4=Presión oncótica; c5=Vena subclavia izquierda
+d1=Vasoconstricción; d2=Vasodilatación; d3=Edema; d4=Control reflejo
+a1>b1 se calcula con la 1; a1>b2 se calcula con la 2; b1>c1 relaciona 1; b2>c2 da más peso al 2,15; a2>b9 depende del 4,14; a2>b3 se vigila con 5,6; b3>c3 informan al 6; c3>d4 ejerce el 6,22; a3>b4 libera 7; a3>b5 libera 7; b4>d1 produce 7; b5>d2 produce 7; a4>b6 retiene líquido con 9,26; b6>c4 crean la 26,27; b6>d3 si faltan causan 9,28; a5>b7 deriva del 10; a5>b8 circula por el 12,30; b8>c5 drena en la 12
+T Concepto|Definición
+r Presión de pulso|Sistólica menos diastólica|3
+r Presión media|Diastólica + un tercio del pulso|13
+r Presión arterial|Gasto por resistencia periférica|14
+r Anastomosis arteriovenosa|Arteria y vena sin capilares|8
+
+@fisiologia-12|Protagonista|Componente|Proceso|Resultado
+a1=Riñón; a2=Eritrocito; a3=Vaso dañado; a4=Plaquetas; a5=Vitamina K
+b1=Eritropoyetina; b2=Anhidrasa carbónica; b3=Colágeno; b4=Factor tisular; b5=Tromboxano A2; b6=Factores II, VII, IX y X
+c1=Producción de hematíes; c2=Adhesión plaquetaria; c3=Vía intrínseca; c4=Factor VIIa; c5=Agregación plaquetaria; c6=Plasminógeno
+d1=Equilibrio ácido-base; d2=Coagulación; d3=Plasmina; d4=Fibrinólisis
+a1>b1 sintetiza la 3; b1>c1 si falta frena la 15; a2>b2 contiene 10; b2>d1 contribuye al 2,10; a3>b3 deja expuesto el 7; a3>b4 pone en juego el 6; b3>c2 permite la 5,17; b3>c3 activa la 7; b4>c4 se une al 6; c4>d2 inicia la 6; c3>d2 es una vía de 7,20; a4>b5 sintetizan 4; b5>c5 favorece la 19; a5>b6 permite formar 22; b6>d2 participan en la 8,22; c6>d3 se convierte en 8,25; d3>d4 lleva a cabo la 8,25
+T Vía|Factores|Prueba
+r Extrínseca|Factor tisular y VII|Tiempo de protrombina|6,20,23
+r Intrínseca|XII, XI, IX y VIII|Tromboplastina parcial activada|7,20,23
+r Común|X, V, II y I|-|21
+
+@fisiologia-13|Aspecto|Elemento|Detalle|Consecuencia
+a1=Espirometría; a2=Inspiración; a3=Distensibilidad; a4=Ventilación/perfusión; a5=Control respiratorio
+b1=Volumen corriente; b2=Capacidad vital; b3=Diafragma; b4=Presión pleural; b5=Surfactante; b6=Equilibrio (0,8-1); b7=Tronco del encéfalo; b8=Cuerpos aórticos; b9=Volumen residual
+c1=Aire de cada ciclo; c2=Tras inspiración máxima; c3=Más volumen torácico; c4=Más negativa; c5=Lecitina; c6=Bulbo raquídeo; c7=Presión de oxígeno; c8=Tras espiración máxima
+d1=Entrada de aire; d2=Evita el colapso alveolar; d3=Alvéolo ventilado y perfundido; d4=Ritmo respiratorio
+a1>b1 mide el 1,14; a1>b2 mide la 2,14; a1>b9 no mide el 14; b1>c1 es el 1; b2>c2 es el aire espirado 2; b9>c8 es el aire que queda 3; a2>b3 contrae el 15; a2>b4 reduce la 4; b3>c3 produce 15; b4>c4 se hace 4; c3>d1 provoca la 15,16; a3>b5 aumenta con el 19; b5>c5 contiene 6; b5>d2 al bajar la tensión 19; a4>b6 es normal en 7; b6>d3 indica 7; a5>b7 reside en el 8; a5>b8 recibe señal de los 9; b7>c6 incluye el 8,25; b8>c7 detectan la 9,27; c6>d4 genera el 25
+T Capacidad|Se obtiene sumando
+r Vital|Corriente y las dos reservas|2,11
+r Pulmonar total|Capacidad vital y volumen residual|12
+r Residual funcional|Reserva espiratoria y residual|13
+
+@fisiologia-14|Gas o factor|Proceso|Mecanismo|Resultado
+a1=Dióxido de carbono; a2=Oxígeno; a3=pH bajo; a4=2,3-DPG alto; a5=Temperatura baja; a6=Alta montaña; a7=Monóxido de carbono
+b1=Difusión rápida; b2=Transporte en sangre; b3=Unión a hemoglobina; b4=Desplazamiento a la derecha; b5=Desplazamiento a la izquierda; b6=Menos pO2 inspirada
+c1=Gran solubilidad; c2=Ion bicarbonato; c3=Efecto Haldane; c4=Menos afinidad por O2; c5=Más afinidad por O2
+d1=Salida de CO2 a la sangre; d2=Más O2 al tejido; d3=Hipoxemia; d4=Hipoxia tisular
+a1>b1 tiene 3; a1>b2 necesita 4; b1>c1 se debe a su 3; b2>c2 usa sobre todo el 4; a2>b3 viaja gracias a su 18; b3>c3 explica el 8; c3>d1 favorece la 8; a3>b4 produce 6; a4>b4 produce 6; b4>c4 significa 5,22; c4>d2 deja 22; a5>b5 produce 7; b5>c5 significa 23; a6>b6 implica 14; b6>d3 causa 9,14; a7>b3 impide la 21; a7>b5 produce 21; a7>d4 causa 10
+T Factor|Curva a la derecha|Curva a la izquierda
+r pH|Bajo|Alto|6,23
+r Temperatura|Alta|Baja|6,7
+r pCO2|Alta|Baja|6,23
+r 2,3-DPG|Alto|Bajo|6,23
+
+@fisiologia-15|Estructura o agente|Elemento|Acción|Efecto
+a1=Hilio renal; a2=Cálices mayores; a3=Glomérulo; a4=Aparato yuxtaglomerular; a5=Prostaglandina E2; a6=Noradrenalina
+b1=Arteria renal y uréter; b2=Pelvis renal; b3=Presión hidrostática capilar; b4=Cápsula de Bowman; b5=Presión oncótica capilar; b6=Células yuxtaglomerulares; b7=Mácula densa; b8=Uréter
+c1=Ultrafiltración; c2=Renina; c3=Detección de NaCl
+d1=Más filtrado; d2=Menos filtrado; d3=Aclaramiento de creatinina
+a1>b1 da paso a 1; a2>b2 confluyen en la 2; b2>b8 continúa en el 11; a3>b3 genera 4; a3>b4 está rodeado por la 3,10; a3>b5 genera 15; b3>c1 favorece la 4; b5>c1 se opone a la 15; b4>c1 participa en la 3; c1>d3 se valora con el 6; a4>b6 contiene las 9,25; a4>b7 contiene la 25; b6>c2 almacenan la 9; b7>c3 se encarga de la 27; a5>d1 produce 7; a6>d2 produce 8
+T Sustancia|Qué mide
+r Creatinina|Filtrado, algo sobrestimado|6,23
+r Inulina|Filtrado glomerular|22
+r Ácido paraaminohipúrico|Flujo plasmático renal|24
+
+@fisiologia-16|Segmento u hormona|Célula o canal|Transporte|Resultado
+a1=Túbulo proximal; a2=Asa de Henle; a3=Túbulo colector; a4=ADH; a5=Aldosterona
+b1=Intercambiador Na+/H+; b2=Rama ascendente gruesa; b3=Células principales; b4=Células intercaladas; b5=Acuoporina 2
+c1=Agua y sodio; c2=Bicarbonato; c3=NKCC2; c4=Absorben Na+; c5=Secretan K+; c6=Secretan H+; c7=Multiplicador contracorriente
+d1=Orina concentrada; d2=Médula hiperosmolar; d3=Bicarbonato nuevo
+a1>c1 reabsorbe la mayoría de 1; a1>b1 contiene el 11; b1>c2 recupera 2,11; a2>b2 incluye la 14; b2>c3 reabsorbe con el 14; a2>c7 forma el 6; c7>d2 crea la 6,15; a3>b3 contiene 3; a3>b4 contiene 4; b3>c4 por el ENaC 3,18; b3>c5 en la luz tubular 3,18; b4>c6 con una H+-ATPasa 4,5; c6>d3 y así generan 4; a4>b5 lleva a la membrana la 7; b5>d1 permite la 7,21; a3>a5 está regulado por la 5
+T Segmento|Transportador|Fármaco diana
+r Rama ascendente gruesa|NKCC2|Furosemida|14
+r Túbulo distal|Cotransportador Na+/Cl−|Tiazidas|17
+r Túbulo colector|ENaC y acuoporina 2|-|18
+
+@fisiologia-17|Estímulo|Origen|Hormona|Efecto
+a1=Náuseas; a2=Alcohol; a3=Aurícula distendida; a4=Hemorragia; a5=Potasio alto; a6=Renina
+b1=Hipotálamo; b2=Zona glomerular; b3=Angiotensinógeno; b4=Enzima convertidora
+c1=Vasopresina (ADH); c2=Aldosterona; c3=Angiotensina II; c4=Péptido auricular
+d1=Reabsorción de agua; d2=Reabsorción de sodio; d3=Secreción de potasio; d4=Sed y vasoconstricción; d5=Más presión arterial; d6=Excreción de sodio
+a1>c1 estimulan la 4; a2>c1 inhibe la 4; a3>c1 inhibe la 5; a3>c4 libera 29; b1>c1 sintetiza la 1; a4>c2 libera 13; a5>c2 estimula la 25; a6>b3 actúa sobre el 21; b4>c3 forma la 22; c3>d4 produce 6; b2>c2 sintetiza la 8; c1>d1 aumenta la 2,16; c2>d2 aumenta la 11,13; c2>d3 aumenta la 11; c2>d5 produce 12; c3>d2 aumenta la 6,7; c4>d6 aumenta la 30
+T Hormona|Estimula su secreción|La frena
+r ADH|Náuseas|Alcohol y aurícula llena|4,5
+r Aldosterona|Angiotensina II y potasio alto|Péptido auricular|8,25,31
+r Péptido auricular|Aurículas distendidas|-|29
+
+@fisiologia-18|Estructura|Célula o componente|Producto o acción|Función
+a1=Mucosa gástrica; a2=Pared digestiva; a3=Barrera antirreflujo; a4=Quimo duodenal ácido; a5=Movimientos intestinales
+b1=Células parietales; b2=Células principales; b3=Células G; b4=Plexo de Auerbach; b5=Plexo de Meissner; b6=Ángulo de His; b7=Segmentación
+c1=Ácido clorhídrico; c2=Factor intrínseco; c3=Pepsinógeno; c4=Gastrina; c5=Vaciamiento gástrico
+d1=Absorber vitamina B12; d2=Digerir proteínas; d3=Motilidad; d4=Secreción; d5=Mezclar el contenido
+a1>b1 contiene 2,16; a1>b2 contiene 7,16; a1>b3 contiene 6; b1>c1 secretan 2; b1>c2 secretan 2; b2>c3 secretan 7,16; b3>c4 secretan 6; c2>d1 permite 3; c3>d2 al activarse sirve para 4,22; b1>c4 responden a la 7,20; a2>b4 contiene el 11; a2>b5 contiene el 14; b4>d3 controla la 14; b5>d4 controla la 14; a3>b6 cuenta con el 9,27; a4>c5 retrasa el 8; a5>b7 incluyen la 10,23; b7>d5 sirve para 10
+T Célula|Secreta
+r Parietal|HCl y factor intrínseco|2
+r Principal|Pepsinógeno|7,16
+r G|Gastrina|6
+r D|Somatostatina|17
+r Enterocromafín|Histamina|17
+
+@fisiologia-19|Estímulo u origen|Célula o transportador|Hormona o sustancia|Efecto
+a1=Duodeno ácido; a2=Duodeno y yeyuno; a3=Hepatocito; a4=Enterocito; a5=Páncreas exocrino; a6=Parasimpático
+b1=Células S; b2=Células I; b3=Células K; b4=BSEP; b5=SGLT1; b6=GLUT5; b7=Tripsina
+c1=Secretina; c2=Colecistocinina; c3=GIP; c4=Ácidos biliares; c5=Glucosa y galactosa; c6=Fructosa; c7=Proelastasa
+d1=Bicarbonato pancreático; d2=Enzimas pancreáticas; d3=Contracción vesicular; d4=Lípidos solubles
+a1>b1 estimula las 1; b1>c1 secretan 1,12; c1>d1 aumenta el 13; a2>b2 contienen 2; a2>b3 contienen 5; b2>c2 secretan 2; b3>c3 secretan 5; c2>d2 estimula las 3; c2>d3 provoca la 4; a6>d3 provoca la 4; a3>b4 posee la bomba 8; b4>c4 secreta los 8; c4>d4 hacen a los 7; a4>b5 posee el 25; a4>b6 posee el 25; b5>c5 absorbe con sodio 9,25; b6>c6 absorbe sin sodio la 9,25; a5>b7 aporta el precursor de 19; b7>c7 activa la 10,20
+T Hormona|Célula|Efecto
+r Secretina|S|Más bicarbonato|1,13
+r CCK|I|Enzimas y vesícula|2,3,4
+r GIP|K|Potencia la insulina|5,15
+r GLP-1|L|Potencia la insulina|12,15
+
+@fisiologia-20|Estructura|Factor o señal|Hormona|Efecto
+a1=Hipotálamo; a2=Adenohipófisis; a3=Neurohipófisis; a4=Succión del pezón; a5=Síndrome de Laron
+b1=CRH; b2=Dopamina; b3=GHRH; b5=Receptor de GH alterado
+c1=ACTH; c2=Prolactina; c3=Hormona de crecimiento; c4=Oxitocina; c5=IGF-1
+d1=Cortisol; d2=Producción de leche; d3=Eyección de leche; d4=Lipólisis; d5=Crecimiento óseo; d6=IGF-1 bajo; d7=Menos GnRH
+a1>b1 libera 1; a1>b2 libera 17; a1>b3 libera 16; b1>c1 estimula la 1,15; c1>d1 estimula el 1; b2>c2 inhibe la 17; b3>c3 estimula la 16; a2>c2 secreta 3; a2>c3 secreta 6; a3>c4 libera 12,14; a4>d3 desencadena la 2; c2>d2 estimula la 23; c4>d3 provoca la 2,26; c3>c5 estimula el 6,9; c3>d4 favorece la 8; c5>d5 media el 9; a5>b5 se debe a un 10; b5>d6 provoca 10; c2>d7 provoca 5
+T Hormona|Origen|Acción
+r Prolactina|Adenohipófisis|Produce leche y frena la GnRH|3,5,23
+r Oxitocina|Hipotálamo|Expulsa la leche|2,12,26
+r Hormona de crecimiento|Adenohipófisis|Lipólisis y crecimiento|6,8,9
+r Progesterona|No es hipofisaria|-|4
+
+@fisiologia-21|Glándula|Estructura o señal|Hormona o proceso|Efecto
+a1=Tiroides; a2=Corteza suprarrenal; a3=Paratiroides; a4=TSH
+b1=Transportador Na+/yoduro; b2=Pendrina; b3=Zona glomerular; b4=Zona fasciculada; b5=Calcio bajo; b6=Fósforo alto; b7=AMPc
+c1=Yoduro en la célula; c2=Yoduro en el coloide; c3=Aldosterona; c4=Cortisol; c5=PTH; c6=T3
+d1=Receptor nuclear; d2=Hipopotasemia; d3=Enfermedad de Cushing; d4=Resorción ósea
+a1>b1 capta yoduro con el 1; a1>b2 posee en el polo apical 2,15; b1>c1 introduce el 1; b2>c2 deposita el 2; a1>c6 origina la 14; c6>d1 actúa sobre un 3; a4>b7 aumenta el 4; a4>b1 activa el 4; a2>b3 tiene fuera la 5,19; a2>b4 tiene en medio la 19; b3>c3 secreta 5; b4>c4 secreta 19; c3>d2 en exceso causa 7; c4>d3 en exceso causa la 8; a3>c5 secretan la 9; b5>c5 estimula la 9; b6>c5 estimula la 10; c5>d4 estimula la 11
+T Trastorno|Hormona alterada|Dato clave
+r Hiperaldosteronismo primario|Aldosterona alta|Hipertensión, potasio bajo|7
+r Enfermedad de Addison|Insuficiencia suprarrenal|Origen primario|8
+r Enfermedad de Cushing|Cortisol alto|-|8
+
+@fisiologia-22|Situación|Célula u hormona|Acción|Resultado
+a1=Glucosa alta; a2=Hipoglucemia; a3=Ayuno prolongado; a4=Contrarregulación
+b1=Célula beta; b2=Célula alfa; b3=Adrenalina; b4=Cortisol; b5=Cuerpos cetónicos
+c1=Insulina; c2=Péptido C; c3=Glucagón
+d1=Síntesis de glucógeno; d2=Lipólisis frenada; d3=Potasio dentro de la célula; d4=Glucogenólisis hepática; d5=Energía para el cerebro; d6=Ahorro de proteína; d7=Receptor de membrana
+a1>b1 estimula la 1,14; b1>c1 secreta 3,11; b1>c2 secreta 3,12; c1>c2 se libera a la vez que el 3,12; c1>d1 activa la 5; c1>d2 deja la 6,7; c1>d3 lleva el 8; c1>d7 actúa sobre un 4,18; a2>b2 estimula la 2,11; b2>c3 secreta 11; c3>d4 activa la 22; a4>b3 incluye la 9; a4>b4 incluye el 9; a3>b5 aumenta el uso de 10; b5>d5 aportan 10,27; a3>d6 conduce al 10
+T Proceso|Insulina|Glucagón
+r Si sube la glucosa|Aumenta|Disminuye|1
+r Glucogenogénesis hepática|La activa|-|5,20
+r Gluconeogénesis hepática|La frena|La activa|20,22
+r Cetogénesis|La frena|La activa|20,22
+
+@fisiologia-23|Origen|Señal o proceso|Diana|Efecto
+a1=Estómago; a2=Tejido adiposo; a3=Tejido adiposo pardo; a4=Hipotálamo; a5=Obesidad
+b1=Grelina; b2=Leptina; b3=Termogenina; b4=Vasodilatación cutánea; b5=Fiebre; b6=Hipertermia
+c1=Neuronas AGRP-NPY; c2=Neuronas POMC; c3=JAK2; c4=Cadena respiratoria; c5=Punto de ajuste alto; c6=Punto de ajuste normal
+d1=Más apetito; d2=Menos apetito; d3=Calor sin ATP; d4=Pérdida de calor; d5=Más gasto cardiaco; d6=Sin ritmo circadiano
+a1>b1 secreta 13; b1>c1 activa las 2; c1>d1 producen 2,10; a2>b2 secreta 14; b2>c3 señaliza por 3; b2>c2 estimula las 12; c2>d2 producen 10; a3>b3 contiene 4; b3>c4 desacopla la 4; c4>d3 desacoplada produce 4,24; a4>b4 frente al calor ordena la 21,23; b4>d4 favorece la 5; a4>b5 origina la 21,25; b5>c5 cursa con 25; b6>c6 cursa con 26; b6>d6 evoluciona 6; a5>d5 cursa con 9
+T Sustrato|Cociente respiratorio
+r Hidratos de carbono|1,0|7,19
+r Proteínas|0,8|19
+r Grasas|Alrededor de 0,7|7,19
+
+@fisiologia-24|Señal|Diana|Producto o proceso|Resultado
+a1=LH; a2=FSH; a3=hCG; a4=Succión en la lactancia; a5=Aparato masculino
+b1=Cuerpo lúteo; b2=Folículo ovárico; b3=Células de Sertoli; b4=Células de Leydig; b5=Prolactina alta; b6=Epidídimo; b7=Glándulas de Cowper
+c1=Progesterona; c2=Estradiol; c3=ABP; c4=Testosterona; c5=FSH y LH bajas; c6=Conducto deferente; c7=Lubricante uretral
+d1=Más temperatura basal; d2=Ausencia de ciclos; d3=Fase secretora
+a1>b1 sin embarazo mantiene el 1; a3>b1 en el embarazo mantiene el 2,18; b1>c1 produce 4; c1>d1 produce 6; c1>d3 dirige la 16; a2>b2 hace crecer el 11; b2>c2 produce 11; a2>b3 actúa sobre las 26; b3>c3 secretan 8; a1>b4 estimula las 26; b4>c4 producen 26; a4>b5 mantiene la 23; b5>c5 lleva a 7,23; c5>d2 explican la 7; a5>b6 incluye el 9; b6>c6 conecta con el 9; a5>b7 incluye las 10; b7>c7 secretan 10
+T Fase|Domina|Suceso
+r Folicular|Estradiol|Crece el folículo|11
+r Lútea|Progesterona|Sube la temperatura|3,6,13
+r Menstrual|Caída hormonal|Sube la FSH y reinicia el ciclo|5,17
+
+@fisiologia-25|Región|Hueso o estructura|Músculo o parte|Acción o destino
+a1=Miembro superior; a2=Miembro inferior; a3=Cabeza; a4=Plexo sacro
+b1=Cúbito; b2=Escápula; b3=Fémur; b4=Espina iliaca anterosuperior; b5=Arco cigomático; b6=Esfenoides; b7=Nervio ciático
+c1=Olécranon; c2=Articulación en bisagra; c3=Bíceps braquial; c4=Deltoides; c5=Trocánter menor; c6=Sartorio; c7=Gastrocnemio; c8=Masetero; c9=Apófisis pterigoides
+d1=Abducción del brazo; d2=Cara medial de la tibia; d3=Flexión plantar; d4=Mandíbula
+a1>b1 incluye el 2; b1>c1 presenta el 2; b1>c2 forma con el húmero una 4,12; a1>b2 incluye la 6; b2>c3 da origen al 6,18; a1>c4 contiene el 5,17; c4>d1 realiza la 5,17; a2>b3 incluye el 1; b3>c5 presenta el 1; b4>c6 da origen al 8; c6>d2 se inserta en la 8,22; a2>c7 contiene el 10,23; c7>d3 realiza la 10; a3>b5 incluye el 7; a3>b6 incluye el 3; b5>c8 da origen al 7; c8>d4 se inserta en la 7; b6>c9 presenta la 3; a4>b7 da origen al 11,29
+T Músculo|Dato que se pregunta
+r Bíceps braquial|Origen en la coracoides|6
+r Sartorio|De espina iliaca a tibia|8
+r Psoas menor|Termina en la eminencia iliopectínea|9
+r Masetero|De arco cigomático a mandíbula|7
+r Gastrocnemio|Flexiona rodilla y planta|10
+
+@fisiologia-26|Territorio|Vaso o estructura|Rama o parte|Relación
+a1=Cayado aórtico; a2=Aorta abdominal; a3=Sistema porta; a4=Sistema ácigos; a5=Cuello y cara; a6=Peritoneo
+b1=Tronco braquiocefálico; b2=Carótida común izquierda; b3=Subclavia izquierda; b4=Tronco celiaco; b5=Vena esplénica; b6=Vena ácigos; b7=Laringe; b8=Parótida; b9=Epiplón mayor
+c1=Carótida común derecha; c2=Arteria esplénica; c3=Vena porta; c4=Vena cava superior; c5=Cartílago aritenoides
+d1=Hígado; d2=Delante de la tráquea; d3=Sobre el masetero; d4=Curvatura mayor gástrica
+a1>b1 da primero el 10; a1>b2 da en segundo lugar la 1,10; a1>b3 da en tercer lugar la 10; b1>c1 se divide y da la 11; a2>b4 da el 2,13; b4>c2 da la 14; a3>b5 recibe la 3,17; b5>c3 drena en la 3; c3>d1 lleva sangre al 19; a4>b6 incluye la 4,20; b6>c4 termina en la 4; c4>d2 está por 5; a5>b7 incluye la 6; b7>c5 contiene el 6; a5>b8 incluye la 7; b8>d3 está 7; a6>b9 incluye el 8; b9>d4 cuelga de la 26
+T Vena|Desemboca en
+r Esplénica|Vena porta|3
+r Ácigos|Vena cava superior|4
+r Mesentérica inferior|Suele ir a la esplénica|18
