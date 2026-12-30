@@ -1,6 +1,6 @@
 # Temario FIR construido con los exámenes oficiales
 
-_Elaborado por Claude Opus 5.6._ Cada hecho cita las preguntas oficiales de las que sale.
+_Elaborado por Claude Opus 5.6 (Química farmacéutica, por Claude Sonnet 5.6)._ Cada hecho cita las preguntas oficiales de las que sale.
 
 [Abrir el mapa interactivo](https://fborrasumh.github.io/oraculofir/temario/)
 
@@ -199,6 +199,24 @@ _Elaborado por Claude Opus 5.6._ Cada hecho cita las preguntas oficiales de las 
 - [Oncología y hematología](farmacia_clinica/farmacia_clinica-07.md) · 8 preguntas · 0.9 previstas
 - [Respiratorio, digestivo y enfermedades inflamatorias](farmacia_clinica/farmacia_clinica-08.md) · 11 preguntas · 1.6 previstas
 - [Neurología y psiquiatría](farmacia_clinica/farmacia_clinica-09.md) · 5 preguntas · 0.6 previstas
+
+## Química farmacéutica · 10.4 preguntas previstas en 2027
+
+- [Diseño de fármacos: farmacóforo, estereoquímica y bioisosterismo](quimica_farmaceutica/quimica_farmaceutica-01.md) · 13 preguntas · 0.6 previstas
+- [Propiedades fisicoquímicas, QSAR y absorción](quimica_farmaceutica/quimica_farmaceutica-02.md) · 13 preguntas · 0.9 previstas
+- [Profármacos, fármacos blandos y fármacos duros](quimica_farmaceutica/quimica_farmaceutica-03.md) · 15 preguntas · 0.9 previstas
+- [Metabolismo de fármacos y estabilidad metabólica](quimica_farmaceutica/quimica_farmaceutica-04.md) · 6 preguntas · 0.4 previstas
+- [Inhibidores enzimáticos: mecanismos y ejemplos](quimica_farmaceutica/quimica_farmaceutica-05.md) · 11 preguntas · 0.4 previstas
+- [Fármacos colinérgicos, bloqueantes neuromusculares y anestésicos locales](quimica_farmaceutica/quimica_farmaceutica-06.md) · 9 preguntas · 0.5 previstas
+- [Fármacos adrenérgicos y neurotransmisores aminados](quimica_farmaceutica/quimica_farmaceutica-07.md) · 11 preguntas · 0.6 previstas
+- [Psicofármacos y triptanes: estructuras características](quimica_farmaceutica/quimica_farmaceutica-08.md) · 15 preguntas · 0.8 previstas
+- [Analgésicos opioides y antiinflamatorios](quimica_farmaceutica/quimica_farmaceutica-09.md) · 13 preguntas · 0.8 previstas
+- [Fármacos cardiovasculares y renales](quimica_farmaceutica/quimica_farmaceutica-10.md) · 12 preguntas · 0.9 previstas
+- [Antiulcerosos y antidiabéticos clásicos](quimica_farmaceutica/quimica_farmaceutica-11.md) · 11 preguntas · 0.6 previstas
+- [Esteroides hormonales y vitamina D](quimica_farmaceutica/quimica_farmaceutica-12.md) · 11 preguntas · 0.7 previstas
+- [Antibióticos β-lactámicos](quimica_farmaceutica/quimica_farmaceutica-13.md) · 11 preguntas · 0.5 previstas
+- [Otros antiinfecciosos: antibacterianos, antivirales y antimaláricos](quimica_farmaceutica/quimica_farmaceutica-14.md) · 14 preguntas · 0.9 previstas
+- [Antineoplásicos y moduladores del receptor de estrógenos](quimica_farmaceutica/quimica_farmaceutica-15.md) · 11 preguntas · 0.8 previstas
 
 ## Genética y Biología molecular · 10.1 preguntas previstas en 2027
 

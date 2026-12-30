@@ -15,7 +15,8 @@ import json, pathlib, subprocess
 R = pathlib.Path(__file__).resolve().parent.parent
 T = R / 'temario'
 ANIOS = list(range(2009, 2027))
-FIRMA = 'Elaborado por Claude Opus 5.6'
+FIRMA = 'Elaborado por Claude Opus 5.6 (Química farmacéutica, por Claude Sonnet 5.6)'
+FIRMA_ASIG = {'quimica_farmaceutica': 'Elaborado por Claude Sonnet 5.6'}
 H = 4  # semivida en años, igual que la predicción de la app
 
 
@@ -114,7 +115,7 @@ def main():
                 md += ['', '## Tarjetas de repaso', '']
                 for x in t['tarjetas']:
                     md += [f'<details><summary>{x["p"]}</summary>{x["r"]}</details>', '']
-            md += ['', '---', f'_{FIRMA}. Hechos extraídos de las respuestas oficiales del FIR; cita = año·número de pregunta. Las novedades citan su guía._', '']
+            md += ['', '---', f'_{FIRMA_ASIG.get(a, "Elaborado por Claude Opus 5.6")}. Hechos extraídos de las respuestas oficiales del FIR; cita = año·número de pregunta. Las novedades citan su guía._', '']
             (T / a / f'{t["id"]}.md').write_text('\n'.join(md), encoding='utf-8')
             indice.append(f'- [{t["nombre"]}]({a}/{t["id"]}.md) · {len(qs)} preguntas · {prev:.1f} previstas')
         indice.append('')

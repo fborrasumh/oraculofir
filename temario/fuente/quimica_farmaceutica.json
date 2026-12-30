@@ -1,0 +1,2315 @@
+{
+ "asig": "quimica_farmaceutica",
+ "temas": [
+  {
+   "id": "quimica_farmaceutica-01",
+   "nombre": "Diseño de fármacos: farmacóforo, estereoquímica y bioisosterismo",
+   "resumen": "Abarca los conceptos básicos del diseño: farmacóforo, eutómero, bioisósteros, análogos rígidos y química combinatoria. El FIR pregunta sobre todo definiciones y qué grupo sustituye a un ácido carboxílico.",
+   "hechos": [
+    {
+     "texto": "El farmacóforo es la porción de la estructura de un fármaco que interacciona con su diana biológica y de la que depende la actividad.",
+     "preguntas": [
+      "2010-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enantiómero más activo de un fármaco quiral se llama eutómero; el menos activo es el distómero.",
+     "preguntas": [
+      "2016-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice eudísmico expresa la relación entre las actividades de dos enantiómeros (eutómero frente a distómero).",
+     "preguntas": [
+      "2014-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son bioisósteros los grupos o moléculas con propiedades físicas y químicas semejantes que producen el mismo tipo de actividad biológica.",
+     "preguntas": [
+      "2019-014",
+      "2021-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anillo de tetrazol (5-tetrazolilo) es el bioisóstero clásico del ácido carboxílico: tiene una acidez parecida y a pH fisiológico está ionizado.",
+     "preguntas": [
+      "2013-007",
+      "2018-008",
+      "2024-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3-hidroxiisoxazol es un heterociclo ácido que actúa como isóstero del grupo carboxilo, por ejemplo en análogos de neurotransmisores aminoácidos.",
+     "preguntas": [
+      "2016-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El benzimidazol se considera un bioisóstero del sistema catecólico, porque su NH puede donar un enlace de hidrógeno y su nitrógeno imínico aceptarlo.",
+     "preguntas": [
+      "2015-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isoguvacina es un análogo conformacionalmente restringido (rígido) del GABA: su cadena queda fijada dentro de un anillo de tetrahidropiridina.",
+     "preguntas": [
+      "2024-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La química combinatoria obtiene de forma simultánea y eficiente colecciones de compuestos estructuralmente relacionados, como mezclas o individualizados.",
+     "preguntas": [
+      "2013-228",
+      "2023-010"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Del cabeza de serie al fármaco",
+     "puntos": [
+      "Un cabeza de serie es un compuesto con actividad útil, pero mejorable en potencia, selectividad o farmacocinética; a partir de él se modula la estructura.",
+      "Las fuentes de cabezas de serie son productos naturales, ligandos endógenos, cribado de quimiotecas, efectos secundarios de otros fármacos y diseño basado en la estructura.",
+      "La farmacomodulación incluye homologación, ramificación, vinilogía, rigidificación, simplificación molecular e isosterismo.",
+      "Trampa FIR: el farmacóforo no es un grupo funcional concreto, sino la disposición espacial de los rasgos necesarios para el reconocimiento."
+     ]
+    },
+    {
+     "titulo": "Estereoquímica y actividad",
+     "puntos": [
+      "Los enantiómeros tienen iguales propiedades físicas en medios aquirales, pero pueden diferir en afinidad, metabolismo y toxicidad porque las dianas son quirales.",
+      "El cociente eudísmico es la actividad del eutómero dividida por la del distómero; su logaritmo es el índice eudísmico.",
+      "Según la regla de Pfeiffer, cuanto más potente es el eutómero, mayor suele ser la diferencia de actividad entre enantiómeros.",
+      "El cambio quiral (chiral switch) consiste en comercializar un solo enantiómero de un fármaco que ya se usaba como racémico."
+     ]
+    },
+    {
+     "titulo": "Isosterismo y bioisosterismo",
+     "puntos": [
+      "Isósteros clásicos: átomos o grupos con igual número de electrones de valencia, como CH3, NH2, OH y F, o CH2, NH y O.",
+      "Equivalentes de anillo clásicos: benceno, tiofeno y piridina.",
+      "Bioisósteros no clásicos del carboxilo: tetrazol, 3-hidroxiisoxazol, acilsulfonamida, ácido hidroxámico y ácido fosfónico.",
+      "Bioisósteros del fenol o catecol: sulfonamida (NHSO2R), hidroximetilo, urea y heterociclos con NH como el benzimidazol.",
+      "El flúor imita en tamaño al hidrógeno, pero es muy electronegativo y forma un enlace C-F muy resistente al metabolismo."
+     ]
+    },
+    {
+     "titulo": "Restricción conformacional y bibliotecas",
+     "puntos": [
+      "Rigidificar una molécula flexible puede aumentar la afinidad y la selectividad, al reducir la pérdida de entropía en la unión.",
+      "Un vinílogo se obtiene intercalando un grupo vinileno (CH=CH) y un homólogo añadiendo un grupo metileno.",
+      "La síntesis en fase sólida y el método de mezclar y dividir son herramientas clásicas de la química combinatoria.",
+      "El cribado de alto rendimiento (HTS) ensaya muchas muestras; no es un método de síntesis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el farmacóforo?",
+     "r": "La porción de la estructura que interacciona con la diana biológica."
+    },
+    {
+     "p": "¿Cómo se llama el enantiómero más activo?",
+     "r": "Eutómero."
+    },
+    {
+     "p": "¿Qué dos especies compara el índice eudísmico?",
+     "r": "Dos enantiómeros."
+    },
+    {
+     "p": "¿Cuál es el bioisóstero más habitual del ácido carboxílico?",
+     "r": "El tetrazol."
+    },
+    {
+     "p": "¿Qué heterociclo imita al catecol?",
+     "r": "El benzimidazol."
+    },
+    {
+     "p": "¿Qué es la isoguvacina respecto al GABA?",
+     "r": "Un análogo rígido."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-02",
+   "nombre": "Propiedades fisicoquímicas, QSAR y absorción",
+   "resumen": "Trata la solubilidad, la lipofilia, las reglas de Lipinski, el análisis QSAR y el uso de sales para modificar la disponibilidad. El FIR pregunta los parámetros de Lipinski, Hansch y la finalidad de ciertas sales o grupos.",
+   "hechos": [
+    {
+     "texto": "Las reglas de Lipinski describen las propiedades que hacen probable la absorción por vía oral de un compuesto; no predicen su actividad ni su toxicidad.",
+     "preguntas": [
+      "2009-008",
+      "2016-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Criterios de Lipinski: peso molecular hasta 500, log P hasta 5, no más de 5 grupos dadores y no más de 10 grupos aceptores de enlace de hidrógeno.",
+     "preguntas": [
+      "2025-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Introducir un grupo polar como el hidroxilo aumenta la solubilidad en agua; cambiar un hidroxilo por un metilo la disminuye.",
+     "preguntas": [
+      "2024-018",
+      "2025-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las ecuaciones de Hansch-Fujita, π es la constante de hidrofobicidad de un sustituyente; log P mide, en cambio, el reparto de la molécula completa.",
+     "preguntas": [
+      "2024-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El parámetro σ de Hammett describe el efecto electrónico de los sustituyentes en las relaciones cuantitativas estructura-actividad.",
+     "preguntas": [
+      "2022-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pamoato de imipramina es una sal poco soluble que se emplea para conseguir una liberación más lenta o sostenida.",
+     "preguntas": [
+      "2011-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pamoato de cicloguanilo, muy poco hidrosoluble, forma un depósito tisular desde el que el antimalárico pasa lentamente a la sangre.",
+     "preguntas": [
+      "2020-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aminofilina es el complejo de teofilina con etilendiamina y mejora la solubilidad en agua de la teofilina.",
+     "preguntas": [
+      "2014-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo ftalilo del ftalilsulfatiazol aporta un carboxilo ionizable que impide la absorción, de modo que el fármaco actúa en el intestino, donde se hidroliza.",
+     "preguntas": [
+      "2015-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La L-dopa se absorbe por transporte activo gracias a su fragmento de α-aminoácido, que es reconocido por el transportador de aminoácidos neutros.",
+     "preguntas": [
+      "2026-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Solubilidad, ionización y reparto",
+     "puntos": [
+      "El coeficiente de reparto P es el cociente de concentraciones de la forma no ionizada entre octanol y agua; el coeficiente de distribución D depende del pH.",
+      "La ecuación de Henderson-Hasselbalch relaciona pH, pKa y proporción de formas ionizada y no ionizada.",
+      "La forma no ionizada atraviesa mejor las membranas por difusión pasiva; la ionizada se disuelve mejor en agua.",
+      "La solubilidad acuosa aumenta con grupos ionizables o capaces de formar enlaces de hidrógeno y disminuye con cadenas alquílicas, arilos y halógenos."
+     ]
+    },
+    {
+     "titulo": "Reglas de biodisponibilidad oral",
+     "puntos": [
+      "Se llaman regla de cinco porque los límites son 5 o múltiplos de 5.",
+      "Incumplir dos o más criterios hace probable una mala absorción o permeabilidad.",
+      "Los sustratos de transportadores y muchos productos naturales son excepciones habituales.",
+      "Las reglas de Veber añaden: no más de 10 enlaces rotables y área polar superficial de 140 Å2 como máximo."
+     ]
+    },
+    {
+     "titulo": "Relaciones cuantitativas estructura-actividad",
+     "puntos": [
+      "El análisis de Hansch correlaciona log (1/C) con parámetros hidrofóbicos (log P o π), electrónicos (σ) y estéricos (Es de Taft, refractividad molar).",
+      "Un σ positivo indica un sustituyente atractor de electrones y un σ negativo uno dador.",
+      "Un π positivo indica un sustituyente más hidrófobo que el hidrógeno.",
+      "El análisis de Free-Wilson atribuye la actividad a la suma de contribuciones de cada sustituyente, sin parámetros fisicoquímicos."
+     ]
+    },
+    {
+     "titulo": "Sales y vectorización por transportadores",
+     "puntos": [
+      "Las sales con contraiones pequeños suelen aumentar la solubilidad y la velocidad de disolución.",
+      "Las sales con contraiones voluminosos e hidrófobos (pamoato, estearato) disminuyen la solubilidad y prolongan la liberación.",
+      "El transportador LAT1 permite a ciertos aminoácidos, como L-dopa, atravesar la barrera intestinal y la hematoencefálica.",
+      "Trampa FIR: en la L-dopa el transporte depende del aminoácido, no del catecol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué predicen las reglas de Lipinski?",
+     "r": "La probabilidad de absorción oral."
+    },
+    {
+     "p": "¿Cuántos aceptores de enlace de hidrógeno admite Lipinski?",
+     "r": "Hasta 10."
+    },
+    {
+     "p": "¿Qué mide π en una ecuación de Hansch?",
+     "r": "La hidrofobicidad de un sustituyente."
+    },
+    {
+     "p": "¿Con qué se relaciona σ de Hammett?",
+     "r": "Con el efecto electrónico de los sustituyentes."
+    },
+    {
+     "p": "¿Para qué se forma el pamoato de imipramina?",
+     "r": "Para una liberación más lenta."
+    },
+    {
+     "p": "¿Qué es la aminofilina?",
+     "r": "Teofilina combinada con etilendiamina, más soluble en agua."
+    },
+    {
+     "p": "¿Qué permite el transporte activo de la L-dopa?",
+     "r": "Su fragmento de α-aminoácido."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-03",
+   "nombre": "Profármacos, fármacos blandos y fármacos duros",
+   "resumen": "Reúne las estrategias de latenciación y el diseño de fármacos de metabolismo controlado. El FIR pide reconocer profármacos, su mecanismo de activación y la diferencia entre fármaco blando y duro.",
+   "hechos": [
+    {
+     "texto": "Un profármaco es un compuesto inactivo que necesita activarse, por vía metabólica o química, para producir el efecto terapéutico.",
+     "preguntas": [
+      "2024-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sulfasalazina es un profármaco que las azorreductasas de las bacterias del colon rompen por reducción del grupo azo, liberando ácido 5-aminosalicílico y sulfapiridina.",
+     "preguntas": [
+      "2009-003",
+      "2015-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El omeprazol es un profármaco: se transforma en medio ácido en la especie activa, una sulfenamida, que se une a la H+/K+-ATPasa.",
+     "preguntas": [
+      "2018-009",
+      "2021-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rolitetraciclina es una base de Mannich de la tetraciclina que se activa por descomposición química, sin intervención de enzimas.",
+     "preguntas": [
+      "2018-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bases de Mannich usadas como profármacos de amidas tienen el inconveniente de ser inestables in vitro, porque se descomponen sin necesidad de enzimas.",
+     "preguntas": [
+      "2022-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los ésteres aciloximetílicos de ácidos carboxílicos, el éster externo queda más accesible a las esterasas; al hidrolizarse, el intermedio hidroximetílico se descompone y libera el ácido.",
+     "preguntas": [
+      "2022-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El decanoato de flufenazina es un profármaco muy lipófilo que se usa como inyección de depósito en tratamientos antipsicóticos prolongados.",
+     "preguntas": [
+      "2024-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fármaco blando es activo y se diseña para metabolizarse de forma predecible y controlada a metabolitos inactivos y no tóxicos.",
+     "preguntas": [
+      "2012-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El suxametonio es un análogo blando del decametonio: sus dos ésteres permiten una hidrólisis rápida y una acción corta.",
+     "preguntas": [
+      "2014-011",
+      "2021-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloruro de miristoiloximetilpiridinio es un análogo blando del cloruro de cetilpiridinio: el éster insertado en la cadena permite su hidrólisis a productos poco tóxicos.",
+     "preguntas": [
+      "2026-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La procainamida es un análogo duro de la procaína: la amida que sustituye al éster resiste mucho más la hidrólisis.",
+     "preguntas": [
+      "2013-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema N-metil-1,4-dihidropiridina-3-carbonilo se une a OH o NH para llevar el fármaco al SNC; allí se oxida a sal de piridinio y queda retenido.",
+     "preguntas": [
+      "2010-259"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de profármacos",
+     "puntos": [
+      "Profármacos con transportador: el fármaco se une a un grupo que se elimina después, casi siempre por hidrólisis (ésteres, amidas, carbamatos).",
+      "Bioprecursores: no llevan transportador; se activan por modificación metabólica, como oxidación, reducción o fosforilación.",
+      "Profármacos mutuos: el transportador es también un fármaco, como en la sultamicilina (ampicilina y sulbactam).",
+      "Fines habituales: mejorar la absorción, prolongar la acción, dirigir al tejido, aumentar la estabilidad o la solubilidad y enmascarar mal sabor o irritación."
+     ]
+    },
+    {
+     "titulo": "Profármacos sensibles a enzimas o a la química",
+     "puntos": [
+      "Los ésteres etílicos de muchos IECA (enalapril) mejoran la absorción y se hidrolizan en el hígado.",
+      "Los ésteres dobles (aciloximetílicos) resuelven la lenta hidrólisis de ésteres impedidos, como los de las penicilinas (pivampicilina, bacampicilina).",
+      "Las bases de Mannich son aminometilaciones de NH ácidos; regeneran el fármaco por descomposición espontánea.",
+      "Los profármacos azo aprovechan las azorreductasas de la flora del colon."
+     ]
+    },
+    {
+     "titulo": "Fármacos blandos",
+     "puntos": [
+      "Contienen un punto metabólicamente lábil, casi siempre un éster hidrolizable, que limita su duración o su toxicidad sistémica.",
+      "Ejemplos: atracurio, remifentanilo, esmolol y suxametonio.",
+      "El atracurio se degrada además por eliminación de Hofmann, sin depender del hígado ni del riñón.",
+      "Trampa FIR: el fármaco blando ya es activo y se inactiva; el profármaco es inactivo y se activa."
+     ]
+    },
+    {
+     "titulo": "Fármacos duros",
+     "puntos": [
+      "Se diseñan para no metabolizarse apenas, de modo que no generen metabolitos activos ni reactivos.",
+      "Se eliminan inalterados, sobre todo por orina o bilis.",
+      "Los bisfosfonatos son un ejemplo habitual de fármacos que no se metabolizan."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un profármaco?",
+     "r": "Un compuesto inactivo que debe activarse en el organismo."
+    },
+    {
+     "p": "¿Qué reacción activa la sulfasalazina?",
+     "r": "La reducción del grupo azo."
+    },
+    {
+     "p": "¿Cómo se activa la rolitetraciclina?",
+     "r": "Por descomposición no enzimática."
+    },
+    {
+     "p": "¿Qué es un fármaco blando?",
+     "r": "Un fármaco activo que se inactiva de forma predecible a metabolitos no tóxicos."
+    },
+    {
+     "p": "¿Qué es el suxametonio respecto al decametonio?",
+     "r": "Un análogo blando."
+    },
+    {
+     "p": "¿Qué es la procainamida respecto a la procaína?",
+     "r": "Un análogo duro."
+    },
+    {
+     "p": "¿Para qué sirve el sistema dihidropiridina-piridinio?",
+     "r": "Para retener el fármaco en el sistema nervioso central."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-04",
+   "nombre": "Metabolismo de fármacos y estabilidad metabólica",
+   "resumen": "Cubre las reacciones de fase I y de conjugación y las modificaciones que frenan el metabolismo. El FIR pregunta intermedios de desalquilación, glucuronidación y conjugación con aminoácidos.",
+   "hechos": [
+    {
+     "texto": "La O-desmetilación de un éter, como el paso de codeína a morfina, transcurre por una hidroxilación oxidativa del metilo y la posterior ruptura del hemiacetal formado.",
+     "preguntas": [
+      "2015-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La N-desalquilación empieza por la hidroxilación del carbono unido al nitrógeno, que da un hemiaminal inestable; este se rompe en amina y compuesto carbonílico.",
+     "preguntas": [
+      "2018-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la conjugación con aminoácidos, el ácido carboxílico se activa primero como tioéster de coenzima A y después forma una amida con glicina o glutamina.",
+     "preguntas": [
+      "2018-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucuronidación la catalizan glucuronosiltransferasas con UDP-ácido glucurónico; el sustrato actúa como nucleófilo sobre el carbono anomérico.",
+     "preguntas": [
+      "2020-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la formación del glucurónido se invierte la configuración del carbono anomérico: del α-UDP-glucurónico se pasa a un β-glucurónido.",
+     "preguntas": [
+      "2020-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sustituir un éster por un carbamato aumenta la estabilidad metabólica, porque el carbonilo es menos electrófilo y se hidroliza peor.",
+     "preguntas": [
+      "2023-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un halógeno en la posición para de un anillo aromático disminuye su hidroxilación metabólica, al bloquear la posición y restar densidad electrónica.",
+     "preguntas": [
+      "2025-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reacciones de fase I",
+     "puntos": [
+      "Incluyen oxidaciones, reducciones e hidrólisis; introducen o descubren un grupo polar.",
+      "Las oxidaciones dependen sobre todo del citocromo P450 microsómico, que usa NADPH y O2.",
+      "Las desalquilaciones de N, O y S pasan por un carbono hidroxilado inestable contiguo al heteroátomo.",
+      "La hidroxilación aromática suele transcurrir a través de un óxido de areno y se favorece en anillos ricos en electrones."
+     ]
+    },
+    {
+     "titulo": "Reacciones de fase II",
+     "puntos": [
+      "Glucuronidación, sulfatación, acetilación, metilación y conjugación con glutatión o aminoácidos.",
+      "El glutatión es nucleófilo y capta especies electrófilas, como epóxidos o quinona-iminas.",
+      "Las sulfotransferasas usan PAPS y las metiltransferasas S-adenosilmetionina.",
+      "La acetilación y la metilación suelen dar metabolitos menos polares que el fármaco."
+     ]
+    },
+    {
+     "titulo": "Cofactores y especies activadas",
+     "puntos": [
+      "En la glucuronidación, la especie activada es el cofactor (UDP-ácido glucurónico).",
+      "En la conjugación con aminoácidos, la especie activada es el propio fármaco (acil-CoA).",
+      "Los acilglucurónidos son reactivos y pueden unirse covalentemente a proteínas."
+     ]
+    },
+    {
+     "titulo": "Estrategias para frenar el metabolismo",
+     "puntos": [
+      "Bloquear la posición vulnerable con flúor o cloro.",
+      "Cambiar un grupo lábil por un isóstero más estable: éster por amida o carbamato.",
+      "Crear impedimento estérico junto al grupo que se hidroliza.",
+      "Sustituir un metilo aromático oxidable por cloro, o hacer lo contrario para acortar la semivida."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué intermedio se forma en la N-desalquilación?",
+     "r": "Un hemiaminal."
+    },
+    {
+     "p": "¿Cómo se activa un ácido antes de conjugarse con aminoácidos?",
+     "r": "Como acil-CoA."
+    },
+    {
+     "p": "¿Qué cofactor se usa en la glucuronidación?",
+     "r": "UDP-ácido glucurónico."
+    },
+    {
+     "p": "¿La glucuronidación ocurre con sustratos nucleófilos o electrófilos?",
+     "r": "Con sustratos nucleófilos."
+    },
+    {
+     "p": "¿Qué aporta cambiar un éster por un carbamato?",
+     "r": "Más estabilidad metabólica."
+    },
+    {
+     "p": "¿Cómo frenar la hidroxilación de un arilo?",
+     "r": "Introduciendo un halógeno en para."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-05",
+   "nombre": "Inhibidores enzimáticos: mecanismos y ejemplos",
+   "resumen": "Analiza los inhibidores suicidas, covalentes, quelantes y análogos del estado de transición. El FIR pregunta qué fragmento de cada fármaco explica su unión a la enzima.",
+   "hechos": [
+    {
+     "texto": "Un inhibidor suicida es activado por la propia enzima que inhibe: la catálisis genera una especie reactiva que la inactiva, normalmente de forma covalente.",
+     "preguntas": [
+      "2011-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clorgilina, una propargilamina, es un inhibidor suicida de la monoaminooxidasa A, con actividad antidepresiva.",
+     "preguntas": [
+      "2019-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las estatinas, el dihidroxiácido (o su lactona, β-hidroxi-δ-lactona) es esencial porque imita el estado de transición de la HMG-CoA reductasa.",
+     "preguntas": [
+      "2009-004",
+      "2023-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pentostatina inhibe la adenosina desaminasa porque su estructura imita el estado de transición de la desaminación.",
+     "preguntas": [
+      "2013-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orlistat contiene una β-lactona que acila de forma irreversible la serina del centro activo de las lipasas gastrointestinales.",
+     "preguntas": [
+      "2013-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bortezomib necesita su grupo ácido borónico para inhibir el proteasoma, al unirse a la treonina catalítica.",
+     "preguntas": [
+      "2015-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vorinostat inhibe las histona desacetilasas gracias a su ácido hidroxámico, que coordina el catión Zn2+ del sitio activo.",
+     "preguntas": [
+      "2018-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhibidores de la catecol-O-metiltransferasa, como entacapona y tolcapona, son nitrocatecoles.",
+     "preguntas": [
+      "2020-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vildagliptina es una α-cianopirrolidina: el grupo nitrilo se une covalentemente, de forma lentamente reversible, a la serina activa de la DPP-4.",
+     "preguntas": [
+      "2012-008",
+      "2020-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de inhibición",
+     "puntos": [
+      "Los inhibidores reversibles se unen por interacciones no covalentes o por enlaces covalentes que se rompen; pueden ser competitivos, no competitivos o acompetitivos.",
+      "Los irreversibles forman enlaces covalentes estables y la actividad solo se recupera al sintetizar enzima nueva.",
+      "Los marcadores de afinidad llevan un grupo reactivo desde el principio; los suicidas solo se vuelven reactivos dentro del centro activo.",
+      "Trampa FIR: tener un grupo electrófilo no convierte a un fármaco en inhibidor suicida."
+     ]
+    },
+    {
+     "titulo": "Análogos del estado de transición",
+     "puntos": [
+      "Imitan la especie de mayor energía de la reacción, que la enzima estabiliza con especial afinidad; por eso se unen mucho más que el sustrato.",
+      "En las proteasas aspárticas se usan isósteros no hidrolizables como el hidroxietileno o la hidroxietilamina.",
+      "La pentostatina es un producto natural con un anillo de siete miembros que imita el intermedio tetraédrico.",
+      "Las estatinas tienen además un anillo lipófilo (decalina, indol, pirrol, pirimidina) que aporta afinidad."
+     ]
+    },
+    {
+     "titulo": "Grupos que actúan sobre el centro activo",
+     "puntos": [
+      "Quelantes de Zn2+: tiol, carboxilato, fosfinato (IECA) e hidroxamato (inhibidores de HDAC).",
+      "Acilantes de serina: β-lactamas, β-lactonas y carbamatos.",
+      "Nitrilos y ácidos borónicos forman aductos covalentes reversibles con serina o treonina.",
+      "Las propargilaminas (selegilina, rasagilina, clorgilina) alquilan el cofactor FAD de la MAO."
+     ]
+    },
+    {
+     "titulo": "Selectividad y ejemplos asociados",
+     "puntos": [
+      "La MAO-A degrada sobre todo serotonina y noradrenalina; la MAO-B, feniletilamina y, junto con la A, dopamina.",
+      "La clorgilina es selectiva de MAO-A y la selegilina de MAO-B.",
+      "La entacapona actúa solo en la periferia y la tolcapona también en el sistema nervioso central.",
+      "Las gliptinas protegen las incretinas GLP-1 y GIP de su degradación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién bioactiva a un inhibidor suicida?",
+     "r": "La propia enzima que resulta inhibida."
+    },
+    {
+     "p": "¿Qué imita el dihidroxiácido de las estatinas?",
+     "r": "El estado de transición de la HMG-CoA reductasa."
+    },
+    {
+     "p": "¿Qué grupo del orlistat acila las lipasas?",
+     "r": "La β-lactona."
+    },
+    {
+     "p": "¿Qué grupo ácido tiene el bortezomib?",
+     "r": "Ácido borónico."
+    },
+    {
+     "p": "¿Qué grupo del vorinostat quela el Zn2+?",
+     "r": "El ácido hidroxámico."
+    },
+    {
+     "p": "¿Qué estructura tienen los inhibidores de la COMT?",
+     "r": "Son nitrocatecoles."
+    },
+    {
+     "p": "¿Qué fragmento de la vildagliptina reacciona con la enzima?",
+     "r": "La cianopirrolidina."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-06",
+   "nombre": "Fármacos colinérgicos, bloqueantes neuromusculares y anestésicos locales",
+   "resumen": "Incluye análogos de acetilcolina, anticolinesterásicos, antagonistas nicotínicos y muscarínicos y anestésicos locales. Predominan las preguntas sobre carbamatos, estabilidad y relaciones estructurales.",
+   "hechos": [
+    {
+     "texto": "La fisostigmina es un carbamato: la serina de la acetilcolinesterasa ataca su carbonilo y queda carbamoilada, una forma que se hidroliza muy lentamente.",
+     "preguntas": [
+      "2009-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la neostigmina, el grupo esencial para inhibir la acetilcolinesterasa es el carbamato, que transfiere su resto carbamoílo a la serina activa.",
+     "preguntas": [
+      "2019-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el carbacol y el betanecol, el carbamato en lugar del éster da estabilidad química y metabólica frente a la hidrólisis y permite la vía oral.",
+     "preguntas": [
+      "2020-011",
+      "2022-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antagonistas nicotínicos usados como relajantes musculares tienen dos nitrógenos cargados separados por un espaciador que los sitúa a una distancia determinada.",
+     "preguntas": [
+      "2023-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Introducir grupos éster en la cadena espaciadora de los bloqueantes neuromusculares acorta su semivida plasmática.",
+     "preguntas": [
+      "2019-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La procaína se diseñó por simplificación y modulación de la estructura de la cocaína.",
+     "preguntas": [
+      "2014-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lidocaína actúa más tiempo que la procaína porque su función amida resiste mejor la hidrólisis que el éster.",
+     "preguntas": [
+      "2016-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pirenzepina, un tricíclico piridobenzodiazepinona con una cadena de N-metilpiperazina, actúa principalmente como antagonista muscarínico (selectivo M1).",
+     "preguntas": [
+      "2025-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relaciones estructura-actividad colinérgicas",
+     "puntos": [
+      "La acetilcolina tiene un amonio cuaternario, una cadena de dos carbonos y un éster; se hidroliza muy deprisa.",
+      "Un metilo en β respecto al nitrógeno (metacolina) favorece la actividad muscarínica y frena la hidrólisis.",
+      "El betanecol reúne carbamato y β-metilo: es muscarínico y resistente a las colinesterasas.",
+      "La regla de los cinco átomos de Ing limita la cadena óptima para la actividad muscarínica."
+     ]
+    },
+    {
+     "titulo": "Anticolinesterásicos",
+     "puntos": [
+      "Los carbamatos (fisostigmina, neostigmina, piridostigmina, rivastigmina) son inhibidores lentamente reversibles.",
+      "La fisostigmina es una amina terciaria y entra en el SNC; la neostigmina, cuaternaria, casi no lo hace.",
+      "Los organofosforados fosforilan la serina de forma prácticamente irreversible tras el envejecimiento del complejo.",
+      "La pralidoxima reactiva la enzima fosforilada si se administra antes de que envejezca."
+     ]
+    },
+    {
+     "titulo": "Antagonistas de receptores colinérgicos",
+     "puntos": [
+      "Los antimuscarínicos clásicos tienen un grupo amino, un éster u otro conector y grupos apolares voluminosos.",
+      "Pancuronio, vecuronio y rocuronio son aminoesteroides; atracurio y mivacurio, bencilisoquinolinas.",
+      "El decametonio es un agente despolarizante con dos amonios cuaternarios separados por diez carbonos.",
+      "Trampa FIR: un tricíclico no tiene por qué ser neuroléptico o antidepresivo; la pirenzepina es antiulcerosa."
+     ]
+    },
+    {
+     "titulo": "Anestésicos locales",
+     "puntos": [
+      "Estructura general: parte lipófila aromática, conector éster o amida y amina ionizable.",
+      "La base no ionizada atraviesa la membrana y la forma protonada bloquea el canal de Na+ desde el interior.",
+      "Los metilos en orto de la lidocaína protegen la amida por impedimento estérico.",
+      "Los ésteres se hidrolizan por colinesterasas plasmáticas y liberan derivados del ácido 4-aminobenzoico, a menudo alergénicos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enlace forma la fisostigmina con la enzima?",
+     "r": "Carbamoila la serina del centro activo."
+    },
+    {
+     "p": "¿Qué grupo de la neostigmina es esencial?",
+     "r": "El carbamato."
+    },
+    {
+     "p": "¿Qué aporta el carbamato del carbacol?",
+     "r": "Estabilidad química y metabólica."
+    },
+    {
+     "p": "¿Qué fragmentos tiene un antagonista nicotínico?",
+     "r": "Dos nitrógenos cargados unidos por un espaciador."
+    },
+    {
+     "p": "¿De qué producto natural deriva la procaína?",
+     "r": "De la cocaína."
+    },
+    {
+     "p": "¿Por qué dura más la lidocaína que la procaína?",
+     "r": "Porque la amida resiste la hidrólisis."
+    },
+    {
+     "p": "¿Sobre qué receptores actúa la pirenzepina?",
+     "r": "Muscarínicos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-07",
+   "nombre": "Fármacos adrenérgicos y neurotransmisores aminados",
+   "resumen": "Estudia las ariletanolaminas, las ariloxipropanolaminas y la relación estructura-actividad en receptores α y β. El FIR insiste en la selectividad β1 y β2 y en la estabilidad del catecol.",
+   "hechos": [
+    {
+     "texto": "Dopamina y serotonina comparten un grupo etilamino unido al sistema aromático: un catecol en la dopamina y un indol en la serotonina.",
+     "preguntas": [
+      "2009-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las ariletanolaminas, aumentar el volumen del sustituyente alquilo sobre el nitrógeno favorece la selectividad por receptores β y es determinante entre β1 y β2.",
+     "preguntas": [
+      "2010-007",
+      "2011-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los β-bloqueantes selectivos β1, como el atenolol, son ariloxipropanolaminas.",
+     "preguntas": [
+      "2015-009",
+      "2018-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cardioselectividad del atenolol y análogos se debe al sustituyente en para del anillo aromático, que forma un enlace de hidrógeno adicional con el receptor β1.",
+     "preguntas": [
+      "2020-010",
+      "2021-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las ariloxipropanolaminas, un sustituyente moderadamente voluminoso en el nitrógeno, como isopropilo, es necesario para el bloqueo β cardiaco.",
+     "preguntas": [
+      "2023-003"
+     ],
+     "nota": "Matiz: el isopropilo o el terc-butilo dan afinidad β frente a α; la selectividad β1 depende sobre todo del sustituyente en para."
+    },
+    {
+     "texto": "El salbutamol cambia el OH en 3 del catecol por hidroximetilo: no lo metaboliza la COMT y gana selectividad β2.",
+     "preguntas": [
+      "2019-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mover un hidroxilo del catecol en las ariletanolaminas (por ejemplo, a la disposición 3,5) aumenta la estabilidad metabólica, porque la COMT ya no actúa.",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el derivado 3-metoxi-4-hidroxi de la isoprenalina, el metilo del oxígeno en meta se asocia a una mayor relación de actividad agonista β2/β1.",
+     "preguntas": [
+      "2026-017"
+     ],
+     "nota": "Discutible: la 3-O-metilisoprenalina es el metabolito por COMT, de actividad muy débil y descrito como bloqueante β débil."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esqueleto feniletilamina",
+     "puntos": [
+      "La distancia de dos carbonos entre anillo y nitrógeno es óptima para la actividad adrenérgica.",
+      "El hidroxilo bencílico con configuración R aumenta la potencia en las catecolaminas.",
+      "Un metilo en α al nitrógeno impide la acción de la MAO y aumenta la actividad central.",
+      "Los hidroxilos en 3 y 4 dan máxima actividad directa, pero mala biodisponibilidad oral por la COMT."
+     ]
+    },
+    {
+     "titulo": "Selectividad de los agonistas",
+     "puntos": [
+      "Sin sustituyente en N o con metilo predomina la actividad α (noradrenalina, adrenalina).",
+      "Con isopropilo (isoprenalina) predomina la actividad β.",
+      "Con terc-butilo u otros grupos voluminosos se favorece β2 (salbutamol, terbutalina).",
+      "Salmeterol y formoterol llevan cadenas largas y lipófilas que prolongan la broncodilatación."
+     ]
+    },
+    {
+     "titulo": "Antagonistas β",
+     "puntos": [
+      "El grupo OCH2 intercalado entre arilo y cadena distingue a las ariloxipropanolaminas de las ariletanolaminas.",
+      "El enantiómero S de las ariloxipropanolaminas es el más activo y equivale espacialmente al R de las ariletanolaminas.",
+      "Los anillos condensados, como en propranolol, dan antagonistas no selectivos.",
+      "La sustitución en para con acilamino, éter o amida (atenolol, metoprolol, bisoprolol) orienta a β1."
+     ]
+    },
+    {
+     "titulo": "Antagonistas α e imidazolinas",
+     "puntos": [
+      "Las β-haloalquilaminas, como la fenoxibenzamina, forman un ion aziridinio y bloquean irreversiblemente receptores α.",
+      "Las quinazolinas (prazosina, doxazosina) son antagonistas selectivos α1.",
+      "Las 2-imidazolinas incluyen agonistas α (oximetazolina, clonidina) y antagonistas (fentolamina)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo comparten dopamina y serotonina?",
+     "r": "El etilamino."
+    },
+    {
+     "p": "¿Qué modificación en el nitrógeno favorece los receptores β?",
+     "r": "Un alquilo voluminoso."
+    },
+    {
+     "p": "¿A qué familia pertenece el atenolol?",
+     "r": "Ariloxipropanolaminas."
+    },
+    {
+     "p": "¿Qué parte del atenolol explica su cardioselectividad?",
+     "r": "El sustituyente en para del anillo."
+    },
+    {
+     "p": "¿Qué hidroxilo se modifica en el salbutamol?",
+     "r": "El de la posición 3, que pasa a hidroximetilo."
+    },
+    {
+     "p": "¿Qué enzima evitan los derivados no catecólicos?",
+     "r": "La COMT."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-08",
+   "nombre": "Psicofármacos y triptanes: estructuras características",
+   "resumen": "Agrupa neurolépticos, antidepresivos, benzodiazepinas y agonistas serotonérgicos antimigrañosos. El FIR pide identificar familias, heterociclos, sustituyentes y el efecto de modificaciones en benzodiazepinas.",
+   "hechos": [
+    {
+     "texto": "La clorpromazina es un neuroléptico derivado de fenotiazina; las butirofenonas, como el haloperidol, son otra familia clásica de neurolépticos.",
+     "preguntas": [
+      "2009-001",
+      "2014-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ortopramidas, neurolépticos como la sulpirida, son benzamidas con un grupo metoxilo en orto.",
+     "preguntas": [
+      "2016-006",
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las butirofenonas, la actividad aumenta cuando el nitrógeno terminal forma parte de un anillo sustituido de piperidina, tetrahidropiridina o piperazina.",
+     "preguntas": [
+      "2024-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina es un neuroléptico atípico con estructura de dibenzodiazepina.",
+     "preguntas": [
+      "2013-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paroxetina es un antidepresivo inhibidor de la recaptación de serotonina que contiene un átomo de flúor.",
+     "preguntas": [
+      "2010-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los triptanos son agonistas serotonérgicos con un núcleo de indol, emparentado con la serotonina.",
+     "preguntas": [
+      "2015-001",
+      "2018-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sumatriptán lleva en la posición 5 del indol un grupo N-metilsulfamoilmetilo.",
+     "preguntas": [
+      "2011-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo de referencia para diseñar ansiolíticos es la 1,4-benzodiazepina; el clordiazepóxido, además, lleva un N-óxido.",
+     "preguntas": [
+      "2022-201",
+      "2010-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un hidroxilo en C-3 de una 1,4-benzodiazepina permite su glucuronidación directa y acelera la eliminación.",
+     "preguntas": [
+      "2020-012",
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ácido carboxílico en C-3 de una 1,4-benzodiazepina da derivados hidrosolubles, como los de la serie del clorazepato.",
+     "preguntas": [
+      "2026-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neurolépticos",
+     "puntos": [
+      "Las fenotiazinas necesitan un sustituyente atractor de electrones en posición 2 y tres carbonos entre el N del anillo y el N básico.",
+      "En las butirofenonas son óptimos el flúor en para, el carbonilo y una cadena de tres carbonos hasta el nitrógeno.",
+      "Las difenilbutilpiperidinas (pimozida) sustituyen el carbonilo por un segundo anillo de 4-fluorofenilo.",
+      "Los ésteres de ácidos grasos de neurolépticos con hidroxilo dan preparados de depósito."
+     ]
+    },
+    {
+     "titulo": "Antidepresivos",
+     "puntos": [
+      "Los tricíclicos derivan de dibenzoazepinas (imipramina) o dibenzocicloheptenos (amitriptilina).",
+      "Las aminas secundarias tricíclicas tienden a ser más noradrenérgicas y las terciarias más serotonérgicas.",
+      "Entre los ISRS llevan flúor fluoxetina, paroxetina, fluvoxamina, citalopram y escitalopram; la sertralina lleva cloro.",
+      "La iproniazida, un derivado hidrazínico, fue uno de los primeros inhibidores de la MAO."
+     ]
+    },
+    {
+     "titulo": "Benzodiazepinas",
+     "puntos": [
+      "Un sustituyente atractor de electrones en C-7 (cloro, nitro) es importante para la actividad.",
+      "El anillo de fenilo en C-5 favorece la actividad; un halógeno en orto de ese fenilo la aumenta.",
+      "Oxazepam, lorazepam y temazepam son 3-hidroxiderivados de acción corta o intermedia.",
+      "La fusión de un triazol o imidazol en 1,2 (alprazolam, midazolam) aumenta la potencia.",
+      "El midazolam abre o cierra el anillo según el pH, lo que permite prepararlo en solución ácida."
+     ]
+    },
+    {
+     "titulo": "Triptanes",
+     "puntos": [
+      "Mantienen la triptamina y añaden en la posición 5 grupos que forman enlaces de hidrógeno.",
+      "Actúan como agonistas 5-HT1B y 5-HT1D.",
+      "Los de segunda generación (zolmitriptán, rizatriptán) son más lipófilos y penetran mejor en el SNC."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué familia pertenece la clorpromazina?",
+     "r": "Fenotiazinas."
+    },
+    {
+     "p": "¿Qué son químicamente las ortopramidas?",
+     "r": "Benzamidas con metoxilo en orto."
+    },
+    {
+     "p": "¿Qué neuroléptico es una dibenzodiazepina?",
+     "r": "La clozapina."
+    },
+    {
+     "p": "¿Qué heterociclo tienen los triptanes?",
+     "r": "Indol."
+    },
+    {
+     "p": "¿Qué benzodiazepina tiene un N-óxido?",
+     "r": "El clordiazepóxido."
+    },
+    {
+     "p": "¿Qué efecto tiene el 3-hidroxilo en las benzodiazepinas?",
+     "r": "Eliminación más rápida."
+    },
+    {
+     "p": "¿Qué aporta un carboxilo en C-3?",
+     "r": "Hidrosolubilidad."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-09",
+   "nombre": "Analgésicos opioides y antiinflamatorios",
+   "resumen": "Trata la simplificación molecular de la morfina, sus relaciones estructura-actividad y algunos antiinflamatorios no esteroideos. El FIR pregunta familias opioides y sustituciones sobre el nitrógeno.",
+   "hechos": [
+    {
+     "texto": "Los morfinanos (levorfanol, dextrometorfano) carecen del puente éter entre C-4 y C-5 de la morfina.",
+     "preguntas": [
+      "2015-004",
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los benzomorfanos conservan actividad opioide aunque carecen del puente epóxido y del anillo C de la morfina.",
+     "preguntas": [
+      "2023-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fentanilo, una 4-anilidopiperidina relacionada con la petidina, es un analgésico opioide.",
+     "preguntas": [
+      "2009-119",
+      "2026-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sustituir el metilo del nitrógeno de la morfina por fenetilo aumenta la actividad analgésica.",
+     "preguntas": [
+      "2012-005",
+      "2019-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo alilo en el nitrógeno junto con un hidroxilo en C-14 convierte un derivado de morfina en antagonista opioide, como la naloxona.",
+     "preguntas": [
+      "2016-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidroxilo fenólico de la morfina interacciona con el receptor opioide mediante un enlace de hidrógeno.",
+     "preguntas": [
+      "2024-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducir el doble enlace 7,8 de la morfina no disminuye la analgesia; alquilar el fenol sí la reduce y el fenetilo en el nitrógeno la potencia.",
+     "preguntas": [
+      "2021-009"
+     ],
+     "nota": "El N-ciclopropilmetilo da antagonistas o agonistas parciales según el resto de la molécula."
+    },
+    {
+     "texto": "La loperamida es un opioide diseñado para aprovechar como efecto principal el estreñimiento, sin apenas acción central.",
+     "preguntas": [
+      "2020-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ibuprofeno, un ácido 2-arilpropiónico, tiene un centro estereogénico; indometacina, paracetamol y meloxicam carecen de él.",
+     "preguntas": [
+      "2017-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Simplificación de la morfina",
+     "puntos": [
+      "La morfina tiene cinco anillos; su farmacóforo incluye el anillo aromático, el nitrógeno básico y el fenol.",
+      "Morfinanos, benzomorfanos, 4-fenilpiperidinas y difenilheptanonas (metadona) eliminan anillos de forma progresiva.",
+      "La 4-anilidopiperidina del fentanilo lo hace muy lipófilo, potente y de inicio rápido.",
+      "Las oripavinas, como la buprenorfina y la etorfina, son análogos rígidos con un puente adicional."
+     ]
+    },
+    {
+     "titulo": "Posiciones clave",
+     "puntos": [
+      "La metilación del fenol (codeína) reduce mucho la afinidad; la codeína actúa en parte al transformarse en morfina.",
+      "La acetilación de los dos hidroxilos (heroína) aumenta la lipofilia y el paso al cerebro.",
+      "Oxidar el hidroxilo de C-6 con reducción del 7,8 (hidromorfona) aumenta la potencia.",
+      "Alilo, ciclopropilmetilo o ciclobutilmetilo en el nitrógeno introducen carácter antagonista.",
+      "La naturaleza levógira de la morfina es necesaria para la analgesia; el dextrometorfano es antitusígeno sin analgesia opioide relevante."
+     ]
+    },
+    {
+     "titulo": "Opioides periféricos",
+     "puntos": [
+      "La loperamida llega poco al SNC porque la glucoproteína P la expulsa.",
+      "La metilnaltrexona y el naloxegol antagonizan el estreñimiento opioide sin revertir la analgesia.",
+      "Difenoxilato y loperamida proceden de la modificación de la petidina y de la metadona."
+     ]
+    },
+    {
+     "titulo": "Antiinflamatorios no esteroideos",
+     "puntos": [
+      "Los ácidos arilacéticos (indometacina, diclofenaco) y arilpropiónicos tienen un carboxilo.",
+      "Los oxicams son ácidos enólicos y las pirazolidindionas deben su acidez a un sistema 1,3-dicarbonílico, sin carboxilo.",
+      "En los profenos el enantiómero S es el inhibidor activo de la ciclooxigenasa.",
+      "El R-ibuprofeno se convierte en parte en S-ibuprofeno en el organismo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA autorizó la suzetrigina, primer analgésico no opioide que bloquea selectivamente el canal de sodio NaV1.8 de las neuronas del dolor, para dolor agudo moderado o grave en adultos.",
+     "fuente": "FDA 2025 · FDA Approves Novel Non-Opioid Treatment for Moderate to Severe Acute Pain",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué pierden los morfinanos respecto a la morfina?",
+     "r": "El puente éter entre C-4 y C-5."
+    },
+    {
+     "p": "¿Qué anillos faltan en los benzomorfanos?",
+     "r": "El epóxido y el anillo C."
+    },
+    {
+     "p": "¿Con qué opioide se relaciona el fentanilo?",
+     "r": "Con la petidina."
+    },
+    {
+     "p": "¿Qué efecto tiene el N-fenetilo?",
+     "r": "Potencia la analgesia."
+    },
+    {
+     "p": "¿Qué sustituciones dan antagonismo?",
+     "r": "N-alilo con 14-hidroxilo."
+    },
+    {
+     "p": "¿Cómo interacciona el fenol de la morfina?",
+     "r": "Por enlace de hidrógeno."
+    },
+    {
+     "p": "¿Qué analgésico antiinflamatorio es quiral?",
+     "r": "El ibuprofeno."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-10",
+   "nombre": "Fármacos cardiovasculares y renales",
+   "resumen": "Incluye IECA, antagonistas de angiotensina II, dihidropiridinas, diuréticos tiazídicos, antiagregantes y antiarrítmicos. El FIR pregunta grupos funcionales concretos y su papel.",
+   "hechos": [
+    {
+     "texto": "El captopril se diseñó a partir de la succinilprolina cambiando el carboxilo por un tiol (mercapto), que coordina el Zn2+ de la enzima convertidora de angiotensina.",
+     "preguntas": [
+      "2013-010",
+      "2025-006",
+      "2026-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiol del captopril se asocia a efectos adversos como las erupciones cutáneas y el mal sabor; por eso los IECA posteriores usan otros grupos quelantes.",
+     "preguntas": [
+      "2021-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los antagonistas del receptor de angiotensina II, el anillo de tetrazol es ácido, está ionizado a pH fisiológico y aporta más lipofilia que un carboxilato.",
+     "preguntas": [
+      "2017-007",
+      "2022-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valsartán, con bifeniltetrazol, cadena pentanoílo y resto de valina, es un antagonista del receptor de angiotensina II.",
+     "preguntas": [
+      "2024-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las 1,4-dihidropiridinas pierden la actividad antagonista del calcio si el nitrógeno 1 lleva un alquilo: necesitan el NH libre.",
+     "preguntas": [
+      "2019-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tiazidas como la hidroclorotiazida son sulfonamidas derivadas de la 1,2,4-benzotiadiazina.",
+     "preguntas": [
+      "2016-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidroclorotiazida se obtiene condensando la 4-amino-6-cloro-1,3-bencenodisulfonamida con formaldehído, que aporta el carbono C-3 del anillo.",
+     "preguntas": [
+      "2026-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El clopidogrel pertenece a las tienopiridinas, profármacos antiagregantes que antagonizan el receptor plaquetario P2Y12 de ADP.",
+     "preguntas": [
+      "2011-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiodarona, antiarrítmico derivado de benzofurano, contiene dos átomos de yodo.",
+     "preguntas": [
+      "2009-103"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema renina-angiotensina",
+     "puntos": [
+      "Los IECA se clasifican por el grupo que une Zn2+: tiol (captopril), carboxilato (enalaprilato) o fosfinato (fosinoprilato).",
+      "Enalapril, ramipril y la mayoría son profármacos éster; captopril y lisinopril son activos.",
+      "La prolina terminal imita el extremo C-terminal del sustrato.",
+      "Los sartanes mimetizan el fragmento C-terminal de la angiotensina II y son antagonistas AT1."
+     ]
+    },
+    {
+     "titulo": "Antagonistas del calcio",
+     "puntos": [
+      "Las dihidropiridinas necesitan NH, sustituyentes pequeños en 2 y 6, ésteres en 3 y 5 y un arilo en 4.",
+      "El arilo en 4 se dispone casi perpendicular al anillo, favorecido por sustituyentes en orto o meta.",
+      "Ésteres distintos en 3 y 5 crean un centro quiral en C-4.",
+      "Verapamilo (fenilalquilamina) y diltiazem (benzotiazepina) son las otras dos familias."
+     ]
+    },
+    {
+     "titulo": "Diuréticos",
+     "puntos": [
+      "La sulfonamida primaria es esencial en las tiazidas, junto con un grupo atractor en la posición 6.",
+      "La saturación del enlace 3,4 (hidroclorotiazida frente a clorotiazida) aumenta la potencia.",
+      "La furosemida es un derivado del ácido antranílico con sulfonamida, de acción sobre el asa de Henle.",
+      "Las quinazolinonas como la metolazona son análogos con efecto semejante a las tiazidas."
+     ]
+    },
+    {
+     "titulo": "Antiagregantes y antiarrítmicos",
+     "puntos": [
+      "Ticlopidina, clopidogrel y prasugrel se activan a un tiol que se une al receptor P2Y12 de forma irreversible.",
+      "El ticagrelor no es tienopiridina ni profármaco y se une de forma reversible.",
+      "La amiodarona es muy lipófila, se acumula en tejidos y su yodo explica las alteraciones tiroideas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo del captopril une el Zn2+?",
+     "r": "El tiol."
+    },
+    {
+     "p": "¿Qué grupo de los sartanes es ácido?",
+     "r": "El tetrazol."
+    },
+    {
+     "p": "¿Qué pasa al alquilar el N1 de una dihidropiridina?",
+     "r": "Pierde actividad."
+    },
+    {
+     "p": "¿De qué heterociclo derivan las tiazidas?",
+     "r": "De la 1,2,4-benzotiadiazina."
+    },
+    {
+     "p": "¿Qué reactivo cierra el anillo de la hidroclorotiazida?",
+     "r": "El formaldehído."
+    },
+    {
+     "p": "¿A qué familia pertenece el clopidogrel?",
+     "r": "Tienopiridinas."
+    },
+    {
+     "p": "¿Cuántos yodos tiene la amiodarona?",
+     "r": "Dos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-11",
+   "nombre": "Antiulcerosos y antidiabéticos clásicos",
+   "resumen": "Estudia los antagonistas H2, los inhibidores de la bomba de protones y alguna sulfonilurea. El FIR pregunta el diseño de la cimetidina y la activación del omeprazol.",
+   "hechos": [
+    {
+     "texto": "Los antagonistas H2 comparten un anillo aromático o heterocíclico, una cadena flexible de cuatro átomos y un sistema polar plano capaz de formar enlaces de hidrógeno.",
+     "preguntas": [
+      "2019-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La famotidina tiene un anillo de tiazol disustituido.",
+     "preguntas": [
+      "2009-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ranitidina es un antagonista H2 con un anillo de furano en lugar del imidazol de la cimetidina.",
+     "preguntas": [
+      "2016-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la cimetidina, el azufre de la cadena lateral se introdujo para modificar la basicidad del anillo de imidazol y favorecer el tautómero activo.",
+     "preguntas": [
+      "2013-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo ciano de la cimetidina, atractor de electrones, reduce la basicidad de la guanidina: queda sin protonar a pH fisiológico y atraviesa mejor las membranas.",
+     "preguntas": [
+      "2021-011",
+      "2025-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El omeprazol contiene un heterociclo de bencimidazol unido por un sulfinilo a un anillo de piridina.",
+     "preguntas": [
+      "2014-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metoxilo en la posición 4 de la piridina del omeprazol aumenta la nucleofilia del nitrógeno piridínico para la bioactivación.",
+     "preguntas": [
+      "2023-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación del omeprazol se inicia, según la respuesta oficial, con la protonación del nitrógeno imínico del bencimidazol, que activa el C-2 para el ataque de la piridina.",
+     "preguntas": [
+      "2025-001"
+     ],
+     "nota": "Matiz: el primer protón lo capta el N de la piridina, más básico, que causa la acumulación; el del bencimidazol desencadena el reordenamiento."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Del agonista al antagonista H2",
+     "puntos": [
+      "El desarrollo partió de la histamina, alargando la cadena y sustituyendo la amina por grupos polares no ionizados.",
+      "La burimamida y la metiamida fueron intermedios; la tiourea de la metiamida causaba toxicidad.",
+      "La cianoguanidina es un bioisóstero de la tiourea sin esa toxicidad.",
+      "La nizatidina y la famotidina llevan un tiazol y la roxatidina un anillo de benceno."
+     ]
+    },
+    {
+     "titulo": "Variantes y propiedades",
+     "puntos": [
+      "La cimetidina inhibe el citocromo P450 por su imidazol, de ahí sus interacciones.",
+      "La ranitidina sustituye la cianoguanidina por un nitroeteno-diamina.",
+      "La famotidina tiene un grupo sulfamoilamidina y un guanidinotiazol y es la más potente del grupo clásico."
+     ]
+    },
+    {
+     "titulo": "Inhibidores de la bomba de protones",
+     "puntos": [
+      "Son bases débiles que se concentran en el canalículo secretor de la célula parietal, muy ácido.",
+      "Allí se reordenan a una sulfenamida que forma un puente disulfuro con cisteínas de la H+/K+-ATPasa.",
+      "Se formulan con cubierta gastrorresistente porque se degradan en medio ácido.",
+      "El esomeprazol es el enantiómero S del omeprazol, con el azufre como centro estereogénico."
+     ]
+    },
+    {
+     "titulo": "Sulfonilureas",
+     "puntos": [
+      "Son ácidos débiles por el NH situado entre el sulfonilo y el carbonilo.",
+      "La tolbutamida tiene un 4-metilfenilo y una cadena n-butilo en la urea.",
+      "El metilo de la tolbutamida se oxida con facilidad, lo que le da una acción corta.",
+      "Cierran el canal de K+ dependiente de ATP de la célula β pancreática."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tienen en común los antagonistas H2?",
+     "r": "Anillo, cadena de cuatro átomos y grupo polar plano."
+    },
+    {
+     "p": "¿Qué heterociclo tiene la ranitidina?",
+     "r": "Furano."
+    },
+    {
+     "p": "¿Para qué sirve el ciano de la cimetidina?",
+     "r": "Para reducir la basicidad de la guanidina."
+    },
+    {
+     "p": "¿Qué heterociclo bicíclico tiene el omeprazol?",
+     "r": "Bencimidazol."
+    },
+    {
+     "p": "¿Para qué sirve el 4-metoxilo del omeprazol?",
+     "r": "Aumenta la nucleofilia del N piridínico."
+    },
+    {
+     "p": "¿Qué especie activa une la bomba de protones?",
+     "r": "Una sulfenamida."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-12",
+   "nombre": "Esteroides hormonales y vitamina D",
+   "resumen": "Reúne estrógenos, andrógenos, progestágenos, corticoides y secoesteroides. El FIR pregunta esqueletos y modificaciones que aumentan la actividad oral, la duración o la potencia.",
+   "hechos": [
+    {
+     "texto": "La cortisona es un esteroide de 21 carbonos con esqueleto de pregnano.",
+     "preguntas": [
+      "2019-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colecalciferol es un secoesteroide, porque tiene abierto el anillo B del esteroide de partida.",
+     "preguntas": [
+      "2009-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ésteres lipófilos sobre los hidroxilos de C-3 o C-17 dan estrógenos de acción prolongada.",
+     "preguntas": [
+      "2009-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sustituyente en C-17α, como etinilo en el estradiol o alquilo en la testosterona, vuelve terciario el alcohol, frena su oxidación y da actividad oral y mayor duración.",
+     "preguntas": [
+      "2009-005",
+      "2021-008",
+      "2023-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los progestágenos derivados de 19-nortestosterona, el alquilo en 17α retarda el metabolismo y aumenta la actividad por vía oral.",
+     "preguntas": [
+      "2019-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sustituir el carbono 2 por un oxígeno, como en la oxandrolona, aumenta la actividad anabolizante de los andrógenos.",
+     "preguntas": [
+      "2020-179",
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los glucocorticoides, un flúor en 9α aumenta mucho la actividad antiinflamatoria.",
+     "preguntas": [
+      "2025-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hidrocortisona, aumentan la actividad antiinflamatoria el metilo o el flúor en 6α y el doble enlace 1,2; quitar el hidroxilo de C-21 no la aumenta.",
+     "preguntas": [
+      "2020-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esqueletos esteroídicos",
+     "puntos": [
+      "Estrano (18 carbonos): estrógenos; androstano (19): andrógenos; pregnano (21): progestágenos y corticoides.",
+      "Colano (24) para los ácidos biliares y colestano (27) para el colesterol.",
+      "Los estrógenos naturales tienen el anillo A aromático y un fenol en C-3.",
+      "Los secoesteroides tienen un anillo abierto; los noresteroides han perdido un carbono."
+     ]
+    },
+    {
+     "titulo": "Estrógenos y progestágenos",
+     "puntos": [
+      "El etinilestradiol es el estrógeno oral de referencia en anticonceptivos.",
+      "La 19-nortestosterona con 17α-etinilo (noretisterona) es progestágeno y no principalmente androgénico.",
+      "El levonorgestrel lleva un etilo en C-13 y es el enantiómero activo del norgestrel."
+     ]
+    },
+    {
+     "titulo": "Andrógenos anabolizantes",
+     "puntos": [
+      "El 17α-metilo da actividad oral, pero se asocia a hepatotoxicidad.",
+      "La eliminación del C-19 (nandrolona) aumenta la relación anabolizante frente a androgénica.",
+      "El undecanoato y el enantato de testosterona son profármacos de acción prolongada."
+     ]
+    },
+    {
+     "titulo": "Glucocorticoides",
+     "puntos": [
+      "Son esenciales el 3-ceto con doble enlace 4,5, el 11β-hidroxilo y la cadena en C-17.",
+      "El doble enlace 1,2 (prednisolona) aumenta la actividad glucocorticoide respecto a la mineralocorticoide.",
+      "Un metilo o hidroxilo en 16 anula la retención de sodio que introduce el 9α-flúor (dexametasona, betametasona, triamcinolona).",
+      "La cortisona y la prednisona son profármacos que la 11β-HSD1 reduce a las formas 11β-hidroxiladas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué esqueleto tiene la cortisona?",
+     "r": "Pregnano."
+    },
+    {
+     "p": "¿Qué es el colecalciferol?",
+     "r": "Un secoesteroide."
+    },
+    {
+     "p": "¿Cómo lograr un estrógeno de acción prolongada?",
+     "r": "Con ésteres lipófilos en C-3 o C-17."
+    },
+    {
+     "p": "¿Qué modificación da actividad oral a estradiol y testosterona?",
+     "r": "Un sustituyente en 17α."
+    },
+    {
+     "p": "¿Qué cambio en el C-2 es anabolizante?",
+     "r": "Sustituirlo por oxígeno."
+    },
+    {
+     "p": "¿Qué halógeno en 9α potencia los corticoides?",
+     "r": "El flúor."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-13",
+   "nombre": "Antibióticos β-lactámicos",
+   "resumen": "Cubre penicilinas, cefalosporinas y carbapenemas: mecanismo, estabilidad química y enzimática y semisíntesis. El FIR pregunta qué modificación mejora cada tipo de estabilidad.",
+   "hechos": [
+    {
+     "texto": "Los β-lactámicos imitan el extremo D-Ala-D-Ala del peptidoglicano; su anillo tensionado acila de forma irreversible la serina de la transpeptidasa.",
+     "preguntas": [
+      "2013-005",
+      "2023-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cefalosporinas tienen un anillo β-lactámico fusionado con una dihidrotiazina.",
+     "preguntas": [
+      "2013-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo atractor de electrones en la cadena acilo de las penicilinas reduce la nucleofilia del oxígeno amídico y aumenta la estabilidad en medio ácido.",
+     "preguntas": [
+      "2016-005",
+      "2025-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carbenicilina rinde poco por vía oral porque en el ácido gástrico se descarboxila a bencilpenicilina, que tampoco es estable en ese medio.",
+     "preguntas": [
+      "2015-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo alquiloxiimino en el carbono α de la cadena acilamino en posición 7, como en la cefuroxima, aumenta la estabilidad frente a β-lactamasas.",
+     "preguntas": [
+      "2020-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En carbapenemas como el meropenem, el metilo en posición 4 del sistema bicíclico aumenta la estabilidad frente a la dehidropeptidasa renal.",
+     "preguntas": [
+      "2010-009",
+      "2012-002"
+     ],
+     "nota": "En otra numeración habitual este sustituyente se llama 1β-metilo."
+    },
+    {
+     "texto": "El imipenem es un carbapenema derivado de la tienamicina; la respuesta oficial lo presenta como profármaco de ella.",
+     "preguntas": [
+      "2009-251"
+     ],
+     "nota": "Discutible: el imipenem es el N-formimidoíl derivado, activo por sí mismo y más estable; no necesita convertirse en tienamicina."
+    },
+    {
+     "texto": "El 7-ACA se obtiene de la cefalosporina C con PCl5, que forma un iminocloruro; un alcohol lo convierte en iminoéter, que se hidroliza con facilidad.",
+     "preguntas": [
+      "2017-010"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Familias y núcleos",
+     "puntos": [
+      "Penicilinas: β-lactama fusionada con tiazolidina; su núcleo es el 6-APA.",
+      "Cefalosporinas: β-lactama fusionada con dihidrotiazina; su núcleo es el 7-ACA.",
+      "Carbapenemas: anillo de cinco miembros con doble enlace y carbono en lugar de azufre.",
+      "Monobactamas (aztreonam): β-lactama monocíclica."
+     ]
+    },
+    {
+     "titulo": "Degradación y estabilidad en penicilinas",
+     "puntos": [
+      "En medio ácido el oxígeno de la cadena lateral ataca al carbonilo β-lactámico y abre el anillo.",
+      "La fenoximetilpenicilina, la ampicilina y la amoxicilina resisten el ácido y se administran por vía oral.",
+      "Los grupos voluminosos junto a la amida (meticilina, isoxazolilpenicilinas) protegen de las penicilinasas.",
+      "Un grupo polar en el carbono α (amino, carboxilo) amplía el espectro frente a gramnegativos."
+     ]
+    },
+    {
+     "titulo": "Cefalosporinas y carbapenemas",
+     "puntos": [
+      "En la posición 3 de las cefalosporinas se modulan la farmacocinética y la estabilidad metabólica.",
+      "El oxiimino en configuración Z protege de muchas β-lactamasas, sobre todo combinado con un aminotiazol.",
+      "El grupo 7α-metoxi de las cefamicinas (cefoxitina) protege de β-lactamasas.",
+      "El imipenem se asocia con cilastatina, inhibidor de la dehidropeptidasa I renal."
+     ]
+    },
+    {
+     "titulo": "Inhibidores de β-lactamasas y semisíntesis",
+     "puntos": [
+      "Ácido clavulánico, sulbactam y tazobactam son β-lactamas con poca actividad propia que inactivan la enzima.",
+      "Avibactam es un diazabiciclooctano y vaborbactam un ácido borónico: ninguno es β-lactámico.",
+      "El 6-APA y el 7-ACA permiten acilar el grupo amino para obtener derivados semisintéticos.",
+      "El azufre de una penicilina, oxidado a sulfóxido, permite expandir el anillo a cefalosporina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Comisión Europea autorizó aztreonam con avibactam, un monobactámico unido a un inhibidor de β-lactamasas sin anillo β-lactámico, frente a bacilos gramnegativos con pocas alternativas.",
+     "fuente": "EMA 2024 · Emblaveo, informe público europeo de evaluación",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/emblaveo",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué dipéptido imitan los β-lactámicos?",
+     "r": "D-Ala-D-Ala."
+    },
+    {
+     "p": "¿Con qué anillo está fusionada la β-lactama en las cefalosporinas?",
+     "r": "Con una dihidrotiazina."
+    },
+    {
+     "p": "¿Qué efecto tiene un grupo atractor en la cadena de la penicilina?",
+     "r": "Aumenta la estabilidad en ácido."
+    },
+    {
+     "p": "¿En qué se transforma la carbenicilina en el estómago?",
+     "r": "En bencilpenicilina, por descarboxilación."
+    },
+    {
+     "p": "¿Qué aporta el oxiimino de la cefuroxima?",
+     "r": "Resistencia a β-lactamasas."
+    },
+    {
+     "p": "¿Qué protege al meropenem de la dehidropeptidasa?",
+     "r": "El metilo en posición 4."
+    },
+    {
+     "p": "¿Qué reactivo se usa para obtener 7-ACA?",
+     "r": "PCl5."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-14",
+   "nombre": "Otros antiinfecciosos: antibacterianos, antivirales y antimaláricos",
+   "resumen": "Reúne tetraciclinas, macrólidos, quinolonas, antirretrovirales, antiherpéticos y antimaláricos. El FIR pregunta grupos responsables de la actividad o de la inestabilidad.",
+   "hechos": [
+    {
+     "texto": "El ciprofloxacino lleva un ciclopropilo sobre el nitrógeno 1 del núcleo de quinolona.",
+     "preguntas": [
+      "2014-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El norfloxacino se sintetiza a partir de una anilina sustituida y etoximetilenmalonato de dietilo, que forma el anillo de 4-quinolona.",
+     "preguntas": [
+      "2025-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidroxilo en C-6 de las tetraciclinas naturales causa su degradación en medio ácido y básico; eliminarlo (doxiciclina) aumenta la estabilidad sin perder actividad.",
+     "preguntas": [
+      "2020-003",
+      "2023-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inestabilidad en ácido de la eritromicina se debe a sus dos fragmentos de γ-hidroxicarbonilo, que ciclan a cetales inactivos.",
+     "preguntas": [
+      "2023-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Saquinavir, ritonavir e indinavir son peptidomiméticos que inhiben la proteasa del VIH como análogos del estado de transición.",
+     "preguntas": [
+      "2014-012",
+      "2023-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fragmento de hidroxietileno de saquinavir o indinavir imita el estado de transición tetraédrico de la hidrólisis del enlace peptídico.",
+     "preguntas": [
+      "2017-003",
+      "2020-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Raltegravir y los demás inhibidores de la integrasa quelan los dos cationes Mg2+ del sitio activo de la enzima.",
+     "preguntas": [
+      "2017-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aciclovir contiene la base púrica guanina; aciclovir y ganciclovir son aciclonucleósidos, con una cadena abierta en lugar del azúcar.",
+     "preguntas": [
+      "2014-226",
+      "2017-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artemisinina necesita su puente endoperóxido para la actividad antimalárica.",
+     "preguntas": [
+      "2018-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mefloquina se acumula en la vacuola digestiva de Plasmodium gracias a sus dos nitrógenos básicos, el de la piperidina y el de la quinoleína, que se protonan.",
+     "preguntas": [
+      "2025-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tetraciclinas y macrólidos",
+     "puntos": [
+      "Las tetraciclinas tienen cuatro anillos lineales y quelan cationes divalentes, que reducen su absorción.",
+      "En medio básico el 6-hidroxilo abre el anillo C y da isotetraciclinas; en ácido se deshidrata a anhidrotetraciclinas.",
+      "En C-4 las tetraciclinas pueden epimerizar y perder actividad.",
+      "La claritromicina (6-O-metil) y la azitromicina (azálido) son derivados estables en ácido de la eritromicina."
+     ]
+    },
+    {
+     "titulo": "Quinolonas",
+     "puntos": [
+      "Son esenciales el 3-carboxilo y el 4-ceto, que se unen al complejo con la ADN girasa mediante Mg2+.",
+      "El flúor en 6 amplía el espectro y mejora la penetración.",
+      "La piperazina en 7 aporta actividad frente a Pseudomonas.",
+      "La síntesis de Gould-Jacobs condensa una anilina con etoximetilenmalonato de dietilo, cicla en caliente y alquila el N1."
+     ]
+    },
+    {
+     "titulo": "Antivirales",
+     "puntos": [
+      "Los análogos de nucleósidos se fosforilan a trifosfato para inhibir la polimerasa o terminar la cadena.",
+      "El aciclovir necesita la timidina cinasa vírica para la primera fosforilación.",
+      "El valaciclovir y el valganciclovir son ésteres de valina que mejoran la absorción.",
+      "El ritonavir inhibe el CYP3A4 y se usa como potenciador de otros inhibidores de proteasa."
+     ]
+    },
+    {
+     "titulo": "Antimaláricos",
+     "puntos": [
+      "Las quinoleínas (cloroquina, quinina, mefloquina) son bases que se concentran en la vacuola ácida e impiden la formación de hemozoína.",
+      "El endoperóxido de las artemisininas reacciona con el hierro del hemo y genera radicales.",
+      "Artemeter y artesunato son derivados de la dihidroartemisinina, más solubles en lípidos o en agua."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sustituyente tiene el ciprofloxacino en N1?",
+     "r": "Ciclopropilo."
+    },
+    {
+     "p": "¿Qué grupo desestabiliza las tetraciclinas naturales?",
+     "r": "El hidroxilo en C-6."
+    },
+    {
+     "p": "¿Qué imita el hidroxietileno del saquinavir?",
+     "r": "El estado de transición de la hidrólisis peptídica."
+    },
+    {
+     "p": "¿Qué cationes quela el raltegravir?",
+     "r": "Dos Mg2+."
+    },
+    {
+     "p": "¿Qué base contiene el aciclovir?",
+     "r": "Guanina."
+    },
+    {
+     "p": "¿Qué grupo es esencial en la artemisinina?",
+     "r": "El endoperóxido."
+    },
+    {
+     "p": "¿Por qué se acumula la mefloquina en la vacuola?",
+     "r": "Por sus nitrógenos básicos que se protonan."
+    }
+   ]
+  },
+  {
+   "id": "quimica_farmaceutica-15",
+   "nombre": "Antineoplásicos y moduladores del receptor de estrógenos",
+   "resumen": "Estudia alquilantes, antimetabolitos, intercalantes y tamoxifeno. El FIR pregunta las especies reactivas que se forman en la bioactivación y sus efectos tóxicos.",
+   "hechos": [
+    {
+     "texto": "Las mostazas nitrogenadas son alquilantes que ciclan a un catión aziridinio, la especie que reacciona con el ADN.",
+     "preguntas": [
+      "2022-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El melfalán es una mostaza nitrogenada derivada de la fenilalanina y contiene un grupo ácido carboxílico.",
+     "preguntas": [
+      "2010-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uramustina, un uracilo con una mostaza nitrogenada en posición 5, es un agente antineoplásico alquilante.",
+     "preguntas": [
+      "2025-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad antitumoral de las N-alquil-N-nitrosoureas se debe al ion alquildiazonio que liberan al descomponerse.",
+     "preguntas": [
+      "2019-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dacarbazina se bioactiva por N-desmetilación y acaba generando el catión metildiazonio, que metila el ADN.",
+     "preguntas": [
+      "2021-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación de la ciclofosfamida libera acroleína, responsable de la cistitis hemorrágica.",
+     "preguntas": [
+      "2020-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La floxuridina se activa por fosforilación a FdUMP, que inactiva la timidilato sintasa en un complejo ternario; no se considera un profármaco de 5-fluorouracilo.",
+     "preguntas": [
+      "2019-003"
+     ],
+     "nota": "Matiz: en el organismo una parte sí se convierte en 5-fluorouracilo por la timidina fosforilasa."
+    },
+    {
+     "texto": "Los intercalantes del ADN tienen un sistema plano de anillos aromáticos o heteroaromáticos que se inserta entre pares de bases.",
+     "preguntas": [
+      "2023-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las antraciclinas quelan Fe3+ con sus fragmentos de β-hidroxicarbonilo, lo que favorece la formación de radicales hidroxilo.",
+     "preguntas": [
+      "2022-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tamoxifeno se metaboliza a un catión alílico estabilizado que puede alquilar el ADN, lo que explica su potencial carcinógeno.",
+     "preguntas": [
+      "2019-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloro de la cadena del toremifeno dificulta la formación del catión alílico capaz de alquilar el ADN.",
+     "preguntas": [
+      "2025-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Alquilantes",
+     "puntos": [
+      "Familias: mostazas nitrogenadas, aziridinas, nitrosoureas, alquilsulfonatos, triazenos y derivados de platino.",
+      "El sitio de alquilación más habitual es el N-7 de la guanina.",
+      "Los bifuncionales entrecruzan las hebras y son más citotóxicos que los monofuncionales.",
+      "Unir la mostaza a un anillo aromático resta nucleofilia al nitrógeno y permite la vía oral."
+     ]
+    },
+    {
+     "titulo": "Profármacos alquilantes",
+     "puntos": [
+      "La ciclofosfamida se hidroxila en C-4 por el CYP hepático y da aldofosfamida, que libera mostaza fosforamida y acroleína.",
+      "El mesna capta la acroleína en la orina y previene la cistitis.",
+      "La temozolomida genera el mismo metildiazonio que la dacarbazina sin metabolismo hepático.",
+      "El ácido isociánico liberado por las nitrosoureas carbamoíla proteínas."
+     ]
+    },
+    {
+     "titulo": "Antimetabolitos",
+     "puntos": [
+      "El flúor del 5-FU no puede eliminarse como protón, por eso el complejo con la timidilato sintasa y el folato queda bloqueado.",
+      "El cofactor del complejo es el 5,10-metilentetrahidrofolato.",
+      "La capecitabina es un profármaco oral de 5-fluorouracilo.",
+      "El metotrexato inhibe la dihidrofolato reductasa."
+     ]
+    },
+    {
+     "titulo": "Intercalantes, antraciclinas y SERM",
+     "puntos": [
+      "Doxorubicina y daunorubicina se intercalan y además envenenan la topoisomerasa II.",
+      "El sistema quinona de las antraciclinas genera radicales que dañan el corazón; el dexrazoxano quela el hierro y protege.",
+      "El tamoxifeno se activa a 4-hidroxitamoxifeno y endoxifeno, con más afinidad por el receptor.",
+      "Trampa FIR: el catión alílico del tamoxifeno surge tras hidroxilar el carbono α del etilo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué especie forman las mostazas nitrogenadas?",
+     "r": "Un catión aziridinio."
+    },
+    {
+     "p": "¿Qué especie alquilante da la dacarbazina?",
+     "r": "El metildiazonio."
+    },
+    {
+     "p": "¿Qué metabolito causa la cistitis de la ciclofosfamida?",
+     "r": "La acroleína."
+    },
+    {
+     "p": "¿Qué enzima inactiva la floxuridina activada?",
+     "r": "La timidilato sintasa."
+    },
+    {
+     "p": "¿Qué metal quelan las antraciclinas?",
+     "r": "El Fe3+."
+    },
+    {
+     "p": "¿Qué tienen en común los intercalantes?",
+     "r": "Un sistema aromático plano."
+    },
+    {
+     "p": "¿Qué dificulta el cloro del toremifeno?",
+     "r": "La formación del catión alílico."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-001": "quimica_farmaceutica-08",
+  "2009-002": "quimica_farmaceutica-12",
+  "2009-003": "quimica_farmaceutica-03",
+  "2009-004": "quimica_farmaceutica-05",
+  "2009-005": "quimica_farmaceutica-12",
+  "2009-006": "quimica_farmaceutica-06",
+  "2009-007": "quimica_farmaceutica-07",
+  "2009-008": "quimica_farmaceutica-02",
+  "2009-010": "quimica_farmaceutica-11",
+  "2009-012": "quimica_farmaceutica-12",
+  "2009-103": "quimica_farmaceutica-10",
+  "2009-119": "quimica_farmaceutica-09",
+  "2009-251": "quimica_farmaceutica-13",
+  "2010-001": "quimica_farmaceutica-01",
+  "2010-003": "quimica_farmaceutica-08",
+  "2010-005": "quimica_farmaceutica-11",
+  "2010-007": "quimica_farmaceutica-07",
+  "2010-008": "quimica_farmaceutica-15",
+  "2010-009": "quimica_farmaceutica-13",
+  "2010-011": "quimica_farmaceutica-08",
+  "2010-012": "quimica_farmaceutica-02",
+  "2010-259": "quimica_farmaceutica-03",
+  "2011-005": "quimica_farmaceutica-07",
+  "2011-009": "quimica_farmaceutica-05",
+  "2011-010": "quimica_farmaceutica-08",
+  "2011-103": "quimica_farmaceutica-10",
+  "2011-132": "quimica_farmaceutica-02",
+  "2012-002": "quimica_farmaceutica-13",
+  "2012-003": "quimica_farmaceutica-11",
+  "2012-005": "quimica_farmaceutica-09",
+  "2012-006": "quimica_farmaceutica-09",
+  "2012-007": "quimica_farmaceutica-03",
+  "2012-008": "quimica_farmaceutica-05",
+  "2013-001": "quimica_farmaceutica-05",
+  "2013-002": "quimica_farmaceutica-08",
+  "2013-003": "quimica_farmaceutica-05",
+  "2013-005": "quimica_farmaceutica-13",
+  "2013-007": "quimica_farmaceutica-01",
+  "2013-008": "quimica_farmaceutica-03",
+  "2013-009": "quimica_farmaceutica-13",
+  "2013-010": "quimica_farmaceutica-10",
+  "2013-011": "quimica_farmaceutica-11",
+  "2013-228": "quimica_farmaceutica-01",
+  "2014-003": "quimica_farmaceutica-01",
+  "2014-004": "quimica_farmaceutica-06",
+  "2014-006": "quimica_farmaceutica-08",
+  "2014-008": "quimica_farmaceutica-11",
+  "2014-010": "quimica_farmaceutica-14",
+  "2014-011": "quimica_farmaceutica-03",
+  "2014-012": "quimica_farmaceutica-14",
+  "2014-111": "quimica_farmaceutica-02",
+  "2014-226": "quimica_farmaceutica-14",
+  "2015-001": "quimica_farmaceutica-08",
+  "2015-004": "quimica_farmaceutica-09",
+  "2015-005": "quimica_farmaceutica-05",
+  "2015-008": "quimica_farmaceutica-13",
+  "2015-009": "quimica_farmaceutica-07",
+  "2015-010": "quimica_farmaceutica-03",
+  "2015-011": "quimica_farmaceutica-02",
+  "2015-012": "quimica_farmaceutica-04",
+  "2015-228": "quimica_farmaceutica-01",
+  "2016-001": "quimica_farmaceutica-01",
+  "2016-002": "quimica_farmaceutica-02",
+  "2016-004": "quimica_farmaceutica-06",
+  "2016-005": "quimica_farmaceutica-13",
+  "2016-006": "quimica_farmaceutica-08",
+  "2016-007": "quimica_farmaceutica-10",
+  "2016-008": "quimica_farmaceutica-09",
+  "2016-010": "quimica_farmaceutica-11",
+  "2016-226": "quimica_farmaceutica-01",
+  "2017-001": "quimica_farmaceutica-14",
+  "2017-003": "quimica_farmaceutica-14",
+  "2017-007": "quimica_farmaceutica-10",
+  "2017-008": "quimica_farmaceutica-09",
+  "2017-010": "quimica_farmaceutica-13",
+  "2017-226": "quimica_farmaceutica-14",
+  "2018-001": "quimica_farmaceutica-04",
+  "2018-002": "quimica_farmaceutica-04",
+  "2018-003": "quimica_farmaceutica-03",
+  "2018-007": "quimica_farmaceutica-08",
+  "2018-008": "quimica_farmaceutica-01",
+  "2018-009": "quimica_farmaceutica-03",
+  "2018-010": "quimica_farmaceutica-09",
+  "2018-011": "quimica_farmaceutica-07",
+  "2018-013": "quimica_farmaceutica-14",
+  "2018-226": "quimica_farmaceutica-05",
+  "2019-001": "quimica_farmaceutica-06",
+  "2019-002": "quimica_farmaceutica-05",
+  "2019-003": "quimica_farmaceutica-15",
+  "2019-005": "quimica_farmaceutica-10",
+  "2019-007": "quimica_farmaceutica-11",
+  "2019-008": "quimica_farmaceutica-12",
+  "2019-009": "quimica_farmaceutica-15",
+  "2019-010": "quimica_farmaceutica-07",
+  "2019-012": "quimica_farmaceutica-09",
+  "2019-013": "quimica_farmaceutica-12",
+  "2019-014": "quimica_farmaceutica-01",
+  "2019-016": "quimica_farmaceutica-06",
+  "2019-226": "quimica_farmaceutica-15",
+  "2020-001": "quimica_farmaceutica-05",
+  "2020-002": "quimica_farmaceutica-05",
+  "2020-003": "quimica_farmaceutica-14",
+  "2020-004": "quimica_farmaceutica-15",
+  "2020-005": "quimica_farmaceutica-02",
+  "2020-006": "quimica_farmaceutica-14",
+  "2020-007": "quimica_farmaceutica-09",
+  "2020-008": "quimica_farmaceutica-12",
+  "2020-009": "quimica_farmaceutica-04",
+  "2020-010": "quimica_farmaceutica-07",
+  "2020-011": "quimica_farmaceutica-06",
+  "2020-012": "quimica_farmaceutica-08",
+  "2020-013": "quimica_farmaceutica-13",
+  "2020-179": "quimica_farmaceutica-12",
+  "2021-001": "quimica_farmaceutica-08",
+  "2021-002": "quimica_farmaceutica-01",
+  "2021-003": "quimica_farmaceutica-15",
+  "2021-004": "quimica_farmaceutica-03",
+  "2021-005": "quimica_farmaceutica-10",
+  "2021-007": "quimica_farmaceutica-07",
+  "2021-008": "quimica_farmaceutica-12",
+  "2021-009": "quimica_farmaceutica-09",
+  "2021-010": "quimica_farmaceutica-03",
+  "2021-011": "quimica_farmaceutica-11",
+  "2022-001": "quimica_farmaceutica-03",
+  "2022-002": "quimica_farmaceutica-03",
+  "2022-003": "quimica_farmaceutica-10",
+  "2022-004": "quimica_farmaceutica-15",
+  "2022-005": "quimica_farmaceutica-07",
+  "2022-013": "quimica_farmaceutica-02",
+  "2022-014": "quimica_farmaceutica-06",
+  "2022-015": "quimica_farmaceutica-15",
+  "2022-201": "quimica_farmaceutica-08",
+  "2023-001": "quimica_farmaceutica-14",
+  "2023-002": "quimica_farmaceutica-13",
+  "2023-003": "quimica_farmaceutica-07",
+  "2023-006": "quimica_farmaceutica-09",
+  "2023-007": "quimica_farmaceutica-05",
+  "2023-010": "quimica_farmaceutica-01",
+  "2023-011": "quimica_farmaceutica-11",
+  "2023-013": "quimica_farmaceutica-06",
+  "2023-014": "quimica_farmaceutica-12",
+  "2023-015": "quimica_farmaceutica-14",
+  "2023-017": "quimica_farmaceutica-04",
+  "2023-018": "quimica_farmaceutica-15",
+  "2023-201": "quimica_farmaceutica-14",
+  "2024-001": "quimica_farmaceutica-08",
+  "2024-003": "quimica_farmaceutica-02",
+  "2024-004": "quimica_farmaceutica-03",
+  "2024-005": "quimica_farmaceutica-01",
+  "2024-006": "quimica_farmaceutica-08",
+  "2024-010": "quimica_farmaceutica-03",
+  "2024-011": "quimica_farmaceutica-01",
+  "2024-012": "quimica_farmaceutica-09",
+  "2024-016": "quimica_farmaceutica-10",
+  "2024-017": "quimica_farmaceutica-12",
+  "2024-018": "quimica_farmaceutica-02",
+  "2025-001": "quimica_farmaceutica-11",
+  "2025-002": "quimica_farmaceutica-02",
+  "2025-005": "quimica_farmaceutica-13",
+  "2025-006": "quimica_farmaceutica-10",
+  "2025-007": "quimica_farmaceutica-09",
+  "2025-008": "quimica_farmaceutica-04",
+  "2025-009": "quimica_farmaceutica-06",
+  "2025-010": "quimica_farmaceutica-11",
+  "2025-011": "quimica_farmaceutica-15",
+  "2025-014": "quimica_farmaceutica-12",
+  "2025-016": "quimica_farmaceutica-15",
+  "2025-017": "quimica_farmaceutica-14",
+  "2025-018": "quimica_farmaceutica-14",
+  "2025-209": "quimica_farmaceutica-02",
+  "2026-001": "quimica_farmaceutica-10",
+  "2026-003": "quimica_farmaceutica-03",
+  "2026-004": "quimica_farmaceutica-09",
+  "2026-010": "quimica_farmaceutica-10",
+  "2026-015": "quimica_farmaceutica-02",
+  "2026-017": "quimica_farmaceutica-07",
+  "2026-201": "quimica_farmaceutica-08"
+ }
+}

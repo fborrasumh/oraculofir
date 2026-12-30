@@ -1,0 +1,161 @@
+@quimica_farmaceutica-01|Concepto|Se define o logra|Grupo o medida
+a1=Farmacóforo; a2=Eutómero; a3=Bioisósteros; a4=Análogo rígido; a5=Química combinatoria
+b1=Rasgos de unión; b2=Enantiómero activo; b3=Tetrazol; b4=3-Hidroxiisoxazol; b5=Benzimidazol; b6=Isoguvacina; b7=Restringir la forma; b8=Colecciones afines
+c1=Diana biológica; c2=Índice eudísmico; c3=Ácido carboxílico; c4=Sistema catecólico; c5=GABA
+a1>b1 reúne los 1,13; b1>c1 interaccionan con 1; a1>c1 se une a la 1; a2>b2 es el 2; b2>c2 se compara en 3,15; a3>b3 incluyen al 4,5; a3>b4 incluyen al 4,6; a3>b5 incluyen al 4,7; b3>c3 sustituye al 5; b4>c3 es isóstero del 6; b5>c4 es isóstero del 7; a4>b7 consiste en 8,23; a4>b6 ejemplo es 8; b6>c5 es rígida del 8; a5>b8 obtiene 9
+T Término|Qué es
+r Eutómero|Enantiómero más activo|2
+r Distómero|Enantiómero menos activo|2
+r Vinílogo|Se intercala un CH=CH|24
+r Homólogo|Se añade un metileno|24
+
+@quimica_farmaceutica-02|Propiedad o recurso|Parámetro o forma|Consecuencia
+a1=Reglas de Lipinski; a2=Análisis de Hansch; a3=Sales pamoato; a4=Etilendiamina; a5=Grupo ftalilo; a6=Fragmento aminoácido
+b1=Absorción oral; b2=Constante π; b3=Sigma de Hammett; b4=Poca solubilidad; b5=Aminofilina; b6=Carboxilo ionizable; b7=Transporte activo
+c1=Máx. 10 aceptores; c2=Máx. 5 dadores; c3=Hidrofobicidad; c4=Efecto electrónico; c5=Liberación lenta; c6=Teofilina soluble; c7=Acción intestinal; c8=L-dopa
+a1>b1 predicen 1; a1>c1 piden 2; a1>c2 piden 2; a2>b2 usa la 4,19; a2>b3 usa 5,19; b2>c3 mide la 4; b3>c4 describe el 5; a3>b4 tienen 6,7; b4>c5 permite 6,24; a4>b5 forma la 8; b5>c6 da 8; a5>b6 aporta un 9; b6>c7 permite la 9; a6>b7 permite 10; b7>c8 absorbe la 10
+T Sal o complejo|Fármaco|Finalidad
+r Pamoato|Imipramina|Liberación sostenida|6
+r Pamoato|Cicloguanilo|Depósito tisular|7
+r Etilendiamina|Teofilina|Más hidrosoluble|8
+
+@quimica_farmaceutica-03|Estrategia|Fármaco|Activación o cambio|Resultado
+a1=Profármaco; a2=Fármaco blando; a3=Fármaco duro; a4=Vectorización al SNC
+b1=Sulfasalazina; b2=Rolitetraciclina; b3=Decanoato; b4=Suxametonio; b5=Procainamida; b6=Dihidropiridina
+c1=Reducción azoica; c2=Sin enzimas; c3=Éster muy lipófilo; c4=Dos ésteres; c5=Amida resistente; c6=Oxidación
+d1=5-Aminosalicílico; d2=Tetraciclina libre; d3=Depósito; d4=Acción corta; d5=Hidrólisis lenta; d6=Retención cerebral
+a1>b1 incluye 2; a1>b2 incluye 4; a1>b3 incluye 7; a2>b4 incluye 9; a3>b5 incluye 11; a4>b6 usa 12; b1>c1 se activa por 2; b2>c2 se activa 4; b3>c3 es un 7; b4>c4 contiene 9; b5>c5 tiene 11; b6>c6 sufre 12; c1>d1 libera 2; c2>d2 libera 4; c3>d3 forma 7; c4>d4 causan 9; c5>d5 causa 11; c6>d6 produce 12
+T Tipo|Actividad inicial|Destino
+r Profármaco|Inactivo|Se activa|1,24
+r Fármaco blando|Activo|Se inactiva|8,24
+r Fármaco duro|-|Apenas se metaboliza|25
+
+@quimica_farmaceutica-04|Reacción o cambio|Especie clave|Resultado
+a1=O-desmetilación; a2=N-desalquilación; a3=Con aminoácidos; a4=Glucuronidación; a5=Éster a carbamato; a6=Halógeno en para
+b1=Hemiacetal; b2=Hemiaminal; b3=Acil-CoA; b4=UDP-glucurónico; b5=Carbonilo estable; b6=Posición bloqueada
+c1=Morfina; c2=Amina y carbonilo; c3=Amida con glicina; c4=β-glucurónido; c5=Menos hidrólisis; c6=Menos oxidación
+a1>b1 pasa por 1; b1>c1 en codeína da 1; a2>b2 pasa por 2; b2>c2 se rompe en 2; a3>b3 activa como 3; b3>c3 forma una 3; a4>b4 usa 4,16; b4>c4 rinde un 5; a5>b5 da un 6; b5>c5 sufre 6; a6>b6 deja 7; b6>c6 causa 7; a1>a2 se parece en 10
+T Fase II|Especie activada|Enzima o cofactor
+r Glucuronidación|El cofactor|UDP-glucurónico|4,16
+r Aminoácidos|El fármaco|Coenzima A|3,17
+r Sulfatación|-|PAPS|14
+r Metilación|-|S-adenosilmetionina|14
+
+@quimica_farmaceutica-05|Fármaco|Fragmento|Mecanismo|Enzima diana
+a1=Clorgilina; a2=Atorvastatina y afines; a3=Orlistat; a4=Bortezomib; a5=Vorinostat; a6=Vildagliptina
+b1=Propargilamina; b2=Dihidroxiácido; b3=β-lactona; b4=Ácido borónico; b5=Ácido hidroxámico; b6=Cianopirrolidina
+c1=Inhibición suicida; c2=Estado transición; c3=Acilación de serina; c4=Unión a treonina; c5=Quelación de Zn2+; c6=Unión a serina
+d1=MAO-A; d2=HMG-CoA reductasa; d3=Lipasas digestivas; d4=Proteasoma; d5=HDAC; d6=DPP-4
+a1>b1 es una 2; a2>b2 llevan 3; a3>b3 contiene 5; a4>b4 contiene 6; a5>b5 contiene 7; a6>b6 es 9; b1>c1 produce 1,2; b2>c2 imita el 3; b3>c3 causa 5; b4>c4 permite 6; b5>c5 permite 7; b6>c6 permite 9; c1>d1 inactiva la 2; c2>d2 frena la 3; c3>d3 bloquea 5; c4>d4 bloquea el 6; c5>d5 bloquea 7; c6>d6 bloquea la 9
+T Inhibidor|Estructura|Enzima
+r Entacapona|Nitrocatecol|COMT|8
+r Tolcapona|Nitrocatecol|COMT|8
+r Pentostatina|Análogo de transición|Adenosina desaminasa|4
+r Selegilina|Propargilamina|MAO-B|21,23
+
+@quimica_farmaceutica-06|Fármaco|Rasgo estructural|Efecto
+a1=Fisostigmina; a2=Neostigmina; a3=Carbacol; a4=Bloqueante muscular; a5=Lidocaína; a6=Pirenzepina; a7=Cocaína
+b1=Carbamato; b2=Dos N cargados; b3=Ésteres en cadena; b4=Función amida; b5=Tricíclico; b6=Procaína
+c1=Carbamoila serina; c2=Estabilidad; c3=Unión nicotínica; c4=Semivida corta; c5=Dura más; c6=Antimuscarínico M1
+a1>b1 es un 1; a2>b1 lleva un 2; a3>b1 lleva un 3; a4>b2 tiene 4; a4>b3 puede incluir 5; a5>b4 contiene 7; a6>b5 es un 8; a7>b6 inspiró la 6; b1>c1 permite 1,2; b1>c2 aporta 3; b2>c3 permiten la 4; b3>c4 producen 5; b4>c5 hace que 7; b5>c6 actúa como 8
+T Anticolinesterásico|Nitrógeno|Entra en SNC
+r Fisostigmina|Terciario|Sí|14
+r Neostigmina|Cuaternario|Casi no|14
+
+@quimica_farmaceutica-07|Modificación|Fármaco o familia|Efecto
+a1=Alquilo voluminoso; a2=Sustituyente en para; a3=Hidroximetilo en 3; a4=Hidroxilos 3,5; a5=Etilamino
+b1=Ariletanolaminas; b2=Atenolol; b3=Salbutamol; b4=Sin catecol natural; b5=Dopamina; b6=Serotonina; b7=Ariloxipropanolamina
+c1=Selectividad β; c2=Cardioselectividad; c3=Selectividad β2; c4=Resiste a la COMT; c5=Catecol; c6=Indol
+a1>b1 se pone en 2; b1>c1 ganan 2; a2>b2 lo lleva el 4; b2>c2 muestra 4; a3>b3 define al 6; b3>c3 tiene 6; a4>b4 da un núcleo 7; b4>c4 por eso 7; a5>b5 está en 1; a5>b6 está en 1; b5>c5 tiene un 1; b6>c6 tiene un 1; b2>b7 es una 3; a3>c4 da 6
+T Sustituyente en N|Actividad|Ejemplo
+r H o metilo|Alfa|Adrenalina|13
+r Isopropilo|Beta|Isoprenalina|14
+r Terc-butilo|Beta 2|Salbutamol|15
+
+@quimica_farmaceutica-08|Familia o fármaco|Estructura|Rasgo o efecto
+a1=Clorpromazina; a2=Ortopramidas; a3=Butirofenonas; a4=Clozapina; a5=Triptanos; a6=Benzodiazepinas 1,4
+b1=Fenotiazina; b2=Benzamida; b3=Anillo en N final; b4=Dibenzodiazepina; b5=Indol; b6=OH en C-3; b7=COOH en C-3
+c1=Neuroléptico; c2=Metoxilo en orto; c3=Más actividad; c4=Atípico; c5=Grupo en posición 5; c6=Glucuronidación; c7=Hidrosolubles
+a1>b1 es una 1; b1>c1 da un 1; a2>b2 son 2; b2>c2 lleva 2; a3>b3 mejoran con 3; b3>c3 aporta 3; a4>b4 es una 4; b4>c4 es la de un 4; a5>b5 tienen 6; b5>c5 admite 7,24; a6>b6 pueden llevar 9; b6>c6 permite 9; a6>b7 pueden llevar 10; b7>c7 los hace 10
+T Fármaco|Rasgo estructural
+r Paroxetina|Átomo de flúor|5
+r Sertralina|Átomo de cloro|17
+r Sumatriptán|Sulfamoilmetilo en 5|7
+r Clordiazepóxido|N-óxido|8
+
+@quimica_farmaceutica-09|Fármaco o cambio|Rasgo estructural|Consecuencia
+a1=Morfinanos; a2=Benzomorfanos; a3=Fentanilo; a4=N-fenetilo; a5=N-alilo y 14-OH; a6=Fenol de morfina; a7=Loperamida; a8=Ibuprofeno
+b1=Sin puente éter; b2=Sin anillo C; b3=Anilidopiperidina; b4=Análogo de morfina; b5=Ácido propiónico
+c1=Actividad opioide; c2=Muy lipófilo; c3=Más analgesia; c4=Antagonismo; c5=Enlace de H; c6=Antidiarreico; c7=Centro quiral
+a1>b1 son 1; a2>b2 son 2; b2>c1 mantienen 2; a3>b3 es una 3; b3>c2 le hace 12; a4>b4 en un 4; b4>c3 da 4; a5>c4 produce 5; a6>c5 forma 6; a7>c6 se usa como 8; a8>b5 es un 9; b5>c7 en él hay un 9; a1>c1 conservan 1,11; a3>c1 tiene 3
+T Cambio en morfina|Efecto
+r Metilar el fenol|Menos afinidad|14
+r Acetilar dos OH|Más paso al cerebro|15
+r N-fenetilo|Más potencia|4
+r Reducir 7,8|No pierde analgesia|7
+
+@quimica_farmaceutica-10|Fármaco o familia|Grupo o núcleo|Papel o efecto
+a1=Captopril; a2=Sartanes; a3=Dihidropiridinas; a4=Tiazidas; a5=Clopidogrel; a6=Amiodarona
+b1=Tiol; b2=Tetrazol; b3=NH en posición 1; b4=Benzotiadiazina; b5=Tienopiridina; b6=Dos yodos
+c1=Une Zn2+; c2=Erupción cutánea; c3=Ácido ionizado; c4=Actividad cálcica; c5=Diuréticos; c6=Antagonismo P2Y12; c7=Alteración tiroidea
+a1>b1 lleva un 1; b1>c1 es quien 1; b1>c2 se asocia a 2; a2>b2 suelen llevar 3; b2>c3 es un 3; a3>b3 necesitan 5; b3>c4 mantiene la 5; a4>b4 derivan de 6; b4>c5 es núcleo de 6; a5>b5 es una 8; b5>c6 produce 8,22; a6>b6 contiene 9; b6>c7 explican la 24
+T IECA|Grupo que une Zn2+|Forma
+r Captopril|Tiol|Activo|10,11
+r Enalapril|Carboxilato|Profármaco|10,11
+r Lisinopril|-|Activo|11
+r Fosinoprilato|Fosfinato|-|10
+
+@quimica_farmaceutica-11|Fármaco|Estructura|Función o efecto
+a1=Antagonistas H2; a2=Cimetidina; a3=Ranitidina; a4=Famotidina; a5=Omeprazol
+b1=Cadena de 4 átomos; b2=Azufre lateral; b3=Grupo ciano; b4=Furano; b5=Tiazol; b6=Bencimidazol; b7=Metoxilo en 4
+c1=Grupo polar plano; c2=Cambia basicidad; c3=Guanidina neutra; c4=Más nucleofilia; c5=Sulfenamida; c6=Une la ATPasa
+a1>b1 tienen 1; b1>c1 enlaza un 1; a2>b2 incluye 4; b2>c2 en el imidazol 4; a2>b3 incluye 5; b3>c3 deja la 5; a3>b4 tiene 3; a4>b5 tiene 2; a5>b6 contiene 6; a5>b7 lleva 7; b7>c4 aporta 7; b6>c5 se reordena a 8,17; c5>c6 forma puente y 17
+T Antagonista H2|Anillo
+r Cimetidina|Imidazol|3
+r Ranitidina|Furano|3
+r Famotidina|Tiazol|2,12
+r Roxatidina|Benceno|12
+
+@quimica_farmaceutica-12|Esteroide o familia|Cambio o esqueleto|Efecto
+a1=Cortisona; a2=Colecalciferol; a3=Estrógenos; a4=Testosterona; a5=Andrógenos; a6=Glucocorticoides
+b1=Pregnano; b2=Anillo B abierto; b3=Éster en C-3 o C-17; b4=Sustituyente en 17α; b5=Oxígeno en C-2; b6=Flúor en 9α; b7=Doble enlace 1,2
+c1=21 carbonos; c2=Secoesteroide; c3=Acción prolongada; c4=Actividad oral; c5=Más anabolizante; c6=Más antiinflamatorio
+a1>b1 es un 1; b1>c1 tiene 1,9; a2>b2 tiene el 2; b2>c2 lo hace un 2; a3>b3 admiten 3; b3>c3 dan 3; a3>b4 como etinilo 4; a4>b4 como alquilo 4; b4>c4 aporta 4,5; a5>b5 admiten 6; b5>c5 da perfil 6; a6>b6 admiten 7; b6>c6 da 7; a6>b7 admiten 8,20; b7>c6 da 8
+T Esqueleto|Carbonos|Grupo
+r Estrano|18|Estrógenos|9
+r Androstano|19|Andrógenos|9
+r Pregnano|21|Corticoides|9
+r Colestano|27|Colesterol|10
+
+@quimica_farmaceutica-13|Antibiótico o cambio|Rasgo estructural|Consecuencia
+a1=β-lactámicos; a2=Cefalosporinas; a3=Acilo atractor; a4=Carbenicilina; a5=Cefuroxima; a6=Meropenem
+b1=Imitan D-Ala-D-Ala; b2=Dihidrotiazina; b3=O poco nucleófilo; b4=Se descarboxila; b5=Oxiimino; b6=Metilo en 4
+c1=Transpeptidasa; c2=Núcleo 7-ACA; c3=Estable en ácido; c4=Bencilpenicilina; c5=Ante β-lactamasas; c6=Ante peptidasa renal
+a1>b1 actúan porque 1; b1>c1 acilan la 1; a2>b2 llevan 2; b2>c2 forma el 10; a3>b3 deja el 3; b3>c3 la hace 3; a4>b4 en el estómago 4; b4>c4 da 4; a5>b5 tiene 5; b5>c5 protege 5; a6>b6 lleva 6; b6>c6 protege 6; a1>a2 incluyen 10
+T Familia|Anillo asociado|Ejemplo o núcleo
+r Penicilinas|Tiazolidina|6-APA|9
+r Cefalosporinas|Dihidrotiazina|7-ACA|10
+r Carbapenemas|Cinco miembros|Meropenem|11,6
+r Monobactamas|Ninguno fusionado|Aztreonam|12
+
+@quimica_farmaceutica-14|Fármaco o grupo|Rasgo estructural|Acción o efecto
+a1=Ciprofloxacino; a2=Tetraciclinas; a3=Eritromicina; a4=Saquinavir; a5=Raltegravir; a6=Aciclovir; a7=Artemisinina; a8=Mefloquina
+b1=N1-ciclopropilo; b2=OH en C-6; b3=γ-hidroxicarbonilo; b4=Hidroxietileno; b5=Quelante; b6=Cadena abierta; b7=Endoperóxido; b8=Dos N básicos
+c1=Quinolona; c2=Inestabilidad; c3=Imita transición; c4=Une dos Mg2+; c5=Aciclonucleósido; c6=Antimalárico; c7=Acumulación vacuolar
+a1>b1 lleva 1; b1>c1 forma parte de la 1; a2>b2 naturales con 3; b2>c2 causa 3; a3>b3 tiene dos 4; b3>c2 produce 4; a4>b4 contiene 6; b4>c3 actúa porque 6; a5>b5 es un 7; b5>c4 actúa porque 7; a6>b6 tiene 8; b6>c5 lo hace un 8; a7>b7 necesita 9; b7>c6 activa el 9; a8>b8 tiene 10; b8>c7 causan 10
+T Diana o proceso|Fármaco
+r Proteasa del VIH|Saquinavir|5
+r Integrasa del VIH|Raltegravir|7
+r ADN girasa|Quinolonas|15
+r Hemozoína|Cloroquina|23
+
+@quimica_farmaceutica-15|Fármaco o familia|Especie o rasgo|Consecuencia
+a1=Mostazas; a2=Nitrosoureas; a3=Dacarbazina; a4=Ciclofosfamida; a5=Antraciclinas; a6=Tamoxifeno; a7=Toremifeno; a8=Floxuridina
+b1=Aziridinio; b2=Alquildiazonio; b3=Metildiazonio; b4=Acroleína; b5=Quelatos de Fe3+; b6=Catión alílico; b7=Átomo de cloro; b8=FdUMP
+c1=Alquilación del ADN; c2=Cistitis; c3=Radicales OH; c4=Carcinogénesis; c5=Menos catión alílico; c6=Inhibe la sintasa
+a1>b1 forman 1; b1>c1 causa la 1; a2>b2 liberan 4; a3>b3 genera 5; b3>c1 causa la 5; a4>b4 libera 6; b4>c2 causa 6; a5>b5 forman 9; b5>c3 generan 9; a6>b6 origina 10; b6>c4 explica 10; a7>b7 lleva 11; b7>c5 causa 11; a8>b8 se activa a 7; b8>c6 es quien 7; b2>c1 causa la 4
+T Fármaco|Especie clave|Efecto
+r Melfalán|Aziridinio|Alquila|1,2
+r Uramustina|Aziridinio|Alquila|3,1
+r Dacarbazina|Metildiazonio|Metila el ADN|5
+r Temozolomida|Metildiazonio|Sin paso hepático|18
